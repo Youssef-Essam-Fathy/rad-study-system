@@ -352,6 +352,8 @@ body.overlay-open{overflow:hidden}
 .sq-fb b.ok{color:var(--good)}
 .sq-fb b.no{color:var(--red)}
 .sq-fb.model{background:var(--amber-soft)}
+.sq-sent{display:block;margin-top:4px}
+.sq-hl{background:#d6f2e2;color:#12603f;border-radius:4px;padding:0 4px;font-weight:600}
 .sq-fill-row{display:flex;gap:8px;flex-wrap:wrap}
 .sq-input{flex:1 1 220px;border:1px solid var(--line);border-radius:8px;padding:8px 11px;font-size:.88rem;background:#fff;font-family:inherit;color:var(--text)}
 .sq-input.good{border-color:var(--good);background:#eef8f1}
@@ -554,6 +556,15 @@ function quizLocked(){if(!slideQCount(cur.lecture))return false;const st=slidePr
 function refreshGate(s){const gated=!mcqDone(s);$('#nextSlide').disabled=cur.slide===ready.slides.length||gated;const n=$('#gateNote');if(n){n.hidden=!gated;n.textContent=gated?t().gateHint:''}}
 function gateHintFlash(){const n=$('#gateNote');if(n){n.hidden=false;n.textContent=t().gateHint;n.classList.add('flash');setTimeout(()=>n.classList.remove('flash'),700)}}
 const sqNorm=v=>String(v||'').toLowerCase().replace(/[.,;:!?'"()\[\]]/g,' ').replace(/\s+/g,' ').trim();
+function sqHighlight(sent,answers){
+  const list=(answers||[]).slice().sort((a,b)=>String(b).length-String(a).length);
+  for(const a of list){
+    const s=String(a||'');if(!s)continue;
+    const i=sent.toLowerCase().indexOf(s.toLowerCase());
+    if(i>=0)return esc(sent.slice(0,i))+'<mark class="sq-hl">'+esc(sent.slice(i,i+s.length))+'</mark>'+esc(sent.slice(i+s.length));
+  }
+  return esc(sent);
+}
 
 function renderSlideQ(s){
   const box=$('#slideQ');if(!box)return;
@@ -577,7 +588,7 @@ function renderSlideQ(s){
   (q.fill||[]).forEach((f,fi)=>{
     const v=ans.fill[fi]||'',ok=ans.fillOk[fi];
     h+=`<div class="sq-block" data-kind="fill" data-fi="${fi}"><div class="sq-tag">${esc(t().sqFill)}</div><p class="sq-stem">${esc(f.q)}</p><div class="sq-fill-row"><input class="sq-input${ok===true?' good':ok===false?' bad':''}" type="text" value="${esc(v)}" placeholder="${esc(t().yourAnswer)}" autocomplete="off"><button class="sq-btn" type="button" data-check="${fi}">${esc(t().check)}</button></div>`;
-    if(ok!==undefined)h+=`<div class="sq-fb">${ok?'<b class="ok">'+esc(t().correct)+'</b>':'<b class="no">'+esc(t().incorrect)+'</b>'} <span class="sq-model">${esc(t().modelAnswer)}: ${esc(f.a[0])}</span> ${esc(f.why)}</div>`;
+    if(ok!==undefined)h+=`<div class="sq-fb">${ok?'<b class="ok">'+esc(t().correct)+'</b>':'<b class="no">'+esc(t().incorrect)+'</b>'} <span class="sq-sent">${f.sent?sqHighlight(f.sent,f.a):esc(f.a[0])}</span></div>`;
     h+='</div>';
   });
   (q.essay||[]).forEach((e,ei)=>{
