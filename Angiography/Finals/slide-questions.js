@@ -8,7 +8,7 @@
    MCQ answers gate forward navigation; fill and short answers show the answer without blocking. */
 window.SLIDE_QUESTIONS = {
  "1": {
-  "1": {
+  "2": {
    "mcq": [
     {
      "q": "What is angiography?",
@@ -39,7 +39,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "2": {
+  "3": {
    "mcq": [
     {
      "q": "Which of these is listed under interventional purposes?",
@@ -70,7 +70,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "3": {
+  "4": {
    "mcq": [
     {
      "q": "What does catheter angiography use while X-ray fluoroscopy provides real-time guidance?",
@@ -101,7 +101,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "4": {
+  "5": {
    "mcq": [
     {
      "q": "Why does contrast make the blood vessels visible?",
@@ -132,7 +132,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "5": {
+  "6": {
    "mcq": [
     {
      "q": "Which is the first step of the basic principle of image formation?",
@@ -163,7 +163,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "6": {
+  "7": {
    "mcq": [
     {
      "q": "Which of these is part of the angiography room equipment?",
@@ -184,7 +184,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "7": {
+  "8": {
    "mcq": [
     {
      "q": "What do modern angiography systems commonly combine?",
@@ -209,7 +209,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "12": {
+  "13": {
    "mcq": [
     {
      "q": "What does the C-arm allow?",
@@ -240,7 +240,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "13": {
+  "14": {
    "mcq": [
     {
      "q": "Which of these is listed as a technologist consideration?",
@@ -261,7 +261,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "14": {
+  "15": {
    "mcq": [
     {
      "q": "Which of these is a requirement of the patient table?",
@@ -293,7 +293,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "15": {
+  "16": {
    "mcq": [
     {
      "q": "What does the detector do?",
@@ -324,7 +324,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "16": {
+  "17": {
    "mcq": [
     {
      "q": "Which of these is fluoroscopy used for?",
@@ -827,7 +827,7 @@ window.SLIDE_QUESTIONS = {
   }
  },
  "3": {
-  "1": {
+  "2": {
    "mcq": [
     {
      "q": "Conventional coronary angiography is an invasive fluoroscopic examination used to demonstrate which arteries?",
@@ -858,7 +858,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "2": {
+  "3": {
    "mcq": [
     {
      "q": "Which of these is listed under the left anterior descending artery (LAD)?",
@@ -879,7 +879,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "6": {
+  "7": {
    "mcq": [
     {
      "q": "Which of these is a common indication for coronary angiography?",
@@ -900,7 +900,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "7": {
+  "8": {
    "mcq": [
     {
      "q": "Which of these is listed as a relative contraindication/risk factor?",
@@ -931,7 +931,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "8": {
+  "9": {
    "mcq": [
     {
      "q": "Which of these is reviewed before the examination?",
@@ -952,7 +952,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "9": {
+  "10": {
    "mcq": [
     {
      "q": "According to the patient instructions, what may contrast injection produce?",
@@ -983,7 +983,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "11": {
+  "12": {
    "mcq": [
     {
      "q": "Which of these is part of the main equipment?",
@@ -1004,7 +1004,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "12": {
+  "13": {
    "mcq": [
     {
      "q": "What is the standard patient position?",
@@ -1025,7 +1025,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "13": {
+  "14": {
    "mcq": [
     {
      "q": "Which approach has a lower access-site bleeding risk compared with femoral access in many settings?",
@@ -1056,7 +1056,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "14": {
+  "15": {
    "mcq": [
     {
      "q": "What is step 1 of the general sequence?",
@@ -1077,7 +1077,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "15": {
+  "16": {
    "mcq": [
     {
      "q": "Where is the catheter positioned for contrast injection?",
@@ -1248,7 +1248,7 @@ window.SLIDE_QUESTIONS = {
   }
  },
  "5": {
-  "1": {
+  "2": {
    "mcq": [
     {
      "q": "Conventional renal angiography is a catheter-based fluoroscopic examination used to visualize what?",
@@ -1279,7 +1279,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "2": {
+  "3": {
    "mcq": [
     {
      "q": "Where do the renal arteries usually originate?",
@@ -1312,7 +1312,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "4": {
+  "5": {
    "mcq": [
     {
      "q": "Segmental arteries are functionally what?",
@@ -1343,7 +1343,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "10": {
+  "11": {
    "mcq": [
     {
      "q": "Which of these is a main indication for renal angiography?",
@@ -1364,7 +1364,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "11": {
+  "12": {
    "mcq": [
     {
      "q": "For infection at the proposed access site, what is the technologist's responsibility?",
@@ -1379,7 +1379,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "12": {
+  "13": {
    "mcq": [
     {
      "q": "What is reviewed in previous imaging for renal artery assessment?",
@@ -1410,7 +1410,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "13": {
+  "14": {
    "mcq": [
     {
      "q": "What should be documented for the access site?",
@@ -1441,7 +1441,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "20": {
+  "21": {
    "mcq": [
     {
      "q": "Which catheter is commonly used for nonselective abdominal aortography?",
@@ -1756,7 +1756,7 @@ window.SLIDE_QUESTIONS = {
   }
  },
  "7": {
-  "1": {
+  "2": {
    "mcq": [
     {
      "q": "Conventional cerebral angiography is catheter-based X-ray imaging of what?",
@@ -1787,7 +1787,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "2": {
+  "3": {
    "mcq": [
     {
      "q": "Which of these is an indication for cerebral angiography?",
@@ -1808,7 +1808,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "3": {
+  "4": {
    "mcq": [
     {
      "q": "Why is biplane angiography commonly used in neuroangiography?",
@@ -1829,7 +1829,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "4": {
+  "5": {
    "mcq": [
     {
      "q": "Which of these is part of the technologist's contribution?",
@@ -1850,7 +1850,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "5": {
+  "6": {
    "mcq": [
     {
      "q": "Who obtains the informed consent, according to the slide?",
@@ -1871,7 +1871,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "6": {
+  "7": {
    "mcq": [
     {
      "q": "What is a major cause of subtraction artifacts?",
@@ -1892,7 +1892,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "7": {
+  "8": {
    "mcq": [
     {
      "q": "Which of these is checked before acquisition?",
@@ -1913,7 +1913,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "8": {
+  "9": {
    "mcq": [
     {
      "q": "What is the basic concept sequence for catheter-based vascular access?",
@@ -1934,7 +1934,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "9": {
+  "10": {
    "mcq": [
     {
      "q": "When is the mask image obtained?",
@@ -1965,7 +1965,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "10": {
+  "11": {
    "mcq": [
     {
      "q": "What comes right after acquiring the mask in the DSA acquisition sequence?",

@@ -10,8 +10,8 @@ const FINALS ={
    "titleAr": "المحاضرة ١ — الجزء الأول: تقنية تصوير الأوعية الأساسية",
    "titleEn": "Lecture 1 part 1 — Basic angiographic technique",
    "source": "basic angiographic technique.ppt",
-   "rangeAr": "سلايدات ٢–١٧",
-   "rangeEn": "Slides 2–17",
+   "rangeAr": "سلايدات ١–١٧",
+   "rangeEn": "Slides 1–17",
    "summaryAr": "يعني إيه angiography، استخداماتها التشخيصية والتداخلية، ليه مادة التباين بتوضّح الأوعية، ومكونات غرفة التصوير: الأنبوبة والكاشف والـ C-arm والترابيزة والفلوروسكوبي.",
    "summaryEn": "What angiography is, its diagnostic and interventional uses, why contrast makes vessels visible, and the parts of the angiography room: tube, detector, C-arm, table and fluoroscopy.",
    "objectivesAr": [
@@ -31,6 +31,17 @@ const FINALS ={
    "slides": [
     {
      "n": 1,
+     "img": "Finals/lecture-01/slide-01.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Basic Angiographic Technique",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 2,
      "img": "Finals/lecture-01/slide-02.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-02.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-02-en.mp3",
@@ -41,7 +52,7 @@ const FINALS ={
      "durEn": 43.1
     },
     {
-     "n": 2,
+     "n": 3,
      "img": "Finals/lecture-01/slide-03.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-03.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-03-en.mp3",
@@ -52,7 +63,7 @@ const FINALS ={
      "durEn": 51.6
     },
     {
-     "n": 3,
+     "n": 4,
      "img": "Finals/lecture-01/slide-04.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-04.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-04-en.mp3",
@@ -63,7 +74,7 @@ const FINALS ={
      "durEn": 51.6
     },
     {
-     "n": 4,
+     "n": 5,
      "img": "Finals/lecture-01/slide-05.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-05.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-05-en.mp3",
@@ -74,7 +85,7 @@ const FINALS ={
      "durEn": 48.3
     },
     {
-     "n": 5,
+     "n": 6,
      "img": "Finals/lecture-01/slide-06.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-06.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-06-en.mp3",
@@ -85,7 +96,7 @@ const FINALS ={
      "durEn": 48.4
     },
     {
-     "n": 6,
+     "n": 7,
      "img": "Finals/lecture-01/slide-07.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-07.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-07-en.mp3",
@@ -96,7 +107,7 @@ const FINALS ={
      "durEn": 36.3
     },
     {
-     "n": 7,
+     "n": 8,
      "img": "Finals/lecture-01/slide-08.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-08.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-08-en.mp3",
@@ -107,7 +118,7 @@ const FINALS ={
      "durEn": 34.2
     },
     {
-     "n": 8,
+     "n": 9,
      "img": "Finals/lecture-01/slide-09.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-09.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-09-en.mp3",
@@ -118,7 +129,7 @@ const FINALS ={
      "durEn": 43.1
     },
     {
-     "n": 9,
+     "n": 10,
      "img": "Finals/lecture-01/slide-10.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-10.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-10-en.mp3",
@@ -129,7 +140,7 @@ const FINALS ={
      "durEn": 42.0
     },
     {
-     "n": 10,
+     "n": 11,
      "img": "Finals/lecture-01/slide-11.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-11.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-11-en.mp3",
@@ -140,7 +151,7 @@ const FINALS ={
      "durEn": 38.6
     },
     {
-     "n": 11,
+     "n": 12,
      "img": "Finals/lecture-01/slide-12.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-12.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-12-en.mp3",
@@ -151,7 +162,7 @@ const FINALS ={
      "durEn": 41.0
     },
     {
-     "n": 12,
+     "n": 13,
      "img": "Finals/lecture-01/slide-13.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-13.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-13-en.mp3",
@@ -162,7 +173,7 @@ const FINALS ={
      "durEn": 47.0
     },
     {
-     "n": 13,
+     "n": 14,
      "img": "Finals/lecture-01/slide-14.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-14.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-14-en.mp3",
@@ -173,7 +184,7 @@ const FINALS ={
      "durEn": 45.0
     },
     {
-     "n": 14,
+     "n": 15,
      "img": "Finals/lecture-01/slide-15.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-15.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-15-en.mp3",
@@ -184,7 +195,7 @@ const FINALS ={
      "durEn": 46.1
     },
     {
-     "n": 15,
+     "n": 16,
      "img": "Finals/lecture-01/slide-16.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-16.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-16-en.mp3",
@@ -195,7 +206,7 @@ const FINALS ={
      "durEn": 45.9
     },
     {
-     "n": 16,
+     "n": 17,
      "img": "Finals/lecture-01/slide-17.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-17.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-17-en.mp3",
@@ -909,13 +920,24 @@ const FINALS ={
    "titleAr": "المحاضرة ٢ — الجزء الأول: تقنية تصوير الشرايين الدماغية",
    "titleEn": "Lecture 2 part 1 — Cerebral angiographic technique",
    "source": "Cerebral angiographic technique for technologists.ppt",
-   "rangeAr": "سلايدات ٢–١١",
-   "rangeEn": "Slides 2–11",
+   "rangeAr": "سلايدات ١–١١",
+   "rangeEn": "Slides 1–11",
    "summaryAr": "تعريف الـ cerebral angiography ودواعيه والأجهزة ودور التكنولوجيست وتجهيز المريض ووضعه ومبدأ الـ DSA وتسلسل التصوير.",
    "summaryEn": "What cerebral angiography is, its indications, the room, the technologist's role, patient preparation and positioning, and the DSA principle and sequence.",
    "slides": [
     {
      "n": 1,
+     "img": "Finals/lecture-07/slide-01.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Cerebral angiographic technique",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 2,
      "img": "Finals/lecture-07/slide-02.jpg",
      "audioAr": "Finals/lecture-07/audio/slide-02.mp3",
      "audioEn": "Finals/lecture-07/audio/slide-02-en.mp3",
@@ -926,7 +948,7 @@ const FINALS ={
      "durEn": 40.1
     },
     {
-     "n": 2,
+     "n": 3,
      "img": "Finals/lecture-07/slide-03.jpg",
      "audioAr": "Finals/lecture-07/audio/slide-03.mp3",
      "audioEn": "Finals/lecture-07/audio/slide-03-en.mp3",
@@ -937,7 +959,7 @@ const FINALS ={
      "durEn": 42.3
     },
     {
-     "n": 3,
+     "n": 4,
      "img": "Finals/lecture-07/slide-04.jpg",
      "audioAr": "Finals/lecture-07/audio/slide-04.mp3",
      "audioEn": "Finals/lecture-07/audio/slide-04-en.mp3",
@@ -948,7 +970,7 @@ const FINALS ={
      "durEn": 41.6
     },
     {
-     "n": 4,
+     "n": 5,
      "img": "Finals/lecture-07/slide-05.jpg",
      "audioAr": "Finals/lecture-07/audio/slide-05.mp3",
      "audioEn": "Finals/lecture-07/audio/slide-05-en.mp3",
@@ -959,7 +981,7 @@ const FINALS ={
      "durEn": 45.2
     },
     {
-     "n": 5,
+     "n": 6,
      "img": "Finals/lecture-07/slide-06.jpg",
      "audioAr": "Finals/lecture-07/audio/slide-06.mp3",
      "audioEn": "Finals/lecture-07/audio/slide-06-en.mp3",
@@ -970,7 +992,7 @@ const FINALS ={
      "durEn": 49.3
     },
     {
-     "n": 6,
+     "n": 7,
      "img": "Finals/lecture-07/slide-07.jpg",
      "audioAr": "Finals/lecture-07/audio/slide-07.mp3",
      "audioEn": "Finals/lecture-07/audio/slide-07-en.mp3",
@@ -981,7 +1003,7 @@ const FINALS ={
      "durEn": 39.8
     },
     {
-     "n": 7,
+     "n": 8,
      "img": "Finals/lecture-07/slide-08.jpg",
      "audioAr": "Finals/lecture-07/audio/slide-08.mp3",
      "audioEn": "Finals/lecture-07/audio/slide-08-en.mp3",
@@ -992,7 +1014,7 @@ const FINALS ={
      "durEn": 33.3
     },
     {
-     "n": 8,
+     "n": 9,
      "img": "Finals/lecture-07/slide-09.jpg",
      "audioAr": "Finals/lecture-07/audio/slide-09.mp3",
      "audioEn": "Finals/lecture-07/audio/slide-09-en.mp3",
@@ -1003,7 +1025,7 @@ const FINALS ={
      "durEn": 47.8
     },
     {
-     "n": 9,
+     "n": 10,
      "img": "Finals/lecture-07/slide-10.jpg",
      "audioAr": "Finals/lecture-07/audio/slide-10.mp3",
      "audioEn": "Finals/lecture-07/audio/slide-10-en.mp3",
@@ -1014,7 +1036,7 @@ const FINALS ={
      "durEn": 34.9
     },
     {
-     "n": 10,
+     "n": 11,
      "img": "Finals/lecture-07/slide-11.jpg",
      "audioAr": "Finals/lecture-07/audio/slide-11.mp3",
      "audioEn": "Finals/lecture-07/audio/slide-11-en.mp3",
@@ -1717,13 +1739,24 @@ const FINALS ={
    "titleAr": "المحاضرة ٣ — الجزء الأول: تصوير الشرايين التاجية",
    "titleEn": "Lecture 3 part 1 — Conventional coronary angiography",
    "source": "convetional cloronary angiography.ppt",
-   "rangeAr": "سلايدات ٢–١٦",
-   "rangeEn": "Slides 2–16",
+   "rangeAr": "سلايدات ١–١٦",
+   "rangeEn": "Slides 1–16",
    "summaryAr": "تشريح الشرايين التاجية، الدواعي وموانع الاستخدام، تحضير المريض، الـ access والخطوات الأساسية.",
    "summaryEn": "Coronary anatomy, indications and contraindications, patient preparation, vascular access and the basic steps.",
    "slides": [
     {
      "n": 1,
+     "img": "Finals/lecture-03/slide-01.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Conventional coronary angiography",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 2,
      "img": "Finals/lecture-03/slide-02.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-02.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-02-en.mp3",
@@ -1734,7 +1767,7 @@ const FINALS ={
      "durEn": 43.2
     },
     {
-     "n": 2,
+     "n": 3,
      "img": "Finals/lecture-03/slide-03.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-03.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-03-en.mp3",
@@ -1745,7 +1778,7 @@ const FINALS ={
      "durEn": 46.8
     },
     {
-     "n": 3,
+     "n": 4,
      "img": "Finals/lecture-03/slide-04.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-04.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-04-en.mp3",
@@ -1756,7 +1789,7 @@ const FINALS ={
      "durEn": 45.6
     },
     {
-     "n": 4,
+     "n": 5,
      "img": "Finals/lecture-03/slide-05.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-05.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-05-en.mp3",
@@ -1767,7 +1800,7 @@ const FINALS ={
      "durEn": 42.3
     },
     {
-     "n": 5,
+     "n": 6,
      "img": "Finals/lecture-03/slide-06.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-06.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-06-en.mp3",
@@ -1778,7 +1811,7 @@ const FINALS ={
      "durEn": 40.3
     },
     {
-     "n": 6,
+     "n": 7,
      "img": "Finals/lecture-03/slide-07.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-07.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-07-en.mp3",
@@ -1789,7 +1822,7 @@ const FINALS ={
      "durEn": 45.2
     },
     {
-     "n": 7,
+     "n": 8,
      "img": "Finals/lecture-03/slide-08.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-08.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-08-en.mp3",
@@ -1800,7 +1833,7 @@ const FINALS ={
      "durEn": 41.7
     },
     {
-     "n": 8,
+     "n": 9,
      "img": "Finals/lecture-03/slide-09.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-09.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-09-en.mp3",
@@ -1811,7 +1844,7 @@ const FINALS ={
      "durEn": 44.7
     },
     {
-     "n": 9,
+     "n": 10,
      "img": "Finals/lecture-03/slide-10.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-10.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-10-en.mp3",
@@ -1822,7 +1855,7 @@ const FINALS ={
      "durEn": 37.5
     },
     {
-     "n": 10,
+     "n": 11,
      "img": "Finals/lecture-03/slide-11.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-11.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-11-en.mp3",
@@ -1833,7 +1866,7 @@ const FINALS ={
      "durEn": 41.9
     },
     {
-     "n": 11,
+     "n": 12,
      "img": "Finals/lecture-03/slide-12.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-12.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-12-en.mp3",
@@ -1844,7 +1877,7 @@ const FINALS ={
      "durEn": 39.3
     },
     {
-     "n": 12,
+     "n": 13,
      "img": "Finals/lecture-03/slide-13.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-13.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-13-en.mp3",
@@ -1855,7 +1888,7 @@ const FINALS ={
      "durEn": 42.4
     },
     {
-     "n": 13,
+     "n": 14,
      "img": "Finals/lecture-03/slide-14.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-14.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-14-en.mp3",
@@ -1866,7 +1899,7 @@ const FINALS ={
      "durEn": 44.0
     },
     {
-     "n": 14,
+     "n": 15,
      "img": "Finals/lecture-03/slide-15.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-15.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-15-en.mp3",
@@ -1877,7 +1910,7 @@ const FINALS ={
      "durEn": 37.7
     },
     {
-     "n": 15,
+     "n": 16,
      "img": "Finals/lecture-03/slide-16.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-16.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-16-en.mp3",
@@ -2522,13 +2555,24 @@ const FINALS ={
    "titleAr": "المحاضرة ٤ — الجزء الأول: تصوير الشرايين الكلوية",
    "titleEn": "Lecture 4 part 1 — Conventional renal angiography",
    "source": "Convetional renal angiography.ppt",
-   "rangeAr": "سلايدات ٢–٢٣",
-   "rangeEn": "Slides 2–23",
+   "rangeAr": "سلايدات ١–٢٣",
+   "rangeEn": "Slides 1–23",
    "summaryAr": "تشريح الأوعية الكلوية، الدواعي والموانع، تحضير المريض، واختيار الأجهزة والكاتيتر.",
    "summaryEn": "Renal vascular anatomy, indications and contraindications, patient preparation, and equipment and catheter selection.",
    "slides": [
     {
      "n": 1,
+     "img": "Finals/lecture-05/slide-01.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Conventional renal angiography",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 2,
      "img": "Finals/lecture-05/slide-02.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-02.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-02-en.mp3",
@@ -2539,7 +2583,7 @@ const FINALS ={
      "durEn": 40.4
     },
     {
-     "n": 2,
+     "n": 3,
      "img": "Finals/lecture-05/slide-03.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-03.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-03-en.mp3",
@@ -2550,7 +2594,7 @@ const FINALS ={
      "durEn": 40.4
     },
     {
-     "n": 3,
+     "n": 4,
      "img": "Finals/lecture-05/slide-04.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-04.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-04-en.mp3",
@@ -2561,7 +2605,7 @@ const FINALS ={
      "durEn": 42.2
     },
     {
-     "n": 4,
+     "n": 5,
      "img": "Finals/lecture-05/slide-05.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-05.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-05-en.mp3",
@@ -2572,7 +2616,7 @@ const FINALS ={
      "durEn": 41.4
     },
     {
-     "n": 5,
+     "n": 6,
      "img": "Finals/lecture-05/slide-06.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-06.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-06-en.mp3",
@@ -2583,7 +2627,7 @@ const FINALS ={
      "durEn": 59.8
     },
     {
-     "n": 6,
+     "n": 7,
      "img": "Finals/lecture-05/slide-07.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-07.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-07-en.mp3",
@@ -2594,7 +2638,7 @@ const FINALS ={
      "durEn": 45.4
     },
     {
-     "n": 7,
+     "n": 8,
      "img": "Finals/lecture-05/slide-08.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-08.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-08-en.mp3",
@@ -2605,7 +2649,7 @@ const FINALS ={
      "durEn": 43.5
     },
     {
-     "n": 8,
+     "n": 9,
      "img": "Finals/lecture-05/slide-09.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-09.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-09-en.mp3",
@@ -2616,7 +2660,7 @@ const FINALS ={
      "durEn": 38.6
     },
     {
-     "n": 9,
+     "n": 10,
      "img": "Finals/lecture-05/slide-10.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-10.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-10-en.mp3",
@@ -2627,7 +2671,7 @@ const FINALS ={
      "durEn": 50.7
     },
     {
-     "n": 10,
+     "n": 11,
      "img": "Finals/lecture-05/slide-11.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-11.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-11-en.mp3",
@@ -2638,7 +2682,7 @@ const FINALS ={
      "durEn": 44.0
     },
     {
-     "n": 11,
+     "n": 12,
      "img": "Finals/lecture-05/slide-12.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-12.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-12-en.mp3",
@@ -2649,7 +2693,7 @@ const FINALS ={
      "durEn": 43.6
     },
     {
-     "n": 12,
+     "n": 13,
      "img": "Finals/lecture-05/slide-13.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-13.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-13-en.mp3",
@@ -2660,7 +2704,7 @@ const FINALS ={
      "durEn": 51.8
     },
     {
-     "n": 13,
+     "n": 14,
      "img": "Finals/lecture-05/slide-14.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-14.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-14-en.mp3",
@@ -2671,7 +2715,7 @@ const FINALS ={
      "durEn": 51.3
     },
     {
-     "n": 14,
+     "n": 15,
      "img": "Finals/lecture-05/slide-15.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-15.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-15-en.mp3",
@@ -2682,7 +2726,7 @@ const FINALS ={
      "durEn": 35.5
     },
     {
-     "n": 15,
+     "n": 16,
      "img": "Finals/lecture-05/slide-16.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-16.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-16-en.mp3",
@@ -2693,7 +2737,7 @@ const FINALS ={
      "durEn": 39.6
     },
     {
-     "n": 16,
+     "n": 17,
      "img": "Finals/lecture-05/slide-17.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-17.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-17-en.mp3",
@@ -2704,7 +2748,7 @@ const FINALS ={
      "durEn": 40.0
     },
     {
-     "n": 17,
+     "n": 18,
      "img": "Finals/lecture-05/slide-18.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-18.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-18-en.mp3",
@@ -2715,7 +2759,7 @@ const FINALS ={
      "durEn": 35.1
     },
     {
-     "n": 18,
+     "n": 19,
      "img": "Finals/lecture-05/slide-19.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-19.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-19-en.mp3",
@@ -2726,7 +2770,7 @@ const FINALS ={
      "durEn": 33.4
     },
     {
-     "n": 19,
+     "n": 20,
      "img": "Finals/lecture-05/slide-20.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-20.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-20-en.mp3",
@@ -2737,7 +2781,7 @@ const FINALS ={
      "durEn": 38.2
     },
     {
-     "n": 20,
+     "n": 21,
      "img": "Finals/lecture-05/slide-21.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-21.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-21-en.mp3",
@@ -2748,7 +2792,7 @@ const FINALS ={
      "durEn": 58.4
     },
     {
-     "n": 21,
+     "n": 22,
      "img": "Finals/lecture-05/slide-22.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-22.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-22-en.mp3",
@@ -2759,7 +2803,7 @@ const FINALS ={
      "durEn": 36.6
     },
     {
-     "n": 22,
+     "n": 23,
      "img": "Finals/lecture-05/slide-23.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-23.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-23-en.mp3",
@@ -3968,8 +4012,8 @@ const FINALS ={
    "titleAr": "المحاضرة ٦: تصوير الأطراف السفلية التقليدي",
    "titleEn": "Lecture 6 — Conventional lower limb angiography",
    "source": "Lower limb angiography convetional.ppt",
-   "rangeAr": "سلايدات ٢–٤٥",
-   "rangeEn": "Slides 2–45",
+   "rangeAr": "سلايدات ١–٤٥",
+   "rangeEn": "Slides 1–45",
    "summaryAr": "تصوير الشرايين الطرفية السفلية: الأنانتومي، التجهيز، الوضعيات، الأربع محطات، الـ DSA والصبغة، الأخطاء الشائعة والمضاعفات.",
    "summaryEn": "Lower limb angiography: anatomy, preparation, positioning, the four stations, DSA and contrast timing, artefacts and complications.",
    "objectivesAr": [
@@ -3989,6 +4033,17 @@ const FINALS ={
    "slides": [
     {
      "n": 1,
+     "img": "Finals/lecture-10/slide-01.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Lower limb angiography",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 2,
      "img": "Finals/lecture-10/slide-02.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-02.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-02-en.mp3",
@@ -3999,7 +4054,7 @@ const FINALS ={
      "durEn": 33.2
     },
     {
-     "n": 2,
+     "n": 3,
      "img": "Finals/lecture-10/slide-03.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-03.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-03-en.mp3",
@@ -4010,7 +4065,7 @@ const FINALS ={
      "durEn": 33.6
     },
     {
-     "n": 3,
+     "n": 4,
      "img": "Finals/lecture-10/slide-04.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-04.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-04-en.mp3",
@@ -4021,7 +4076,7 @@ const FINALS ={
      "durEn": 42.3
     },
     {
-     "n": 4,
+     "n": 5,
      "img": "Finals/lecture-10/slide-05.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-05.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-05-en.mp3",
@@ -4032,7 +4087,7 @@ const FINALS ={
      "durEn": 46.6
     },
     {
-     "n": 5,
+     "n": 6,
      "img": "Finals/lecture-10/slide-06.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-06.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-06-en.mp3",
@@ -4043,7 +4098,7 @@ const FINALS ={
      "durEn": 45.1
     },
     {
-     "n": 6,
+     "n": 7,
      "img": "Finals/lecture-10/slide-07.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-07.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-07-en.mp3",
@@ -4054,7 +4109,7 @@ const FINALS ={
      "durEn": 57.9
     },
     {
-     "n": 7,
+     "n": 8,
      "img": "Finals/lecture-10/slide-08.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-08.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-08-en.mp3",
@@ -4065,7 +4120,7 @@ const FINALS ={
      "durEn": 38.3
     },
     {
-     "n": 8,
+     "n": 9,
      "img": "Finals/lecture-10/slide-09.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-09.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-09-en.mp3",
@@ -4076,7 +4131,7 @@ const FINALS ={
      "durEn": 35.5
     },
     {
-     "n": 9,
+     "n": 10,
      "img": "Finals/lecture-10/slide-10.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-10.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-10-en.mp3",
@@ -4087,7 +4142,7 @@ const FINALS ={
      "durEn": 44.6
     },
     {
-     "n": 10,
+     "n": 11,
      "img": "Finals/lecture-10/slide-11.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-11.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-11-en.mp3",
@@ -4098,7 +4153,7 @@ const FINALS ={
      "durEn": 25.6
     },
     {
-     "n": 11,
+     "n": 12,
      "img": "Finals/lecture-10/slide-12.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-12.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-12-en.mp3",
@@ -4109,7 +4164,7 @@ const FINALS ={
      "durEn": 27.7
     },
     {
-     "n": 12,
+     "n": 13,
      "img": "Finals/lecture-10/slide-13.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-13.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-13-en.mp3",
@@ -4120,7 +4175,7 @@ const FINALS ={
      "durEn": 29.0
     },
     {
-     "n": 13,
+     "n": 14,
      "img": "Finals/lecture-10/slide-14.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-14.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-14-en.mp3",
@@ -4131,7 +4186,7 @@ const FINALS ={
      "durEn": 25.5
     },
     {
-     "n": 14,
+     "n": 15,
      "img": "Finals/lecture-10/slide-15.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-15.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-15-en.mp3",
@@ -4142,7 +4197,7 @@ const FINALS ={
      "durEn": 25.7
     },
     {
-     "n": 15,
+     "n": 16,
      "img": "Finals/lecture-10/slide-16.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-16.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-16-en.mp3",
@@ -4153,7 +4208,7 @@ const FINALS ={
      "durEn": 25.5
     },
     {
-     "n": 16,
+     "n": 17,
      "img": "Finals/lecture-10/slide-17.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-17.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-17-en.mp3",
@@ -4164,7 +4219,7 @@ const FINALS ={
      "durEn": 25.0
     },
     {
-     "n": 17,
+     "n": 18,
      "img": "Finals/lecture-10/slide-18.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-18.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-18-en.mp3",
@@ -4175,7 +4230,7 @@ const FINALS ={
      "durEn": 25.9
     },
     {
-     "n": 18,
+     "n": 19,
      "img": "Finals/lecture-10/slide-19.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-19.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-19-en.mp3",
@@ -4186,7 +4241,7 @@ const FINALS ={
      "durEn": 30.7
     },
     {
-     "n": 19,
+     "n": 20,
      "img": "Finals/lecture-10/slide-20.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-20.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-20-en.mp3",
@@ -4197,7 +4252,7 @@ const FINALS ={
      "durEn": 30.5
     },
     {
-     "n": 20,
+     "n": 21,
      "img": "Finals/lecture-10/slide-21.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-21.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-21-en.mp3",
@@ -4208,7 +4263,7 @@ const FINALS ={
      "durEn": 35.9
     },
     {
-     "n": 21,
+     "n": 22,
      "img": "Finals/lecture-10/slide-22.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-22.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-22-en.mp3",
@@ -4219,7 +4274,7 @@ const FINALS ={
      "durEn": 31.2
     },
     {
-     "n": 22,
+     "n": 23,
      "img": "Finals/lecture-10/slide-23.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-23.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-23-en.mp3",
@@ -4230,7 +4285,7 @@ const FINALS ={
      "durEn": 31.9
     },
     {
-     "n": 23,
+     "n": 24,
      "img": "Finals/lecture-10/slide-24.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-24.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-24-en.mp3",
@@ -4241,7 +4296,7 @@ const FINALS ={
      "durEn": 25.0
     },
     {
-     "n": 24,
+     "n": 25,
      "img": "Finals/lecture-10/slide-25.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-25.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-25-en.mp3",
@@ -4252,7 +4307,7 @@ const FINALS ={
      "durEn": 36.4
     },
     {
-     "n": 25,
+     "n": 26,
      "img": "Finals/lecture-10/slide-26.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-26.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-26-en.mp3",
@@ -4263,7 +4318,7 @@ const FINALS ={
      "durEn": 28.9
     },
     {
-     "n": 26,
+     "n": 27,
      "img": "Finals/lecture-10/slide-27.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-27.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-27-en.mp3",
@@ -4274,7 +4329,7 @@ const FINALS ={
      "durEn": 34.8
     },
     {
-     "n": 27,
+     "n": 28,
      "img": "Finals/lecture-10/slide-28.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-28.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-28-en.mp3",
@@ -4285,7 +4340,7 @@ const FINALS ={
      "durEn": 25.8
     },
     {
-     "n": 28,
+     "n": 29,
      "img": "Finals/lecture-10/slide-29.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-29.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-29-en.mp3",
@@ -4296,7 +4351,7 @@ const FINALS ={
      "durEn": 30.6
     },
     {
-     "n": 29,
+     "n": 30,
      "img": "Finals/lecture-10/slide-30.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-30.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-30-en.mp3",
@@ -4307,7 +4362,7 @@ const FINALS ={
      "durEn": 28.6
     },
     {
-     "n": 30,
+     "n": 31,
      "img": "Finals/lecture-10/slide-31.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-31.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-31-en.mp3",
@@ -4318,7 +4373,7 @@ const FINALS ={
      "durEn": 37.0
     },
     {
-     "n": 31,
+     "n": 32,
      "img": "Finals/lecture-10/slide-32.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-32.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-32-en.mp3",
@@ -4329,7 +4384,7 @@ const FINALS ={
      "durEn": 31.3
     },
     {
-     "n": 32,
+     "n": 33,
      "img": "Finals/lecture-10/slide-33.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-33.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-33-en.mp3",
@@ -4340,7 +4395,7 @@ const FINALS ={
      "durEn": 30.0
     },
     {
-     "n": 33,
+     "n": 34,
      "img": "Finals/lecture-10/slide-34.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-34.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-34-en.mp3",
@@ -4351,7 +4406,7 @@ const FINALS ={
      "durEn": 27.7
     },
     {
-     "n": 34,
+     "n": 35,
      "img": "Finals/lecture-10/slide-35.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-35.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-35-en.mp3",
@@ -4362,7 +4417,7 @@ const FINALS ={
      "durEn": 32.8
     },
     {
-     "n": 35,
+     "n": 36,
      "img": "Finals/lecture-10/slide-36.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-36.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-36-en.mp3",
@@ -4373,7 +4428,7 @@ const FINALS ={
      "durEn": 25.7
     },
     {
-     "n": 36,
+     "n": 37,
      "img": "Finals/lecture-10/slide-37.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-37.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-37-en.mp3",
@@ -4384,7 +4439,7 @@ const FINALS ={
      "durEn": 32.8
     },
     {
-     "n": 37,
+     "n": 38,
      "img": "Finals/lecture-10/slide-38.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-38.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-38-en.mp3",
@@ -4395,7 +4450,7 @@ const FINALS ={
      "durEn": 37.8
     },
     {
-     "n": 38,
+     "n": 39,
      "img": "Finals/lecture-10/slide-39.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-39.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-39-en.mp3",
@@ -4406,7 +4461,7 @@ const FINALS ={
      "durEn": 37.2
     },
     {
-     "n": 39,
+     "n": 40,
      "img": "Finals/lecture-10/slide-40.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-40.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-40-en.mp3",
@@ -4417,7 +4472,7 @@ const FINALS ={
      "durEn": 28.9
     },
     {
-     "n": 40,
+     "n": 41,
      "img": "Finals/lecture-10/slide-41.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-41.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-41-en.mp3",
@@ -4428,7 +4483,7 @@ const FINALS ={
      "durEn": 35.0
     },
     {
-     "n": 41,
+     "n": 42,
      "img": "Finals/lecture-10/slide-42.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-42.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-42-en.mp3",
@@ -4439,7 +4494,7 @@ const FINALS ={
      "durEn": 37.8
     },
     {
-     "n": 42,
+     "n": 43,
      "img": "Finals/lecture-10/slide-43.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-43.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-43-en.mp3",
@@ -4450,7 +4505,7 @@ const FINALS ={
      "durEn": 32.1
     },
     {
-     "n": 43,
+     "n": 44,
      "img": "Finals/lecture-10/slide-44.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-44.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-44-en.mp3",
@@ -4461,7 +4516,7 @@ const FINALS ={
      "durEn": 53.0
     },
     {
-     "n": 44,
+     "n": 45,
      "img": "Finals/lecture-10/slide-45.jpg",
      "audioAr": "Finals/lecture-10/audio/slide-45.mp3",
      "audioEn": "Finals/lecture-10/audio/slide-45-en.mp3",
@@ -4666,8 +4721,8 @@ const FINALS ={
    "titleAr": "المحاضرة ٧: تصوير الأطراف العلوية التقليدي",
    "titleEn": "Lecture 7 — Conventional upper limb angiography",
    "source": "upper limbangio.pptx",
-   "rangeAr": "سلايدات ٢–٥٨",
-   "rangeEn": "Slides 2–58",
+   "rangeAr": "سلايدات ١–٥٨",
+   "rangeEn": "Slides 1–58",
    "summaryAr": "تصوير الأطراف العلوية: الدواعي والأنانتومي وتجهيز المريض ومسارات الدخول والـ projections والـ stepped DSA والرعاية بعد الفحص والمضاعفات.",
    "summaryEn": "Upper limb angiography: indications, anatomy, preparation, access routes, projections, stepped DSA, after-care and complications.",
    "objectivesAr": [
@@ -4687,6 +4742,17 @@ const FINALS ={
    "slides": [
     {
      "n": 1,
+     "img": "Finals/lecture-11/slide-01.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Upper limb angiography",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 2,
      "img": "Finals/lecture-11/slide-02.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-02.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-02-en.mp3",
@@ -4697,7 +4763,7 @@ const FINALS ={
      "durEn": 33.4
     },
     {
-     "n": 2,
+     "n": 3,
      "img": "Finals/lecture-11/slide-03.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-03.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-03-en.mp3",
@@ -4708,7 +4774,7 @@ const FINALS ={
      "durEn": 28.0
     },
     {
-     "n": 3,
+     "n": 4,
      "img": "Finals/lecture-11/slide-04.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-04.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-04-en.mp3",
@@ -4719,7 +4785,7 @@ const FINALS ={
      "durEn": 43.6
     },
     {
-     "n": 4,
+     "n": 5,
      "img": "Finals/lecture-11/slide-05.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-05.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-05-en.mp3",
@@ -4730,7 +4796,7 @@ const FINALS ={
      "durEn": 31.2
     },
     {
-     "n": 5,
+     "n": 6,
      "img": "Finals/lecture-11/slide-06.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-06.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-06-en.mp3",
@@ -4741,7 +4807,7 @@ const FINALS ={
      "durEn": 29.3
     },
     {
-     "n": 6,
+     "n": 7,
      "img": "Finals/lecture-11/slide-07.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-07.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-07-en.mp3",
@@ -4752,7 +4818,7 @@ const FINALS ={
      "durEn": 32.7
     },
     {
-     "n": 7,
+     "n": 8,
      "img": "Finals/lecture-11/slide-08.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-08.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-08-en.mp3",
@@ -4763,7 +4829,7 @@ const FINALS ={
      "durEn": 43.2
     },
     {
-     "n": 8,
+     "n": 9,
      "img": "Finals/lecture-11/slide-09.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-09.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-09-en.mp3",
@@ -4774,7 +4840,7 @@ const FINALS ={
      "durEn": 26.9
     },
     {
-     "n": 9,
+     "n": 10,
      "img": "Finals/lecture-11/slide-10.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-10.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-10-en.mp3",
@@ -4785,7 +4851,7 @@ const FINALS ={
      "durEn": 37.6
     },
     {
-     "n": 10,
+     "n": 11,
      "img": "Finals/lecture-11/slide-11.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-11.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-11-en.mp3",
@@ -4796,7 +4862,7 @@ const FINALS ={
      "durEn": 26.6
     },
     {
-     "n": 11,
+     "n": 12,
      "img": "Finals/lecture-11/slide-12.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-12.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-12-en.mp3",
@@ -4807,7 +4873,7 @@ const FINALS ={
      "durEn": 42.7
     },
     {
-     "n": 12,
+     "n": 13,
      "img": "Finals/lecture-11/slide-13.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-13.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-13-en.mp3",
@@ -4818,7 +4884,7 @@ const FINALS ={
      "durEn": 45.8
     },
     {
-     "n": 13,
+     "n": 14,
      "img": "Finals/lecture-11/slide-14.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-14.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-14-en.mp3",
@@ -4829,7 +4895,7 @@ const FINALS ={
      "durEn": 28.8
     },
     {
-     "n": 14,
+     "n": 15,
      "img": "Finals/lecture-11/slide-15.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-15.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-15-en.mp3",
@@ -4840,7 +4906,7 @@ const FINALS ={
      "durEn": 28.2
     },
     {
-     "n": 15,
+     "n": 16,
      "img": "Finals/lecture-11/slide-16.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-16.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-16-en.mp3",
@@ -4851,7 +4917,7 @@ const FINALS ={
      "durEn": 40.9
     },
     {
-     "n": 16,
+     "n": 17,
      "img": "Finals/lecture-11/slide-17.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-17.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-17-en.mp3",
@@ -4862,7 +4928,7 @@ const FINALS ={
      "durEn": 27.3
     },
     {
-     "n": 17,
+     "n": 18,
      "img": "Finals/lecture-11/slide-18.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-18.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-18-en.mp3",
@@ -4873,7 +4939,7 @@ const FINALS ={
      "durEn": 33.4
     },
     {
-     "n": 18,
+     "n": 19,
      "img": "Finals/lecture-11/slide-19.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-19.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-19-en.mp3",
@@ -4884,7 +4950,7 @@ const FINALS ={
      "durEn": 35.9
     },
     {
-     "n": 19,
+     "n": 20,
      "img": "Finals/lecture-11/slide-20.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-20.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-20-en.mp3",
@@ -4895,7 +4961,7 @@ const FINALS ={
      "durEn": 30.2
     },
     {
-     "n": 20,
+     "n": 21,
      "img": "Finals/lecture-11/slide-21.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-21.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-21-en.mp3",
@@ -4906,7 +4972,7 @@ const FINALS ={
      "durEn": 35.8
     },
     {
-     "n": 21,
+     "n": 22,
      "img": "Finals/lecture-11/slide-22.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-22.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-22-en.mp3",
@@ -4917,7 +4983,7 @@ const FINALS ={
      "durEn": 29.6
     },
     {
-     "n": 22,
+     "n": 23,
      "img": "Finals/lecture-11/slide-23.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-23.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-23-en.mp3",
@@ -4928,7 +4994,7 @@ const FINALS ={
      "durEn": 34.5
     },
     {
-     "n": 23,
+     "n": 24,
      "img": "Finals/lecture-11/slide-24.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-24.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-24-en.mp3",
@@ -4939,7 +5005,7 @@ const FINALS ={
      "durEn": 30.8
     },
     {
-     "n": 24,
+     "n": 25,
      "img": "Finals/lecture-11/slide-25.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-25.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-25-en.mp3",
@@ -4950,7 +5016,7 @@ const FINALS ={
      "durEn": 28.7
     },
     {
-     "n": 25,
+     "n": 26,
      "img": "Finals/lecture-11/slide-26.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-26.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-26-en.mp3",
@@ -4961,7 +5027,7 @@ const FINALS ={
      "durEn": 31.5
     },
     {
-     "n": 26,
+     "n": 27,
      "img": "Finals/lecture-11/slide-27.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-27.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-27-en.mp3",
@@ -4972,7 +5038,7 @@ const FINALS ={
      "durEn": 31.7
     },
     {
-     "n": 27,
+     "n": 28,
      "img": "Finals/lecture-11/slide-28.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-28.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-28-en.mp3",
@@ -4983,7 +5049,7 @@ const FINALS ={
      "durEn": 20.7
     },
     {
-     "n": 28,
+     "n": 29,
      "img": "Finals/lecture-11/slide-29.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-29.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-29-en.mp3",
@@ -4994,7 +5060,7 @@ const FINALS ={
      "durEn": 30.7
     },
     {
-     "n": 29,
+     "n": 30,
      "img": "Finals/lecture-11/slide-30.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-30.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-30-en.mp3",
@@ -5005,7 +5071,7 @@ const FINALS ={
      "durEn": 31.2
     },
     {
-     "n": 30,
+     "n": 31,
      "img": "Finals/lecture-11/slide-31.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-31.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-31-en.mp3",
@@ -5016,7 +5082,7 @@ const FINALS ={
      "durEn": 27.2
     },
     {
-     "n": 31,
+     "n": 32,
      "img": "Finals/lecture-11/slide-32.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-32.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-32-en.mp3",
@@ -5027,7 +5093,7 @@ const FINALS ={
      "durEn": 37.5
     },
     {
-     "n": 32,
+     "n": 33,
      "img": "Finals/lecture-11/slide-33.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-33.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-33-en.mp3",
@@ -5038,7 +5104,7 @@ const FINALS ={
      "durEn": 31.4
     },
     {
-     "n": 33,
+     "n": 34,
      "img": "Finals/lecture-11/slide-34.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-34.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-34-en.mp3",
@@ -5049,7 +5115,7 @@ const FINALS ={
      "durEn": 23.2
     },
     {
-     "n": 34,
+     "n": 35,
      "img": "Finals/lecture-11/slide-35.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-35.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-35-en.mp3",
@@ -5060,7 +5126,7 @@ const FINALS ={
      "durEn": 24.4
     },
     {
-     "n": 35,
+     "n": 36,
      "img": "Finals/lecture-11/slide-36.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-36.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-36-en.mp3",
@@ -5071,7 +5137,7 @@ const FINALS ={
      "durEn": 38.1
     },
     {
-     "n": 36,
+     "n": 37,
      "img": "Finals/lecture-11/slide-37.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-37.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-37-en.mp3",
@@ -5082,7 +5148,7 @@ const FINALS ={
      "durEn": 24.1
     },
     {
-     "n": 37,
+     "n": 38,
      "img": "Finals/lecture-11/slide-38.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-38.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-38-en.mp3",
@@ -5093,7 +5159,7 @@ const FINALS ={
      "durEn": 28.5
     },
     {
-     "n": 38,
+     "n": 39,
      "img": "Finals/lecture-11/slide-39.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-39.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-39-en.mp3",
@@ -5104,7 +5170,7 @@ const FINALS ={
      "durEn": 29.5
     },
     {
-     "n": 39,
+     "n": 40,
      "img": "Finals/lecture-11/slide-40.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-40.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-40-en.mp3",
@@ -5115,7 +5181,7 @@ const FINALS ={
      "durEn": 37.5
     },
     {
-     "n": 40,
+     "n": 41,
      "img": "Finals/lecture-11/slide-41.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-41.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-41-en.mp3",
@@ -5126,7 +5192,7 @@ const FINALS ={
      "durEn": 40.9
     },
     {
-     "n": 41,
+     "n": 42,
      "img": "Finals/lecture-11/slide-42.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-42.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-42-en.mp3",
@@ -5137,7 +5203,7 @@ const FINALS ={
      "durEn": 30.8
     },
     {
-     "n": 42,
+     "n": 43,
      "img": "Finals/lecture-11/slide-43.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-43.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-43-en.mp3",
@@ -5148,7 +5214,7 @@ const FINALS ={
      "durEn": 28.8
     },
     {
-     "n": 43,
+     "n": 44,
      "img": "Finals/lecture-11/slide-44.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-44.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-44-en.mp3",
@@ -5159,7 +5225,7 @@ const FINALS ={
      "durEn": 29.4
     },
     {
-     "n": 44,
+     "n": 45,
      "img": "Finals/lecture-11/slide-45.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-45.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-45-en.mp3",
@@ -5170,7 +5236,7 @@ const FINALS ={
      "durEn": 57.9
     },
     {
-     "n": 45,
+     "n": 46,
      "img": "Finals/lecture-11/slide-46.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-46.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-46-en.mp3",
@@ -5181,7 +5247,7 @@ const FINALS ={
      "durEn": 37.2
     },
     {
-     "n": 46,
+     "n": 47,
      "img": "Finals/lecture-11/slide-47.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-47.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-47-en.mp3",
@@ -5192,7 +5258,7 @@ const FINALS ={
      "durEn": 37.0
     },
     {
-     "n": 47,
+     "n": 48,
      "img": "Finals/lecture-11/slide-48.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-48.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-48-en.mp3",
@@ -5203,7 +5269,7 @@ const FINALS ={
      "durEn": 29.8
     },
     {
-     "n": 48,
+     "n": 49,
      "img": "Finals/lecture-11/slide-49.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-49.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-49-en.mp3",
@@ -5214,7 +5280,7 @@ const FINALS ={
      "durEn": 32.0
     },
     {
-     "n": 49,
+     "n": 50,
      "img": "Finals/lecture-11/slide-50.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-50.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-50-en.mp3",
@@ -5225,7 +5291,7 @@ const FINALS ={
      "durEn": 27.2
     },
     {
-     "n": 50,
+     "n": 51,
      "img": "Finals/lecture-11/slide-51.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-51.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-51-en.mp3",
@@ -5236,7 +5302,7 @@ const FINALS ={
      "durEn": 25.5
     },
     {
-     "n": 51,
+     "n": 52,
      "img": "Finals/lecture-11/slide-52.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-52.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-52-en.mp3",
@@ -5247,7 +5313,7 @@ const FINALS ={
      "durEn": 34.6
     },
     {
-     "n": 52,
+     "n": 53,
      "img": "Finals/lecture-11/slide-53.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-53.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-53-en.mp3",
@@ -5258,7 +5324,7 @@ const FINALS ={
      "durEn": 37.2
     },
     {
-     "n": 53,
+     "n": 54,
      "img": "Finals/lecture-11/slide-54.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-54.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-54-en.mp3",
@@ -5269,7 +5335,7 @@ const FINALS ={
      "durEn": 31.2
     },
     {
-     "n": 54,
+     "n": 55,
      "img": "Finals/lecture-11/slide-55.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-55.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-55-en.mp3",
@@ -5280,7 +5346,7 @@ const FINALS ={
      "durEn": 29.8
     },
     {
-     "n": 55,
+     "n": 56,
      "img": "Finals/lecture-11/slide-56.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-56.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-56-en.mp3",
@@ -5291,7 +5357,7 @@ const FINALS ={
      "durEn": 34.4
     },
     {
-     "n": 56,
+     "n": 57,
      "img": "Finals/lecture-11/slide-57.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-57.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-57-en.mp3",
@@ -5302,7 +5368,7 @@ const FINALS ={
      "durEn": 38.6
     },
     {
-     "n": 57,
+     "n": 58,
      "img": "Finals/lecture-11/slide-58.jpg",
      "audioAr": "Finals/lecture-11/audio/slide-58.mp3",
      "audioEn": "Finals/lecture-11/audio/slide-58-en.mp3",

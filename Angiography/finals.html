@@ -528,8 +528,14 @@ function renderSlide(){
   $('#slideCounter').textContent=t().slideOf(s.n,ready.slides.length);
   $('#slideTitle').textContent=s.titleEn;
   const img=$('#slideImg');img.src=s.img;img.alt=`Slide ${s.n}: ${s.titleEn}`;
-  $('#slideCaption').textContent=lang==='ar'?s.captionAr:s.captionEn;
-  AUD.src=track==='ar'?s.audioAr:s.audioEn;
+  const capTxt=lang==='ar'?s.captionAr:s.captionEn;
+  const capEl=$('#slideCaption');
+  capEl.textContent=capTxt||'';
+  capEl.style.display=capTxt?'':'none';
+  const aSrc=track==='ar'?s.audioAr:s.audioEn;
+  const playerEl=document.querySelector('.lecture-audio');
+  if(playerEl)playerEl.style.display=aSrc?'':'none';
+  if(aSrc){AUD.src=aSrc}else{AUD.pause();AUD.removeAttribute('src');AUD.load()}
   applyRate();
   document.querySelectorAll('.track-btn').forEach(b=>b.classList.toggle('active',b.dataset.track===track));
   const ov=$('#slideOverlayImg'); if(ov&&!$('#slideOverlay').hidden) ov.src=s.img;
