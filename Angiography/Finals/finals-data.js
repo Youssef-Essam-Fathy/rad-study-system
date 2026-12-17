@@ -2,7 +2,7 @@
    Every slide carries an Arabic (Egyptian) and an English voice explanation; questions stay English. */
 const FINALS ={
  "subject": "angiography",
- "version": 5,
+ "version": 6,
  "lectures": [
   {
    "n": 1,
@@ -915,1816 +915,10 @@ const FINALS ={
    "kickerAr": "المحاضرة ١ — الجزء الثاني من ٤"
   },
   {
-   "n": 3,
-   "status": "ready",
-   "titleAr": "المحاضرة ٢ — الجزء الأول: تصوير الشرايين التاجية",
-   "titleEn": "Lecture 2 part 1 — Conventional coronary angiography",
-   "source": "convetional cloronary angiography.ppt",
-   "rangeAr": "سلايدات ١–١٦",
-   "rangeEn": "Slides 1–16",
-   "summaryAr": "تشريح الشرايين التاجية، الدواعي وموانع الاستخدام، تحضير المريض، الـ access والخطوات الأساسية.",
-   "summaryEn": "Coronary anatomy, indications and contraindications, patient preparation, vascular access and the basic steps.",
-   "slides": [
-    {
-     "n": 1,
-     "img": "Finals/lecture-03/slide-01.jpg",
-     "audioAr": "Finals/lecture-03/audio/slide-01.mp3",
-     "audioEn": "Finals/lecture-03/audio/slide-01-en.mp3",
-     "titleEn": "Conventional coronary angiography",
-     "captionAr": "عنوان المحاضرة: تصوير الشرايين التاجية التقليدي — د. عباس العناني.",
-     "captionEn": "Lecture title: conventional coronary angiography — Dr. Abbas Elanani.",
-     "durAr": 5.6,
-     "durEn": 5.7
-    },
-    {
-     "n": 2,
-     "img": "Finals/lecture-03/slide-02.jpg",
-     "audioAr": "Finals/lecture-03/audio/slide-02.mp3",
-     "audioEn": "Finals/lecture-03/audio/slide-02-en.mp3",
-     "titleEn": "What coronary angiography is",
-     "captionAr": "تعريف الفحص وليه محتاجين أكتر من projection.",
-     "captionEn": "The definition, and why multiple projections are needed.",
-     "durAr": 3.7,
-     "durEn": 3.8
-    },
-    {
-     "n": 3,
-     "img": "Finals/lecture-03/slide-03.jpg",
-     "audioAr": "Finals/lecture-03/audio/slide-03.mp3",
-     "audioEn": "Finals/lecture-03/audio/slide-03-en.mp3",
-     "titleEn": "Main coronary arteries",
-     "captionAr": "شجرة الشرايين التاجية: LM و LAD و LCx و RCA وفروعها.",
-     "captionEn": "The coronary tree: LM, LAD, LCx, RCA and their branches.",
-     "durAr": 7.6,
-     "durEn": 7.4
-    },
-    {
-     "n": 4,
-     "img": "Finals/lecture-03/slide-04.jpg",
-     "audioAr": "Finals/lecture-03/audio/slide-04.mp3",
-     "audioEn": "Finals/lecture-03/audio/slide-04-en.mp3",
-     "titleEn": "Coronary anatomy diagrams",
-     "captionAr": "رسم للقلب والشرايين التاجية، ورسم تاني للـ LCA.",
-     "captionEn": "Heart and left coronary artery diagrams.",
-     "durAr": 4.5,
-     "durEn": 3.5
-    },
-    {
-     "n": 5,
-     "img": "Finals/lecture-03/slide-05.jpg",
-     "audioAr": "Finals/lecture-03/audio/slide-05.mp3",
-     "audioEn": "Finals/lecture-03/audio/slide-05-en.mp3",
-     "titleEn": "Posterior and right-sided anatomy",
-     "captionAr": "الـ RCA والـ PDA والـ circumflex من منظر خلفي.",
-     "captionEn": "RCA, PDA and circumflex from another view.",
-     "durAr": 4.4,
-     "durEn": 4.2
-    },
-    {
-     "n": 6,
-     "img": "Finals/lecture-03/slide-06.jpg",
-     "audioAr": "Finals/lecture-03/audio/slide-06.mp3",
-     "audioEn": "Finals/lecture-03/audio/slide-06-en.mp3",
-     "titleEn": "Reading a coronary angiogram frame",
-     "captionAr": "صورة angiography حقيقية متسمّى عليها الشرايين.",
-     "captionEn": "A real angiogram with the arteries labelled.",
-     "durAr": 3.9,
-     "durEn": 3.0
-    },
-    {
-     "n": 7,
-     "img": "Finals/lecture-03/slide-07.jpg",
-     "audioAr": "Finals/lecture-03/audio/slide-07.mp3",
-     "audioEn": "Finals/lecture-03/audio/slide-07-en.mp3",
-     "titleEn": "Indications",
-     "captionAr": "الدواعي الشائعة للتصوير التاجي.",
-     "captionEn": "Common indications for coronary angiography.",
-     "durAr": 2.8,
-     "durEn": 3.6
-    },
-    {
-     "n": 8,
-     "img": "Finals/lecture-03/slide-08.jpg",
-     "audioAr": "Finals/lecture-03/audio/slide-08.mp3",
-     "audioEn": "Finals/lecture-03/audio/slide-08-en.mp3",
-     "titleEn": "Contraindications",
-     "captionAr": "موانع مطلقة قليلة، لكن فيه عوامل خطر نسبية.",
-     "captionEn": "Few absolute contraindications; several relative ones.",
-     "durAr": 4.6,
-     "durEn": 4.5
-    },
-    {
-     "n": 9,
-     "img": "Finals/lecture-03/slide-09.jpg",
-     "audioAr": "Finals/lecture-03/audio/slide-09.mp3",
-     "audioEn": "Finals/lecture-03/audio/slide-09-en.mp3",
-     "titleEn": "Patient preparation",
-     "captionAr": "خطوات التحضير قبل الفحص.",
-     "captionEn": "Preparation steps before the examination.",
-     "durAr": 2.4,
-     "durEn": 2.9
-    },
-    {
-     "n": 10,
-     "img": "Finals/lecture-03/slide-10.jpg",
-     "audioAr": "Finals/lecture-03/audio/slide-10.mp3",
-     "audioEn": "Finals/lecture-03/audio/slide-10-en.mp3",
-     "titleEn": "Patient instructions",
-     "captionAr": "اللي بتقوله للمريض قبل الفحص.",
-     "captionEn": "What you tell the patient beforehand.",
-     "durAr": 2.3,
-     "durEn": 2.0
-    },
-    {
-     "n": 11,
-     "img": "Finals/lecture-03/slide-11.jpg",
-     "audioAr": "Finals/lecture-03/audio/slide-11.mp3",
-     "audioEn": "Finals/lecture-03/audio/slide-11-en.mp3",
-     "titleEn": "The cardiac catheterisation room",
-     "captionAr": "صور لغرفة القسطرة القلبية.",
-     "captionEn": "Photographs of the catheterisation laboratory.",
-     "durAr": 2.7,
-     "durEn": 3.1
-    },
-    {
-     "n": 12,
-     "img": "Finals/lecture-03/slide-12.jpg",
-     "audioAr": "Finals/lecture-03/audio/slide-12.mp3",
-     "audioEn": "Finals/lecture-03/audio/slide-12-en.mp3",
-     "titleEn": "Main equipment",
-     "captionAr": "معدات الغرفة الأساسية.",
-     "captionEn": "The core equipment of the room.",
-     "durAr": 2.1,
-     "durEn": 2.1
-    },
-    {
-     "n": 13,
-     "img": "Finals/lecture-03/slide-13.jpg",
-     "audioAr": "Finals/lecture-03/audio/slide-13.mp3",
-     "audioEn": "Finals/lecture-03/audio/slide-13-en.mp3",
-     "titleEn": "Patient position",
-     "captionAr": "وضعية المريض ومسؤوليات الفني.",
-     "captionEn": "Positioning and the technologist's responsibilities.",
-     "durAr": 2.8,
-     "durEn": 3.4
-    },
-    {
-     "n": 14,
-     "img": "Finals/lecture-03/slide-14.jpg",
-     "audioAr": "Finals/lecture-03/audio/slide-14.mp3",
-     "audioEn": "Finals/lecture-03/audio/slide-14-en.mp3",
-     "titleEn": "Vascular access: radial or femoral",
-     "captionAr": "الـ radial والـ femoral، وتقسيم الأدوار.",
-     "captionEn": "Radial versus femoral access, and who does what.",
-     "durAr": 3.1,
-     "durEn": 3.7
-    },
-    {
-     "n": 15,
-     "img": "Finals/lecture-03/slide-15.jpg",
-     "audioAr": "Finals/lecture-03/audio/slide-15.mp3",
-     "audioEn": "Finals/lecture-03/audio/slide-15-en.mp3",
-     "titleEn": "Basic procedure sequence",
-     "captionAr": "تسلسل الإجراء الأساسي.",
-     "captionEn": "The nine steps of the procedure.",
-     "durAr": 2.3,
-     "durEn": 1.9
-    },
-    {
-     "n": 16,
-     "img": "Finals/lecture-03/slide-16.jpg",
-     "audioAr": "Finals/lecture-03/audio/slide-16.mp3",
-     "audioEn": "Finals/lecture-03/audio/slide-16-en.mp3",
-     "titleEn": "Contrast injection",
-     "captionAr": "حقن التباين، ومسؤوليات الفني.",
-     "captionEn": "Injecting contrast, and the technologist's checks.",
-     "durAr": 3.4,
-     "durEn": 3.8
-    }
-   ],
-   "quiz": [
-    {
-     "tag": "Definition",
-     "q": "Conventional coronary angiography is best described as:",
-     "opts": [
-      "A non-invasive CT study of the coronary arteries without contrast",
-      "An invasive fluoroscopic examination demonstrating the RCA and LCA after iodinated contrast through a selectively positioned catheter",
-      "An ultrasound examination of the coronary ostium",
-      "A nuclear perfusion scan performed at rest"
-     ],
-     "a": 1,
-     "ex": "Slide 2: it is an invasive fluoroscopic examination demonstrating the right and left coronary arteries, including LM, LAD, LCx and branches, after iodinated contrast through a selectively positioned catheter.",
-     "img": null
-    },
-    {
-     "tag": "Projections",
-     "q": "Why are multiple projections required in coronary angiography?",
-     "opts": [
-      "Because contrast is only visible in one plane",
-      "Because each vessel segment can be foreshortened or overlapped in a single view",
-      "Because the detector cannot cover the whole heart in one view",
-      "Because the ECG tracing must be recorded in each view"
-     ],
-     "a": 1,
-     "ex": "Slide 2: each segment can be foreshortened or overlapped in a single view, so important segments should be assessed in more than one projection.",
-     "img": null
-    },
-    {
-     "tag": "Anatomy",
-     "q": "Which of the following is a branch of the left circumflex artery?",
-     "opts": [
-      "Acute marginal branch",
-      "Posterior descending artery",
-      "Obtuse marginal branch",
-      "Septal perforating branch"
-     ],
-     "a": 2,
-     "ex": "Slides 3-4: the LCx gives obtuse marginal branches; acute marginal branches and the PDA belong to the right coronary artery, and septal perforators come from the LAD.",
-     "img": null
-    },
-    {
-     "tag": "Anatomy",
-     "q": "The posterior descending artery (PDA) usually arises from:",
-     "opts": [
-      "The left main coronary artery",
-      "The left anterior descending artery",
-      "The right coronary artery",
-      "The left circumflex artery"
-     ],
-     "a": 2,
-     "ex": "Slides 3-5: the PDA is listed with the right coronary artery and its branches, and supplies the inferior part of the heart in most people.",
-     "img": null
-    },
-    {
-     "tag": "Image question",
-     "q": "Look at the labelled angiogram. Which vessel does the label LM mark?",
-     "opts": [
-      "The left main coronary artery",
-      "The left marginal artery",
-      "The left anterior descending artery",
-      "The left circumflex artery"
-     ],
-     "a": 0,
-     "ex": "Slide 6: LM marks the left main, which then divides into the LAD and the LCx, with the obtuse marginal branches OM1 to OM3 arising from the circumflex.",
-     "img": "Finals/lecture-03/slide-06.jpg"
-    },
-    {
-     "tag": "Image question",
-     "q": "In the heart diagram, which artery arises from the aorta and divides into the LAD and the circumflex?",
-     "opts": [
-      "The right coronary artery",
-      "The left coronary artery",
-      "The pulmonary artery",
-      "The posterior descending artery"
-     ],
-     "a": 1,
-     "ex": "Slide 4: the left coronary artery arises from the aorta and gives the circumflex and the left anterior descending; the RCA is shown separately.",
-     "img": "Finals/lecture-03/slide-04.jpg"
-    },
-    {
-     "tag": "Indications",
-     "q": "Which of the following is NOT listed as an indication for coronary angiography?",
-     "opts": [
-      "Acute coronary syndrome",
-      "Persistent angina despite medical treatment",
-      "Assessment of coronary anatomy before PCI",
-      "Routine screening of asymptomatic low-risk adults"
-     ],
-     "a": 3,
-     "ex": "Slide 7: indications include suspected or known CAD, ACS, STEMI/NSTEMI, unstable or persistent angina, abnormal non-invasive testing, pre-surgical assessment, graft evaluation, anatomy before PCI and selected congenital anomalies. Routine screening is not listed.",
-     "img": null
-    },
-    {
-     "tag": "Contraindications",
-     "q": "What does the lecture say about absolute contraindications to coronary angiography?",
-     "opts": [
-      "There are many absolute contraindications",
-      "There are few absolute contraindications when the examination is urgently required",
-      "Coronary angiography has no contraindications at all",
-      "Only pregnancy is an absolute contraindication"
-     ],
-     "a": 1,
-     "ex": "Slide 8: there are few absolute contraindications when coronary angiography is urgently required; the rest are relative contraindications and risk factors.",
-     "img": null
-    },
-    {
-     "tag": "Contraindications",
-     "q": "Which is a relative contraindication or risk factor?",
-     "opts": [
-      "Severe uncontrolled hypertension",
-      "Previous contrast exposure of any kind",
-      "Age over 40 years",
-      "A normal resting ECG"
-     ],
-     "a": 0,
-     "ex": "Slide 8: relative contraindications include severe uncontrolled hypertension, bleeding disorder, severe anemia, active infection, severe renal dysfunction, previous severe contrast reaction, uncontrolled arrhythmia, electrolyte abnormalities, inability to cooperate and decompensated heart failure.",
-     "img": null
-    },
-    {
-     "tag": "Preparation",
-     "q": "Which item is NOT part of the preparation described for coronary angiography?",
-     "opts": [
-      "Reviewing renal function and previous contrast reactions",
-      "Reviewing anticoagulants and antiplatelets",
-      "Establishing IV access and checking vital signs",
-      "Starting routine antibiotics in every patient"
-     ],
-     "a": 3,
-     "ex": "Slide 9: preparation covers identity, indication, consent, previous contrast reaction, renal function, medications, anticoagulants, bleeding history, labs, IV access, vital signs, removing metal, access-site preparation and sterile technique.",
-     "img": null
-    },
-    {
-     "tag": "Patient instructions",
-     "q": "What should the patient be told about the contrast injection?",
-     "opts": [
-      "It may produce a brief warm sensation",
-      "It will be completely painless with no sensation at all",
-      "It requires general anaesthesia",
-      "It must be injected only after the images are taken"
-     ],
-     "a": 0,
-     "ex": "Slide 10: explain the procedure, that contrast may produce a brief warm sensation, to remain still, and the breathing instructions when required.",
-     "img": null
-    },
-    {
-     "tag": "Equipment",
-     "q": "Which group belongs to the main equipment of the cardiac catheterisation room?",
-     "opts": [
-      "ECG monitoring, pressure monitoring, contrast injector, resuscitation equipment",
-      "Mammography unit, compression paddle, film processor",
-      "Ultrasound probe, biopsy gun, specimen pots",
-      "Linear accelerator, immobilisation mask, bolus"
-     ],
-     "a": 0,
-     "ex": "Slide 12: the room includes a digital angiography system, C-arm, flat-panel detector, X-ray tube, fluoroscopy, ECG and pressure monitoring, contrast injector, catheters, guidewires, sterile drapes and resuscitation equipment.",
-     "img": null
-    },
-    {
-     "tag": "Positioning",
-     "q": "What is the standard patient position for coronary angiography?",
-     "opts": [
-      "Prone with arms extended above the head",
-      "Supine on the angiography table with ECG electrodes attached",
-      "Left lateral decubitus",
-      "Sitting at 45 degrees"
-     ],
-     "a": 1,
-     "ex": "Slide 13: the patient is supine on the angiography table, arms positioned comfortably, ECG electrodes attached and physiological monitoring connected.",
-     "img": null
-    },
-    {
-     "tag": "Access",
-     "q": "Compared with femoral access, radial access is described as:",
-     "opts": [
-      "Having a higher access-site bleeding risk",
-      "Being unsuitable for coronary angiography",
-      "Having a lower access-site bleeding risk in many settings",
-      "Requiring no catheter"
-     ],
-     "a": 2,
-     "ex": "Slide 14: radial access is increasingly common and has a lower access-site bleeding risk than femoral access in many settings; femoral is the alternative when radial is unsuitable or unavailable.",
-     "img": null
-    },
-    {
-     "tag": "Roles",
-     "q": "Who performs the vascular access and catheter manipulation?",
-     "opts": [
-      "The radiology technologist",
-      "The physician, while the technologist operates the system and assists with acquisition",
-      "The nurse alone",
-      "The patient's accompanying relative"
-     ],
-     "a": 1,
-     "ex": "Slide 14: the physician performs vascular access and catheter manipulation; the technologist prepares and operates the angiography system and assists with image acquisition.",
-     "img": null
-    },
-    {
-     "tag": "Sequence",
-     "q": "In the basic procedure sequence, what follows selective cannulation of the coronary artery?",
-     "opts": [
-      "Contrast injection",
-      "Vascular access",
-      "Guidewire introduction",
-      "Image review"
-     ],
-     "a": 0,
-     "ex": "Slide 15: access, guidewire/catheter introduction, catheter advanced under fluoroscopy, selective cannulation, contrast injection, cine/DSA acquisition, multiple projections, review, additional views.",
-     "img": null
-    },
-    {
-     "tag": "Technologist role",
-     "q": "Which is a technologist consideration during contrast injection?",
-     "opts": [
-      "Avoiding unnecessary repeat runs and watching for motion artifact",
-      "Deciding the contrast concentration for the patient",
-      "Interpreting the coronary stenosis",
-      "Selecting the stent size"
-     ],
-     "a": 0,
-     "ex": "Slide 16: the technologist confirms patient and procedure, confirms catheter position with the operator, selects the protocol, ensures adequate field of view, avoids unnecessary repeat runs, monitors image quality, watches for motion and respiratory artifact, and stores the diagnostic images.",
-     "img": null
-    },
-    {
-     "tag": "Image question",
-     "q": "Look at the photograph of the catheterisation room. What is the large device suspended above the table?",
-     "opts": [
-      "A ceiling-mounted C-arm with a flat-panel detector",
-      "A CT gantry",
-      "A ceiling-mounted operating light only",
-      "A portable ultrasound machine"
-     ],
-     "a": 0,
-     "ex": "Slide 11: the room shows a ceiling-suspended C-arm with the flat-panel detector beside the patient and monitors displaying the live image.",
-     "img": "Finals/lecture-03/slide-11.jpg"
-    }
-   ],
-   "objectivesAr": [
-    "تشرح إيه هو التصوير التاجي التقليدي وليه محتاج projections متعددة.",
-    "تسمّي الشرايين التاجية وفروعها.",
-    "تعدّد الدواعي والموانع النسبية.",
-    "تشرح تحضير المريض وتعليماته.",
-    "تفرّق بين الـ radial والـ femoral access.",
-    "تعدّد خطوات الإجراء ومسؤوليات الفني في حقن التباين."
-   ],
-   "objectivesEn": [
-    "Define conventional coronary angiography and why multiple projections are needed.",
-    "Name the coronary arteries and their branches.",
-    "List the indications and relative contraindications.",
-    "Explain patient preparation and instructions.",
-    "Compare radial and femoral access.",
-    "State the procedure steps and the technologist's role during contrast injection."
-   ],
-   "partLecture": 2,
-   "part": 1,
-   "label": "2.1",
-   "kickerEn": "Lecture 2 part 1 of 4",
-   "kickerAr": "المحاضرة ٢ — الجزء الأول من ٤"
-  },
-  {
-   "n": 4,
-   "status": "ready",
-   "titleAr": "المحاضرة ٢ — الجزء الثاني: تصوير الشرايين التاجية",
-   "titleEn": "Lecture 2 part 2 — Conventional coronary angiography",
-   "source": "convetional cloronary angiography.ppt",
-   "rangeAr": "سلايدات ١٧–٣٠",
-   "rangeEn": "Slides 17–30",
-   "summaryAr": "اتجاهات الـ C-arm، RAO و LAO و cranial و caudal، spider view، والـ views لكل شريان.",
-   "summaryEn": "C-arm angulations, RAO, LAO, cranial and caudal views, the spider view, and the views for each artery.",
-   "slides": [
-    {
-     "n": 1,
-     "img": "Finals/lecture-04/slide-01.jpg",
-     "audioAr": "Finals/lecture-04/audio/slide-01.mp3",
-     "audioEn": "Finals/lecture-04/audio/slide-01-en.mp3",
-     "titleEn": "Understanding angiographic directions",
-     "captionAr": "RAO و LAO و cranial و caudal: يعني إيه C-arm بيتلف فين.",
-     "captionEn": "RAO, LAO, cranial and caudal: where the C-arm goes.",
-     "durAr": 5.6,
-     "durEn": 5.3
-    },
-    {
-     "n": 2,
-     "img": "Finals/lecture-04/slide-02.jpg",
-     "audioAr": "Finals/lecture-04/audio/slide-02.mp3",
-     "audioEn": "Finals/lecture-04/audio/slide-02-en.mp3",
-     "titleEn": "Where each projection looks",
-     "captionAr": "كل projection بتبص على أنهي جزء من الشريان.",
-     "captionEn": "Which part of the artery each projection shows.",
-     "durAr": 3.3,
-     "durEn": 3.0
-    },
-    {
-     "n": 3,
-     "img": "Finals/lecture-04/slide-03.jpg",
-     "audioAr": "Finals/lecture-04/audio/slide-03.mp3",
-     "audioEn": "Finals/lecture-04/audio/slide-03-en.mp3",
-     "titleEn": "RAO, LAO, cranial, caudal",
-     "captionAr": "تعريف كل اتجاه بالكلام.",
-     "captionEn": "The definition of each direction.",
-     "durAr": 2.2,
-     "durEn": 2.3
-    },
-    {
-     "n": 4,
-     "img": "Finals/lecture-04/slide-04.jpg",
-     "audioAr": "Finals/lecture-04/audio/slide-04.mp3",
-     "audioEn": "Finals/lecture-04/audio/slide-04-en.mp3",
-     "titleEn": "Which view shows what",
-     "captionAr": "جدول: كل projection والanatomy اللي بتظهر فيها.",
-     "captionEn": "The table of projections and the anatomy they show.",
-     "durAr": 4.1,
-     "durEn": 3.3
-    },
-    {
-     "n": 5,
-     "img": "Finals/lecture-04/slide-05.jpg",
-     "audioAr": "Finals/lecture-04/audio/slide-05.mp3",
-     "audioEn": "Finals/lecture-04/audio/slide-05-en.mp3",
-     "titleEn": "The spider view (LAO caudal)",
-     "captionAr": "الـ LAO caudal واسمه spider view.",
-     "captionEn": "LAO caudal, known as the spider view.",
-     "durAr": 3.2,
-     "durEn": 3.0
-    },
-    {
-     "n": 6,
-     "img": "Finals/lecture-04/slide-06.jpg",
-     "audioAr": "Finals/lecture-04/audio/slide-06.mp3",
-     "audioEn": "Finals/lecture-04/audio/slide-06-en.mp3",
-     "titleEn": "Spider view example",
-     "captionAr": "صورة angiography بتوضح spider view.",
-     "captionEn": "A real spider view angiogram.",
-     "durAr": 4.0,
-     "durEn": 2.6
-    },
-    {
-     "n": 7,
-     "img": "Finals/lecture-04/slide-07.jpg",
-     "audioAr": "Finals/lecture-04/audio/slide-07.mp3",
-     "audioEn": "Finals/lecture-04/audio/slide-07-en.mp3",
-     "titleEn": "Left system view",
-     "captionAr": "view تانية للشريان الشمال.",
-     "captionEn": "Another left system view.",
-     "durAr": 2.4,
-     "durEn": 2.0
-    },
-    {
-     "n": 8,
-     "img": "Finals/lecture-04/slide-08.jpg",
-     "audioAr": "Finals/lecture-04/audio/slide-08.mp3",
-     "audioEn": "Finals/lecture-04/audio/slide-08-en.mp3",
-     "titleEn": "Cranial views",
-     "captionAr": "الـ cranial views وأهميتها.",
-     "captionEn": "What cranial views are for.",
-     "durAr": 2.4,
-     "durEn": 2.0
-    },
-    {
-     "n": 9,
-     "img": "Finals/lecture-04/slide-09.jpg",
-     "audioAr": "Finals/lecture-04/audio/slide-09.mp3",
-     "audioEn": "Finals/lecture-04/audio/slide-09-en.mp3",
-     "titleEn": "Standard left coronary views",
-     "captionAr": "PA cranial و LAO cranial للشريان الشمال.",
-     "captionEn": "PA cranial and LAO cranial for the left system.",
-     "durAr": 3.9,
-     "durEn": 4.1
-    },
-    {
-     "n": 10,
-     "img": "Finals/lecture-04/slide-10.jpg",
-     "audioAr": "Finals/lecture-04/audio/slide-10.mp3",
-     "audioEn": "Finals/lecture-04/audio/slide-10-en.mp3",
-     "titleEn": "Cranial angulation",
-     "captionAr": "الـ cranial بتستخدم في إيه بالتحديد.",
-     "captionEn": "Where cranial angulation is used.",
-     "durAr": 3.0,
-     "durEn": 2.7
-    },
-    {
-     "n": 11,
-     "img": "Finals/lecture-04/slide-11.jpg",
-     "audioAr": "Finals/lecture-04/audio/slide-11.mp3",
-     "audioEn": "Finals/lecture-04/audio/slide-11-en.mp3",
-     "titleEn": "Right coronary artery views",
-     "captionAr": "views الشريان الأيمن.",
-     "captionEn": "The standard RCA views.",
-     "durAr": 2.2,
-     "durEn": 2.5
-    },
-    {
-     "n": 12,
-     "img": "Finals/lecture-04/slide-12.jpg",
-     "audioAr": "Finals/lecture-04/audio/slide-12.mp3",
-     "audioEn": "Finals/lecture-04/audio/slide-12-en.mp3",
-     "titleEn": "RCA projection table",
-     "captionAr": "جدول: كل projection في الـ RCA وبتشوف إيه.",
-     "captionEn": "Which RCA projection shows which segment.",
-     "durAr": 3.5,
-     "durEn": 3.6
-    },
-    {
-     "n": 13,
-     "img": "Finals/lecture-04/slide-13.jpg",
-     "audioAr": "Finals/lecture-04/audio/slide-13.mp3",
-     "audioEn": "Finals/lecture-04/audio/slide-13-en.mp3",
-     "titleEn": "Standard RCA views and angles",
-     "captionAr": "الزوايا والأجزاء في كل view.",
-     "captionEn": "Angles and segments for each RCA view.",
-     "durAr": 2.4,
-     "durEn": 3.0
-    },
-    {
-     "n": 14,
-     "img": "Finals/lecture-04/slide-14.jpg",
-     "audioAr": "Finals/lecture-04/audio/slide-14.mp3",
-     "audioEn": "Finals/lecture-04/audio/slide-14-en.mp3",
-     "titleEn": "Putting the views together",
-     "captionAr": "ليه بنصوّر كل شريان أكتر من مرة.",
-     "captionEn": "Why every artery is imaged more than once.",
-     "durAr": 2.7,
-     "durEn": 3.5
-    }
-   ],
-   "quiz": [
-    {
-     "tag": "Directions",
-     "q": "What does RAO stand for in coronary angiography?",
-     "opts": [
-      "Right anterior oblique",
-      "Right angled oblique",
-      "Rapid acquisition orientation",
-      "Retrograde aortic origin"
-     ],
-     "a": 0,
-     "ex": "Slide 19: RAO is right anterior oblique, with the image intensifier rotated toward the patient's right side.",
-     "img": null
-    },
-    {
-     "tag": "Directions",
-     "q": "Cranial angulation means the detector / C-arm is angled toward:",
-     "opts": [
-      "The patient's feet",
-      "The patient's head",
-      "The patient's right side",
-      "The patient's left side"
-     ],
-     "a": 1,
-     "ex": "Slide 19: cranial means the detector or C-arm is angled toward the head; caudal means toward the feet.",
-     "img": null
-    },
-    {
-     "tag": "Spider view",
-     "q": "Which projection is commonly called the spider view?",
-     "opts": [
-      "RAO cranial",
-      "AP cranial",
-      "LAO caudal",
-      "RAO caudal"
-     ],
-     "a": 2,
-     "ex": "Slide 21: the LAO-caudal projection is commonly called the spider view.",
-     "img": null
-    },
-    {
-     "tag": "Spider view",
-     "q": "The spider view is particularly useful for demonstrating:",
-     "opts": [
-      "The distal RCA and PDA",
-      "The left main, its bifurcation, and the proximal LAD and LCx",
-      "The posterior descending artery only",
-      "The diagonal branches only"
-     ],
-     "a": 1,
-     "ex": "Slide 21: it demonstrates the left main coronary artery, the LM bifurcation, proximal LAD, proximal LCx and the ramus intermedius when present.",
-     "img": null
-    },
-    {
-     "tag": "Projections",
-     "q": "Which projection best demonstrates the mid and distal LAD with the diagonals?",
-     "opts": [
-      "RAO cranial",
-      "LAO caudal",
-      "RAO caudal",
-      "AP caudal"
-     ],
-     "a": 0,
-     "ex": "Slide 20: RAO cranial shows the mid and distal LAD and the diagonals.",
-     "img": null
-    },
-    {
-     "tag": "Projections",
-     "q": "Which projection demonstrates the LAD, diagonals and septals?",
-     "opts": [
-      "RAO caudal",
-      "LAO cranial",
-      "LAO caudal",
-      "AP caudal"
-     ],
-     "a": 1,
-     "ex": "Slide 20: LAO cranial shows the LAD, diagonals and septals.",
-     "img": null
-    },
-    {
-     "tag": "Projections",
-     "q": "Which projection shows the left main bifurcation with the proximal LAD and LCx?",
-     "opts": [
-      "LAO caudal",
-      "AP cranial",
-      "RAO cranial",
-      "PA caudal"
-     ],
-     "a": 0,
-     "ex": "Slide 20: LAO caudal shows the left main bifurcation, proximal LAD and LCx; RAO or AP caudal also shows the LM and proximal LAD/LCx.",
-     "img": null
-    },
-    {
-     "tag": "Image question",
-     "q": "Look at the spider view frame. What does the label LM mark in the centre of the image?",
-     "opts": [
-      "The left main coronary artery",
-      "The left marginal artery",
-      "The mid LAD",
-      "The obtuse marginal branch"
-     ],
-     "a": 0,
-     "ex": "Slide 23: in the LAO/caudal spider view the labels are LM, LAD, LCx and OM; the short central vessel is the left main before it bifurcates.",
-     "img": "Finals/lecture-04/slide-07.jpg"
-    },
-    {
-     "tag": "Image question",
-     "q": "Look at the standard left coronary views slide. PA 0 cranial 30 is described as best for:",
-     "opts": [
-      "Visualisation of LM proximal and mid LAD",
-      "Visualisation of the distal RCA",
-      "Visualisation of the PDA and crux",
-      "Visualisation of the septal branches only"
-     ],
-     "a": 0,
-     "ex": "Slide 13: PA 0 cranial 30 is best for visualisation of the LM proximal and mid LAD; LAO 50 cranial 30 is best for the LAD and septals.",
-     "img": "Finals/lecture-04/slide-13.jpg"
-    },
-    {
-     "tag": "RCA views",
-     "q": "Which set lists the standard right coronary artery views?",
-     "opts": [
-      "LAO 30, RAO 30, PA 0 cranial 30",
-      "LAO caudal, RAO cranial, AP caudal",
-      "PA 0 caudal, LAO 50 caudal, RAO 20 caudal",
-      "LAO 90, RAO 90, lateral"
-     ],
-     "a": 0,
-     "ex": "Slides 29-30: the standard RCA views are LAO 30, RAO 30 and AP/PA cranial.",
-     "img": null
-    },
-    {
-     "tag": "RCA views",
-     "q": "Which projection best demonstrates the RCA ostium and proximal RCA?",
-     "opts": [
-      "LAO 30",
-      "RAO 30",
-      "AP cranial",
-      "LAO cranial"
-     ],
-     "a": 0,
-     "ex": "Slide 30: LAO 30-45 degrees demonstrates the RCA ostium, proximal RCA and mid RCA.",
-     "img": null
-    },
-    {
-     "tag": "RCA views",
-     "q": "RAO 20-30 degrees of the right coronary artery demonstrates:",
-     "opts": [
-      "The ostium only",
-      "The mid RCA, distal RCA and PDA",
-      "The left main bifurcation",
-      "The septal branches"
-     ],
-     "a": 1,
-     "ex": "Slide 30: RAO 20-30 degrees demonstrates the mid RCA, distal RCA and PDA.",
-     "img": null
-    },
-    {
-     "tag": "RCA views",
-     "q": "Which projection demonstrates the distal RCA, the crux and the PDA?",
-     "opts": [
-      "LAO 30",
-      "RAO 30",
-      "LAO cranial",
-      "AP caudal"
-     ],
-     "a": 2,
-     "ex": "Slide 29: LAO cranial shows the distal RCA, crux and PDA; AP cranial shows the distal RCA bifurcation and PDA.",
-     "img": null
-    },
-    {
-     "tag": "Concept",
-     "q": "Why does the left system need both cranial and caudal views?",
-     "opts": [
-      "Because contrast only opacifies one half of the artery at a time",
-      "Because different segments are foreshortened or overlapped in different projections",
-      "Because the detector cannot be moved in one plane",
-      "Because the ECG signal changes with the projection"
-     ],
-     "a": 1,
-     "ex": "Slides 18-20: segments overlap or foreshorten differently in each projection, so the LAD is best seen cranial and the circumflex caudal, and every segment is assessed in more than one view.",
-     "img": null
-    }
-   ],
-   "objectivesAr": [
-    "تشرح معنى RAO و LAO و cranial و caudal.",
-    "تعرف من الجدول كل projection وبتشوف أنهي anatomy.",
-    "تشرح الـ spider view وأهميته.",
-    "تختار الـ views الصح للشريان الشمال.",
-    "تختار الـ views الصح للشريان الأيمن."
-   ],
-   "objectivesEn": [
-    "Explain RAO, LAO, cranial and caudal.",
-    "Use the table to say which anatomy each projection shows.",
-    "Explain the spider view and why it matters.",
-    "Choose the right views for the left system.",
-    "Choose the right views for the right coronary artery."
-   ],
-   "partLecture": 2,
-   "part": 2,
-   "label": "2.2",
-   "kickerEn": "Lecture 2 part 2 of 4",
-   "kickerAr": "المحاضرة ٢ — الجزء الثاني من ٤"
-  },
-  {
-   "n": 5,
-   "status": "ready",
-   "titleAr": "المحاضرة ٣ — الجزء الأول: تصوير الشرايين الكلوية",
-   "titleEn": "Lecture 3 part 1 — Conventional renal angiography",
-   "source": "Convetional renal angiography.ppt",
-   "rangeAr": "سلايدات ١–٢٣",
-   "rangeEn": "Slides 1–23",
-   "summaryAr": "تشريح الأوعية الكلوية، الدواعي والموانع، تحضير المريض، واختيار الأجهزة والكاتيتر.",
-   "summaryEn": "Renal vascular anatomy, indications and contraindications, patient preparation, and equipment and catheter selection.",
-   "slides": [
-    {
-     "n": 1,
-     "img": "Finals/lecture-05/slide-01.jpg",
-     "audioAr": "Finals/lecture-05/audio/slide-01.mp3",
-     "audioEn": "Finals/lecture-05/audio/slide-01-en.mp3",
-     "titleEn": "Conventional renal angiography",
-     "captionAr": "عنوان المحاضرة: تصوير الشرايين الكلوية التقليدي.",
-     "captionEn": "Lecture title: conventional renal angiography.",
-     "durAr": 3.6,
-     "durEn": 3.6
-    },
-    {
-     "n": 2,
-     "img": "Finals/lecture-05/slide-02.jpg",
-     "audioAr": "Finals/lecture-05/audio/slide-02.mp3",
-     "audioEn": "Finals/lecture-05/audio/slide-02-en.mp3",
-     "titleEn": "What renal angiography is",
-     "captionAr": "تعريف الفحص.",
-     "captionEn": "The definition of the examination.",
-     "durAr": 1.4,
-     "durEn": 2.9
-    },
-    {
-     "n": 3,
-     "img": "Finals/lecture-05/slide-03.jpg",
-     "audioAr": "Finals/lecture-05/audio/slide-03.mp3",
-     "audioEn": "Finals/lecture-05/audio/slide-03-en.mp3",
-     "titleEn": "Renal vascular anatomy",
-     "captionAr": "الأبهر والشرايين الكلوية ومستوى المنشأ.",
-     "captionEn": "The aorta, the renal arteries and their origin.",
-     "durAr": 3.7,
-     "durEn": 3.8
-    },
-    {
-     "n": 4,
-     "img": "Finals/lecture-05/slide-04.jpg",
-     "audioAr": "Finals/lecture-05/audio/slide-04.mp3",
-     "audioEn": "Finals/lecture-05/audio/slide-04-en.mp3",
-     "titleEn": "Anatomy diagrams",
-     "captionAr": "رسم للكليتين والأبهر والشرايين من الأمام والخلف.",
-     "captionEn": "Anterior and posterior views of the kidneys and arteries.",
-     "durAr": 4.2,
-     "durEn": 4.2
-    },
-    {
-     "n": 5,
-     "img": "Finals/lecture-05/slide-05.jpg",
-     "audioAr": "Finals/lecture-05/audio/slide-05.mp3",
-     "audioEn": "Finals/lecture-05/audio/slide-05-en.mp3",
-     "titleEn": "Segmental arteries and intrarenal branches",
-     "captionAr": "الشرايين الـ segmental والـ interlobar والـ arcuate والـ nephrogram.",
-     "captionEn": "Segmental, interlobar and arcuate arteries, and the nephrogram.",
-     "durAr": 5.4,
-     "durEn": 7.5
-    },
-    {
-     "n": 6,
-     "img": "Finals/lecture-05/slide-06.jpg",
-     "audioAr": "Finals/lecture-05/audio/slide-06.mp3",
-     "audioEn": "Finals/lecture-05/audio/slide-06-en.mp3",
-     "titleEn": "Segmental branch diagram",
-     "captionAr": "رسم للفروع الـ segmental والـ interlobar والـ arcuate.",
-     "captionEn": "A detailed diagram of the segmental branches.",
-     "durAr": 4.9,
-     "durEn": 3.4
-    },
-    {
-     "n": 7,
-     "img": "Finals/lecture-05/slide-07.jpg",
-     "audioAr": "Finals/lecture-05/audio/slide-07.mp3",
-     "audioEn": "Finals/lecture-05/audio/slide-07-en.mp3",
-     "titleEn": "Anterior and posterior divisions",
-     "captionAr": "تقسيم الكلية لـ segments.",
-     "captionEn": "How the kidney is divided into segments.",
-     "durAr": 2.6,
-     "durEn": 3.0
-    },
-    {
-     "n": 8,
-     "img": "Finals/lecture-05/slide-08.jpg",
-     "audioAr": "Finals/lecture-05/audio/slide-08.mp3",
-     "audioEn": "Finals/lecture-05/audio/slide-08-en.mp3",
-     "titleEn": "Normal anatomy on angiography",
-     "captionAr": "رسم تخطيطي وصورة angiography بتسمية الفروع.",
-     "captionEn": "A schematic plus a labelled angiogram.",
-     "durAr": 4.5,
-     "durEn": 3.3
-    },
-    {
-     "n": 9,
-     "img": "Finals/lecture-05/slide-09.jpg",
-     "audioAr": "Finals/lecture-05/audio/slide-09.mp3",
-     "audioEn": "Finals/lecture-05/audio/slide-09-en.mp3",
-     "titleEn": "Aortogram and selective injection",
-     "captionAr": "صورة aortogram وصورة selective.",
-     "captionEn": "An aortogram and a selective injection.",
-     "durAr": 3.2,
-     "durEn": 2.9
-    },
-    {
-     "n": 10,
-     "img": "Finals/lecture-05/slide-10.jpg",
-     "audioAr": "Finals/lecture-05/audio/slide-10.mp3",
-     "audioEn": "Finals/lecture-05/audio/slide-10-en.mp3",
-     "titleEn": "Renal artery branches",
-     "captionAr": "رسم تفصيلي لفروع الشريان الكلوي.",
-     "captionEn": "A detailed drawing of the branches.",
-     "durAr": 3.4,
-     "durEn": 2.4
-    },
-    {
-     "n": 11,
-     "img": "Finals/lecture-05/slide-11.jpg",
-     "audioAr": "Finals/lecture-05/audio/slide-11.mp3",
-     "audioEn": "Finals/lecture-05/audio/slide-11-en.mp3",
-     "titleEn": "Indications",
-     "captionAr": "الدواعي الأساسية للتصوير الكلوي.",
-     "captionEn": "The main indications.",
-     "durAr": 2.6,
-     "durEn": 1.9
-    },
-    {
-     "n": 12,
-     "img": "Finals/lecture-05/slide-12.jpg",
-     "audioAr": "Finals/lecture-05/audio/slide-12.mp3",
-     "audioEn": "Finals/lecture-05/audio/slide-12-en.mp3",
-     "titleEn": "Contraindications and precautions",
-     "captionAr": "جدول: كل حالة ومسؤولية الفني.",
-     "captionEn": "The table of situations and the technologist's responsibility.",
-     "durAr": 2.6,
-     "durEn": 4.2
-    },
-    {
-     "n": 13,
-     "img": "Finals/lecture-05/slide-13.jpg",
-     "audioAr": "Finals/lecture-05/audio/slide-13.mp3",
-     "audioEn": "Finals/lecture-05/audio/slide-13-en.mp3",
-     "titleEn": "Patient preparation, part 1",
-     "captionAr": "مراجعة الطلب والصور والهوية والتحاليل.",
-     "captionEn": "Request, prior imaging, identity and laboratory checks.",
-     "durAr": 4.5,
-     "durEn": 5.3
-    },
-    {
-     "n": 14,
-     "img": "Finals/lecture-05/slide-14.jpg",
-     "audioAr": "Finals/lecture-05/audio/slide-14.mp3",
-     "audioEn": "Finals/lecture-05/audio/slide-14-en.mp3",
-     "titleEn": "Patient preparation, part 2",
-     "captionAr": "الصيام والسوائل والمراقبة وتحضير مكان الدخول.",
-     "captionEn": "Fasting, hydration, monitoring and access-site preparation.",
-     "durAr": 4.7,
-     "durEn": 5.3
-    },
-    {
-     "n": 15,
-     "img": "Finals/lecture-05/slide-15.jpg",
-     "audioAr": "Finals/lecture-05/audio/slide-15.mp3",
-     "audioEn": "Finals/lecture-05/audio/slide-15-en.mp3",
-     "titleEn": "The room during a renal case",
-     "captionAr": "صور للغرفة أثناء الإجراء.",
-     "captionEn": "Photographs of the room during the procedure.",
-     "durAr": 2.4,
-     "durEn": 3.1
-    },
-    {
-     "n": 16,
-     "img": "Finals/lecture-05/slide-16.jpg",
-     "audioAr": "Finals/lecture-05/audio/slide-16.mp3",
-     "audioEn": "Finals/lecture-05/audio/slide-16-en.mp3",
-     "titleEn": "Access set-up",
-     "captionAr": "صورة موضّحة لأدوات الـ access.",
-     "captionEn": "A labelled photograph of the access kit.",
-     "durAr": 2.8,
-     "durEn": 2.7
-    },
-    {
-     "n": 17,
-     "img": "Finals/lecture-05/slide-17.jpg",
-     "audioAr": "Finals/lecture-05/audio/slide-17.mp3",
-     "audioEn": "Finals/lecture-05/audio/slide-17-en.mp3",
-     "titleEn": "The puncture",
-     "captionAr": "صور للتعامل مع الإبرة والسلك تحت sterile technique.",
-     "captionEn": "Handling the needle and wire under sterile technique.",
-     "durAr": 3.9,
-     "durEn": 4.0
-    },
-    {
-     "n": 18,
-     "img": "Finals/lecture-05/slide-18.jpg",
-     "audioAr": "Finals/lecture-05/audio/slide-18.mp3",
-     "audioEn": "Finals/lecture-05/audio/slide-18-en.mp3",
-     "titleEn": "Operator at the C-arm",
-     "captionAr": "الطبيب واقف جنب الـ C-arm.",
-     "captionEn": "The operator beside the C-arm.",
-     "durAr": 2.3,
-     "durEn": 2.6
-    },
-    {
-     "n": 19,
-     "img": "Finals/lecture-05/slide-19.jpg",
-     "audioAr": "Finals/lecture-05/audio/slide-19.mp3",
-     "audioEn": "Finals/lecture-05/audio/slide-19-en.mp3",
-     "titleEn": "The angiography room",
-     "captionAr": "الغرفة كاملة بالـ C-arm والشاشات.",
-     "captionEn": "The whole room with the C-arm and monitors.",
-     "durAr": 2.9,
-     "durEn": 3.9
-    },
-    {
-     "n": 20,
-     "img": "Finals/lecture-05/slide-20.jpg",
-     "audioAr": "Finals/lecture-05/audio/slide-20.mp3",
-     "audioEn": "Finals/lecture-05/audio/slide-20-en.mp3",
-     "titleEn": "Draping, shielding and sheath length",
-     "captionAr": "الـ draping والـ lead-glass screen وطول الـ sheath.",
-     "captionEn": "Draping, the lead-glass screen and sheath length.",
-     "durAr": 3.9,
-     "durEn": 3.9
-    },
-    {
-     "n": 21,
-     "img": "Finals/lecture-05/slide-21.jpg",
-     "audioAr": "Finals/lecture-05/audio/slide-21.mp3",
-     "audioEn": "Finals/lecture-05/audio/slide-21-en.mp3",
-     "titleEn": "Equipment and catheter selection",
-     "captionAr": "جدول الأجهزة ووظيفة كل واحد.",
-     "captionEn": "The equipment table and what each item is for.",
-     "durAr": 3.1,
-     "durEn": 4.3
-    },
-    {
-     "n": 22,
-     "img": "Finals/lecture-05/slide-22.jpg",
-     "audioAr": "Finals/lecture-05/audio/slide-22.mp3",
-     "audioEn": "Finals/lecture-05/audio/slide-22-en.mp3",
-     "titleEn": "The control room",
-     "captionAr": "الفني في غرفة التحكم.",
-     "captionEn": "The technologist in the control room.",
-     "durAr": 2.3,
-     "durEn": 2.3
-    },
-    {
-     "n": 23,
-     "img": "Finals/lecture-05/slide-23.jpg",
-     "audioAr": "Finals/lecture-05/audio/slide-23.mp3",
-     "audioEn": "Finals/lecture-05/audio/slide-23-en.mp3",
-     "titleEn": "Technologist at the console",
-     "captionAr": "لوحة التحكم وصور الإجراء.",
-     "captionEn": "The console and the procedure images.",
-     "durAr": 2.8,
-     "durEn": 2.9
-    }
-   ],
-   "quiz": [
-    {
-     "tag": "Definition",
-     "q": "Conventional renal angiography is:",
-     "opts": [
-      "A catheter-based fluoroscopic examination of the renal arteries after intra-arterial iodinated contrast",
-      "A non-contrast CT of the kidneys",
-      "An ultrasound examination of the renal veins",
-      "A nuclear medicine renal scan"
-     ],
-     "a": 0,
-     "ex": "Slide 2: it is a catheter-based fluoroscopic examination used to visualize the renal arteries and their branches after intra-arterial injection of iodinated contrast.",
-     "img": null
-    },
-    {
-     "tag": "Anatomy",
-     "q": "The renal arteries usually arise from the abdominal aorta at which level?",
-     "opts": [
-      "Around T8-T9",
-      "Around L1-L2",
-      "At the aortic bifurcation",
-      "At the coeliac trunk"
-     ],
-     "a": 1,
-     "ex": "Slide 3: the renal arteries usually originate from the lateral walls of the abdominal aorta around the L1-L2 vertebral level, although normal variants are common.",
-     "img": null
-    },
-    {
-     "tag": "Anatomy",
-     "q": "Which statement about the right renal artery is correct?",
-     "opts": [
-      "It is shorter than the left and passes in front of the IVC",
-      "It usually courses behind the inferior vena cava and is longer",
-      "It arises from the superior mesenteric artery",
-      "It never gives accessory branches"
-     ],
-     "a": 1,
-     "ex": "Slide 3: the right renal artery usually courses behind the inferior vena cava and is longer, while the left is generally shorter. Accessory renal arteries may supply either kidney.",
-     "img": null
-    },
-    {
-     "tag": "Anatomy",
-     "q": "Segmental renal arteries are described as:",
-     "opts": [
-      "Functionally end arteries",
-      "Purely venous channels",
-      "Collateral-rich arteries that never cause infarction",
-      "Branches of the inferior mesenteric artery"
-     ],
-     "a": 0,
-     "ex": "Slide 5: the main renal artery divides into anterior and posterior divisions and then segmental branches; segmental arteries are functionally end arteries.",
-     "img": null
-    },
-    {
-     "tag": "Anatomy",
-     "q": "Which order describes the intrarenal arterial branching?",
-     "opts": [
-      "Arcuate, interlobar, segmental, interlobular",
-      "Segmental, interlobar, arcuate, interlobular",
-      "Interlobular, segmental, arcuate, interlobar",
-      "Interlobar, segmental, interlobular, arcuate"
-     ],
-     "a": 1,
-     "ex": "Slide 5: the segmental arteries give rise to interlobar, then arcuate, then interlobular arteries.",
-     "img": null
-    },
-    {
-     "tag": "Anatomy",
-     "q": "What does the parenchymal (nephrographic) phase show?",
-     "opts": [
-      "Contrast enhancement of the renal tissue",
-      "Only the renal vein",
-      "The ureter only",
-      "Gas in the bowel"
-     ],
-     "a": 0,
-     "ex": "Slide 5: the parenchymal or nephrographic phase shows contrast enhancement of the renal tissue.",
-     "img": null
-    },
-    {
-     "tag": "Indications",
-     "q": "Which of the following is NOT listed as a main indication for renal angiography?",
-     "opts": [
-      "Renal artery stenosis being considered for invasive treatment",
-      "Suspected renovascular hypertension in selected patients",
-      "Renal artery aneurysm or pseudoaneurysm",
-      "Routine screening of every hypertensive patient"
-     ],
-     "a": 3,
-     "ex": "Slide 11: indications include stenosis under consideration for treatment, selected renovascular hypertension, aneurysm/pseudoaneurysm, AVM or fistula, occlusion/trauma/bleeding, anatomical mapping and assessment before angioplasty or stenting.",
-     "img": null
-    },
-    {
-     "tag": "Precautions",
-     "q": "A patient had a previous severe contrast reaction. What is the technologist's responsibility?",
-     "opts": [
-      "Cancel the procedure without telling anyone",
-      "Alert the radiologist and confirm the agreed risk-management plan",
-      "Give the contrast faster to shorten the study",
-      "Nothing, because reactions cannot recur"
-     ],
-     "a": 1,
-     "ex": "Slide 12: for a previous severe contrast reaction the technologist alerts the radiologist and confirms the agreed risk-management plan.",
-     "img": null
-    },
-    {
-     "tag": "Precautions",
-     "q": "In impaired renal function, the technologist should:",
-     "opts": [
-      "Check renal function and help minimize contrast volume",
-      "Increase the contrast volume to improve detail",
-      "Ignore renal function if the patient is young",
-      "Withhold all monitoring"
-     ],
-     "a": 0,
-     "ex": "Slide 12: with impaired renal function the technologist checks renal function and helps minimize contrast volume.",
-     "img": null
-    },
-    {
-     "tag": "Preparation",
-     "q": "Which laboratory values does the preparation slide ask you to review when clinically indicated?",
-     "opts": [
-      "Creatinine/eGFR, blood count and coagulation tests",
-      "Thyroid antibodies only",
-      "Blood group and cross-match only",
-      "Serum calcium only"
-     ],
-     "a": 0,
-     "ex": "Slide 13: review creatinine/eGFR, blood count and coagulation tests when clinically indicated, and make sure the clinical team has addressed abnormal results.",
-     "img": null
-    },
-    {
-     "tag": "Preparation",
-     "q": "Which is part of preparing the access site before renal angiography?",
-     "opts": [
-      "Prepare the skin with sterile technique and document baseline distal pulses",
-      "Shave the whole abdomen routinely",
-      "Start the contrast injection before access",
-      "Remove the ECG electrodes"
-     ],
-     "a": 0,
-     "ex": "Slide 14: depending on the femoral, radial or brachial approach, prepare the skin using sterile technique and document baseline distal pulses.",
-     "img": null
-    },
-    {
-     "tag": "Equipment",
-     "q": "What is the pigtail catheter commonly used for in renal angiography?",
-     "opts": [
-      "Selective cannulation of the renal artery origin",
-      "Non-selective abdominal aortography",
-      "Embolization of a renal artery",
-      "Measuring the renal vein pressure"
-     ],
-     "a": 1,
-     "ex": "Slide 21: the pigtail catheter is commonly used for non-selective abdominal aortography; a selective renal or visceral catheter is used to catheterize the renal artery origin.",
-     "img": null
-    },
-    {
-     "tag": "Equipment",
-     "q": "Which item is used to assess the haemodynamic significance of a suspected stenosis?",
-     "opts": [
-      "A pressure transducer",
-      "A pigtail catheter alone",
-      "A sterile marker",
-      "A hemostat"
-     ],
-     "a": 0,
-     "ex": "Slide 21: the pressure transducer is used, if indicated, for haemodynamic assessment across a suspected stenosis.",
-     "img": null
-    },
-    {
-     "tag": "Image question",
-     "q": "Look at the labelled angiogram of the right renal artery. Which is the largest vessel shown, nearest the origin?",
-     "opts": [
-      "The main renal artery",
-      "The arcuate artery",
-      "The interlobular artery",
-      "The segmental artery"
-     ],
-     "a": 0,
-     "ex": "Slide 8: the labelled image runs main renal artery, segmental artery, interlobar artery, arcuate artery — from largest and most proximal to smallest and most distal.",
-     "img": "Finals/lecture-05/slide-08.jpg"
-    },
-    {
-     "tag": "Image question",
-     "q": "Look at the labelled access set-up. What is the hemostat used for?",
-     "opts": [
-      "Marking the lower edge of the femoral head under fluoroscopy",
-      "Clamping the contrast syringe",
-      "Holding the sterile drape",
-      "Measuring the sheath length"
-     ],
-     "a": 0,
-     "ex": "Slide 16: the labels read ultrasound set up routinely before radial or femoral access, sterile marker, hemostat for marking the lower edge of the femoral head using fluoroscopy, micropuncture needle and micropuncture sheath.",
-     "img": "Finals/lecture-05/slide-16.jpg"
-    }
-   ],
-   "objectivesAr": [
-    "تشرح تشريح الأوعية الكلوية والفروع الـ segmental.",
-    "تعدّد الدواعي الأساسية للتصوير الكلوي.",
-    "تحدد مسؤولية الفني في كل حالة من جدول الموانع.",
-    "تشرح خطوات تحضير المريض والمراقبة.",
-    "تختار الأجهزة والكاتيتر المناسب لكل خطوة."
-   ],
-   "objectivesEn": [
-    "Explain renal vascular anatomy and the segmental branches.",
-    "List the main indications for renal angiography.",
-    "State the technologist's responsibility for each precaution.",
-    "Explain patient preparation and monitoring.",
-    "Choose the right equipment and catheter for each step."
-   ],
-   "partLecture": 3,
-   "part": 1,
-   "label": "3.1",
-   "kickerEn": "Lecture 3 part 1 of 4",
-   "kickerAr": "المحاضرة ٣ — الجزء الأول من ٤"
-  },
-  {
-   "n": 6,
-   "status": "ready",
-   "titleAr": "المحاضرة ٣ — الجزء الثاني: تصوير الشرايين الكلوية",
-   "titleEn": "Lecture 3 part 2 — Conventional renal angiography",
-   "source": "Convetional renal angiography.ppt",
-   "rangeAr": "سلايدات ٢٤–٤٦",
-   "rangeEn": "Slides 24–46",
-   "summaryAr": "خطوات الفحص الأربعة، والـ projections، وإعدادات الحقن، وchecklist الـ DSA، والحماية من الإشعاع، والرعاية بعد الإجراء.",
-   "summaryEn": "The four procedure steps, projections, injection settings, the DSA checklist, radiation protection and post-procedure care.",
-   "slides": [
-    {
-     "n": 1,
-     "img": "Finals/lecture-06/slide-01.jpg",
-     "audioAr": "Finals/lecture-06/audio/slide-01.mp3",
-     "audioEn": "Finals/lecture-06/audio/slide-01-en.mp3",
-     "titleEn": "Step 1 - abdominal aortogram",
-     "captionAr": "الخطوة الأولى في تصوير الشرايين الكلوية التقليدي هي عمل abdominal aortogram مبدئي. المريض بيكون supine، والكاتيتر في الأورطي البطني عند مستوى الشرايين الكلوية، وبنعمل DSA run يوضح فتحات الشرايين الكلوية الاتنين وأي accessory arteries أو أمراض في الأورطي. التكنولوجيست يسنتر على الـ renal origins ويضمن التغطية وينسّق الحقن مع التصوير.",
-     "captionEn": "Step 1 of conventional renal angiography is the initial abdominal aortogram. The patient is supine, a catheter sits in the abdominal aorta at the renal artery level, and a DSA run outlines both renal artery origins and may reveal accessory arteries or aortic disease. The technologist centres on the renal origins, keeps the coverage adequate and coordinates the injection with the acquisition.",
-     "durAr": 26.3,
-     "durEn": 26.6
-    },
-    {
-     "n": 2,
-     "img": "Finals/lecture-06/slide-02.jpg",
-     "audioAr": "Finals/lecture-06/audio/slide-02.mp3",
-     "audioEn": "Finals/lecture-06/audio/slide-02-en.mp3",
-     "titleEn": "Aortogram of both renal arteries",
-     "captionAr": "ده الـ aortogram بتاع الخطوة الأولى. الشرايين الكلوية الاتنين بيتملوا من الأورطي والكليتين بيتلوّنوا، وده بيأكد إن الـ origins داخلة في الفيلم ومفيش accessory artery ضايعة.",
-     "captionEn": "This is the aortogram from step one. Both renal arteries fill from the aorta and both kidneys opacify, which confirms that the origins are covered and that no accessory artery is being missed.",
-     "durAr": 13.6,
-     "durEn": 11.8
-    },
-    {
-     "n": 3,
-     "img": "Finals/lecture-06/slide-03.jpg",
-     "audioAr": "Finals/lecture-06/audio/slide-03.mp3",
-     "audioEn": "Finals/lecture-06/audio/slide-03-en.mp3",
-     "titleEn": "Step 2 - selective catheterization",
-     "captionAr": "الخطوة التانية هي selective catheterization للشريان الكلوي الأيمن أو الأيسر تحت الـ fluoroscopy. الكاتيتر المناسب بيتعمله engage في الـ ostium عشان نشوف الـ ostium والشريان الكلوي الرئيسي وفروعه من غير ما الأورطي يغطيهم، والتكنولوجيست يحافظ على رؤية فلوروسكوبية واضحة ويبلّغ عن حركة المريض أو مشاكل جودة الصورة.",
-     "captionEn": "Step 2 is selective catheterization of the right or left renal artery under fluoroscopy. A suitable catheter is engaged into the ostium so the ostium, the main renal artery and its branches are seen without the aorta overlapping them. The technologist keeps the fluoroscopic view clear and reports patient movement or image-quality problems.",
-     "durAr": 21.7,
-     "durEn": 22.6
-    },
-    {
-     "n": 4,
-     "img": "Finals/lecture-06/slide-04.jpg",
-     "audioAr": "Finals/lecture-06/audio/slide-04.mp3",
-     "audioEn": "Finals/lecture-06/audio/slide-04-en.mp3",
-     "titleEn": "Nonselective aortic injection",
-     "captionAr": "الحقن غير الانتقائي في الأورطي بيلوّن الكليتين مع بعض. ده الـ road map قبل الـ selection: بيوريك عدد الشرايين الكلوية ومستواها وزاوية خروجها من الأورطي.",
-     "captionEn": "A nonselective aortic injection opacifies both kidneys at once. It is the road map before selection: it shows how many renal arteries there are, at what level they arise and at what angle.",
-     "durAr": 11.6,
-     "durEn": 14.6
-    },
-    {
-     "n": 5,
-     "img": "Finals/lecture-06/slide-05.jpg",
-     "audioAr": "Finals/lecture-06/audio/slide-05.mp3",
-     "audioEn": "Finals/lecture-06/audio/slide-05-en.mp3",
-     "titleEn": "Step 3 - selective arteriogram",
-     "captionAr": "الخطوة التالتة هي selective renal arteriogram. الصبغة بتتحقن من خلال الكاتيتر الانتقائي بالإعدادات اللي حددها الأوبريتور، والصور بتوضح الشريان الرئيسي وتشريح الفروع والـ stenosis والـ aneurysm أو أي abnormality في الأوعية. لازم نوقّت الـ arterial phase صح ونقلل الـ repeat runs والصبغة الزيادة.",
-     "captionEn": "Step 3 is the selective renal arteriogram. Contrast is injected through the selective catheter with the operator's approved settings, and the images show the main artery, branch anatomy, stenosis, aneurysm or another vascular abnormality. The arterial phase has to be timed and repeat runs and excess contrast kept to a minimum.",
-     "durAr": 20.5,
-     "durEn": 22.4
-    },
-    {
-     "n": 6,
-     "img": "Finals/lecture-06/slide-06.jpg",
-     "audioAr": "Finals/lecture-06/audio/slide-06.mp3",
-     "audioEn": "Finals/lecture-06/audio/slide-06-en.mp3",
-     "titleEn": "Catheter, selective run, branch detail, aortogram",
-     "captionAr": "أربع مراحل من نفس الفحص جنب بعض: تركيب الكاتيتر، والـ selective run، وصورة قريبة لتفاصيل الفروع، والـ aortogram اللي وصّل الكاتيتر لمكانه. المقارنة بينهم هي اللي بتوضح الفرق بين صورة عامة وصورة انتقائية.",
-     "captionEn": "Four stages of the same study side by side: catheter placement, the selective run, a close view of the branch detail, and the aortogram that put the catheter in place. Comparing them is what separates an overview image from a selective one.",
-     "durAr": 17.3,
-     "durEn": 17.2
-    },
-    {
-     "n": 7,
-     "img": "Finals/lecture-06/slide-07.jpg",
-     "audioAr": "Finals/lecture-06/audio/slide-07.mp3",
-     "audioEn": "Finals/lecture-06/audio/slide-07-en.mp3",
-     "titleEn": "Step 4 - parenchymal and delayed phase",
-     "captionAr": "الخطوة الرابعة هي parenchymal and delayed phase. الصور دي بتوضح الـ nephrogram وperfusion الكلية وحجمها وامتلاء الأوعية المتأخر، والتوقيت بيعتمد على السؤال الإكلينيكي وعلى الـ flow اللي شايفه. التكنولوجيست يكمل التصوير بس لما يُطلب ويتأكد إن حدود الكلية كلها داخلة.",
-     "captionEn": "Step 4 is the parenchymal and delayed phase. These images show the nephrogram, renal perfusion, kidney size and delayed vascular filling, and the timing depends on the clinical question and on the flow you see. The technologist continues acquisition only as requested and keeps the whole renal outline in the field when it is needed.",
-     "durAr": 18.9,
-     "durEn": 22.6
-    },
-    {
-     "n": 8,
-     "img": "Finals/lecture-06/slide-08.jpg",
-     "audioAr": "Finals/lecture-06/audio/slide-08.mp3",
-     "audioEn": "Finals/lecture-06/audio/slide-08-en.mp3",
-     "titleEn": "Parenchymal phase of both kidneys",
-     "captionAr": "الـ parenchymal phase: الكليتين بيتلوّنوا بشكل متساوي وحدودهم كاملة. أي فرق في الـ nephrogram بين كليتين هو أول علامة على مشكلة perfusion في ناحية واحدة.",
-     "captionEn": "The parenchymal phase: both kidneys enhance evenly and their outlines are complete. An asymmetric nephrogram is the first sign of a perfusion problem on one side.",
-     "durAr": 12.0,
-     "durEn": 11.6
-    },
-    {
-     "n": 9,
-     "img": "Finals/lecture-06/slide-09.jpg",
-     "audioAr": "Finals/lecture-06/audio/slide-09.mp3",
-     "audioEn": "Finals/lecture-06/audio/slide-09-en.mp3",
-     "titleEn": "Projections - AP view",
-     "captionAr": "اختيار الـ projection هو اللي بيحدد إذا كان الـ ostium والـ lesion هيتشافوا من غير overlap أو foreshortening. العرض الأول هو الـ AP: المريض supine، من غير obliquity، والسنترة على renal origins عند L1-L2. بيوريك الـ origins الاتنين والـ accessory arteries وأمراض الأورطي، بس ostial stenosis ممكن يتخفي بالـ overlap.",
-     "captionEn": "The projection decides whether the ostium and the lesion are seen without overlap or foreshortening. View 1 is the AP: patient supine, no obliquity, centred on the renal origins around L1 to L2. It shows both origins, accessory arteries and aortic disease, but ostial stenosis can be hidden by overlapping vessels.",
-     "durAr": 22.4,
-     "durEn": 24.1
-    },
-    {
-     "n": 10,
-     "img": "Finals/lecture-06/slide-10.jpg",
-     "audioAr": "Finals/lecture-06/audio/slide-10.mp3",
-     "audioEn": "Finals/lecture-06/audio/slide-10-en.mp3",
-     "titleEn": "AP aortogram",
-     "captionAr": "Aortogram عادي بالـ AP. الشرايين الكلوية الاتنين بيخرجوا من الأورطي في نفس المستوى والكليتين بيتلوّنوا، وده الـ overview اللي بنقارن بيه كل oblique view بعد كده.",
-     "captionEn": "A plain AP aortogram. Both renal arteries leave the aorta at the same level and both kidneys fill; this is the overview that every oblique view is compared with.",
-     "durAr": 12.5,
-     "durEn": 11.4
-    },
-    {
-     "n": 11,
-     "img": "Finals/lecture-06/slide-11.jpg",
-     "audioAr": "Finals/lecture-06/audio/slide-11.mp3",
-     "audioEn": "Finals/lecture-06/audio/slide-11-en.mp3",
-     "titleEn": "Projections - RAO view",
-     "captionAr": "العرض التاني هو الـ RAO. المريض بيفضل supine والـ C-arm بيلف ناحية اليمين الأمامي، ويبدأ حوالي 20 لـ 30 درجة للشريان الكلوي الأيمن ويتظبط حسب الأنانتومي. الهدف إننا نفصل التراكيب المتراكبة ونشوف الـ origin والجزء القريب في profile.",
-     "captionEn": "View 2 is the RAO. The patient stays supine and the C-arm rotates toward the patient's right anterior side, starting around 20 to 30 degrees for a right renal artery and adjusted to the anatomy. The aim is to separate overlapping structures and profile the origin and proximal segment.",
-     "durAr": 20.3,
-     "durEn": 20.4
-    },
-    {
-     "n": 12,
-     "img": "Finals/lecture-06/slide-12.jpg",
-     "audioAr": "Finals/lecture-06/audio/slide-12.mp3",
-     "audioEn": "Finals/lecture-06/audio/slide-12-en.mp3",
-     "titleEn": "Ostium seen from two angles",
-     "captionAr": "اتنين selective runs. الأسهم على الـ ostium، وفيه stenosis قصير بيختفي في projection ويبان بوضوح في التاني، وعشان كده بنصوّر بأكتر من زاوية قبل ما نحكم على الفتحة.",
-     "captionEn": "Two selective runs. The arrows point at the ostium, where a short stenosis can disappear in one projection and show clearly in another. That is why more than one angle is acquired before the origin is judged.",
-     "durAr": 12.9,
-     "durEn": 12.7
-    },
-    {
-     "n": 13,
-     "img": "Finals/lecture-06/slide-13.jpg",
-     "audioAr": "Finals/lecture-06/audio/slide-13.mp3",
-     "audioEn": "Finals/lecture-06/audio/slide-13-en.mp3",
-     "titleEn": "Projections - LAO view",
-     "captionAr": "العرض التالت هو الـ LAO: الـ C-arm بيلف ناحية الشمال الأمامي، وغالبًا حوالي 20 لـ 30 درجة. بيبيّن الـ ostium وبيقلل الـ overlap لما الـ AP أو الـ RAO ميكونوش كافيين. وهو مش view ثابت: الأوبريتور بيختار الزاوية اللي بتعمل profile أحسن للشريان.",
-     "captionEn": "View 3 is the LAO: the C-arm rotates toward the patient's left anterior side, again often around 20 to 30 degrees. It demonstrates the ostium and reduces overlap when AP or RAO are suboptimal. It is not a fixed view: the operator picks the angle that profiles the vessel best.",
-     "durAr": 20.1,
-     "durEn": 19.7
-    },
-    {
-     "n": 14,
-     "img": "Finals/lecture-06/slide-14.jpg",
-     "audioAr": "Finals/lecture-06/audio/slide-14.mp3",
-     "audioEn": "Finals/lecture-06/audio/slide-14-en.mp3",
-     "titleEn": "Why the LAO angle opens the ostium",
-     "captionAr": "الرسمة دي بتوضح ليه الزاوية مهمة: بـ LAO 20 درجة الـ ostium بيتفتح والـ plaque عند الفتحة بتتشاف من الجنب بدل ما تكون face on، فالـ stenosis بيبان.",
-     "captionEn": "This diagram shows why the angle matters: at 20 degrees LAO the ostium opens up and the plaque at the origin is seen in profile instead of face on, so the stenosis becomes visible.",
-     "durAr": 10.9,
-     "durEn": 12.5
-    },
-    {
-     "n": 15,
-     "img": "Finals/lecture-06/slide-15.jpg",
-     "audioAr": "Finals/lecture-06/audio/slide-15.mp3",
-     "audioEn": "Finals/lecture-06/audio/slide-15-en.mp3",
-     "titleEn": "Additional oblique or angled view",
-     "captionAr": "العرض الرابع هو oblique أو angled projection إضافي بيتحدد حسب الشريان. بنستخدمه لأمراض الفروع، والـ fibromuscular dysplasia المشتبه فيها، والـ aneurysms، أو lesion مخفية بالـ overlap، مع cranial أو caudal tilt لو محتاجين. الهدف إن الـ lesion تبان من غير foreshortening والشريان يبان قبلها وبعدها.",
-     "captionEn": "View 4 is an additional oblique or angled projection chosen per vessel. It is used for branch disease, suspected fibromuscular dysplasia, aneurysms or a lesion hidden by overlap, with cranial or caudal tilt when needed. The goal is the lesion without foreshortening, with the vessel shown both proximal and distal to it.",
-     "durAr": 23.6,
-     "durEn": 20.9
-    },
-    {
-     "n": 16,
-     "img": "Finals/lecture-06/slide-16.jpg",
-     "audioAr": "Finals/lecture-06/audio/slide-16.mp3",
-     "audioEn": "Finals/lecture-06/audio/slide-16-en.mp3",
-     "titleEn": "Selective arteriogram of one kidney",
-     "captionAr": "Selective arteriogram لكلية واحدة: الكاتيتر داخل الشريان، والشريان الرئيسي وفروع الـ segmental والـ interlobar والـ arcuate بيمتلوا، وحدود الكلية كلها جوه الـ field of view.",
-     "captionEn": "A selective arteriogram of one kidney: the catheter is engaged, the main artery and the segmental, interlobar and arcuate branches fill, and the whole renal outline is inside the field of view.",
-     "durAr": 14.4,
-     "durEn": 14.3
-    },
-    {
-     "n": 17,
-     "img": "Finals/lecture-06/slide-17.jpg",
-     "audioAr": "Finals/lecture-06/audio/slide-17.mp3",
-     "audioEn": "Finals/lecture-06/audio/slide-17-en.mp3",
-     "titleEn": "Contrast injection and acquisition",
-     "captionAr": "كل acquisition ليه وظيفة. الـ abdominal aortogram بيحدد الـ renal origins والأوعية الـ accessory، والـ selective arteriogram بيوضح الشريان وفروعه، والـ parenchymal phase بيقيّم enhancement الأنسجة، والـ delayed phase بيقيّم الـ perfusion أو الامتلاء المتأخر.",
-     "captionEn": "Each acquisition has its own job. The abdominal aortogram locates the renal origins and accessory vessels, the selective arteriogram displays the artery and its branches, the parenchymal phase assesses tissue enhancement, and the delayed phase assesses delayed perfusion or filling.",
-     "durAr": 17.4,
-     "durEn": 19.7
-    },
-    {
-     "n": 18,
-     "img": "Finals/lecture-06/slide-18.jpg",
-     "audioAr": "Finals/lecture-06/audio/slide-18.mp3",
-     "audioEn": "Finals/lecture-06/audio/slide-18-en.mp3",
-     "titleEn": "DSA checklist for technologists",
-     "captionAr": "Checklist التكنولوجيست في الـ DSA: field of view بيغطي الشريان وفروعه، وroad map أو صورة قديمة للاسترشاد، وmask صح قبل الحقن، وتنسيق بين الحقن والتصوير عشان نلحق الـ arterial phase، وأقل حركة بين الـ mask والصورة بالصبغة، ومراجعة الـ series للـ accessory arteries وتغطية الكلية، مع pulsed fluoroscopy وخصائص توفير الجرعة.",
-     "captionEn": "The technologist's DSA checklist: a field of view that covers the artery and its branches, a road map or prior study for orientation, a correct mask before contrast, injection and acquisition coordinated for the arterial phase, minimal motion between mask and contrast, and a review of the series for accessory arteries and renal coverage, with pulsed fluoroscopy and dose-saving features.",
-     "durAr": 24.6,
-     "durEn": 27.4
-    },
-    {
-     "n": 19,
-     "img": "Finals/lecture-06/slide-19.jpg",
-     "audioAr": "Finals/lecture-06/audio/slide-19.mp3",
-     "audioEn": "Finals/lecture-06/audio/slide-19-en.mp3",
-     "titleEn": "Radiation protection and patient safety",
-     "captionAr": "الـ radiation وسلامة المريض: collimation على الأنانتومي المطلوب، والديتكتور قريب من المريض، وpulsed fluoroscopy وlast-image hold بأقل dose مناسب، وتقليل الـ repeat runs والفلوروسكوبي الطويل، ومتابعة كمية الصبغة خصوصًا في ضعف وظائف الكلى. الـ sterile technique ومتابعة الحساسية وتوثيق الـ dose جزء من نفس الخطوة.",
-     "captionEn": "Radiation and patient safety: collimate to the anatomy needed, keep the detector close, use pulsed fluoroscopy and last-image hold at the lowest suitable dose, avoid repeat runs and long fluoroscopy, and watch contrast volume especially in impaired renal function. Sterile technique, allergy watch and dose documentation belong to the same step.",
-     "durAr": 22.8,
-     "durEn": 22.7
-    },
-    {
-     "n": 20,
-     "img": "Finals/lecture-06/slide-20.jpg",
-     "audioAr": "Finals/lecture-06/audio/slide-20.mp3",
-     "audioEn": "Finals/lecture-06/audio/slide-20-en.mp3",
-     "titleEn": "Post-procedure care",
-     "captionAr": "بعد الفحص: نتأكد إن الكاتيتر والـ sheath اتشالوا أو اتعاملوا حسب الخطة، ونبص على مكان الـ access للـ bleeding أو التورم أو الـ haematoma، ونعيد تقييم الـ distal pulses ومقارنتها بالأساس، ونراقب العلامات الحيوية، ونطبق تعليمات الحركة. أي ألم شديد في البطن أو الظهر، أو نقص perfusion في الطرف، أو عدم استقرار لازم يتبلّغ فورًا.",
-     "captionEn": "After the procedure: confirm the catheter and sheath are removed or managed as planned, check the access site for bleeding, swelling or haematoma, reassess distal pulses against baseline, monitor vital signs, and apply the prescribed activity restrictions. Severe abdominal or back pain, reduced limb perfusion or instability is escalated immediately.",
-     "durAr": 25.4,
-     "durEn": 24.0
-    },
-    {
-     "n": 21,
-     "img": "Finals/lecture-06/slide-21.jpg",
-     "audioAr": "Finals/lecture-06/audio/slide-21.mp3",
-     "audioEn": "Finals/lecture-06/audio/slide-21-en.mp3",
-     "titleEn": "Access-site haemostasis",
-     "captionAr": "الـ haemostasis بعد الـ femoral access: ضغط يدوي، أو compression device، أو closure device. الطريقة بتحدد المريض هيفضل مستلقي قد إيه وإيه تعليمات الحركة اللي تتبعها.",
-     "captionEn": "Haemostasis after femoral access: manual compression, a compression device or a closure device. The method decides how long the patient stays flat and which activity restrictions apply.",
-     "durAr": 12.4,
-     "durEn": 12.6
-    },
-    {
-     "n": 22,
-     "img": "Finals/lecture-06/slide-22.jpg",
-     "audioAr": "Finals/lecture-06/audio/slide-22.mp3",
-     "audioEn": "Finals/lecture-06/audio/slide-22-en.mp3",
-     "titleEn": "Palpation of arterial pulses",
-     "captionAr": "جس النبض الشرياني: radial وbrachial وfemoral وpopliteal وdorsalis pedis وposterior tibial. القياس قبل الفحص هو الأساس اللي بنقارن بيه كل فحص بعده.",
-     "captionEn": "Palpation of the arterial pulses: radial, brachial, femoral, popliteal, dorsalis pedis and posterior tibial. The pre-procedure set is the baseline every post-procedure check is compared with.",
-     "durAr": 13.2,
-     "durEn": 16.3
-    },
-    {
-     "n": 23,
-     "img": "Finals/lecture-06/slide-23.jpg",
-     "audioAr": "Finals/lecture-06/audio/slide-23.mp3",
-     "audioEn": "Finals/lecture-06/audio/slide-23-en.mp3",
-     "titleEn": "Distal pulses after the procedure",
-     "captionAr": "الفحص بعد الإجراء: بنقارن الـ distal pulses وperfusion الطرف بالأساس، مع مكان الـ access وأعراض المريض. طرف بارد أو شاحب أو مؤلم لازم يتبلّغ فورًا.",
-     "captionEn": "Post-procedure check: distal pulses and limb perfusion are compared with the baseline, together with the access site and the patient's symptoms. A cold, pale or painful limb is reported at once.",
-     "durAr": 13.3,
-     "durEn": 13.5
-    }
-   ],
-   "quiz": [
-    {
-     "tag": "Definition",
-     "q": "In conventional renal angiography, the first step is:",
-     "opts": [
-      "An abdominal aortogram with the catheter at the renal artery level",
-      "A selective injection of the right renal artery",
-      "A delayed parenchymal acquisition",
-      "A CT of the abdomen"
-     ],
-     "a": 0,
-     "ex": "Slide 1: step 1 is the initial abdominal aortogram, catheter in the abdominal aorta at the renal artery level.",
-     "img": null
-    },
-    {
-     "tag": "Technique",
-     "q": "The main purpose of the initial abdominal aortogram is to:",
-     "opts": [
-      "Outline both renal artery origins and show accessory arteries",
-      "Measure renal function",
-      "Assess the venous phase only",
-      "Replace selective catheterization"
-     ],
-     "a": 0,
-     "ex": "Slide 1: the DSA run outlines both renal artery origins and may reveal accessory arteries, aortic disease or abnormal anatomy.",
-     "img": null
-    },
-    {
-     "tag": "Image question",
-     "q": "Look at this aortogram. Both kidneys opacify from a single aortic injection. This appearance confirms that:",
-     "opts": [
-      "Both renal arteries fill and both kidneys are covered",
-      "Only the left kidney is perfused",
-      "The catheter is selectively engaged",
-      "The venous phase has started"
-     ],
-     "a": 0,
-     "ex": "Slide 2: both renal arteries fill from the aorta and both kidneys opacify, confirming coverage of the origins.",
-     "img": "Finals/lecture-06/slide-02.jpg"
-    },
-    {
-     "tag": "Technique",
-     "q": "Selective renal artery catheterization is performed to:",
-     "opts": [
-      "Improve visualization of the ostium, main artery and branches without aortic overlap",
-      "Reduce contrast volume to zero",
-      "Avoid the need for a mask image",
-      "Image the renal vein"
-     ],
-     "a": 0,
-     "ex": "Slide 3: selective imaging improves visualization of the ostium, main renal artery and branches.",
-     "img": null
-    },
-    {
-     "tag": "Image question",
-     "q": "In this four-panel figure, which panel shows the aortogram that placed the catheter before the selective run?",
-     "opts": [
-      "Panel D",
-      "Panel A",
-      "Panel B",
-      "Panel C"
-     ],
-     "a": 0,
-     "ex": "Slide 6: the panels run catheter placement, selective run, branch detail and the aortogram that placed the catheter (panel D).",
-     "img": "Finals/lecture-06/slide-06.jpg"
-    },
-    {
-     "tag": "Technique",
-     "q": "The arterial phase in a selective renal arteriogram should be:",
-     "opts": [
-      "Timed correctly, with repeat runs and excess contrast kept to a minimum",
-      "Acquired without any mask",
-      "Repeated at least five times",
-      "Delayed by two minutes"
-     ],
-     "a": 0,
-     "ex": "Slide 5: acquire the arterial phase with suitable timing and avoid unnecessary repeat runs or excessive contrast.",
-     "img": null
-    },
-    {
-     "tag": "Definition",
-     "q": "The parenchymal and delayed phase of renal angiography shows:",
-     "opts": [
-      "The nephrogram, renal perfusion, kidney size and delayed filling",
-      "Only the renal veins",
-      "Only the aorta",
-      "Bone detail of the lumbar spine"
-     ],
-     "a": 0,
-     "ex": "Slide 7: these images may show the nephrogram, renal perfusion, kidney size and delayed vascular filling.",
-     "img": null
-    },
-    {
-     "tag": "Image question",
-     "q": "This parenchymal phase shows both kidneys enhancing evenly. An asymmetric nephrogram would indicate:",
-     "opts": [
-      "A perfusion problem on one side",
-      "A normal variant only",
-      "An error in the mask",
-      "Contrast in the bladder"
-     ],
-     "a": 0,
-     "ex": "Slide 8: an asymmetric nephrogram is the first sign of a unilateral perfusion problem.",
-     "img": "Finals/lecture-06/slide-08.jpg"
-    },
-    {
-     "tag": "Positioning",
-     "q": "The AP view for renal angiography is centred on:",
-     "opts": [
-      "The renal artery origins, usually around L1-L2",
-      "The symphysis pubis",
-      "The diaphragm",
-      "The femoral heads"
-     ],
-     "a": 0,
-     "ex": "Slide 9: centring is on the renal artery origins, usually around L1-L2.",
-     "img": null
-    },
-    {
-     "tag": "Positioning",
-     "q": "A 20 to 30 degree RAO is used mainly to:",
-     "opts": [
-      "Separate overlapping structures and profile the renal artery origin",
-      "Rotate the patient prone",
-      "Move the catheter into the vein",
-      "Increase the field of view"
-     ],
-     "a": 0,
-     "ex": "Slide 11: the RAO separates overlapping structures and better displays the origin and proximal segment.",
-     "img": null
-    },
-    {
-     "tag": "Image question",
-     "q": "In these two selective runs the arrows point at the ostium. Why are two projections acquired?",
-     "opts": [
-      "A short ostial stenosis can disappear in one projection and show in another",
-      "To double the contrast dose",
-      "To image the veins",
-      "To avoid using a mask"
-     ],
-     "a": 0,
-     "ex": "Slide 12: a short stenosis can disappear in one projection and appear clearly in another, so more than one angle is acquired.",
-     "img": "Finals/lecture-06/slide-12.jpg"
-    },
-    {
-     "tag": "Positioning",
-     "q": "Which statement about the LAO view is correct?",
-     "opts": [
-      "It is not a fixed universal view; the operator chooses the angle that profiles the vessel best",
-      "It is always exactly 20 degrees for every patient",
-      "It replaces the AP view",
-      "It is used only for the left kidney"
-     ],
-     "a": 0,
-     "ex": "Slide 13: it is not a fixed view; the operator selects the angle that best profiles the vessel.",
-     "img": null
-    },
-    {
-     "tag": "Image question",
-     "q": "This diagram shows a 20 degree LAO. What does the angle achieve?",
-     "opts": [
-      "The ostium is opened up and the plaque is seen in profile",
-      "The kidney is moved out of the field",
-      "The contrast is diluted",
-      "The catheter is removed"
-     ],
-     "a": 0,
-     "ex": "Slide 14: at 20 degrees LAO the ostium opens and the plaque at the origin is seen in profile instead of face on.",
-     "img": "Finals/lecture-06/slide-14.jpg"
-    },
-    {
-     "tag": "Acquisition",
-     "q": "Which acquisition assesses tissue enhancement rather than vessel anatomy?",
-     "opts": [
-      "The parenchymal phase",
-      "The abdominal aortogram",
-      "The selective arteriogram",
-      "The mask image"
-     ],
-     "a": 0,
-     "ex": "Slide 17: the parenchymal phase assesses renal tissue enhancement.",
-     "img": null
-    },
-    {
-     "tag": "Technique",
-     "q": "Before contrast injection, the technologist must ensure that:",
-     "opts": [
-      "A correct mask has been acquired and injection is coordinated with acquisition",
-      "The patient is prone",
-      "The detector is as far as possible",
-      "Fluoroscopy is continuous"
-     ],
-     "a": 0,
-     "ex": "Slide 18: the checklist includes a correct mask before contrast and coordinated injection and acquisition.",
-     "img": null
-    },
-    {
-     "tag": "Safety",
-     "q": "Which practice reduces radiation dose during renal DSA?",
-     "opts": [
-      "Collimation, pulsed fluoroscopy and last-image hold",
-      "Continuous fluoroscopy at high frame rate",
-      "Repeating every run",
-      "Increasing geometric magnification"
-     ],
-     "a": 0,
-     "ex": "Slide 19: collimate, keep the detector close, use pulsed fluoroscopy, last-image hold and the lowest suitable dose.",
-     "img": null
-    },
-    {
-     "tag": "Safety",
-     "q": "After femoral access, distal pulses are reassessed because:",
-     "opts": [
-      "They are compared with the pre-procedure baseline to detect reduced limb perfusion",
-      "They measure contrast volume",
-      "They replace vital-sign monitoring",
-      "They confirm the mask quality"
-     ],
-     "a": 0,
-     "ex": "Slide 20 and 22: distal pulses are compared with the baseline, and a cold, pale or painful limb is reported at once.",
-     "img": null
-    }
-   ],
-   "objectivesAr": [
-    "تنفيذ خطوات الفحص الأربعة بالترتيب.",
-    "اختيار الـ projection المناسب لكل شريان.",
-    "تجهيز الحقن والتصوير قبل كل run.",
-    "تطبيق قواعد الحماية من الإشعاع.",
-    "متابعة المريض ومكان الدخول بعد الإجراء."
-   ],
-   "objectivesEn": [
-    "Carry out the four procedure steps in order.",
-    "Choose the right projection for each artery.",
-    "Prepare injection and acquisition before every run.",
-    "Apply radiation-protection rules.",
-    "Follow up the patient and access site after the procedure."
-   ],
-   "partLecture": 3,
-   "part": 2,
-   "label": "3.2",
-   "kickerEn": "Lecture 3 part 2 of 4",
-   "kickerAr": "المحاضرة ٣ — الجزء الثاني من ٤"
-  },
-  {
    "n": 7,
    "status": "ready",
-   "titleAr": "المحاضرة ٤ — الجزء الأول: تقنية تصوير الشرايين الدماغية",
-   "titleEn": "Lecture 4 part 1 — Cerebral angiographic technique",
+   "titleAr": "المحاضرة ٢ — الجزء الأول: تقنية تصوير الشرايين الدماغية",
+   "titleEn": "Lecture 2 part 1 — Cerebral angiographic technique",
    "source": "Cerebral angiographic technique for technologists.ppt",
    "rangeAr": "سلايدات ١–١١",
    "rangeEn": "Slides 1–11",
@@ -3025,17 +1219,17 @@ const FINALS ={
     "Explain the DSA principle and mask subtraction.",
     "Carry out the acquisition sequence in order."
    ],
-   "partLecture": 4,
+   "partLecture": 2,
    "part": 1,
-   "label": "4.1",
-   "kickerEn": "Lecture 4 part 1 of 4",
-   "kickerAr": "المحاضرة ٤ — الجزء الأول من ٤"
+   "label": "2.1",
+   "kickerEn": "Lecture 2 part 1 of 4",
+   "kickerAr": "المحاضرة ٢ — الجزء الأول من ٤"
   },
   {
    "n": 8,
    "status": "ready",
-   "titleAr": "المحاضرة ٤ — الجزء الثاني: تقنية تصوير الشرايين الدماغية",
-   "titleEn": "Lecture 4 part 2 — Cerebral angiographic technique",
+   "titleAr": "المحاضرة ٢ — الجزء الثاني: تقنية تصوير الشرايين الدماغية",
+   "titleEn": "Lecture 2 part 2 — Cerebral angiographic technique",
    "source": "Cerebral angiographic technique for technologists.ppt",
    "rangeAr": "سلايدات ١٢–٣٤",
    "rangeEn": "Slides 12–34",
@@ -3532,6 +1726,1812 @@ const FINALS ={
     "Distinguish the vascular phases and their timing.",
     "Recognise the causes of artefacts and correct them.",
     "Apply dose, contrast and infection-control rules."
+   ],
+   "partLecture": 2,
+   "part": 2,
+   "label": "2.2",
+   "kickerEn": "Lecture 2 part 2 of 4",
+   "kickerAr": "المحاضرة ٢ — الجزء الثاني من ٤"
+  },
+  {
+   "n": 3,
+   "status": "ready",
+   "titleAr": "المحاضرة ٣ — الجزء الأول: تصوير الشرايين التاجية",
+   "titleEn": "Lecture 3 part 1 — Conventional coronary angiography",
+   "source": "convetional cloronary angiography.ppt",
+   "rangeAr": "سلايدات ١–١٦",
+   "rangeEn": "Slides 1–16",
+   "summaryAr": "تشريح الشرايين التاجية، الدواعي وموانع الاستخدام، تحضير المريض، الـ access والخطوات الأساسية.",
+   "summaryEn": "Coronary anatomy, indications and contraindications, patient preparation, vascular access and the basic steps.",
+   "slides": [
+    {
+     "n": 1,
+     "img": "Finals/lecture-03/slide-01.jpg",
+     "audioAr": "Finals/lecture-03/audio/slide-01.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-01-en.mp3",
+     "titleEn": "Conventional coronary angiography",
+     "captionAr": "عنوان المحاضرة: تصوير الشرايين التاجية التقليدي — د. عباس العناني.",
+     "captionEn": "Lecture title: conventional coronary angiography — Dr. Abbas Elanani.",
+     "durAr": 5.6,
+     "durEn": 5.7
+    },
+    {
+     "n": 2,
+     "img": "Finals/lecture-03/slide-02.jpg",
+     "audioAr": "Finals/lecture-03/audio/slide-02.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-02-en.mp3",
+     "titleEn": "What coronary angiography is",
+     "captionAr": "تعريف الفحص وليه محتاجين أكتر من projection.",
+     "captionEn": "The definition, and why multiple projections are needed.",
+     "durAr": 3.7,
+     "durEn": 3.8
+    },
+    {
+     "n": 3,
+     "img": "Finals/lecture-03/slide-03.jpg",
+     "audioAr": "Finals/lecture-03/audio/slide-03.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-03-en.mp3",
+     "titleEn": "Main coronary arteries",
+     "captionAr": "شجرة الشرايين التاجية: LM و LAD و LCx و RCA وفروعها.",
+     "captionEn": "The coronary tree: LM, LAD, LCx, RCA and their branches.",
+     "durAr": 7.6,
+     "durEn": 7.4
+    },
+    {
+     "n": 4,
+     "img": "Finals/lecture-03/slide-04.jpg",
+     "audioAr": "Finals/lecture-03/audio/slide-04.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-04-en.mp3",
+     "titleEn": "Coronary anatomy diagrams",
+     "captionAr": "رسم للقلب والشرايين التاجية، ورسم تاني للـ LCA.",
+     "captionEn": "Heart and left coronary artery diagrams.",
+     "durAr": 4.5,
+     "durEn": 3.5
+    },
+    {
+     "n": 5,
+     "img": "Finals/lecture-03/slide-05.jpg",
+     "audioAr": "Finals/lecture-03/audio/slide-05.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-05-en.mp3",
+     "titleEn": "Posterior and right-sided anatomy",
+     "captionAr": "الـ RCA والـ PDA والـ circumflex من منظر خلفي.",
+     "captionEn": "RCA, PDA and circumflex from another view.",
+     "durAr": 4.4,
+     "durEn": 4.2
+    },
+    {
+     "n": 6,
+     "img": "Finals/lecture-03/slide-06.jpg",
+     "audioAr": "Finals/lecture-03/audio/slide-06.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-06-en.mp3",
+     "titleEn": "Reading a coronary angiogram frame",
+     "captionAr": "صورة angiography حقيقية متسمّى عليها الشرايين.",
+     "captionEn": "A real angiogram with the arteries labelled.",
+     "durAr": 3.9,
+     "durEn": 3.0
+    },
+    {
+     "n": 7,
+     "img": "Finals/lecture-03/slide-07.jpg",
+     "audioAr": "Finals/lecture-03/audio/slide-07.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-07-en.mp3",
+     "titleEn": "Indications",
+     "captionAr": "الدواعي الشائعة للتصوير التاجي.",
+     "captionEn": "Common indications for coronary angiography.",
+     "durAr": 2.8,
+     "durEn": 3.6
+    },
+    {
+     "n": 8,
+     "img": "Finals/lecture-03/slide-08.jpg",
+     "audioAr": "Finals/lecture-03/audio/slide-08.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-08-en.mp3",
+     "titleEn": "Contraindications",
+     "captionAr": "موانع مطلقة قليلة، لكن فيه عوامل خطر نسبية.",
+     "captionEn": "Few absolute contraindications; several relative ones.",
+     "durAr": 4.6,
+     "durEn": 4.5
+    },
+    {
+     "n": 9,
+     "img": "Finals/lecture-03/slide-09.jpg",
+     "audioAr": "Finals/lecture-03/audio/slide-09.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-09-en.mp3",
+     "titleEn": "Patient preparation",
+     "captionAr": "خطوات التحضير قبل الفحص.",
+     "captionEn": "Preparation steps before the examination.",
+     "durAr": 2.4,
+     "durEn": 2.9
+    },
+    {
+     "n": 10,
+     "img": "Finals/lecture-03/slide-10.jpg",
+     "audioAr": "Finals/lecture-03/audio/slide-10.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-10-en.mp3",
+     "titleEn": "Patient instructions",
+     "captionAr": "اللي بتقوله للمريض قبل الفحص.",
+     "captionEn": "What you tell the patient beforehand.",
+     "durAr": 2.3,
+     "durEn": 2.0
+    },
+    {
+     "n": 11,
+     "img": "Finals/lecture-03/slide-11.jpg",
+     "audioAr": "Finals/lecture-03/audio/slide-11.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-11-en.mp3",
+     "titleEn": "The cardiac catheterisation room",
+     "captionAr": "صور لغرفة القسطرة القلبية.",
+     "captionEn": "Photographs of the catheterisation laboratory.",
+     "durAr": 2.7,
+     "durEn": 3.1
+    },
+    {
+     "n": 12,
+     "img": "Finals/lecture-03/slide-12.jpg",
+     "audioAr": "Finals/lecture-03/audio/slide-12.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-12-en.mp3",
+     "titleEn": "Main equipment",
+     "captionAr": "معدات الغرفة الأساسية.",
+     "captionEn": "The core equipment of the room.",
+     "durAr": 2.1,
+     "durEn": 2.1
+    },
+    {
+     "n": 13,
+     "img": "Finals/lecture-03/slide-13.jpg",
+     "audioAr": "Finals/lecture-03/audio/slide-13.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-13-en.mp3",
+     "titleEn": "Patient position",
+     "captionAr": "وضعية المريض ومسؤوليات الفني.",
+     "captionEn": "Positioning and the technologist's responsibilities.",
+     "durAr": 2.8,
+     "durEn": 3.4
+    },
+    {
+     "n": 14,
+     "img": "Finals/lecture-03/slide-14.jpg",
+     "audioAr": "Finals/lecture-03/audio/slide-14.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-14-en.mp3",
+     "titleEn": "Vascular access: radial or femoral",
+     "captionAr": "الـ radial والـ femoral، وتقسيم الأدوار.",
+     "captionEn": "Radial versus femoral access, and who does what.",
+     "durAr": 3.1,
+     "durEn": 3.7
+    },
+    {
+     "n": 15,
+     "img": "Finals/lecture-03/slide-15.jpg",
+     "audioAr": "Finals/lecture-03/audio/slide-15.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-15-en.mp3",
+     "titleEn": "Basic procedure sequence",
+     "captionAr": "تسلسل الإجراء الأساسي.",
+     "captionEn": "The nine steps of the procedure.",
+     "durAr": 2.3,
+     "durEn": 1.9
+    },
+    {
+     "n": 16,
+     "img": "Finals/lecture-03/slide-16.jpg",
+     "audioAr": "Finals/lecture-03/audio/slide-16.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-16-en.mp3",
+     "titleEn": "Contrast injection",
+     "captionAr": "حقن التباين، ومسؤوليات الفني.",
+     "captionEn": "Injecting contrast, and the technologist's checks.",
+     "durAr": 3.4,
+     "durEn": 3.8
+    }
+   ],
+   "quiz": [
+    {
+     "tag": "Definition",
+     "q": "Conventional coronary angiography is best described as:",
+     "opts": [
+      "A non-invasive CT study of the coronary arteries without contrast",
+      "An invasive fluoroscopic examination demonstrating the RCA and LCA after iodinated contrast through a selectively positioned catheter",
+      "An ultrasound examination of the coronary ostium",
+      "A nuclear perfusion scan performed at rest"
+     ],
+     "a": 1,
+     "ex": "Slide 2: it is an invasive fluoroscopic examination demonstrating the right and left coronary arteries, including LM, LAD, LCx and branches, after iodinated contrast through a selectively positioned catheter.",
+     "img": null
+    },
+    {
+     "tag": "Projections",
+     "q": "Why are multiple projections required in coronary angiography?",
+     "opts": [
+      "Because contrast is only visible in one plane",
+      "Because each vessel segment can be foreshortened or overlapped in a single view",
+      "Because the detector cannot cover the whole heart in one view",
+      "Because the ECG tracing must be recorded in each view"
+     ],
+     "a": 1,
+     "ex": "Slide 2: each segment can be foreshortened or overlapped in a single view, so important segments should be assessed in more than one projection.",
+     "img": null
+    },
+    {
+     "tag": "Anatomy",
+     "q": "Which of the following is a branch of the left circumflex artery?",
+     "opts": [
+      "Acute marginal branch",
+      "Posterior descending artery",
+      "Obtuse marginal branch",
+      "Septal perforating branch"
+     ],
+     "a": 2,
+     "ex": "Slides 3-4: the LCx gives obtuse marginal branches; acute marginal branches and the PDA belong to the right coronary artery, and septal perforators come from the LAD.",
+     "img": null
+    },
+    {
+     "tag": "Anatomy",
+     "q": "The posterior descending artery (PDA) usually arises from:",
+     "opts": [
+      "The left main coronary artery",
+      "The left anterior descending artery",
+      "The right coronary artery",
+      "The left circumflex artery"
+     ],
+     "a": 2,
+     "ex": "Slides 3-5: the PDA is listed with the right coronary artery and its branches, and supplies the inferior part of the heart in most people.",
+     "img": null
+    },
+    {
+     "tag": "Image question",
+     "q": "Look at the labelled angiogram. Which vessel does the label LM mark?",
+     "opts": [
+      "The left main coronary artery",
+      "The left marginal artery",
+      "The left anterior descending artery",
+      "The left circumflex artery"
+     ],
+     "a": 0,
+     "ex": "Slide 6: LM marks the left main, which then divides into the LAD and the LCx, with the obtuse marginal branches OM1 to OM3 arising from the circumflex.",
+     "img": "Finals/lecture-03/slide-06.jpg"
+    },
+    {
+     "tag": "Image question",
+     "q": "In the heart diagram, which artery arises from the aorta and divides into the LAD and the circumflex?",
+     "opts": [
+      "The right coronary artery",
+      "The left coronary artery",
+      "The pulmonary artery",
+      "The posterior descending artery"
+     ],
+     "a": 1,
+     "ex": "Slide 4: the left coronary artery arises from the aorta and gives the circumflex and the left anterior descending; the RCA is shown separately.",
+     "img": "Finals/lecture-03/slide-04.jpg"
+    },
+    {
+     "tag": "Indications",
+     "q": "Which of the following is NOT listed as an indication for coronary angiography?",
+     "opts": [
+      "Acute coronary syndrome",
+      "Persistent angina despite medical treatment",
+      "Assessment of coronary anatomy before PCI",
+      "Routine screening of asymptomatic low-risk adults"
+     ],
+     "a": 3,
+     "ex": "Slide 7: indications include suspected or known CAD, ACS, STEMI/NSTEMI, unstable or persistent angina, abnormal non-invasive testing, pre-surgical assessment, graft evaluation, anatomy before PCI and selected congenital anomalies. Routine screening is not listed.",
+     "img": null
+    },
+    {
+     "tag": "Contraindications",
+     "q": "What does the lecture say about absolute contraindications to coronary angiography?",
+     "opts": [
+      "There are many absolute contraindications",
+      "There are few absolute contraindications when the examination is urgently required",
+      "Coronary angiography has no contraindications at all",
+      "Only pregnancy is an absolute contraindication"
+     ],
+     "a": 1,
+     "ex": "Slide 8: there are few absolute contraindications when coronary angiography is urgently required; the rest are relative contraindications and risk factors.",
+     "img": null
+    },
+    {
+     "tag": "Contraindications",
+     "q": "Which is a relative contraindication or risk factor?",
+     "opts": [
+      "Severe uncontrolled hypertension",
+      "Previous contrast exposure of any kind",
+      "Age over 40 years",
+      "A normal resting ECG"
+     ],
+     "a": 0,
+     "ex": "Slide 8: relative contraindications include severe uncontrolled hypertension, bleeding disorder, severe anemia, active infection, severe renal dysfunction, previous severe contrast reaction, uncontrolled arrhythmia, electrolyte abnormalities, inability to cooperate and decompensated heart failure.",
+     "img": null
+    },
+    {
+     "tag": "Preparation",
+     "q": "Which item is NOT part of the preparation described for coronary angiography?",
+     "opts": [
+      "Reviewing renal function and previous contrast reactions",
+      "Reviewing anticoagulants and antiplatelets",
+      "Establishing IV access and checking vital signs",
+      "Starting routine antibiotics in every patient"
+     ],
+     "a": 3,
+     "ex": "Slide 9: preparation covers identity, indication, consent, previous contrast reaction, renal function, medications, anticoagulants, bleeding history, labs, IV access, vital signs, removing metal, access-site preparation and sterile technique.",
+     "img": null
+    },
+    {
+     "tag": "Patient instructions",
+     "q": "What should the patient be told about the contrast injection?",
+     "opts": [
+      "It may produce a brief warm sensation",
+      "It will be completely painless with no sensation at all",
+      "It requires general anaesthesia",
+      "It must be injected only after the images are taken"
+     ],
+     "a": 0,
+     "ex": "Slide 10: explain the procedure, that contrast may produce a brief warm sensation, to remain still, and the breathing instructions when required.",
+     "img": null
+    },
+    {
+     "tag": "Equipment",
+     "q": "Which group belongs to the main equipment of the cardiac catheterisation room?",
+     "opts": [
+      "ECG monitoring, pressure monitoring, contrast injector, resuscitation equipment",
+      "Mammography unit, compression paddle, film processor",
+      "Ultrasound probe, biopsy gun, specimen pots",
+      "Linear accelerator, immobilisation mask, bolus"
+     ],
+     "a": 0,
+     "ex": "Slide 12: the room includes a digital angiography system, C-arm, flat-panel detector, X-ray tube, fluoroscopy, ECG and pressure monitoring, contrast injector, catheters, guidewires, sterile drapes and resuscitation equipment.",
+     "img": null
+    },
+    {
+     "tag": "Positioning",
+     "q": "What is the standard patient position for coronary angiography?",
+     "opts": [
+      "Prone with arms extended above the head",
+      "Supine on the angiography table with ECG electrodes attached",
+      "Left lateral decubitus",
+      "Sitting at 45 degrees"
+     ],
+     "a": 1,
+     "ex": "Slide 13: the patient is supine on the angiography table, arms positioned comfortably, ECG electrodes attached and physiological monitoring connected.",
+     "img": null
+    },
+    {
+     "tag": "Access",
+     "q": "Compared with femoral access, radial access is described as:",
+     "opts": [
+      "Having a higher access-site bleeding risk",
+      "Being unsuitable for coronary angiography",
+      "Having a lower access-site bleeding risk in many settings",
+      "Requiring no catheter"
+     ],
+     "a": 2,
+     "ex": "Slide 14: radial access is increasingly common and has a lower access-site bleeding risk than femoral access in many settings; femoral is the alternative when radial is unsuitable or unavailable.",
+     "img": null
+    },
+    {
+     "tag": "Roles",
+     "q": "Who performs the vascular access and catheter manipulation?",
+     "opts": [
+      "The radiology technologist",
+      "The physician, while the technologist operates the system and assists with acquisition",
+      "The nurse alone",
+      "The patient's accompanying relative"
+     ],
+     "a": 1,
+     "ex": "Slide 14: the physician performs vascular access and catheter manipulation; the technologist prepares and operates the angiography system and assists with image acquisition.",
+     "img": null
+    },
+    {
+     "tag": "Sequence",
+     "q": "In the basic procedure sequence, what follows selective cannulation of the coronary artery?",
+     "opts": [
+      "Contrast injection",
+      "Vascular access",
+      "Guidewire introduction",
+      "Image review"
+     ],
+     "a": 0,
+     "ex": "Slide 15: access, guidewire/catheter introduction, catheter advanced under fluoroscopy, selective cannulation, contrast injection, cine/DSA acquisition, multiple projections, review, additional views.",
+     "img": null
+    },
+    {
+     "tag": "Technologist role",
+     "q": "Which is a technologist consideration during contrast injection?",
+     "opts": [
+      "Avoiding unnecessary repeat runs and watching for motion artifact",
+      "Deciding the contrast concentration for the patient",
+      "Interpreting the coronary stenosis",
+      "Selecting the stent size"
+     ],
+     "a": 0,
+     "ex": "Slide 16: the technologist confirms patient and procedure, confirms catheter position with the operator, selects the protocol, ensures adequate field of view, avoids unnecessary repeat runs, monitors image quality, watches for motion and respiratory artifact, and stores the diagnostic images.",
+     "img": null
+    },
+    {
+     "tag": "Image question",
+     "q": "Look at the photograph of the catheterisation room. What is the large device suspended above the table?",
+     "opts": [
+      "A ceiling-mounted C-arm with a flat-panel detector",
+      "A CT gantry",
+      "A ceiling-mounted operating light only",
+      "A portable ultrasound machine"
+     ],
+     "a": 0,
+     "ex": "Slide 11: the room shows a ceiling-suspended C-arm with the flat-panel detector beside the patient and monitors displaying the live image.",
+     "img": "Finals/lecture-03/slide-11.jpg"
+    }
+   ],
+   "objectivesAr": [
+    "تشرح إيه هو التصوير التاجي التقليدي وليه محتاج projections متعددة.",
+    "تسمّي الشرايين التاجية وفروعها.",
+    "تعدّد الدواعي والموانع النسبية.",
+    "تشرح تحضير المريض وتعليماته.",
+    "تفرّق بين الـ radial والـ femoral access.",
+    "تعدّد خطوات الإجراء ومسؤوليات الفني في حقن التباين."
+   ],
+   "objectivesEn": [
+    "Define conventional coronary angiography and why multiple projections are needed.",
+    "Name the coronary arteries and their branches.",
+    "List the indications and relative contraindications.",
+    "Explain patient preparation and instructions.",
+    "Compare radial and femoral access.",
+    "State the procedure steps and the technologist's role during contrast injection."
+   ],
+   "partLecture": 3,
+   "part": 1,
+   "label": "3.1",
+   "kickerEn": "Lecture 3 part 1 of 4",
+   "kickerAr": "المحاضرة ٣ — الجزء الأول من ٤"
+  },
+  {
+   "n": 4,
+   "status": "ready",
+   "titleAr": "المحاضرة ٣ — الجزء الثاني: تصوير الشرايين التاجية",
+   "titleEn": "Lecture 3 part 2 — Conventional coronary angiography",
+   "source": "convetional cloronary angiography.ppt",
+   "rangeAr": "سلايدات ١٧–٣٠",
+   "rangeEn": "Slides 17–30",
+   "summaryAr": "اتجاهات الـ C-arm، RAO و LAO و cranial و caudal، spider view، والـ views لكل شريان.",
+   "summaryEn": "C-arm angulations, RAO, LAO, cranial and caudal views, the spider view, and the views for each artery.",
+   "slides": [
+    {
+     "n": 1,
+     "img": "Finals/lecture-04/slide-01.jpg",
+     "audioAr": "Finals/lecture-04/audio/slide-01.mp3",
+     "audioEn": "Finals/lecture-04/audio/slide-01-en.mp3",
+     "titleEn": "Understanding angiographic directions",
+     "captionAr": "RAO و LAO و cranial و caudal: يعني إيه C-arm بيتلف فين.",
+     "captionEn": "RAO, LAO, cranial and caudal: where the C-arm goes.",
+     "durAr": 5.6,
+     "durEn": 5.3
+    },
+    {
+     "n": 2,
+     "img": "Finals/lecture-04/slide-02.jpg",
+     "audioAr": "Finals/lecture-04/audio/slide-02.mp3",
+     "audioEn": "Finals/lecture-04/audio/slide-02-en.mp3",
+     "titleEn": "Where each projection looks",
+     "captionAr": "كل projection بتبص على أنهي جزء من الشريان.",
+     "captionEn": "Which part of the artery each projection shows.",
+     "durAr": 3.3,
+     "durEn": 3.0
+    },
+    {
+     "n": 3,
+     "img": "Finals/lecture-04/slide-03.jpg",
+     "audioAr": "Finals/lecture-04/audio/slide-03.mp3",
+     "audioEn": "Finals/lecture-04/audio/slide-03-en.mp3",
+     "titleEn": "RAO, LAO, cranial, caudal",
+     "captionAr": "تعريف كل اتجاه بالكلام.",
+     "captionEn": "The definition of each direction.",
+     "durAr": 2.2,
+     "durEn": 2.3
+    },
+    {
+     "n": 4,
+     "img": "Finals/lecture-04/slide-04.jpg",
+     "audioAr": "Finals/lecture-04/audio/slide-04.mp3",
+     "audioEn": "Finals/lecture-04/audio/slide-04-en.mp3",
+     "titleEn": "Which view shows what",
+     "captionAr": "جدول: كل projection والanatomy اللي بتظهر فيها.",
+     "captionEn": "The table of projections and the anatomy they show.",
+     "durAr": 4.1,
+     "durEn": 3.3
+    },
+    {
+     "n": 5,
+     "img": "Finals/lecture-04/slide-05.jpg",
+     "audioAr": "Finals/lecture-04/audio/slide-05.mp3",
+     "audioEn": "Finals/lecture-04/audio/slide-05-en.mp3",
+     "titleEn": "The spider view (LAO caudal)",
+     "captionAr": "الـ LAO caudal واسمه spider view.",
+     "captionEn": "LAO caudal, known as the spider view.",
+     "durAr": 3.2,
+     "durEn": 3.0
+    },
+    {
+     "n": 6,
+     "img": "Finals/lecture-04/slide-06.jpg",
+     "audioAr": "Finals/lecture-04/audio/slide-06.mp3",
+     "audioEn": "Finals/lecture-04/audio/slide-06-en.mp3",
+     "titleEn": "Spider view example",
+     "captionAr": "صورة angiography بتوضح spider view.",
+     "captionEn": "A real spider view angiogram.",
+     "durAr": 4.0,
+     "durEn": 2.6
+    },
+    {
+     "n": 7,
+     "img": "Finals/lecture-04/slide-07.jpg",
+     "audioAr": "Finals/lecture-04/audio/slide-07.mp3",
+     "audioEn": "Finals/lecture-04/audio/slide-07-en.mp3",
+     "titleEn": "Left system view",
+     "captionAr": "view تانية للشريان الشمال.",
+     "captionEn": "Another left system view.",
+     "durAr": 2.4,
+     "durEn": 2.0
+    },
+    {
+     "n": 8,
+     "img": "Finals/lecture-04/slide-08.jpg",
+     "audioAr": "Finals/lecture-04/audio/slide-08.mp3",
+     "audioEn": "Finals/lecture-04/audio/slide-08-en.mp3",
+     "titleEn": "Cranial views",
+     "captionAr": "الـ cranial views وأهميتها.",
+     "captionEn": "What cranial views are for.",
+     "durAr": 2.4,
+     "durEn": 2.0
+    },
+    {
+     "n": 9,
+     "img": "Finals/lecture-04/slide-09.jpg",
+     "audioAr": "Finals/lecture-04/audio/slide-09.mp3",
+     "audioEn": "Finals/lecture-04/audio/slide-09-en.mp3",
+     "titleEn": "Standard left coronary views",
+     "captionAr": "PA cranial و LAO cranial للشريان الشمال.",
+     "captionEn": "PA cranial and LAO cranial for the left system.",
+     "durAr": 3.9,
+     "durEn": 4.1
+    },
+    {
+     "n": 10,
+     "img": "Finals/lecture-04/slide-10.jpg",
+     "audioAr": "Finals/lecture-04/audio/slide-10.mp3",
+     "audioEn": "Finals/lecture-04/audio/slide-10-en.mp3",
+     "titleEn": "Cranial angulation",
+     "captionAr": "الـ cranial بتستخدم في إيه بالتحديد.",
+     "captionEn": "Where cranial angulation is used.",
+     "durAr": 3.0,
+     "durEn": 2.7
+    },
+    {
+     "n": 11,
+     "img": "Finals/lecture-04/slide-11.jpg",
+     "audioAr": "Finals/lecture-04/audio/slide-11.mp3",
+     "audioEn": "Finals/lecture-04/audio/slide-11-en.mp3",
+     "titleEn": "Right coronary artery views",
+     "captionAr": "views الشريان الأيمن.",
+     "captionEn": "The standard RCA views.",
+     "durAr": 2.2,
+     "durEn": 2.5
+    },
+    {
+     "n": 12,
+     "img": "Finals/lecture-04/slide-12.jpg",
+     "audioAr": "Finals/lecture-04/audio/slide-12.mp3",
+     "audioEn": "Finals/lecture-04/audio/slide-12-en.mp3",
+     "titleEn": "RCA projection table",
+     "captionAr": "جدول: كل projection في الـ RCA وبتشوف إيه.",
+     "captionEn": "Which RCA projection shows which segment.",
+     "durAr": 3.5,
+     "durEn": 3.6
+    },
+    {
+     "n": 13,
+     "img": "Finals/lecture-04/slide-13.jpg",
+     "audioAr": "Finals/lecture-04/audio/slide-13.mp3",
+     "audioEn": "Finals/lecture-04/audio/slide-13-en.mp3",
+     "titleEn": "Standard RCA views and angles",
+     "captionAr": "الزوايا والأجزاء في كل view.",
+     "captionEn": "Angles and segments for each RCA view.",
+     "durAr": 2.4,
+     "durEn": 3.0
+    },
+    {
+     "n": 14,
+     "img": "Finals/lecture-04/slide-14.jpg",
+     "audioAr": "Finals/lecture-04/audio/slide-14.mp3",
+     "audioEn": "Finals/lecture-04/audio/slide-14-en.mp3",
+     "titleEn": "Putting the views together",
+     "captionAr": "ليه بنصوّر كل شريان أكتر من مرة.",
+     "captionEn": "Why every artery is imaged more than once.",
+     "durAr": 2.7,
+     "durEn": 3.5
+    }
+   ],
+   "quiz": [
+    {
+     "tag": "Directions",
+     "q": "What does RAO stand for in coronary angiography?",
+     "opts": [
+      "Right anterior oblique",
+      "Right angled oblique",
+      "Rapid acquisition orientation",
+      "Retrograde aortic origin"
+     ],
+     "a": 0,
+     "ex": "Slide 19: RAO is right anterior oblique, with the image intensifier rotated toward the patient's right side.",
+     "img": null
+    },
+    {
+     "tag": "Directions",
+     "q": "Cranial angulation means the detector / C-arm is angled toward:",
+     "opts": [
+      "The patient's feet",
+      "The patient's head",
+      "The patient's right side",
+      "The patient's left side"
+     ],
+     "a": 1,
+     "ex": "Slide 19: cranial means the detector or C-arm is angled toward the head; caudal means toward the feet.",
+     "img": null
+    },
+    {
+     "tag": "Spider view",
+     "q": "Which projection is commonly called the spider view?",
+     "opts": [
+      "RAO cranial",
+      "AP cranial",
+      "LAO caudal",
+      "RAO caudal"
+     ],
+     "a": 2,
+     "ex": "Slide 21: the LAO-caudal projection is commonly called the spider view.",
+     "img": null
+    },
+    {
+     "tag": "Spider view",
+     "q": "The spider view is particularly useful for demonstrating:",
+     "opts": [
+      "The distal RCA and PDA",
+      "The left main, its bifurcation, and the proximal LAD and LCx",
+      "The posterior descending artery only",
+      "The diagonal branches only"
+     ],
+     "a": 1,
+     "ex": "Slide 21: it demonstrates the left main coronary artery, the LM bifurcation, proximal LAD, proximal LCx and the ramus intermedius when present.",
+     "img": null
+    },
+    {
+     "tag": "Projections",
+     "q": "Which projection best demonstrates the mid and distal LAD with the diagonals?",
+     "opts": [
+      "RAO cranial",
+      "LAO caudal",
+      "RAO caudal",
+      "AP caudal"
+     ],
+     "a": 0,
+     "ex": "Slide 20: RAO cranial shows the mid and distal LAD and the diagonals.",
+     "img": null
+    },
+    {
+     "tag": "Projections",
+     "q": "Which projection demonstrates the LAD, diagonals and septals?",
+     "opts": [
+      "RAO caudal",
+      "LAO cranial",
+      "LAO caudal",
+      "AP caudal"
+     ],
+     "a": 1,
+     "ex": "Slide 20: LAO cranial shows the LAD, diagonals and septals.",
+     "img": null
+    },
+    {
+     "tag": "Projections",
+     "q": "Which projection shows the left main bifurcation with the proximal LAD and LCx?",
+     "opts": [
+      "LAO caudal",
+      "AP cranial",
+      "RAO cranial",
+      "PA caudal"
+     ],
+     "a": 0,
+     "ex": "Slide 20: LAO caudal shows the left main bifurcation, proximal LAD and LCx; RAO or AP caudal also shows the LM and proximal LAD/LCx.",
+     "img": null
+    },
+    {
+     "tag": "Image question",
+     "q": "Look at the spider view frame. What does the label LM mark in the centre of the image?",
+     "opts": [
+      "The left main coronary artery",
+      "The left marginal artery",
+      "The mid LAD",
+      "The obtuse marginal branch"
+     ],
+     "a": 0,
+     "ex": "Slide 23: in the LAO/caudal spider view the labels are LM, LAD, LCx and OM; the short central vessel is the left main before it bifurcates.",
+     "img": "Finals/lecture-04/slide-07.jpg"
+    },
+    {
+     "tag": "Image question",
+     "q": "Look at the standard left coronary views slide. PA 0 cranial 30 is described as best for:",
+     "opts": [
+      "Visualisation of LM proximal and mid LAD",
+      "Visualisation of the distal RCA",
+      "Visualisation of the PDA and crux",
+      "Visualisation of the septal branches only"
+     ],
+     "a": 0,
+     "ex": "Slide 13: PA 0 cranial 30 is best for visualisation of the LM proximal and mid LAD; LAO 50 cranial 30 is best for the LAD and septals.",
+     "img": "Finals/lecture-04/slide-13.jpg"
+    },
+    {
+     "tag": "RCA views",
+     "q": "Which set lists the standard right coronary artery views?",
+     "opts": [
+      "LAO 30, RAO 30, PA 0 cranial 30",
+      "LAO caudal, RAO cranial, AP caudal",
+      "PA 0 caudal, LAO 50 caudal, RAO 20 caudal",
+      "LAO 90, RAO 90, lateral"
+     ],
+     "a": 0,
+     "ex": "Slides 29-30: the standard RCA views are LAO 30, RAO 30 and AP/PA cranial.",
+     "img": null
+    },
+    {
+     "tag": "RCA views",
+     "q": "Which projection best demonstrates the RCA ostium and proximal RCA?",
+     "opts": [
+      "LAO 30",
+      "RAO 30",
+      "AP cranial",
+      "LAO cranial"
+     ],
+     "a": 0,
+     "ex": "Slide 30: LAO 30-45 degrees demonstrates the RCA ostium, proximal RCA and mid RCA.",
+     "img": null
+    },
+    {
+     "tag": "RCA views",
+     "q": "RAO 20-30 degrees of the right coronary artery demonstrates:",
+     "opts": [
+      "The ostium only",
+      "The mid RCA, distal RCA and PDA",
+      "The left main bifurcation",
+      "The septal branches"
+     ],
+     "a": 1,
+     "ex": "Slide 30: RAO 20-30 degrees demonstrates the mid RCA, distal RCA and PDA.",
+     "img": null
+    },
+    {
+     "tag": "RCA views",
+     "q": "Which projection demonstrates the distal RCA, the crux and the PDA?",
+     "opts": [
+      "LAO 30",
+      "RAO 30",
+      "LAO cranial",
+      "AP caudal"
+     ],
+     "a": 2,
+     "ex": "Slide 29: LAO cranial shows the distal RCA, crux and PDA; AP cranial shows the distal RCA bifurcation and PDA.",
+     "img": null
+    },
+    {
+     "tag": "Concept",
+     "q": "Why does the left system need both cranial and caudal views?",
+     "opts": [
+      "Because contrast only opacifies one half of the artery at a time",
+      "Because different segments are foreshortened or overlapped in different projections",
+      "Because the detector cannot be moved in one plane",
+      "Because the ECG signal changes with the projection"
+     ],
+     "a": 1,
+     "ex": "Slides 18-20: segments overlap or foreshorten differently in each projection, so the LAD is best seen cranial and the circumflex caudal, and every segment is assessed in more than one view.",
+     "img": null
+    }
+   ],
+   "objectivesAr": [
+    "تشرح معنى RAO و LAO و cranial و caudal.",
+    "تعرف من الجدول كل projection وبتشوف أنهي anatomy.",
+    "تشرح الـ spider view وأهميته.",
+    "تختار الـ views الصح للشريان الشمال.",
+    "تختار الـ views الصح للشريان الأيمن."
+   ],
+   "objectivesEn": [
+    "Explain RAO, LAO, cranial and caudal.",
+    "Use the table to say which anatomy each projection shows.",
+    "Explain the spider view and why it matters.",
+    "Choose the right views for the left system.",
+    "Choose the right views for the right coronary artery."
+   ],
+   "partLecture": 3,
+   "part": 2,
+   "label": "3.2",
+   "kickerEn": "Lecture 3 part 2 of 4",
+   "kickerAr": "المحاضرة ٣ — الجزء الثاني من ٤"
+  },
+  {
+   "n": 5,
+   "status": "ready",
+   "titleAr": "المحاضرة ٤ — الجزء الأول: تصوير الشرايين الكلوية",
+   "titleEn": "Lecture 4 part 1 — Conventional renal angiography",
+   "source": "Convetional renal angiography.ppt",
+   "rangeAr": "سلايدات ١–٢٣",
+   "rangeEn": "Slides 1–23",
+   "summaryAr": "تشريح الأوعية الكلوية، الدواعي والموانع، تحضير المريض، واختيار الأجهزة والكاتيتر.",
+   "summaryEn": "Renal vascular anatomy, indications and contraindications, patient preparation, and equipment and catheter selection.",
+   "slides": [
+    {
+     "n": 1,
+     "img": "Finals/lecture-05/slide-01.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-01.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-01-en.mp3",
+     "titleEn": "Conventional renal angiography",
+     "captionAr": "عنوان المحاضرة: تصوير الشرايين الكلوية التقليدي.",
+     "captionEn": "Lecture title: conventional renal angiography.",
+     "durAr": 3.6,
+     "durEn": 3.6
+    },
+    {
+     "n": 2,
+     "img": "Finals/lecture-05/slide-02.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-02.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-02-en.mp3",
+     "titleEn": "What renal angiography is",
+     "captionAr": "تعريف الفحص.",
+     "captionEn": "The definition of the examination.",
+     "durAr": 1.4,
+     "durEn": 2.9
+    },
+    {
+     "n": 3,
+     "img": "Finals/lecture-05/slide-03.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-03.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-03-en.mp3",
+     "titleEn": "Renal vascular anatomy",
+     "captionAr": "الأبهر والشرايين الكلوية ومستوى المنشأ.",
+     "captionEn": "The aorta, the renal arteries and their origin.",
+     "durAr": 3.7,
+     "durEn": 3.8
+    },
+    {
+     "n": 4,
+     "img": "Finals/lecture-05/slide-04.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-04.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-04-en.mp3",
+     "titleEn": "Anatomy diagrams",
+     "captionAr": "رسم للكليتين والأبهر والشرايين من الأمام والخلف.",
+     "captionEn": "Anterior and posterior views of the kidneys and arteries.",
+     "durAr": 4.2,
+     "durEn": 4.2
+    },
+    {
+     "n": 5,
+     "img": "Finals/lecture-05/slide-05.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-05.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-05-en.mp3",
+     "titleEn": "Segmental arteries and intrarenal branches",
+     "captionAr": "الشرايين الـ segmental والـ interlobar والـ arcuate والـ nephrogram.",
+     "captionEn": "Segmental, interlobar and arcuate arteries, and the nephrogram.",
+     "durAr": 5.4,
+     "durEn": 7.5
+    },
+    {
+     "n": 6,
+     "img": "Finals/lecture-05/slide-06.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-06.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-06-en.mp3",
+     "titleEn": "Segmental branch diagram",
+     "captionAr": "رسم للفروع الـ segmental والـ interlobar والـ arcuate.",
+     "captionEn": "A detailed diagram of the segmental branches.",
+     "durAr": 4.9,
+     "durEn": 3.4
+    },
+    {
+     "n": 7,
+     "img": "Finals/lecture-05/slide-07.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-07.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-07-en.mp3",
+     "titleEn": "Anterior and posterior divisions",
+     "captionAr": "تقسيم الكلية لـ segments.",
+     "captionEn": "How the kidney is divided into segments.",
+     "durAr": 2.6,
+     "durEn": 3.0
+    },
+    {
+     "n": 8,
+     "img": "Finals/lecture-05/slide-08.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-08.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-08-en.mp3",
+     "titleEn": "Normal anatomy on angiography",
+     "captionAr": "رسم تخطيطي وصورة angiography بتسمية الفروع.",
+     "captionEn": "A schematic plus a labelled angiogram.",
+     "durAr": 4.5,
+     "durEn": 3.3
+    },
+    {
+     "n": 9,
+     "img": "Finals/lecture-05/slide-09.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-09.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-09-en.mp3",
+     "titleEn": "Aortogram and selective injection",
+     "captionAr": "صورة aortogram وصورة selective.",
+     "captionEn": "An aortogram and a selective injection.",
+     "durAr": 3.2,
+     "durEn": 2.9
+    },
+    {
+     "n": 10,
+     "img": "Finals/lecture-05/slide-10.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-10.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-10-en.mp3",
+     "titleEn": "Renal artery branches",
+     "captionAr": "رسم تفصيلي لفروع الشريان الكلوي.",
+     "captionEn": "A detailed drawing of the branches.",
+     "durAr": 3.4,
+     "durEn": 2.4
+    },
+    {
+     "n": 11,
+     "img": "Finals/lecture-05/slide-11.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-11.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-11-en.mp3",
+     "titleEn": "Indications",
+     "captionAr": "الدواعي الأساسية للتصوير الكلوي.",
+     "captionEn": "The main indications.",
+     "durAr": 2.6,
+     "durEn": 1.9
+    },
+    {
+     "n": 12,
+     "img": "Finals/lecture-05/slide-12.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-12.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-12-en.mp3",
+     "titleEn": "Contraindications and precautions",
+     "captionAr": "جدول: كل حالة ومسؤولية الفني.",
+     "captionEn": "The table of situations and the technologist's responsibility.",
+     "durAr": 2.6,
+     "durEn": 4.2
+    },
+    {
+     "n": 13,
+     "img": "Finals/lecture-05/slide-13.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-13.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-13-en.mp3",
+     "titleEn": "Patient preparation, part 1",
+     "captionAr": "مراجعة الطلب والصور والهوية والتحاليل.",
+     "captionEn": "Request, prior imaging, identity and laboratory checks.",
+     "durAr": 4.5,
+     "durEn": 5.3
+    },
+    {
+     "n": 14,
+     "img": "Finals/lecture-05/slide-14.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-14.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-14-en.mp3",
+     "titleEn": "Patient preparation, part 2",
+     "captionAr": "الصيام والسوائل والمراقبة وتحضير مكان الدخول.",
+     "captionEn": "Fasting, hydration, monitoring and access-site preparation.",
+     "durAr": 4.7,
+     "durEn": 5.3
+    },
+    {
+     "n": 15,
+     "img": "Finals/lecture-05/slide-15.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-15.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-15-en.mp3",
+     "titleEn": "The room during a renal case",
+     "captionAr": "صور للغرفة أثناء الإجراء.",
+     "captionEn": "Photographs of the room during the procedure.",
+     "durAr": 2.4,
+     "durEn": 3.1
+    },
+    {
+     "n": 16,
+     "img": "Finals/lecture-05/slide-16.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-16.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-16-en.mp3",
+     "titleEn": "Access set-up",
+     "captionAr": "صورة موضّحة لأدوات الـ access.",
+     "captionEn": "A labelled photograph of the access kit.",
+     "durAr": 2.8,
+     "durEn": 2.7
+    },
+    {
+     "n": 17,
+     "img": "Finals/lecture-05/slide-17.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-17.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-17-en.mp3",
+     "titleEn": "The puncture",
+     "captionAr": "صور للتعامل مع الإبرة والسلك تحت sterile technique.",
+     "captionEn": "Handling the needle and wire under sterile technique.",
+     "durAr": 3.9,
+     "durEn": 4.0
+    },
+    {
+     "n": 18,
+     "img": "Finals/lecture-05/slide-18.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-18.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-18-en.mp3",
+     "titleEn": "Operator at the C-arm",
+     "captionAr": "الطبيب واقف جنب الـ C-arm.",
+     "captionEn": "The operator beside the C-arm.",
+     "durAr": 2.3,
+     "durEn": 2.6
+    },
+    {
+     "n": 19,
+     "img": "Finals/lecture-05/slide-19.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-19.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-19-en.mp3",
+     "titleEn": "The angiography room",
+     "captionAr": "الغرفة كاملة بالـ C-arm والشاشات.",
+     "captionEn": "The whole room with the C-arm and monitors.",
+     "durAr": 2.9,
+     "durEn": 3.9
+    },
+    {
+     "n": 20,
+     "img": "Finals/lecture-05/slide-20.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-20.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-20-en.mp3",
+     "titleEn": "Draping, shielding and sheath length",
+     "captionAr": "الـ draping والـ lead-glass screen وطول الـ sheath.",
+     "captionEn": "Draping, the lead-glass screen and sheath length.",
+     "durAr": 3.9,
+     "durEn": 3.9
+    },
+    {
+     "n": 21,
+     "img": "Finals/lecture-05/slide-21.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-21.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-21-en.mp3",
+     "titleEn": "Equipment and catheter selection",
+     "captionAr": "جدول الأجهزة ووظيفة كل واحد.",
+     "captionEn": "The equipment table and what each item is for.",
+     "durAr": 3.1,
+     "durEn": 4.3
+    },
+    {
+     "n": 22,
+     "img": "Finals/lecture-05/slide-22.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-22.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-22-en.mp3",
+     "titleEn": "The control room",
+     "captionAr": "الفني في غرفة التحكم.",
+     "captionEn": "The technologist in the control room.",
+     "durAr": 2.3,
+     "durEn": 2.3
+    },
+    {
+     "n": 23,
+     "img": "Finals/lecture-05/slide-23.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-23.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-23-en.mp3",
+     "titleEn": "Technologist at the console",
+     "captionAr": "لوحة التحكم وصور الإجراء.",
+     "captionEn": "The console and the procedure images.",
+     "durAr": 2.8,
+     "durEn": 2.9
+    }
+   ],
+   "quiz": [
+    {
+     "tag": "Definition",
+     "q": "Conventional renal angiography is:",
+     "opts": [
+      "A catheter-based fluoroscopic examination of the renal arteries after intra-arterial iodinated contrast",
+      "A non-contrast CT of the kidneys",
+      "An ultrasound examination of the renal veins",
+      "A nuclear medicine renal scan"
+     ],
+     "a": 0,
+     "ex": "Slide 2: it is a catheter-based fluoroscopic examination used to visualize the renal arteries and their branches after intra-arterial injection of iodinated contrast.",
+     "img": null
+    },
+    {
+     "tag": "Anatomy",
+     "q": "The renal arteries usually arise from the abdominal aorta at which level?",
+     "opts": [
+      "Around T8-T9",
+      "Around L1-L2",
+      "At the aortic bifurcation",
+      "At the coeliac trunk"
+     ],
+     "a": 1,
+     "ex": "Slide 3: the renal arteries usually originate from the lateral walls of the abdominal aorta around the L1-L2 vertebral level, although normal variants are common.",
+     "img": null
+    },
+    {
+     "tag": "Anatomy",
+     "q": "Which statement about the right renal artery is correct?",
+     "opts": [
+      "It is shorter than the left and passes in front of the IVC",
+      "It usually courses behind the inferior vena cava and is longer",
+      "It arises from the superior mesenteric artery",
+      "It never gives accessory branches"
+     ],
+     "a": 1,
+     "ex": "Slide 3: the right renal artery usually courses behind the inferior vena cava and is longer, while the left is generally shorter. Accessory renal arteries may supply either kidney.",
+     "img": null
+    },
+    {
+     "tag": "Anatomy",
+     "q": "Segmental renal arteries are described as:",
+     "opts": [
+      "Functionally end arteries",
+      "Purely venous channels",
+      "Collateral-rich arteries that never cause infarction",
+      "Branches of the inferior mesenteric artery"
+     ],
+     "a": 0,
+     "ex": "Slide 5: the main renal artery divides into anterior and posterior divisions and then segmental branches; segmental arteries are functionally end arteries.",
+     "img": null
+    },
+    {
+     "tag": "Anatomy",
+     "q": "Which order describes the intrarenal arterial branching?",
+     "opts": [
+      "Arcuate, interlobar, segmental, interlobular",
+      "Segmental, interlobar, arcuate, interlobular",
+      "Interlobular, segmental, arcuate, interlobar",
+      "Interlobar, segmental, interlobular, arcuate"
+     ],
+     "a": 1,
+     "ex": "Slide 5: the segmental arteries give rise to interlobar, then arcuate, then interlobular arteries.",
+     "img": null
+    },
+    {
+     "tag": "Anatomy",
+     "q": "What does the parenchymal (nephrographic) phase show?",
+     "opts": [
+      "Contrast enhancement of the renal tissue",
+      "Only the renal vein",
+      "The ureter only",
+      "Gas in the bowel"
+     ],
+     "a": 0,
+     "ex": "Slide 5: the parenchymal or nephrographic phase shows contrast enhancement of the renal tissue.",
+     "img": null
+    },
+    {
+     "tag": "Indications",
+     "q": "Which of the following is NOT listed as a main indication for renal angiography?",
+     "opts": [
+      "Renal artery stenosis being considered for invasive treatment",
+      "Suspected renovascular hypertension in selected patients",
+      "Renal artery aneurysm or pseudoaneurysm",
+      "Routine screening of every hypertensive patient"
+     ],
+     "a": 3,
+     "ex": "Slide 11: indications include stenosis under consideration for treatment, selected renovascular hypertension, aneurysm/pseudoaneurysm, AVM or fistula, occlusion/trauma/bleeding, anatomical mapping and assessment before angioplasty or stenting.",
+     "img": null
+    },
+    {
+     "tag": "Precautions",
+     "q": "A patient had a previous severe contrast reaction. What is the technologist's responsibility?",
+     "opts": [
+      "Cancel the procedure without telling anyone",
+      "Alert the radiologist and confirm the agreed risk-management plan",
+      "Give the contrast faster to shorten the study",
+      "Nothing, because reactions cannot recur"
+     ],
+     "a": 1,
+     "ex": "Slide 12: for a previous severe contrast reaction the technologist alerts the radiologist and confirms the agreed risk-management plan.",
+     "img": null
+    },
+    {
+     "tag": "Precautions",
+     "q": "In impaired renal function, the technologist should:",
+     "opts": [
+      "Check renal function and help minimize contrast volume",
+      "Increase the contrast volume to improve detail",
+      "Ignore renal function if the patient is young",
+      "Withhold all monitoring"
+     ],
+     "a": 0,
+     "ex": "Slide 12: with impaired renal function the technologist checks renal function and helps minimize contrast volume.",
+     "img": null
+    },
+    {
+     "tag": "Preparation",
+     "q": "Which laboratory values does the preparation slide ask you to review when clinically indicated?",
+     "opts": [
+      "Creatinine/eGFR, blood count and coagulation tests",
+      "Thyroid antibodies only",
+      "Blood group and cross-match only",
+      "Serum calcium only"
+     ],
+     "a": 0,
+     "ex": "Slide 13: review creatinine/eGFR, blood count and coagulation tests when clinically indicated, and make sure the clinical team has addressed abnormal results.",
+     "img": null
+    },
+    {
+     "tag": "Preparation",
+     "q": "Which is part of preparing the access site before renal angiography?",
+     "opts": [
+      "Prepare the skin with sterile technique and document baseline distal pulses",
+      "Shave the whole abdomen routinely",
+      "Start the contrast injection before access",
+      "Remove the ECG electrodes"
+     ],
+     "a": 0,
+     "ex": "Slide 14: depending on the femoral, radial or brachial approach, prepare the skin using sterile technique and document baseline distal pulses.",
+     "img": null
+    },
+    {
+     "tag": "Equipment",
+     "q": "What is the pigtail catheter commonly used for in renal angiography?",
+     "opts": [
+      "Selective cannulation of the renal artery origin",
+      "Non-selective abdominal aortography",
+      "Embolization of a renal artery",
+      "Measuring the renal vein pressure"
+     ],
+     "a": 1,
+     "ex": "Slide 21: the pigtail catheter is commonly used for non-selective abdominal aortography; a selective renal or visceral catheter is used to catheterize the renal artery origin.",
+     "img": null
+    },
+    {
+     "tag": "Equipment",
+     "q": "Which item is used to assess the haemodynamic significance of a suspected stenosis?",
+     "opts": [
+      "A pressure transducer",
+      "A pigtail catheter alone",
+      "A sterile marker",
+      "A hemostat"
+     ],
+     "a": 0,
+     "ex": "Slide 21: the pressure transducer is used, if indicated, for haemodynamic assessment across a suspected stenosis.",
+     "img": null
+    },
+    {
+     "tag": "Image question",
+     "q": "Look at the labelled angiogram of the right renal artery. Which is the largest vessel shown, nearest the origin?",
+     "opts": [
+      "The main renal artery",
+      "The arcuate artery",
+      "The interlobular artery",
+      "The segmental artery"
+     ],
+     "a": 0,
+     "ex": "Slide 8: the labelled image runs main renal artery, segmental artery, interlobar artery, arcuate artery — from largest and most proximal to smallest and most distal.",
+     "img": "Finals/lecture-05/slide-08.jpg"
+    },
+    {
+     "tag": "Image question",
+     "q": "Look at the labelled access set-up. What is the hemostat used for?",
+     "opts": [
+      "Marking the lower edge of the femoral head under fluoroscopy",
+      "Clamping the contrast syringe",
+      "Holding the sterile drape",
+      "Measuring the sheath length"
+     ],
+     "a": 0,
+     "ex": "Slide 16: the labels read ultrasound set up routinely before radial or femoral access, sterile marker, hemostat for marking the lower edge of the femoral head using fluoroscopy, micropuncture needle and micropuncture sheath.",
+     "img": "Finals/lecture-05/slide-16.jpg"
+    }
+   ],
+   "objectivesAr": [
+    "تشرح تشريح الأوعية الكلوية والفروع الـ segmental.",
+    "تعدّد الدواعي الأساسية للتصوير الكلوي.",
+    "تحدد مسؤولية الفني في كل حالة من جدول الموانع.",
+    "تشرح خطوات تحضير المريض والمراقبة.",
+    "تختار الأجهزة والكاتيتر المناسب لكل خطوة."
+   ],
+   "objectivesEn": [
+    "Explain renal vascular anatomy and the segmental branches.",
+    "List the main indications for renal angiography.",
+    "State the technologist's responsibility for each precaution.",
+    "Explain patient preparation and monitoring.",
+    "Choose the right equipment and catheter for each step."
+   ],
+   "partLecture": 4,
+   "part": 1,
+   "label": "4.1",
+   "kickerEn": "Lecture 4 part 1 of 4",
+   "kickerAr": "المحاضرة ٤ — الجزء الأول من ٤"
+  },
+  {
+   "n": 6,
+   "status": "ready",
+   "titleAr": "المحاضرة ٤ — الجزء الثاني: تصوير الشرايين الكلوية",
+   "titleEn": "Lecture 4 part 2 — Conventional renal angiography",
+   "source": "Convetional renal angiography.ppt",
+   "rangeAr": "سلايدات ٢٤–٤٦",
+   "rangeEn": "Slides 24–46",
+   "summaryAr": "خطوات الفحص الأربعة، والـ projections، وإعدادات الحقن، وchecklist الـ DSA، والحماية من الإشعاع، والرعاية بعد الإجراء.",
+   "summaryEn": "The four procedure steps, projections, injection settings, the DSA checklist, radiation protection and post-procedure care.",
+   "slides": [
+    {
+     "n": 1,
+     "img": "Finals/lecture-06/slide-01.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-01.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-01-en.mp3",
+     "titleEn": "Step 1 - abdominal aortogram",
+     "captionAr": "الخطوة الأولى في تصوير الشرايين الكلوية التقليدي هي عمل abdominal aortogram مبدئي. المريض بيكون supine، والكاتيتر في الأورطي البطني عند مستوى الشرايين الكلوية، وبنعمل DSA run يوضح فتحات الشرايين الكلوية الاتنين وأي accessory arteries أو أمراض في الأورطي. التكنولوجيست يسنتر على الـ renal origins ويضمن التغطية وينسّق الحقن مع التصوير.",
+     "captionEn": "Step 1 of conventional renal angiography is the initial abdominal aortogram. The patient is supine, a catheter sits in the abdominal aorta at the renal artery level, and a DSA run outlines both renal artery origins and may reveal accessory arteries or aortic disease. The technologist centres on the renal origins, keeps the coverage adequate and coordinates the injection with the acquisition.",
+     "durAr": 26.3,
+     "durEn": 26.6
+    },
+    {
+     "n": 2,
+     "img": "Finals/lecture-06/slide-02.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-02.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-02-en.mp3",
+     "titleEn": "Aortogram of both renal arteries",
+     "captionAr": "ده الـ aortogram بتاع الخطوة الأولى. الشرايين الكلوية الاتنين بيتملوا من الأورطي والكليتين بيتلوّنوا، وده بيأكد إن الـ origins داخلة في الفيلم ومفيش accessory artery ضايعة.",
+     "captionEn": "This is the aortogram from step one. Both renal arteries fill from the aorta and both kidneys opacify, which confirms that the origins are covered and that no accessory artery is being missed.",
+     "durAr": 13.6,
+     "durEn": 11.8
+    },
+    {
+     "n": 3,
+     "img": "Finals/lecture-06/slide-03.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-03.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-03-en.mp3",
+     "titleEn": "Step 2 - selective catheterization",
+     "captionAr": "الخطوة التانية هي selective catheterization للشريان الكلوي الأيمن أو الأيسر تحت الـ fluoroscopy. الكاتيتر المناسب بيتعمله engage في الـ ostium عشان نشوف الـ ostium والشريان الكلوي الرئيسي وفروعه من غير ما الأورطي يغطيهم، والتكنولوجيست يحافظ على رؤية فلوروسكوبية واضحة ويبلّغ عن حركة المريض أو مشاكل جودة الصورة.",
+     "captionEn": "Step 2 is selective catheterization of the right or left renal artery under fluoroscopy. A suitable catheter is engaged into the ostium so the ostium, the main renal artery and its branches are seen without the aorta overlapping them. The technologist keeps the fluoroscopic view clear and reports patient movement or image-quality problems.",
+     "durAr": 21.7,
+     "durEn": 22.6
+    },
+    {
+     "n": 4,
+     "img": "Finals/lecture-06/slide-04.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-04.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-04-en.mp3",
+     "titleEn": "Nonselective aortic injection",
+     "captionAr": "الحقن غير الانتقائي في الأورطي بيلوّن الكليتين مع بعض. ده الـ road map قبل الـ selection: بيوريك عدد الشرايين الكلوية ومستواها وزاوية خروجها من الأورطي.",
+     "captionEn": "A nonselective aortic injection opacifies both kidneys at once. It is the road map before selection: it shows how many renal arteries there are, at what level they arise and at what angle.",
+     "durAr": 11.6,
+     "durEn": 14.6
+    },
+    {
+     "n": 5,
+     "img": "Finals/lecture-06/slide-05.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-05.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-05-en.mp3",
+     "titleEn": "Step 3 - selective arteriogram",
+     "captionAr": "الخطوة التالتة هي selective renal arteriogram. الصبغة بتتحقن من خلال الكاتيتر الانتقائي بالإعدادات اللي حددها الأوبريتور، والصور بتوضح الشريان الرئيسي وتشريح الفروع والـ stenosis والـ aneurysm أو أي abnormality في الأوعية. لازم نوقّت الـ arterial phase صح ونقلل الـ repeat runs والصبغة الزيادة.",
+     "captionEn": "Step 3 is the selective renal arteriogram. Contrast is injected through the selective catheter with the operator's approved settings, and the images show the main artery, branch anatomy, stenosis, aneurysm or another vascular abnormality. The arterial phase has to be timed and repeat runs and excess contrast kept to a minimum.",
+     "durAr": 20.5,
+     "durEn": 22.4
+    },
+    {
+     "n": 6,
+     "img": "Finals/lecture-06/slide-06.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-06.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-06-en.mp3",
+     "titleEn": "Catheter, selective run, branch detail, aortogram",
+     "captionAr": "أربع مراحل من نفس الفحص جنب بعض: تركيب الكاتيتر، والـ selective run، وصورة قريبة لتفاصيل الفروع، والـ aortogram اللي وصّل الكاتيتر لمكانه. المقارنة بينهم هي اللي بتوضح الفرق بين صورة عامة وصورة انتقائية.",
+     "captionEn": "Four stages of the same study side by side: catheter placement, the selective run, a close view of the branch detail, and the aortogram that put the catheter in place. Comparing them is what separates an overview image from a selective one.",
+     "durAr": 17.3,
+     "durEn": 17.2
+    },
+    {
+     "n": 7,
+     "img": "Finals/lecture-06/slide-07.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-07.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-07-en.mp3",
+     "titleEn": "Step 4 - parenchymal and delayed phase",
+     "captionAr": "الخطوة الرابعة هي parenchymal and delayed phase. الصور دي بتوضح الـ nephrogram وperfusion الكلية وحجمها وامتلاء الأوعية المتأخر، والتوقيت بيعتمد على السؤال الإكلينيكي وعلى الـ flow اللي شايفه. التكنولوجيست يكمل التصوير بس لما يُطلب ويتأكد إن حدود الكلية كلها داخلة.",
+     "captionEn": "Step 4 is the parenchymal and delayed phase. These images show the nephrogram, renal perfusion, kidney size and delayed vascular filling, and the timing depends on the clinical question and on the flow you see. The technologist continues acquisition only as requested and keeps the whole renal outline in the field when it is needed.",
+     "durAr": 18.9,
+     "durEn": 22.6
+    },
+    {
+     "n": 8,
+     "img": "Finals/lecture-06/slide-08.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-08.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-08-en.mp3",
+     "titleEn": "Parenchymal phase of both kidneys",
+     "captionAr": "الـ parenchymal phase: الكليتين بيتلوّنوا بشكل متساوي وحدودهم كاملة. أي فرق في الـ nephrogram بين كليتين هو أول علامة على مشكلة perfusion في ناحية واحدة.",
+     "captionEn": "The parenchymal phase: both kidneys enhance evenly and their outlines are complete. An asymmetric nephrogram is the first sign of a perfusion problem on one side.",
+     "durAr": 12.0,
+     "durEn": 11.6
+    },
+    {
+     "n": 9,
+     "img": "Finals/lecture-06/slide-09.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-09.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-09-en.mp3",
+     "titleEn": "Projections - AP view",
+     "captionAr": "اختيار الـ projection هو اللي بيحدد إذا كان الـ ostium والـ lesion هيتشافوا من غير overlap أو foreshortening. العرض الأول هو الـ AP: المريض supine، من غير obliquity، والسنترة على renal origins عند L1-L2. بيوريك الـ origins الاتنين والـ accessory arteries وأمراض الأورطي، بس ostial stenosis ممكن يتخفي بالـ overlap.",
+     "captionEn": "The projection decides whether the ostium and the lesion are seen without overlap or foreshortening. View 1 is the AP: patient supine, no obliquity, centred on the renal origins around L1 to L2. It shows both origins, accessory arteries and aortic disease, but ostial stenosis can be hidden by overlapping vessels.",
+     "durAr": 22.4,
+     "durEn": 24.1
+    },
+    {
+     "n": 10,
+     "img": "Finals/lecture-06/slide-10.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-10.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-10-en.mp3",
+     "titleEn": "AP aortogram",
+     "captionAr": "Aortogram عادي بالـ AP. الشرايين الكلوية الاتنين بيخرجوا من الأورطي في نفس المستوى والكليتين بيتلوّنوا، وده الـ overview اللي بنقارن بيه كل oblique view بعد كده.",
+     "captionEn": "A plain AP aortogram. Both renal arteries leave the aorta at the same level and both kidneys fill; this is the overview that every oblique view is compared with.",
+     "durAr": 12.5,
+     "durEn": 11.4
+    },
+    {
+     "n": 11,
+     "img": "Finals/lecture-06/slide-11.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-11.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-11-en.mp3",
+     "titleEn": "Projections - RAO view",
+     "captionAr": "العرض التاني هو الـ RAO. المريض بيفضل supine والـ C-arm بيلف ناحية اليمين الأمامي، ويبدأ حوالي 20 لـ 30 درجة للشريان الكلوي الأيمن ويتظبط حسب الأنانتومي. الهدف إننا نفصل التراكيب المتراكبة ونشوف الـ origin والجزء القريب في profile.",
+     "captionEn": "View 2 is the RAO. The patient stays supine and the C-arm rotates toward the patient's right anterior side, starting around 20 to 30 degrees for a right renal artery and adjusted to the anatomy. The aim is to separate overlapping structures and profile the origin and proximal segment.",
+     "durAr": 20.3,
+     "durEn": 20.4
+    },
+    {
+     "n": 12,
+     "img": "Finals/lecture-06/slide-12.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-12.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-12-en.mp3",
+     "titleEn": "Ostium seen from two angles",
+     "captionAr": "اتنين selective runs. الأسهم على الـ ostium، وفيه stenosis قصير بيختفي في projection ويبان بوضوح في التاني، وعشان كده بنصوّر بأكتر من زاوية قبل ما نحكم على الفتحة.",
+     "captionEn": "Two selective runs. The arrows point at the ostium, where a short stenosis can disappear in one projection and show clearly in another. That is why more than one angle is acquired before the origin is judged.",
+     "durAr": 12.9,
+     "durEn": 12.7
+    },
+    {
+     "n": 13,
+     "img": "Finals/lecture-06/slide-13.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-13.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-13-en.mp3",
+     "titleEn": "Projections - LAO view",
+     "captionAr": "العرض التالت هو الـ LAO: الـ C-arm بيلف ناحية الشمال الأمامي، وغالبًا حوالي 20 لـ 30 درجة. بيبيّن الـ ostium وبيقلل الـ overlap لما الـ AP أو الـ RAO ميكونوش كافيين. وهو مش view ثابت: الأوبريتور بيختار الزاوية اللي بتعمل profile أحسن للشريان.",
+     "captionEn": "View 3 is the LAO: the C-arm rotates toward the patient's left anterior side, again often around 20 to 30 degrees. It demonstrates the ostium and reduces overlap when AP or RAO are suboptimal. It is not a fixed view: the operator picks the angle that profiles the vessel best.",
+     "durAr": 20.1,
+     "durEn": 19.7
+    },
+    {
+     "n": 14,
+     "img": "Finals/lecture-06/slide-14.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-14.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-14-en.mp3",
+     "titleEn": "Why the LAO angle opens the ostium",
+     "captionAr": "الرسمة دي بتوضح ليه الزاوية مهمة: بـ LAO 20 درجة الـ ostium بيتفتح والـ plaque عند الفتحة بتتشاف من الجنب بدل ما تكون face on، فالـ stenosis بيبان.",
+     "captionEn": "This diagram shows why the angle matters: at 20 degrees LAO the ostium opens up and the plaque at the origin is seen in profile instead of face on, so the stenosis becomes visible.",
+     "durAr": 10.9,
+     "durEn": 12.5
+    },
+    {
+     "n": 15,
+     "img": "Finals/lecture-06/slide-15.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-15.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-15-en.mp3",
+     "titleEn": "Additional oblique or angled view",
+     "captionAr": "العرض الرابع هو oblique أو angled projection إضافي بيتحدد حسب الشريان. بنستخدمه لأمراض الفروع، والـ fibromuscular dysplasia المشتبه فيها، والـ aneurysms، أو lesion مخفية بالـ overlap، مع cranial أو caudal tilt لو محتاجين. الهدف إن الـ lesion تبان من غير foreshortening والشريان يبان قبلها وبعدها.",
+     "captionEn": "View 4 is an additional oblique or angled projection chosen per vessel. It is used for branch disease, suspected fibromuscular dysplasia, aneurysms or a lesion hidden by overlap, with cranial or caudal tilt when needed. The goal is the lesion without foreshortening, with the vessel shown both proximal and distal to it.",
+     "durAr": 23.6,
+     "durEn": 20.9
+    },
+    {
+     "n": 16,
+     "img": "Finals/lecture-06/slide-16.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-16.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-16-en.mp3",
+     "titleEn": "Selective arteriogram of one kidney",
+     "captionAr": "Selective arteriogram لكلية واحدة: الكاتيتر داخل الشريان، والشريان الرئيسي وفروع الـ segmental والـ interlobar والـ arcuate بيمتلوا، وحدود الكلية كلها جوه الـ field of view.",
+     "captionEn": "A selective arteriogram of one kidney: the catheter is engaged, the main artery and the segmental, interlobar and arcuate branches fill, and the whole renal outline is inside the field of view.",
+     "durAr": 14.4,
+     "durEn": 14.3
+    },
+    {
+     "n": 17,
+     "img": "Finals/lecture-06/slide-17.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-17.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-17-en.mp3",
+     "titleEn": "Contrast injection and acquisition",
+     "captionAr": "كل acquisition ليه وظيفة. الـ abdominal aortogram بيحدد الـ renal origins والأوعية الـ accessory، والـ selective arteriogram بيوضح الشريان وفروعه، والـ parenchymal phase بيقيّم enhancement الأنسجة، والـ delayed phase بيقيّم الـ perfusion أو الامتلاء المتأخر.",
+     "captionEn": "Each acquisition has its own job. The abdominal aortogram locates the renal origins and accessory vessels, the selective arteriogram displays the artery and its branches, the parenchymal phase assesses tissue enhancement, and the delayed phase assesses delayed perfusion or filling.",
+     "durAr": 17.4,
+     "durEn": 19.7
+    },
+    {
+     "n": 18,
+     "img": "Finals/lecture-06/slide-18.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-18.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-18-en.mp3",
+     "titleEn": "DSA checklist for technologists",
+     "captionAr": "Checklist التكنولوجيست في الـ DSA: field of view بيغطي الشريان وفروعه، وroad map أو صورة قديمة للاسترشاد، وmask صح قبل الحقن، وتنسيق بين الحقن والتصوير عشان نلحق الـ arterial phase، وأقل حركة بين الـ mask والصورة بالصبغة، ومراجعة الـ series للـ accessory arteries وتغطية الكلية، مع pulsed fluoroscopy وخصائص توفير الجرعة.",
+     "captionEn": "The technologist's DSA checklist: a field of view that covers the artery and its branches, a road map or prior study for orientation, a correct mask before contrast, injection and acquisition coordinated for the arterial phase, minimal motion between mask and contrast, and a review of the series for accessory arteries and renal coverage, with pulsed fluoroscopy and dose-saving features.",
+     "durAr": 24.6,
+     "durEn": 27.4
+    },
+    {
+     "n": 19,
+     "img": "Finals/lecture-06/slide-19.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-19.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-19-en.mp3",
+     "titleEn": "Radiation protection and patient safety",
+     "captionAr": "الـ radiation وسلامة المريض: collimation على الأنانتومي المطلوب، والديتكتور قريب من المريض، وpulsed fluoroscopy وlast-image hold بأقل dose مناسب، وتقليل الـ repeat runs والفلوروسكوبي الطويل، ومتابعة كمية الصبغة خصوصًا في ضعف وظائف الكلى. الـ sterile technique ومتابعة الحساسية وتوثيق الـ dose جزء من نفس الخطوة.",
+     "captionEn": "Radiation and patient safety: collimate to the anatomy needed, keep the detector close, use pulsed fluoroscopy and last-image hold at the lowest suitable dose, avoid repeat runs and long fluoroscopy, and watch contrast volume especially in impaired renal function. Sterile technique, allergy watch and dose documentation belong to the same step.",
+     "durAr": 22.8,
+     "durEn": 22.7
+    },
+    {
+     "n": 20,
+     "img": "Finals/lecture-06/slide-20.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-20.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-20-en.mp3",
+     "titleEn": "Post-procedure care",
+     "captionAr": "بعد الفحص: نتأكد إن الكاتيتر والـ sheath اتشالوا أو اتعاملوا حسب الخطة، ونبص على مكان الـ access للـ bleeding أو التورم أو الـ haematoma، ونعيد تقييم الـ distal pulses ومقارنتها بالأساس، ونراقب العلامات الحيوية، ونطبق تعليمات الحركة. أي ألم شديد في البطن أو الظهر، أو نقص perfusion في الطرف، أو عدم استقرار لازم يتبلّغ فورًا.",
+     "captionEn": "After the procedure: confirm the catheter and sheath are removed or managed as planned, check the access site for bleeding, swelling or haematoma, reassess distal pulses against baseline, monitor vital signs, and apply the prescribed activity restrictions. Severe abdominal or back pain, reduced limb perfusion or instability is escalated immediately.",
+     "durAr": 25.4,
+     "durEn": 24.0
+    },
+    {
+     "n": 21,
+     "img": "Finals/lecture-06/slide-21.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-21.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-21-en.mp3",
+     "titleEn": "Access-site haemostasis",
+     "captionAr": "الـ haemostasis بعد الـ femoral access: ضغط يدوي، أو compression device، أو closure device. الطريقة بتحدد المريض هيفضل مستلقي قد إيه وإيه تعليمات الحركة اللي تتبعها.",
+     "captionEn": "Haemostasis after femoral access: manual compression, a compression device or a closure device. The method decides how long the patient stays flat and which activity restrictions apply.",
+     "durAr": 12.4,
+     "durEn": 12.6
+    },
+    {
+     "n": 22,
+     "img": "Finals/lecture-06/slide-22.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-22.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-22-en.mp3",
+     "titleEn": "Palpation of arterial pulses",
+     "captionAr": "جس النبض الشرياني: radial وbrachial وfemoral وpopliteal وdorsalis pedis وposterior tibial. القياس قبل الفحص هو الأساس اللي بنقارن بيه كل فحص بعده.",
+     "captionEn": "Palpation of the arterial pulses: radial, brachial, femoral, popliteal, dorsalis pedis and posterior tibial. The pre-procedure set is the baseline every post-procedure check is compared with.",
+     "durAr": 13.2,
+     "durEn": 16.3
+    },
+    {
+     "n": 23,
+     "img": "Finals/lecture-06/slide-23.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-23.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-23-en.mp3",
+     "titleEn": "Distal pulses after the procedure",
+     "captionAr": "الفحص بعد الإجراء: بنقارن الـ distal pulses وperfusion الطرف بالأساس، مع مكان الـ access وأعراض المريض. طرف بارد أو شاحب أو مؤلم لازم يتبلّغ فورًا.",
+     "captionEn": "Post-procedure check: distal pulses and limb perfusion are compared with the baseline, together with the access site and the patient's symptoms. A cold, pale or painful limb is reported at once.",
+     "durAr": 13.3,
+     "durEn": 13.5
+    }
+   ],
+   "quiz": [
+    {
+     "tag": "Definition",
+     "q": "In conventional renal angiography, the first step is:",
+     "opts": [
+      "An abdominal aortogram with the catheter at the renal artery level",
+      "A selective injection of the right renal artery",
+      "A delayed parenchymal acquisition",
+      "A CT of the abdomen"
+     ],
+     "a": 0,
+     "ex": "Slide 1: step 1 is the initial abdominal aortogram, catheter in the abdominal aorta at the renal artery level.",
+     "img": null
+    },
+    {
+     "tag": "Technique",
+     "q": "The main purpose of the initial abdominal aortogram is to:",
+     "opts": [
+      "Outline both renal artery origins and show accessory arteries",
+      "Measure renal function",
+      "Assess the venous phase only",
+      "Replace selective catheterization"
+     ],
+     "a": 0,
+     "ex": "Slide 1: the DSA run outlines both renal artery origins and may reveal accessory arteries, aortic disease or abnormal anatomy.",
+     "img": null
+    },
+    {
+     "tag": "Image question",
+     "q": "Look at this aortogram. Both kidneys opacify from a single aortic injection. This appearance confirms that:",
+     "opts": [
+      "Both renal arteries fill and both kidneys are covered",
+      "Only the left kidney is perfused",
+      "The catheter is selectively engaged",
+      "The venous phase has started"
+     ],
+     "a": 0,
+     "ex": "Slide 2: both renal arteries fill from the aorta and both kidneys opacify, confirming coverage of the origins.",
+     "img": "Finals/lecture-06/slide-02.jpg"
+    },
+    {
+     "tag": "Technique",
+     "q": "Selective renal artery catheterization is performed to:",
+     "opts": [
+      "Improve visualization of the ostium, main artery and branches without aortic overlap",
+      "Reduce contrast volume to zero",
+      "Avoid the need for a mask image",
+      "Image the renal vein"
+     ],
+     "a": 0,
+     "ex": "Slide 3: selective imaging improves visualization of the ostium, main renal artery and branches.",
+     "img": null
+    },
+    {
+     "tag": "Image question",
+     "q": "In this four-panel figure, which panel shows the aortogram that placed the catheter before the selective run?",
+     "opts": [
+      "Panel D",
+      "Panel A",
+      "Panel B",
+      "Panel C"
+     ],
+     "a": 0,
+     "ex": "Slide 6: the panels run catheter placement, selective run, branch detail and the aortogram that placed the catheter (panel D).",
+     "img": "Finals/lecture-06/slide-06.jpg"
+    },
+    {
+     "tag": "Technique",
+     "q": "The arterial phase in a selective renal arteriogram should be:",
+     "opts": [
+      "Timed correctly, with repeat runs and excess contrast kept to a minimum",
+      "Acquired without any mask",
+      "Repeated at least five times",
+      "Delayed by two minutes"
+     ],
+     "a": 0,
+     "ex": "Slide 5: acquire the arterial phase with suitable timing and avoid unnecessary repeat runs or excessive contrast.",
+     "img": null
+    },
+    {
+     "tag": "Definition",
+     "q": "The parenchymal and delayed phase of renal angiography shows:",
+     "opts": [
+      "The nephrogram, renal perfusion, kidney size and delayed filling",
+      "Only the renal veins",
+      "Only the aorta",
+      "Bone detail of the lumbar spine"
+     ],
+     "a": 0,
+     "ex": "Slide 7: these images may show the nephrogram, renal perfusion, kidney size and delayed vascular filling.",
+     "img": null
+    },
+    {
+     "tag": "Image question",
+     "q": "This parenchymal phase shows both kidneys enhancing evenly. An asymmetric nephrogram would indicate:",
+     "opts": [
+      "A perfusion problem on one side",
+      "A normal variant only",
+      "An error in the mask",
+      "Contrast in the bladder"
+     ],
+     "a": 0,
+     "ex": "Slide 8: an asymmetric nephrogram is the first sign of a unilateral perfusion problem.",
+     "img": "Finals/lecture-06/slide-08.jpg"
+    },
+    {
+     "tag": "Positioning",
+     "q": "The AP view for renal angiography is centred on:",
+     "opts": [
+      "The renal artery origins, usually around L1-L2",
+      "The symphysis pubis",
+      "The diaphragm",
+      "The femoral heads"
+     ],
+     "a": 0,
+     "ex": "Slide 9: centring is on the renal artery origins, usually around L1-L2.",
+     "img": null
+    },
+    {
+     "tag": "Positioning",
+     "q": "A 20 to 30 degree RAO is used mainly to:",
+     "opts": [
+      "Separate overlapping structures and profile the renal artery origin",
+      "Rotate the patient prone",
+      "Move the catheter into the vein",
+      "Increase the field of view"
+     ],
+     "a": 0,
+     "ex": "Slide 11: the RAO separates overlapping structures and better displays the origin and proximal segment.",
+     "img": null
+    },
+    {
+     "tag": "Image question",
+     "q": "In these two selective runs the arrows point at the ostium. Why are two projections acquired?",
+     "opts": [
+      "A short ostial stenosis can disappear in one projection and show in another",
+      "To double the contrast dose",
+      "To image the veins",
+      "To avoid using a mask"
+     ],
+     "a": 0,
+     "ex": "Slide 12: a short stenosis can disappear in one projection and appear clearly in another, so more than one angle is acquired.",
+     "img": "Finals/lecture-06/slide-12.jpg"
+    },
+    {
+     "tag": "Positioning",
+     "q": "Which statement about the LAO view is correct?",
+     "opts": [
+      "It is not a fixed universal view; the operator chooses the angle that profiles the vessel best",
+      "It is always exactly 20 degrees for every patient",
+      "It replaces the AP view",
+      "It is used only for the left kidney"
+     ],
+     "a": 0,
+     "ex": "Slide 13: it is not a fixed view; the operator selects the angle that best profiles the vessel.",
+     "img": null
+    },
+    {
+     "tag": "Image question",
+     "q": "This diagram shows a 20 degree LAO. What does the angle achieve?",
+     "opts": [
+      "The ostium is opened up and the plaque is seen in profile",
+      "The kidney is moved out of the field",
+      "The contrast is diluted",
+      "The catheter is removed"
+     ],
+     "a": 0,
+     "ex": "Slide 14: at 20 degrees LAO the ostium opens and the plaque at the origin is seen in profile instead of face on.",
+     "img": "Finals/lecture-06/slide-14.jpg"
+    },
+    {
+     "tag": "Acquisition",
+     "q": "Which acquisition assesses tissue enhancement rather than vessel anatomy?",
+     "opts": [
+      "The parenchymal phase",
+      "The abdominal aortogram",
+      "The selective arteriogram",
+      "The mask image"
+     ],
+     "a": 0,
+     "ex": "Slide 17: the parenchymal phase assesses renal tissue enhancement.",
+     "img": null
+    },
+    {
+     "tag": "Technique",
+     "q": "Before contrast injection, the technologist must ensure that:",
+     "opts": [
+      "A correct mask has been acquired and injection is coordinated with acquisition",
+      "The patient is prone",
+      "The detector is as far as possible",
+      "Fluoroscopy is continuous"
+     ],
+     "a": 0,
+     "ex": "Slide 18: the checklist includes a correct mask before contrast and coordinated injection and acquisition.",
+     "img": null
+    },
+    {
+     "tag": "Safety",
+     "q": "Which practice reduces radiation dose during renal DSA?",
+     "opts": [
+      "Collimation, pulsed fluoroscopy and last-image hold",
+      "Continuous fluoroscopy at high frame rate",
+      "Repeating every run",
+      "Increasing geometric magnification"
+     ],
+     "a": 0,
+     "ex": "Slide 19: collimate, keep the detector close, use pulsed fluoroscopy, last-image hold and the lowest suitable dose.",
+     "img": null
+    },
+    {
+     "tag": "Safety",
+     "q": "After femoral access, distal pulses are reassessed because:",
+     "opts": [
+      "They are compared with the pre-procedure baseline to detect reduced limb perfusion",
+      "They measure contrast volume",
+      "They replace vital-sign monitoring",
+      "They confirm the mask quality"
+     ],
+     "a": 0,
+     "ex": "Slide 20 and 22: distal pulses are compared with the baseline, and a cold, pale or painful limb is reported at once.",
+     "img": null
+    }
+   ],
+   "objectivesAr": [
+    "تنفيذ خطوات الفحص الأربعة بالترتيب.",
+    "اختيار الـ projection المناسب لكل شريان.",
+    "تجهيز الحقن والتصوير قبل كل run.",
+    "تطبيق قواعد الحماية من الإشعاع.",
+    "متابعة المريض ومكان الدخول بعد الإجراء."
+   ],
+   "objectivesEn": [
+    "Carry out the four procedure steps in order.",
+    "Choose the right projection for each artery.",
+    "Prepare injection and acquisition before every run.",
+    "Apply radiation-protection rules.",
+    "Follow up the patient and access site after the procedure."
    ],
    "partLecture": 4,
    "part": 2,
