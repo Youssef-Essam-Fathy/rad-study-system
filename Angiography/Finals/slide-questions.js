@@ -2931,5 +2931,2387 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   }
+ },
+ "10": {
+  "2": {
+   "mcq": [
+    {
+     "q": "What does this guide cover?",
+     "opts": [
+      "diagnostic catheter angiography/DSA of the lower extremity",
+      "Only the venous system of the leg",
+      "Only the cardiac chambers",
+      "Only the cerebral circulation"
+     ],
+     "a": 0,
+     "why": "This guide covers diagnostic catheter angiography/DSA of the lower extremity, from the aortoiliac vessels through the foot."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "aortoiliac"
+     ],
+     "sent": "This guide covers diagnostic catheter angiography/DSA of the lower extremity, from the aortoiliac vessels through the foot.",
+     "why": "The guide runs from the aortoiliac vessels through the foot."
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "Which artery follows the external iliac in the arterial pathway?",
+     "opts": [
+      "Common femoral",
+      "Popliteal",
+      "Peroneal",
+      "Anterior tibial"
+     ],
+     "a": 0,
+     "why": "The pathway is: abdominal aorta > common iliac > external iliac > common femoral."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the arterial pathway.",
+     "a": [
+      "external iliac"
+     ],
+     "sent": "The arterial pathway is: Abdominal aorta > common iliac > external iliac > common femoral",
+     "why": "The external iliac comes after the common iliac and before the common femoral."
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "Which artery supplies the pelvis and gluteal region?",
+     "opts": [
+      "Internal iliac artery",
+      "External iliac artery",
+      "Profunda femoris",
+      "Superficial femoral artery"
+     ],
+     "a": 0,
+     "why": "Internal iliac artery: Supplies the pelvis and gluteal region."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "inguinal ligament"
+     ],
+     "sent": "External iliac artery: Continues toward the lower limb and becomes the common femoral artery after passing beneath the inguinal ligament.",
+     "why": "The external iliac becomes the common femoral artery after passing beneath the inguinal ligament."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is the adductor hiatus?",
+     "model": "Adductor hiatus: The passage through which the SFA continues into the popliteal artery."
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "What is the continuation of the anterior tibial artery at the ankle?",
+     "opts": [
+      "Dorsalis pedis artery",
+      "Posterior tibial artery",
+      "Peroneal artery",
+      "Popliteal artery"
+     ],
+     "a": 0,
+     "why": "Anterior tibial artery (ATA): Passes into the anterior compartment of the leg and continues as the dorsalis pedis artery at the ankle."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "posterior tibial"
+     ],
+     "sent": "Tibioperoneal trunk: Usually divides into the posterior tibial and peroneal (fibular) arteries.",
+     "why": "The tibioperoneal trunk usually divides into the posterior tibial and peroneal arteries."
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "What should be verified about contrast before the examination?",
+     "opts": [
+      "Previous contrast reaction",
+      "Previous surgery date",
+      "Family history of diabetes",
+      "Last meal"
+     ],
+     "a": 0,
+     "why": "Patient preparation includes verifying a previous contrast reaction."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "oxygen"
+     ],
+     "sent": "Have oxygen, suction and emergency equipment available.",
+     "why": "Oxygen, suction and emergency equipment must be available."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What monitoring should be applied before the examination?",
+     "model": "ECG; Blood pressure"
+    }
+   ]
+  },
+  "9": {
+   "mcq": [
+    {
+     "q": "Which is a common indication for lower-limb angiography?",
+     "opts": [
+      "Peripheral arterial disease and intermittent claudication",
+      "Routine screening of healthy adults",
+      "Pregnancy follow-up",
+      "Dental assessment"
+     ],
+     "a": 0,
+     "why": "Peripheral arterial disease and intermittent claudication are listed among the common indications."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "embolism"
+     ],
+     "sent": "Acute arterial occlusion or embolism.",
+     "why": "Acute arterial occlusion or embolism is one of the common indications."
+    }
+   ]
+  },
+  "10": {
+   "mcq": [
+    {
+     "q": "Which radiation-protection equipment does the radiologic technologist prepare?",
+     "opts": [
+      "Lead aprons, thyroid shields and ceiling-suspended shielding",
+      "Only a lead apron",
+      "A gonad shield only",
+      "No shielding is needed"
+     ],
+     "a": 0,
+     "why": "Radiation-protection equipment includes lead aprons, thyroid shields and ceiling-suspended shielding."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "digital subtraction angiography"
+     ],
+     "sent": "Angiography unit with fluoroscopy and digital subtraction angiography (DSA).",
+     "why": "The angiography unit provides fluoroscopy and DSA."
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "What does movement produce during DSA?",
+     "opts": [
+      "Subtraction artifacts",
+      "Better contrast",
+      "Shorter exposure",
+      "A higher frame rate"
+     ],
+     "a": 0,
+     "why": "Movement produces subtraction artifacts."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "subtraction artifacts"
+     ],
+     "sent": "Movement produces subtraction artifacts.",
+     "why": "Movement produces subtraction artifacts, so keep the leg and foot still."
+    }
+   ]
+  },
+  "12": {
+   "mcq": [
+    {
+     "q": "On the injector, what must be checked?",
+     "opts": [
+      "Syringe",
+      "PACS",
+      "Dose display",
+      "Image processing"
+     ],
+     "a": 0,
+     "why": "Injector checks include the syringe, contrast, tubing, stopcocks, pressure monitoring, connections and an air-free system."
+    }
+   ]
+  },
+  "13": {
+   "mcq": [
+    {
+     "q": "What is the standard position for conventional lower limb angiography?",
+     "opts": [
+      "Supine, with the patient lying flat on the angiography table",
+      "Prone on the table",
+      "Left lateral decubitus",
+      "Sitting upright"
+     ],
+     "a": 0,
+     "why": "The standard position for conventional lower limb angiography is supine, with the patient lying flat on the angiography table."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "neutral"
+     ],
+     "sent": "Feet point upward in a neutral position.",
+     "why": "The feet point upward in a neutral position."
+    }
+   ]
+  },
+  "15": {
+   "mcq": [
+    {
+     "q": "Why may oblique projections be requested in the pelvic and groin views?",
+     "opts": [
+      "To separate overlapping iliac vessels or clarify a lesion",
+      "To reduce the radiation dose",
+      "To shorten the procedure",
+      "To avoid injecting contrast"
+     ],
+     "a": 0,
+     "why": "Oblique projections may be requested to separate overlapping iliac vessels or clarify a lesion."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "femoral arterial access"
+     ],
+     "sent": "Keep the groin accessible when femoral arterial access is planned.",
+     "why": "The groin must stay accessible when femoral arterial access is planned."
+    }
+   ]
+  },
+  "17": {
+   "mcq": [
+    {
+     "q": "Which projection is commonly used for the initial view of the knee and popliteal region?",
+     "opts": [
+      "AP projection",
+      "Lateral projection",
+      "Oblique projection",
+      "Caudal projection"
+     ],
+     "a": 0,
+     "why": "AP projection is commonly used for the initial view."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "extended"
+     ],
+     "sent": "Keep the knee in the position requested by the proceduralist, usually extended for the routine runoff series.",
+     "why": "The knee is usually extended for the routine runoff series."
+    }
+   ]
+  },
+  "18": {
+   "mcq": [
+    {
+     "q": "How should the foot be positioned for the initial image?",
+     "opts": [
+      "Neutral AP position",
+      "Extreme internal rotation",
+      "Plantarflexed",
+      "Inverted"
+     ],
+     "a": 0,
+     "why": "Keep the foot in a neutral AP position for the initial image."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "oblique"
+     ],
+     "sent": "Obtain dedicated oblique or lateral projections when needed.",
+     "why": "Dedicated oblique or lateral projections are obtained when needed."
+    }
+   ]
+  },
+  "20": {
+   "mcq": [
+    {
+     "q": "Through which artery is arterial access commonly established?",
+     "opts": [
+      "Common femoral artery",
+      "Radial artery",
+      "Popliteal artery",
+      "Brachial artery"
+     ],
+     "a": 0,
+     "why": "The arterial access is commonly through the common femoral artery."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "supine"
+     ],
+     "sent": "Place the patient supine.",
+     "why": "Step 1 begins by placing the patient supine."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is Step 1 of the conventional angiography technique?",
+     "model": "Position and perform the initial checks"
+    }
+   ]
+  },
+  "21": {
+   "mcq": [
+    {
+     "q": "How does the physician advance the catheter?",
+     "opts": [
+      "Under fluoroscopic guidance",
+      "Under direct vision",
+      "By blind advancement",
+      "Under ultrasound only"
+     ],
+     "a": 0,
+     "why": "The physician advances the catheter under fluoroscopic guidance to the required position."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "fluoroscopic guidance"
+     ],
+     "sent": "The physician advances the catheter under fluoroscopic guidance to the required position.",
+     "why": "Catheter positioning is performed under fluoroscopic guidance."
+    }
+   ]
+  },
+  "22": {
+   "mcq": [
+    {
+     "q": "Which vessels are included when imaging the lower leg and foot?",
+     "opts": [
+      "The anterior tibial, posterior tibial and peroneal arteries",
+      "Only the popliteal artery",
+      "Only the common femoral artery",
+      "Only the internal iliac artery"
+     ],
+     "a": 0,
+     "why": "The tibial and pedal vessels include the anterior tibial, posterior tibial and peroneal arteries where visualized."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "tibial and pedal vessels"
+     ],
+     "sent": "Acquire the tibial and pedal vessels, including the anterior tibial, posterior tibial and peroneal arteries where visualized.",
+     "why": "Step 6 acquires the tibial and pedal vessels."
+    }
+   ]
+  },
+  "23": {
+   "mcq": [
+    {
+     "q": "What is checked in Step 7?",
+     "opts": [
+      "Arterial opacification, anatomical coverage, motion, subtraction artifacts and the visibility of distal runoff",
+      "Only the contrast volume",
+      "Only the patient's blood pressure",
+      "Only the catheter size"
+     ],
+     "a": 0,
+     "why": "Step 7 checks arterial opacification, anatomical coverage, motion, subtraction artifacts and the visibility of distal runoff."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "radiation dose information"
+     ],
+     "sent": "Confirm image labeling and archiving, record radiation dose information, and assist with the post-procedure handover.",
+     "why": "Step 8 records radiation dose information."
+    }
+   ]
+  },
+  "24": {
+   "mcq": [
+    {
+     "q": "Who performs arterial access?",
+     "opts": [
+      "The operator",
+      "The technologist",
+      "The nurse",
+      "The receptionist"
+     ],
+     "a": 0,
+     "why": "The operator performs arterial access; the technologist assists with equipment and imaging."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "equipment and imaging"
+     ],
+     "sent": "The technologist assists with equipment and imaging.",
+     "why": "The technologist assists with equipment and imaging."
+    }
+   ]
+  },
+  "25": {
+   "mcq": [
+    {
+     "q": "Which station covers the aorta, CIA, EIA and IIA?",
+     "opts": [
+      "Aortoiliac",
+      "Femoral",
+      "Popliteal/calf",
+      "Foot/pedal"
+     ],
+     "a": 0,
+     "why": "The aortoiliac station covers the aorta, CIA, EIA and IIA."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Which vessels belong to the femoral station?",
+     "model": "CFA, SFA, profunda"
+    }
+   ]
+  },
+  "26": {
+   "mcq": [
+    {
+     "q": "What can a DSA at the aortic bifurcation demonstrate?",
+     "opts": [
+      "The division of the aorta into the right and left common iliac arteries",
+      "The division of the SFA into the popliteal",
+      "The origin of the peroneal artery",
+      "The pedal arch"
+     ],
+     "a": 0,
+     "why": "A DSA at the aortic bifurcation can demonstrate the division of the aorta into the right and left common iliac arteries."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "distal abdominal aorta"
+     ],
+     "sent": "An overview examination can be obtained to assess: Distal abdominal aorta",
+     "why": "The overview assesses the distal abdominal aorta and the iliac arteries."
+    }
+   ]
+  },
+  "27": {
+   "mcq": [
+    {
+     "q": "Which projection is usually the starting projection for overview imaging?",
+     "opts": [
+      "AP/PA",
+      "Lateral",
+      "Ipsilateral anterior oblique",
+      "Caudal"
+     ],
+     "a": 0,
+     "why": "AP/PA is usually the starting projection for overview imaging."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "fixed oblique angle"
+     ],
+     "sent": "Do not use a fixed oblique angle for every patient.",
+     "why": "The operator selects the projection based on anatomy and pathology."
+    }
+   ]
+  },
+  "28": {
+   "mcq": [
+    {
+     "q": "Which of these is evaluated in femoral angiography?",
+     "opts": [
+      "CFA",
+      "Aorta",
+      "Pedal arch",
+      "Internal iliac artery"
+     ],
+     "a": 0,
+     "why": "After the iliac region, the examination evaluates CFA > profunda femoris > SFA."
+    }
+   ]
+  },
+  "29": {
+   "mcq": [
+    {
+     "q": "Why is an oblique view used in femoral angiography?",
+     "opts": [
+      "An oblique view can separate the SFA and profunda when they overlap",
+      "It reduces the contrast dose",
+      "It shows the foot better",
+      "It replaces the AP view"
+     ],
+     "a": 0,
+     "why": "An oblique view can separate the SFA and profunda when they overlap."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "SFA and profunda"
+     ],
+     "sent": "An oblique view can separate the SFA and profunda when they overlap.",
+     "why": "The oblique view separates the overlapping SFA and profunda."
+    }
+   ]
+  },
+  "30": {
+   "mcq": [
+    {
+     "q": "Why may multiple image stations be needed for the SFA?",
+     "opts": [
+      "The entire artery generally cannot be optimally demonstrated in a single small field",
+      "The SFA is very short",
+      "The SFA is not visible on DSA",
+      "The SFA needs no contrast"
+     ],
+     "a": 0,
+     "why": "The SFA is a long vessel, so the entire artery generally cannot be optimally demonstrated in a single small field."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "long vessel"
+     ],
+     "sent": "The SFA is a long vessel, so the entire artery generally cannot be optimally demonstrated in a single small field.",
+     "why": "Because the SFA is a long vessel, several stations may be needed."
+    }
+   ]
+  },
+  "31": {
+   "mcq": [
+    {
+     "q": "The SFA becomes the popliteal artery after passing through which structure?",
+     "opts": [
+      "The adductor hiatus",
+      "The inguinal ligament",
+      "The aortic bifurcation",
+      "The tibioperoneal trunk"
+     ],
+     "a": 0,
+     "why": "The SFA becomes the popliteal artery after passing through the adductor hiatus."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "adductor hiatus"
+     ],
+     "sent": "The SFA becomes the popliteal artery after passing through the adductor hiatus.",
+     "why": "The adductor hiatus is the passage into the popliteal artery."
+    }
+   ]
+  },
+  "32": {
+   "mcq": [
+    {
+     "q": "Which projection is commonly used for the tibial vessels?",
+     "opts": [
+      "Frontal/AP imaging",
+      "Lateral imaging",
+      "Caudal imaging",
+      "LAO 45 only"
+     ],
+     "a": 0,
+     "why": "For the tibial vessels, frontal/AP imaging is commonly used."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "technically important portions"
+     ],
+     "sent": "This is one of the most technically important portions.",
+     "why": "Below-knee angiography is one of the most technically important portions."
+    }
+   ]
+  },
+  "34": {
+   "mcq": [
+    {
+     "q": "What does the anterior tibial artery continue as at the ankle?",
+     "opts": [
+      "Dorsalis pedis artery",
+      "Posterior tibial artery",
+      "Peroneal artery",
+      "Popliteal artery"
+     ],
+     "a": 0,
+     "why": "The ATA continues at the ankle as the dorsalis pedis artery."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "anteriorly"
+     ],
+     "sent": "The ATA originates near the proximal tibia and travels anteriorly.",
+     "why": "The ATA travels anteriorly from near the proximal tibia."
+    }
+   ]
+  },
+  "36": {
+   "mcq": [
+    {
+     "q": "From which artery does the peroneal/fibular artery originate?",
+     "opts": [
+      "The tibioperoneal trunk",
+      "The popliteal artery",
+      "The common femoral artery",
+      "The anterior tibial artery"
+     ],
+     "a": 0,
+     "why": "The peroneal/fibular artery originates from the tibioperoneal trunk."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "distal runoff"
+     ],
+     "sent": "It is important to assess whether the peroneal artery provides significant distal runoff when the ATA/PTA are diseased.",
+     "why": "The peroneal artery may provide significant distal runoff when the ATA/PTA are diseased."
+    }
+   ]
+  },
+  "37": {
+   "mcq": [
+    {
+     "q": "What does a frontal/AP projection of the foot demonstrate?",
+     "opts": [
+      "Dorsalis pedis",
+      "Popliteal artery",
+      "Common femoral artery",
+      "Aortic bifurcation"
+     ],
+     "a": 0,
+     "why": "A frontal/AP projection demonstrates dorsalis pedis, the pedal arch, plantar branches and digital arteries."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "distal tibial and pedal circulation"
+     ],
+     "sent": "The lateral projection is particularly useful for the distal tibial and pedal circulation.",
+     "why": "The lateral projection is particularly useful for the distal tibial and pedal circulation."
+    }
+   ]
+  },
+  "39": {
+   "mcq": [
+    {
+     "q": "In DSA technique, what is done at the mask step?",
+     "opts": [
+      "Acquire the pre-contrast image",
+      "Inject contrast",
+      "Review the image",
+      "Collimate the beam"
+     ],
+     "a": 0,
+     "why": "Mask: Acquire the pre-contrast image."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "unnecessary exposure"
+     ],
+     "sent": "Collimate: Include the required anatomy while limiting unnecessary exposure.",
+     "why": "Collimation includes the required anatomy while limiting unnecessary exposure."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is the first step of DSA technique?",
+     "model": "Position: Center the vascular territory."
+    }
+   ]
+  },
+  "40": {
+   "mcq": [
+    {
+     "q": "What can obscure below-knee arteries?",
+     "opts": [
+      "Venous contamination",
+      "Collimation",
+      "Magnification",
+      "Table movement"
+     ],
+     "a": 0,
+     "why": "Venous contamination can obscure below-knee arteries."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "Venous contamination"
+     ],
+     "sent": "Venous contamination can obscure below-knee arteries, so timing is particularly important in distal runoff studies.",
+     "why": "Timing matters in distal runoff studies because venous contamination can obscure below-knee arteries."
+    }
+   ]
+  },
+  "41": {
+   "mcq": [
+    {
+     "q": "What is the prevention for motion artifact?",
+     "opts": [
+      "Explain the importance of remaining still and stabilize the leg/foot",
+      "Increase the frame rate",
+      "Use more contrast",
+      "Increase magnification"
+     ],
+     "a": 0,
+     "why": "Prevention: explain the importance of remaining still and stabilize the leg/foot."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "unnecessary radiation and scatter"
+     ],
+     "sent": "Poor collimation: Increases unnecessary radiation and scatter.",
+     "why": "Poor collimation increases unnecessary radiation and scatter."
+    }
+   ]
+  },
+  "42": {
+   "mcq": [
+    {
+     "q": "What should guide kVp and mA in vascular imaging?",
+     "opts": [
+      "The department's validated vascular imaging protocol and automatic exposure controls",
+      "A fixed setting for every patient",
+      "The patient's age only",
+      "The room temperature"
+     ],
+     "a": 0,
+     "why": "kVp and mA: Use the department's validated vascular imaging protocol and automatic exposure controls where available."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "area of interest"
+     ],
+     "sent": "Collimation: Restrict the beam to the area of interest, especially for focused pelvic, knee and foot acquisitions.",
+     "why": "Collimation restricts the beam to the area of interest."
+    }
+   ]
+  },
+  "43": {
+   "mcq": [
+    {
+     "q": "When should magnification be used?",
+     "opts": [
+      "Only when additional detail is needed",
+      "Routinely for every station",
+      "For every foot view",
+      "To reduce the dose"
+     ],
+     "a": 0,
+     "why": "Magnification: Use only when additional detail is needed; magnification can increase radiation dose."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "radiation dose"
+     ],
+     "sent": "Magnification: Use only when additional detail is needed; magnification can increase radiation dose.",
+     "why": "Magnification can increase radiation dose."
+    }
+   ]
+  },
+  "44": {
+   "mcq": [
+    {
+     "q": "What should be reported immediately?",
+     "opts": [
+      "A newly cold, pale, painful or poorly perfused foot",
+      "A normal palpable pulse",
+      "Stable vital signs",
+      "A routine handover"
+     ],
+     "a": 0,
+     "why": "Distal ischemia: Report a newly cold, pale, painful or poorly perfused foot immediately."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "visible bleeding or swelling"
+     ],
+     "sent": "Access-site bleeding or hematoma: Check for visible bleeding or swelling during the procedure and handover.",
+     "why": "Check for visible bleeding or swelling during the procedure and handover."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Which symptoms of contrast reaction should be watched for?",
+     "model": "urticaria, facial swelling, wheezing or hypotension"
+    }
+   ]
+  },
+  "45": {
+   "mcq": [
+    {
+     "q": "What must be confirmed about the injector program before every injection?",
+     "opts": [
+      "Correct injector program",
+      "Room temperature",
+      "The patient's meal time",
+      "Catheter length in cm only"
+     ],
+     "a": 0,
+     "why": "Before every injection the checklist includes the correct injector program."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What must be checked before every injection?",
+     "model": "Correct contrast; Correct syringe; Correct catheter"
+    }
+   ]
+  }
+ },
+ "11": {
+  "2": {
+   "mcq": [
+    {
+     "q": "Which arteries are examined in conventional upper-extremity angiography?",
+     "opts": [
+      "The subclavian, axillary, brachial, radial, ulnar and hand arteries",
+      "The aorta and iliac arteries only",
+      "The femoral and popliteal arteries",
+      "The cerebral arteries only"
+     ],
+     "a": 0,
+     "why": "Conventional upper-extremity angiography is catheter digital-subtraction angiography (DSA) of the subclavian, axillary, brachial, radial, ulnar and hand arteries."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "intervention"
+     ],
+     "sent": "Although CTA/MRA are used frequently for diagnosis, catheter angiography remains valuable when intervention",
+     "why": "Catheter angiography remains valuable when intervention is required, among other indications."
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "Which of these is an indication for upper limb angiography?",
+     "opts": [
+      "Dialysis fistula assessment",
+      "Routine chest screening",
+      "Dental imaging",
+      "Obstetric ultrasound"
+     ],
+     "a": 0,
+     "why": "Dialysis fistula assessment is listed among the indications."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "Arterial stenosis and thrombosis"
+     ],
+     "sent": "Arterial stenosis and thrombosis.",
+     "why": "Arterial stenosis and thrombosis is one of the indications."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the indications for upper limb angiography.",
+     "model": "Peripheral arterial occlusive disease; Upper limb ischemia; Arterial stenosis and thrombosis; Traumatic arterial injuries"
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "The subclavian artery becomes the axillary artery at which landmark?",
+     "opts": [
+      "lateral border of 1st rib",
+      "The inferior border of teres major",
+      "The cubital fossa",
+      "The aortic arch"
+     ],
+     "a": 0,
+     "why": "The pathway shows SUBCLAVIAN at the lateral border of 1st rib, then AXILLARY at the inferior border of teres major."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "cubital fossa"
+     ],
+     "sent": "BRACHIAL 1 (cubital fossa)",
+     "why": "The brachial artery is marked at the cubital fossa."
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "Which of these is a branch of the subclavian artery?",
+     "opts": [
+      "Vertebral artery",
+      "Radial artery",
+      "Ulnar artery",
+      "Common interosseous artery"
+     ],
+     "a": 0,
+     "why": "Subclavian branches listed include the vertebral artery, internal thoracic artery, thyrocervical trunk and costocervical trunk."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "Dorsal scapular artery"
+     ],
+     "sent": "Dorsal scapular artery",
+     "why": "The dorsal scapular artery is listed under the subclavian branches."
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "The brachial artery terminates as which two arteries?",
+     "opts": [
+      "radial + ulnar arteries",
+      "Anterior and posterior interosseous arteries",
+      "Superficial and deep palmar arches",
+      "Subclavian and axillary arteries"
+     ],
+     "a": 0,
+     "why": "Brachial: Terminates as radial + ulnar arteries."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "anterior and posterior interosseous"
+     ],
+     "sent": "Common interosseous — anterior and posterior interosseous arteries",
+     "why": "The common interosseous divides into anterior and posterior interosseous arteries."
+    }
+   ]
+  },
+  "10": {
+   "mcq": [
+    {
+     "q": "What should be removed from the imaging field before the procedure?",
+     "opts": [
+      "Metallic objects",
+      "The IV line",
+      "The ECG leads only",
+      "The sterile drapes"
+     ],
+     "a": 0,
+     "why": "Patient preparation includes removing metallic objects from the imaging field."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "anticoagulants"
+     ],
+     "sent": "Review medications, particularly anticoagulants.",
+     "why": "Medications, particularly anticoagulants, are reviewed before the procedure."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What must be confirmed before the procedure?",
+     "model": "Confirm patient identity and requested examination."
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "Which contrast medium is used for upper limb angiography?",
+     "opts": [
+      "Non-ionic iodinated contrast medium",
+      "Barium sulphate",
+      "Gadolinium only",
+      "Carbon dioxide only"
+     ],
+     "a": 0,
+     "why": "The equipment list includes non-ionic iodinated contrast medium."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "Introducer sheath"
+     ],
+     "sent": "Introducer sheath.",
+     "why": "An introducer sheath is part of the required equipment."
+    }
+   ]
+  },
+  "12": {
+   "mcq": [
+    {
+     "q": "How is the arm positioned for a unilateral upper-limb angiogram?",
+     "opts": [
+      "Arm of interest placed on a radiolucent arm board",
+      "Arm resting on a metal support",
+      "Arm raised above the head",
+      "Arm held against the chest"
+     ],
+     "a": 0,
+     "why": "The arm of interest is placed on a radiolucent arm board, palm facing upward, forearm in anatomic/supinated position."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "Keep the extremity warm"
+     ],
+     "sent": "Keep the extremity warm, particularly when evaluating small digital vessels",
+     "why": "The extremity is kept warm, particularly when evaluating small digital vessels."
+    }
+   ],
+   "essay": [
+    {
+     "q": "How should the hand and fingers be positioned?",
+     "model": "Palm facing upward; Fingers gently separated/splayed"
+    }
+   ]
+  },
+  "13": {
+   "mcq": [
+    {
+     "q": "Why is the examination performed from proximal to distal?",
+     "opts": [
+      "Anatomical variants can otherwise be mistaken for arterial occlusion",
+      "It uses less contrast",
+      "It shortens the fluoroscopy time",
+      "It avoids the need for a catheter"
+     ],
+     "a": 0,
+     "why": "Angiography is generally performed from proximal to distal because anatomical variants can otherwise be mistaken for arterial occlusion."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "common femoral approach"
+     ],
+     "sent": "A. Common femoral approach",
+     "why": "The common femoral approach is one of the described access routes."
+    }
+   ]
+  },
+  "16": {
+   "mcq": [
+    {
+     "q": "Which technique is used to obtain arterial access?",
+     "opts": [
+      "The Seldinger technique",
+      "The Valsalva technique",
+      "The Trendelenburg technique",
+      "The Papanicolaou technique"
+     ],
+     "a": 0,
+     "why": "Basic procedure: Obtain arterial access using the Seldinger technique."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "fluoroscopic guidance"
+     ],
+     "sent": "Advance the guidewire under fluoroscopic guidance.",
+     "why": "The guidewire is advanced under fluoroscopic guidance."
+    }
+   ]
+  },
+  "17": {
+   "mcq": [
+    {
+     "q": "Which projection is used for an arch study to separate the great-vessel origins?",
+     "opts": [
+      "An LAO projection",
+      "A true lateral projection",
+      "A caudal projection",
+      "A PA projection only"
+     ],
+     "a": 0,
+     "why": "An arch study may be performed in an LAO projection, sometimes called the candy-cane view, to separate the great-vessel origins."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "candy-cane"
+     ],
+     "sent": "Aortic arch : An arch study may be performed in an LAO projection, sometimes called the \"candy-cane\" view, to separate the great-vessel origins",
+     "why": "The LAO arch view is sometimes called the candy-cane view."
+    }
+   ]
+  },
+  "21": {
+   "mcq": [
+    {
+     "q": "In the AP projection of the upper limb, where does the central ray pass?",
+     "opts": [
+      "Perpendicular to the detector",
+      "Parallel to the detector",
+      "At 45 degrees to the detector",
+      "Through the lateral side only"
+     ],
+     "a": 0,
+     "why": "Central ray: Perpendicular to the detector."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "Fingers extended and separated"
+     ],
+     "sent": "Fingers extended and separated when possible.",
+     "why": "The fingers are extended and separated when possible."
+    }
+   ]
+  },
+  "24": {
+   "mcq": [
+    {
+     "q": "What does the lateral projection demonstrate?",
+     "opts": [
+      "Vessel overlap and anatomical relationships",
+      "Only the palmar arches",
+      "Only the subclavian artery",
+      "The aortic bifurcation"
+     ],
+     "a": 0,
+     "why": "The lateral projection demonstrates vessel overlap and anatomical relationships."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "Avoid unnecessary rotation"
+     ],
+     "sent": "Avoid unnecessary rotation.",
+     "why": "Unnecessary rotation is avoided in the lateral projection."
+    }
+   ]
+  },
+  "29": {
+   "mcq": [
+    {
+     "q": "What is the purpose of the oblique projection?",
+     "opts": [
+      "Separates overlapping arteries",
+      "Reduces the contrast volume",
+      "Replaces the AP projection",
+      "Shows the aorta"
+     ],
+     "a": 0,
+     "why": "Purpose: Separates overlapping arteries."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "no single mandatory oblique angle"
+     ],
+     "sent": "The obliquity should be adjusted according to the vessel being investigated; there is no single mandatory oblique angle for all upper-limb angiograms",
+     "why": "The obliquity is adjusted per vessel; there is no single mandatory oblique angle for all upper-limb angiograms."
+    }
+   ]
+  },
+  "30": {
+   "mcq": [
+    {
+     "q": "How is the hand placed for hand and digital angiography?",
+     "opts": [
+      "Hand placed flat on the detector",
+      "Hand held above the detector",
+      "Hand rotated fully laterally",
+      "Hand clenched"
+     ],
+     "a": 0,
+     "why": "Patient positioning: Hand placed flat on the detector, fingers separated slightly to reduce superimposition."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "reduce superimposition"
+     ],
+     "sent": "Fingers separated slightly to reduce superimposition.",
+     "why": "The fingers are separated slightly to reduce superimposition."
+    }
+   ]
+  },
+  "32": {
+   "mcq": [
+    {
+     "q": "Which imaging mode is used according to the technical factors table?",
+     "opts": [
+      "Digital subtraction angiography",
+      "Conventional tomography",
+      "Plain radiography",
+      "Fluoroscopy without subtraction"
+     ],
+     "a": 0,
+     "why": "Imaging mode: Digital subtraction angiography."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "Immobilize arm and hand when"
+     ],
+     "sent": "Motion Immobilize arm and hand when possible",
+     "why": "Motion is controlled by immobilizing the arm and hand when possible."
+    }
+   ]
+  },
+  "33": {
+   "mcq": [
+    {
+     "q": "Which is a responsibility of the technologist during the procedure?",
+     "opts": [
+      "Maintain sterility during the procedure",
+      "Choose the access site",
+      "Prescribe the contrast dose",
+      "Perform the arterial puncture"
+     ],
+     "a": 0,
+     "why": "Important responsibilities include maintaining sterility during the procedure."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "radiation protection principles"
+     ],
+     "sent": "Apply radiation protection principles.",
+     "why": "The technologist applies radiation protection principles."
+    }
+   ]
+  },
+  "34": {
+   "mcq": [
+    {
+     "q": "Why is post-procedure care essential?",
+     "opts": [
+      "To prevent bleeding, hematoma, arterial injury, thrombosis and contrast-related complications",
+      "To shorten the hospital stay",
+      "To reduce the contrast volume used",
+      "To replace the need for consent"
+     ],
+     "a": 0,
+     "why": "Post-procedure care is essential to prevent bleeding, hematoma, arterial injury, thrombosis and contrast-related complications."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "bleeding, hematoma, arterial injury, thrombosis"
+     ],
+     "sent": "Post-procedure care is essential to prevent bleeding, hematoma, arterial injury, thrombosis and contrast-related complications.",
+     "why": "Post-procedure care prevents bleeding, hematoma, arterial injury, thrombosis and contrast-related complications."
+    }
+   ]
+  },
+  "36": {
+   "mcq": [
+    {
+     "q": "What is the first step of immediate post-procedure care after catheter removal?",
+     "opts": [
+      "Confirm that the catheter and guide wire have been completely removed",
+      "Apply a compression device",
+      "Monitor vital signs",
+      "Document the procedure"
+     ],
+     "a": 0,
+     "why": "Immediately after catheter removal the first step is to confirm that the catheter and guide wire have been completely removed."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "vital signs"
+     ],
+     "sent": "Monitor vital signs and the patient's general condition.",
+     "why": "Distal circulation is assessed and compared with the pre-procedure examination."
+    }
+   ]
+  },
+  "38": {
+   "mcq": [
+    {
+     "q": "What should be observed at the puncture site?",
+     "opts": [
+      "Active bleeding",
+      "The radial pulse only",
+      "The patient's temperature only",
+      "The contrast volume"
+     ],
+     "a": 0,
+     "why": "Observation of the puncture site includes active bleeding, hematoma formation, swelling, bruising, pain and signs of infection."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "Swelling around the puncture site"
+     ],
+     "sent": "Swelling around the puncture site.",
+     "why": "Swelling around the puncture site is one of the signs to observe."
+    }
+   ]
+  },
+  "39": {
+   "mcq": [
+    {
+     "q": "Following which examination is assessment of distal circulation particularly important?",
+     "opts": [
+      "Upper limb angiography",
+      "Barium swallow",
+      "Chest radiography",
+      "Mammography"
+     ],
+     "a": 0,
+     "why": "Assessment of distal circulation is particularly important following upper limb angiography."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "upper limb angiography"
+     ],
+     "sent": "This is particularly important following upper limb angiography.",
+     "why": "Distal circulation assessment matters particularly after upper limb angiography."
+    }
+   ]
+  },
+  "40": {
+   "mcq": [
+    {
+     "q": "What is a normal capillary refill finding?",
+     "opts": [
+      "Usually <2 seconds",
+      "Delayed",
+      "Absent",
+      "More than 5 seconds"
+     ],
+     "a": 0,
+     "why": "The table lists capillary refill as usually <2 seconds when normal and delayed when abnormal."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "Cold"
+     ],
+     "sent": "Skin temperature Warm Cold",
+     "why": "A cold skin temperature is an abnormal finding."
+    }
+   ]
+  },
+  "42": {
+   "mcq": [
+    {
+     "q": "What is a hematoma?",
+     "opts": [
+      "Collection of blood around the arterial puncture site",
+      "Separation of arterial wall layers",
+      "Temporary narrowing of the artery",
+      "A sac communicating with the artery"
+     ],
+     "a": 0,
+     "why": "Hematoma: Collection of blood around the arterial puncture site."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "Compression and assessment of distal circulation"
+     ],
+     "sent": "Management: Compression and assessment of distal circulation; expanding hematomas require urgent evaluation.",
+     "why": "Management is compression and assessment of distal circulation; expanding hematomas require urgent evaluation."
+    }
+   ]
+  },
+  "44": {
+   "mcq": [
+    {
+     "q": "How is a pseudoaneurysm diagnosed?",
+     "opts": [
+      "Doppler ultrasound",
+      "Plain radiography",
+      "CT of the chest",
+      "Blood culture"
+     ],
+     "a": 0,
+     "why": "Diagnosis: Doppler ultrasound."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "Pulsatile swelling"
+     ],
+     "sent": "Clinical signs: Pulsatile swelling, pain and sometimes a bruit.",
+     "why": "Clinical signs include pulsatile swelling, pain and sometimes a bruit."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is a pseudoaneurysm?",
+     "model": "Blood leaks through an arterial wall defect and forms a sac communicating with the artery."
+    }
+   ]
+  },
+  "45": {
+   "mcq": [
+    {
+     "q": "What is an angiographic finding of arterial dissection?",
+     "opts": [
+      "intimal flap, double lumen or contrast tracking within the arterial wall",
+      "Smooth, narrowed arterial segment",
+      "A pulsatile swelling",
+      "A collection of blood around the puncture site"
+     ],
+     "a": 0,
+     "why": "Angiographic findings of dissection: intimal flap, double lumen or contrast tracking within the arterial wall."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "Surgical emergency"
+     ],
+     "sent": "Surgical emergency",
+     "why": "Compartment syndrome is a surgical emergency."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is arterial vasospasm?",
+     "model": "Temporary narrowing caused by contraction of the arterial smooth muscle."
+    }
+   ]
+  },
+  "47": {
+   "mcq": [
+    {
+     "q": "Which presentation belongs to a mild contrast reaction?",
+     "opts": [
+      "Nausea, vomiting, itching or urticaria",
+      "Anaphylaxis",
+      "Airway compromise",
+      "Deterioration in renal function"
+     ],
+     "a": 0,
+     "why": "Mild contrast reaction presents with nausea, vomiting, itching or urticaria."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Which presentation belongs to a moderate allergic-like reaction?",
+     "model": "Generalized urticaria, facial swelling"
+    }
+   ]
+  },
+  "48": {
+   "mcq": [
+    {
+     "q": "Which projection is commonly used for the subclavian artery?",
+     "opts": [
+      "An AP projection",
+      "A lateral projection",
+      "A caudal projection",
+      "An LAO projection only"
+     ],
+     "a": 0,
+     "why": "For the subclavian artery, an AP projection is commonly used."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "proximal subclavian artery"
+     ],
+     "sent": "The catheter is positioned in the proximal subclavian artery and DSA demonstrates:",
+     "why": "The catheter is positioned in the proximal subclavian artery."
+    }
+   ]
+  },
+  "49": {
+   "mcq": [
+    {
+     "q": "Which projection can help separate the radial, ulnar and interosseous vessels?",
+     "opts": [
+      "An ipsilateral oblique projection",
+      "A true lateral projection",
+      "A caudal projection",
+      "A PA projection only"
+     ],
+     "a": 0,
+     "why": "An ipsilateral oblique projection can be helpful for separating the radial, ulnar and interosseous vessels."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "vessel overlap"
+     ],
+     "sent": "These positions help prevent vessel overlap and improve visualization.",
+     "why": "These positions help prevent vessel overlap and improve visualization."
+    }
+   ]
+  },
+  "50": {
+   "mcq": [
+    {
+     "q": "The brachial artery divides near the elbow into which arteries?",
+     "opts": [
+      "Radial + ulnar arteries",
+      "Anterior + posterior tibial arteries",
+      "Subclavian + axillary arteries",
+      "Common + proper digital arteries"
+     ],
+     "a": 0,
+     "why": "The brachial artery divides near the elbow into radial + ulnar arteries."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "proximal ulnar artery"
+     ],
+     "sent": "The common interosseous artery usually arises from the proximal ulnar artery and divides into:",
+     "why": "The common interosseous artery usually arises from the proximal ulnar artery."
+    }
+   ]
+  },
+  "51": {
+   "mcq": [
+    {
+     "q": "Which part must the study include when assessing digital arterial supply?",
+     "opts": [
+      "The distal phalanges",
+      "The elbow only",
+      "The shoulder only",
+      "The proximal forearm only"
+     ],
+     "a": 0,
+     "why": "The study should include the distal phalanges when assessing digital arterial supply."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "fingers separated"
+     ],
+     "sent": "Palm up — fingers separated",
+     "why": "The hand is positioned palm up with the fingers separated."
+    }
+   ]
+  },
+  "52": {
+   "mcq": [
+    {
+     "q": "In the stepped technique, which region is covered by the axillary station?",
+     "opts": [
+      "Shoulder — proximal arm",
+      "Mid-arm — elbow",
+      "Elbow — mid-forearm",
+      "Wrist — fingertips"
+     ],
+     "a": 0,
+     "why": "The axillary station covers the shoulder to the proximal arm."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "Wrist — fingertips"
+     ],
+     "sent": "Brachial/forearm Wrist — fingertips",
+     "why": "The last step covers the wrist to the fingertips."
+    }
+   ]
+  },
+  "53": {
+   "mcq": [
+    {
+     "q": "In the AP projection, where is the C-arm?",
+     "opts": [
+      "Directly above the patient",
+      "Rotated toward the patient's left",
+      "Angled toward the patient's head",
+      "Angled toward the patient's feet"
+     ],
+     "a": 0,
+     "why": "1. AP — Anteroposterior: C-arm is directly above the patient."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "anterior — posterior"
+     ],
+     "sent": "X-ray beam travels anterior — posterior.",
+     "why": "In the AP projection the beam travels anterior to posterior."
+    }
+   ]
+  },
+  "54": {
+   "mcq": [
+    {
+     "q": "What is the cranial angulation particularly useful for?",
+     "opts": [
+      "Separating LAD/diagonal branches",
+      "Separating the great-vessel origins",
+      "Imaging the pedal arch",
+      "Imaging the hand"
+     ],
+     "a": 0,
+     "why": "Cranial angulation is particularly useful for separating LAD/diagonal branches."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "toward the patient's right"
+     ],
+     "sent": "C-arm rotates toward the patient's right.",
+     "why": "In RAO the C-arm rotates toward the patient's right."
+    }
+   ]
+  },
+  "55": {
+   "mcq": [
+    {
+     "q": "What does the lateral projection give?",
+     "opts": [
+      "A side-on view of the heart and coronary arteries",
+      "An overhead view of the hand",
+      "A view of the aortic bifurcation",
+      "A view of the pedal arch"
+     ],
+     "a": 0,
+     "why": "Lateral: Approximately 90° lateral orientation. Gives a side-on view of the heart and coronary arteries."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "toward the patient's feet"
+     ],
+     "sent": "C-arm is angled toward the patient's feet.",
+     "why": "In the caudal projection the C-arm is angled toward the patient's feet."
+    }
+   ]
+  }
+ },
+ "12": {
+  "1": {
+   "mcq": [
+    {
+     "q": "What does conventional mesenteric angiography evaluate?",
+     "opts": [
+      "the arterial blood supply of the bowel",
+      "the venous drainage of the leg",
+      "the coronary arteries",
+      "the cerebral circulation"
+     ],
+     "a": 0,
+     "why": "Conventional mesenteric angiography is a fluoroscopy-guided catheter angiographic examination used to evaluate the arterial blood supply of the bowel."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "three major mesenteric arterial systems"
+     ],
+     "sent": "Understanding the three major mesenteric arterial systems is essential before starting the examination.",
+     "why": "The three major mesenteric arterial systems must be understood before the examination."
+    }
+   ]
+  },
+  "2": {
+   "mcq": [
+    {
+     "q": "What does the celiac trunk supply?",
+     "opts": [
+      "The foregut: stomach, liver, spleen, pancreas, and proximal duodenum",
+      "The hindgut only",
+      "The midgut only",
+      "The lower limb"
+     ],
+     "a": 0,
+     "why": "The celiac trunk supplies the foregut: stomach, liver, spleen, pancreas, and proximal duodenum."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "anterior surface"
+     ],
+     "sent": "Origin: anterior surface of the abdominal aorta, approximately T12—L1.",
+     "why": "The celiac trunk arises from the anterior surface of the abdominal aorta, approximately T12—L1."
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "What is the origin of the superior mesenteric artery?",
+     "opts": [
+      "anterior abdominal aorta, approximately L1, just below the celiac trunk",
+      "the aortic arch",
+      "the inferior mesenteric artery",
+      "the common hepatic artery"
+     ],
+     "a": 0,
+     "why": "Origin: anterior abdominal aorta, approximately L1, just below the celiac trunk."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "midgut"
+     ],
+     "sent": "Supplies the midgut, including most of the small intestine and proximal two-thirds of the transverse colon.",
+     "why": "The SMA supplies the midgut."
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "What does the inferior mesenteric artery supply?",
+     "opts": [
+      "the hindgut, including the distal one-third of the transverse colon, descending colon, sigmoid colon, and upper rectum",
+      "the foregut",
+      "the whole small intestine",
+      "the liver and spleen"
+     ],
+     "a": 0,
+     "why": "The IMA supplies the hindgut, including the distal one-third of the transverse colon, descending colon, sigmoid colon, and upper rectum."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "L3"
+     ],
+     "sent": "Origin: anterior abdominal aorta, approximately L3.",
+     "why": "The IMA arises from the anterior abdominal aorta, approximately L3."
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "Which is a common indication for mesenteric angiography?",
+     "opts": [
+      "Acute gastrointestinal bleeding",
+      "Routine chest screening",
+      "Dental assessment",
+      "Obstetric scanning"
+     ],
+     "a": 0,
+     "why": "Acute gastrointestinal bleeding is the first listed indication."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "selective embolization"
+     ],
+     "sent": "Therapeutic: allows selective embolization, vasodilator infusion, or other endovascular treatment.",
+     "why": "Therapeutic angiography allows selective embolization, vasodilator infusion, or other endovascular treatment."
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "Which baseline item is checked before the procedure?",
+     "opts": [
+      "Baseline vital signs",
+      "The patient's shoe size",
+      "The room temperature",
+      "The number of staff present"
+     ],
+     "a": 0,
+     "why": "Also check: Baseline vital signs."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "resuscitation equipment"
+     ],
+     "sent": "Availability of resuscitation equipment.",
+     "why": "The availability of resuscitation equipment is checked before the patient comes into the suite."
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "Which catheter is used for aortography?",
+     "opts": [
+      "Pigtail catheter",
+      "Cobra catheter",
+      "Simmons catheter",
+      "Microcatheter"
+     ],
+     "a": 0,
+     "why": "Pigtail catheter: Aortography."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Which catheter is used for selective visceral catheterization?",
+     "model": "Cobra catheter"
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "How does the patient lie on the angiography table?",
+     "opts": [
+      "supine",
+      "prone",
+      "on the right side",
+      "sitting"
+     ],
+     "a": 0,
+     "why": "Patient lies supine on the angiography table."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "detector"
+     ],
+     "sent": "Center the abdomen over the detector.",
+     "why": "The abdomen is centered over the detector."
+    }
+   ]
+  },
+  "9": {
+   "mcq": [
+    {
+     "q": "Which view is particularly useful for demonstrating the origins of the celiac trunk and SMA?",
+     "opts": [
+      "Lateral",
+      "AP (frontal)",
+      "RAO",
+      "LAO"
+     ],
+     "a": 0,
+     "why": "The lateral view is particularly useful for demonstrating the origins of the celiac trunk and SMA because of their anterior orientation from the abdominal aorta."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "branching pattern"
+     ],
+     "sent": "The AP view is useful for evaluating the branching pattern and distal mesenteric arterial circulation.",
+     "why": "The AP view evaluates the branching pattern and distal mesenteric arterial circulation."
+    }
+   ]
+  },
+  "10": {
+   "mcq": [
+    {
+     "q": "What does Step 1 identify?",
+     "opts": [
+      "the origins of the celiac trunk, SMA, and IMA",
+      "only the splenic artery",
+      "the portal vein only",
+      "the femoral artery"
+     ],
+     "a": 0,
+     "why": "Step 1: Identify the origins of the celiac trunk, SMA, and IMA."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "vessel origins"
+     ],
+     "sent": "Lateral imaging is particularly useful for identifying vessel origins.",
+     "why": "Lateral imaging is particularly useful for identifying vessel origins."
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "Which circulation is evaluated in Step 2?",
+     "opts": [
+      "the left gastric, splenic, and hepatic arterial circulation",
+      "the jejunal and ileal branches only",
+      "the sigmoid and superior rectal arteries",
+      "the coronary circulation"
+     ],
+     "a": 0,
+     "why": "Step 2 evaluates the left gastric, splenic, and hepatic arterial circulation."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "active extravasation"
+     ],
+     "sent": "Look for aneurysms, stenosis, abnormal vessels, and active extravasation.",
+     "why": "Step 2 looks for aneurysms, stenosis, abnormal vessels, and active extravasation."
+    }
+   ]
+  },
+  "12": {
+   "mcq": [
+    {
+     "q": "Which branches are evaluated in SMA angiography?",
+     "opts": [
+      "jejunal, ileal, colic, and ileocolic branches",
+      "left colic and sigmoid branches only",
+      "the hepatic arteries",
+      "the pedal arteries"
+     ],
+     "a": 0,
+     "why": "Step 3 evaluates jejunal, ileal, colic, and ileocolic branches."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "portal venous system"
+     ],
+     "sent": "Delayed images may demonstrate the portal venous system.",
+     "why": "Delayed images may demonstrate the portal venous system."
+    }
+   ]
+  },
+  "13": {
+   "mcq": [
+    {
+     "q": "What may improve visualization in IMA angiography?",
+     "opts": [
+      "An oblique projection",
+      "A lateral projection only",
+      "Magnification",
+      "Faster injection"
+     ],
+     "a": 0,
+     "why": "An oblique projection may improve visualization."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "collateral filling"
+     ],
+     "sent": "Look for collateral filling from the SMA.",
+     "why": "Step 4 looks for collateral filling from the SMA."
+    }
+   ]
+  },
+  "14": {
+   "mcq": [
+    {
+     "q": "What may be required in Step 5?",
+     "opts": [
+      "Additional selective or superselective imaging",
+      "A repeat of the whole aortogram only",
+      "Only a plain radiograph",
+      "Only a CT scan"
+     ],
+     "a": 0,
+     "why": "Step 5: Additional selective or superselective imaging may be required."
+    }
+   ]
+  },
+  "15": {
+   "mcq": [
+    {
+     "q": "What does completion angiography evaluate?",
+     "opts": [
+      "the treatment result and distal perfusion",
+      "the renal function",
+      "the patient's coagulation profile",
+      "the access site only"
+     ],
+     "a": 0,
+     "why": "Completion angiography evaluates the treatment result and distal perfusion."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "bleeding source"
+     ],
+     "sent": "Embolization may be performed if an appropriate bleeding source is identified.",
+     "why": "Embolization may be performed if an appropriate bleeding source is identified."
+    }
+   ]
+  },
+  "17": {
+   "mcq": [
+    {
+     "q": "What should be visible in the capillary phase?",
+     "opts": [
+      "Bowel wall and organ blush",
+      "The portal venous system",
+      "The main mesenteric arteries",
+      "Contrast extravasation"
+     ],
+     "a": 0,
+     "why": "Capillary phase: Bowel wall and organ blush."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "contrast extravasation"
+     ],
+     "sent": "In GI bleeding, look for contrast extravasation that persists or increases on subsequent images.",
+     "why": "In GI bleeding, look for contrast extravasation that persists or increases on subsequent images."
+    }
+   ]
+  },
+  "18": {
+   "mcq": [
+    {
+     "q": "What is a sign of active bleeding?",
+     "opts": [
+      "Contrast extravasation outside the vessel",
+      "Focal narrowing",
+      "Abrupt interruption of vessel opacification",
+      "A bowel wall blush"
+     ],
+     "a": 0,
+     "why": "Active bleeding shows contrast extravasation outside the vessel."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "later images"
+     ],
+     "sent": "Increasing contrast accumulation on later images.",
+     "why": "Increasing contrast accumulation on later images is a sign of active bleeding."
+    }
+   ]
+  },
+  "19": {
+   "mcq": [
+    {
+     "q": "How does arterial stenosis appear?",
+     "opts": [
+      "Focal or long-segment narrowing",
+      "Abrupt interruption of vessel opacification",
+      "A focal contrast-filled dilatation",
+      "Contrast extravasation outside the vessel"
+     ],
+     "a": 0,
+     "why": "Arterial stenosis: Focal or long-segment narrowing."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "long-segment narrowing"
+     ],
+     "sent": "Focal or long-segment narrowing.",
+     "why": "Stenosis is a focal or long-segment narrowing."
+    }
+   ]
+  },
+  "20": {
+   "mcq": [
+    {
+     "q": "What indicates arterial occlusion?",
+     "opts": [
+      "Abrupt interruption of vessel opacification",
+      "Focal or long-segment narrowing",
+      "A bowel wall blush",
+      "Contrast accumulation on later images"
+     ],
+     "a": 0,
+     "why": "Arterial occlusion: Abrupt interruption of vessel opacification."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "Collateral circulation"
+     ],
+     "sent": "Collateral circulation may be present.",
+     "why": "Collateral circulation may be present with arterial occlusion."
+    }
+   ]
+  },
+  "22": {
+   "mcq": [
+    {
+     "q": "Which feature belongs to a pseudoaneurysm?",
+     "opts": [
+      "Bulging, pulsatile mass",
+      "No mass",
+      "No bruit",
+      "Continuous bruit"
+     ],
+     "a": 0,
+     "why": "The comparison shows a pseudoaneurysm as a bulging, pulsatile mass with a systolic bruit."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "puncture site"
+     ],
+     "sent": "Hematoma at the puncture site.",
+     "why": "A hematoma at the puncture site is a vascular access complication."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Which vascular access complications are listed?",
+     "model": "Hematoma at the puncture site; Femoral artery pseudoaneurysm; Arteriovenous fistula"
+    }
+   ]
+  },
+  "23": {
+   "mcq": [
+    {
+     "q": "What can non-target embolization of intestinal arteries cause?",
+     "opts": [
+      "serious bowel ischemia",
+      "A contrast reaction",
+      "A retroperitoneal hemorrhage",
+      "An access-site infection"
+     ],
+     "a": 0,
+     "why": "Non-target embolization of intestinal arteries can cause serious bowel ischemia."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "dissection"
+     ],
+     "sent": "Arterial dissection.",
+     "why": "Arterial dissection is a catheter-related complication."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does ALARA stand for?",
+     "model": "As Low As Reasonably Achievable"
+    }
+   ]
+  },
+  "24": {
+   "mcq": [
+    {
+     "q": "Which measure restricts the X-ray field?",
+     "opts": [
+      "Use collimation to restrict the X-ray field",
+      "Use last-image hold",
+      "Wear appropriate lead protection",
+      "Position the detector close to the patient"
+     ],
+     "a": 0,
+     "why": "Important measures include using collimation to restrict the X-ray field."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "detector"
+     ],
+     "sent": "Position the detector close to the patient.",
+     "why": "The detector is positioned close to the patient as a radiation protection measure."
+    }
+   ]
+  },
+  "25": {
+   "mcq": [
+    {
+     "q": "What should be monitored at the access site?",
+     "opts": [
+      "Bleeding, swelling, hematoma",
+      "Blood pressure, pulse, oxygen saturation",
+      "Pulses, skin color, temperature",
+      "New or worsening pain"
+     ],
+     "a": 0,
+     "why": "Access site: Bleeding, swelling, hematoma."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "retroperitoneal bleeding"
+     ],
+     "sent": "Monitor for retroperitoneal bleeding.",
+     "why": "The technologist monitors for retroperitoneal bleeding after the procedure."
+    }
+   ]
+  },
+  "26": {
+   "mcq": [
+    {
+     "q": "Which item is on the mesenteric angiography checklist?",
+     "opts": [
+      "Obtain mask images before DSA",
+      "Prescribe the embolization material",
+      "Choose the catheter shape",
+      "Decide the treatment plan"
+     ],
+     "a": 0,
+     "why": "The checklist includes obtaining mask images before DSA."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Complete the sentence.",
+     "a": [
+      "radiation dose"
+     ],
+     "sent": "Monitor contrast volume and radiation dose",
+     "why": "The checklist includes monitoring contrast volume and radiation dose."
+    }
+   ]
+  }
  }
 };
