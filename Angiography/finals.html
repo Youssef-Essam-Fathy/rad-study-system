@@ -297,6 +297,10 @@ body.focus-mode{overflow:hidden}
 .focus-done .fc-actions{margin-top:6px}
 @media(max-width:600px){.focus-clock{font-size:1.5rem}.focus-top{padding:12px 14px}.focus-progress{top:64px}}
 
+.mobile-lessons{display:none}
+@media(max-width:900px){.mobile-lessons{display:block}}
+.burger-btn{display:inline-flex;align-items:center;justify-content:center}
+
 .slide-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:14px 0 10px;flex-wrap:wrap}
 .slide-count{font-size:.82rem;color:var(--muted)}
 .slide-title{font-weight:650;font-size:.94rem;direction:ltr;text-align:left;color:var(--text2)}
@@ -318,10 +322,11 @@ body.focus-mode{overflow:hidden}
 .lesson-link[disabled]{opacity:.55;cursor:default}
 @media(max-width:760px){.slide-frame{padding:6px}}
 </style></head><body>
-<header class="topbar"><div class="brand-group"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><g fill="#5fc4b6"><path d="M12 12 L12 2 A10 10 0 0 1 20.66 7 Z"/><path d="M12 12 L20.66 17 A10 10 0 0 1 12 22 Z"/><path d="M12 12 L3.34 17 A10 10 0 0 1 3.34 7 Z"/></g><circle cx="12" cy="12" r="2.2" fill="#eea236"/></svg></span><span>Study System</span></a></div><div class="toolbar"><a class="tool-btn" id="midtermLink" href="angiography.html" data-ar="الميدترم — خلص" data-en="Midterm — finished">Midterm — finished</a><a class="tool-btn" id="homeLink" href="../index.html" data-ar="كل المواد" data-en="All subjects">All subjects</a><button class="tool-btn" id="languageBtn" type="button">العربية</button></div></header>
+<header class="topbar"><div class="brand-group"><button class="tool-btn burger-btn" id="railToggle" type="button" aria-label="Course path" aria-expanded="false">☰</button><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><g fill="#5fc4b6"><path d="M12 12 L12 2 A10 10 0 0 1 20.66 7 Z"/><path d="M12 12 L20.66 17 A10 10 0 0 1 12 22 Z"/><path d="M12 12 L3.34 17 A10 10 0 0 1 3.34 7 Z"/></g><circle cx="12" cy="12" r="2.2" fill="#eea236"/></svg></span><span>Study System</span></a></div><div class="toolbar"><a class="tool-btn" id="midtermLink" href="angiography.html" data-ar="الميدترم — خلص" data-en="Midterm — finished">Midterm — finished</a><a class="tool-btn" id="homeLink" href="../index.html" data-ar="كل المواد" data-en="All subjects">All subjects</a><button class="tool-btn" id="languageBtn" type="button">العربية</button></div></header>
 <main class="shell">
+<div class="rail-backdrop" id="railBackdrop"></div>
 <section class="hero"><div class="hero-copy"><p class="eyebrow" data-ar="فاينال تصوير الأوعية" data-en="Angiography finals">Angiography finals</p><h1 data-ar="فاينال تصوير الأوعية" data-en="Angiography finals">Angiography finals</h1><p data-ar="المحاضرات سلايد سلايد: صورة السلايد، وتحتها الشرح بالصوت — عربي وإنجليزي — وبعدها أسئلة MCQ بالإنجليزي على المحاضرة وعلى السلايدات نفسها." data-en="Lecture by lecture, slide by slide: the slide image, its voice explanation underneath — Arabic and English — then English MCQs on the lecture and on the slides themselves.">Lecture by lecture, slide by slide: the slide image, its voice explanation underneath — Arabic and English — then English MCQs on the lecture and on the slides themselves.</p><div class="stats"><div class="stat"><strong id="numLectures">8</strong><span data-ar="محاضرات" data-en="Lectures">Lectures</span></div><div class="stat"><strong id="numSlides">0</strong><span data-ar="سلايد جاهز" data-en="Slides ready">Slides ready</span></div><div class="stat"><strong id="numQuestions">0</strong><span data-ar="سؤال جاهز" data-en="Questions ready">Questions ready</span></div></div><div class="progressline"><div class="progressbar" aria-label="Finals progress"><span id="progressFill"></span></div><small id="saveStatus" data-ar="التقدم محفوظ على الجهاز" data-en="Progress saved on this device">Progress saved on this device</small></div></div><div class="hero-art" aria-hidden="true"><div class="scan-figure"><span class="scan-ray"></span><span class="scan-core"></span></div></div></section>
-<div class="content-grid"><aside class="rail" id="rail" aria-label="Final lectures"></aside><section class="main-panel"><label class="footer" for="lectureSelect" data-ar="اختر محاضرة" data-en="Choose a lecture">Choose a lecture</label><select class="mobile-select" id="lectureSelect" aria-label="Final lectures"></select><div id="lecturePanel"></div><div class="notice info" data-ar="الصوت متولّد من شرح المحاضرة نفسها، والمصطلحات الطبية متسابة بالإنجليزي زي ما في السلايدات. الأسئلة كلها MCQ بالإنجليزي وبتتصحح آليًا." data-en="The audio is generated from the lecture content itself, and medical terms stay in English as they appear on the slides. All questions are English MCQs and are graded automatically.">The audio is generated from the lecture content itself, and medical terms stay in English as they appear on the slides. All questions are English MCQs and are graded automatically.</div><div class="notice" data-ar="المحتوى متسحب من ملفات المحاضرات الأصلية، والصور هي السلايدات نفسها." data-en="Content is taken from the original lecture files; the images are the slides themselves.">Content is taken from the original lecture files; the images are the slides themselves.</div><div class="footer"><span data-ar="الفاينال — تصوير الأوعية. سلايدات وصوت وأسئلة مبنية على ملفات المحاضرات الأصلية." data-en="Finals — Angiography. Slides, voice explanations and MCQs built from the original lecture files.">Finals — Angiography. Slides, voice explanations and MCQs built from the original lecture files.</span></div></section></div>
+<div class="content-grid"><aside class="rail" id="rail" aria-label="Final lectures"></aside><section class="main-panel"><div class="mobile-lessons"><label class="footer" for="lectureSelect" data-ar="اختر محاضرة" data-en="Choose a lecture">Choose a lecture</label><select class="mobile-select" id="lectureSelect" aria-label="Final lectures"></select></div><div id="lecturePanel"></div><div class="notice info" data-ar="الصوت متولّد من شرح المحاضرة نفسها، والمصطلحات الطبية متسابة بالإنجليزي زي ما في السلايدات. الأسئلة كلها MCQ بالإنجليزي وبتتصحح آليًا." data-en="The audio is generated from the lecture content itself, and medical terms stay in English as they appear on the slides. All questions are English MCQs and are graded automatically.">The audio is generated from the lecture content itself, and medical terms stay in English as they appear on the slides. All questions are English MCQs and are graded automatically.</div><div class="notice" data-ar="المحتوى متسحب من ملفات المحاضرات الأصلية، والصور هي السلايدات نفسها." data-en="Content is taken from the original lecture files; the images are the slides themselves.">Content is taken from the original lecture files; the images are the slides themselves.</div><div class="footer"><span data-ar="الفاينال — تصوير الأوعية. سلايدات وصوت وأسئلة مبنية على ملفات المحاضرات الأصلية." data-en="Finals — Angiography. Slides, voice explanations and MCQs built from the original lecture files.">Finals — Angiography. Slides, voice explanations and MCQs built from the original lecture files.</span></div></section></div>
 </main>
 <script src="Finals/finals-data.js"></script>
 <script>
@@ -357,14 +362,16 @@ function applyLang(){
   document.title=lang==='ar'?'الفاينال — تصوير الأوعية':'Finals — Angiography';
 }
 
+function setRail(open){document.body.classList.toggle('rail-open',open);const b=$('#railToggle');if(b)b.setAttribute('aria-expanded',open?'true':'false')}
 function renderRail(){
-  $('#rail').innerHTML=`<p class="rail-title">${esc(t().railTitle)}</p>`+FINALS.lectures.map(l=>{
+  $('#rail').innerHTML=`<button class="rail-close" id="railClose" type="button" aria-label="Close">✕</button><p class="rail-title">${esc(t().railTitle)}</p>`+FINALS.lectures.map(l=>{
     const soon=l.status!=='ready';
     const state=soon?t().soon:(store.done[l.n]?`${store.done[l.n].pct}%`:t().ready);
     const name=lang==='ar'?l.titleAr:l.titleEn;
     return `<button class="lesson-link ${l.n===cur.lecture?'active':''}" data-open="${l.n}" ${soon?'disabled aria-disabled="true"':''}><span class="lesson-num">${String(l.n).padStart(2,'0')}</span><span class="lesson-name">${esc(name)}</span><span class="lesson-state">${esc(state)}</span></button>`;
   }).join('');
-  $('#rail').querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>{const n=+b.dataset.open;const lec=FINALS.lectures.find(x=>x.n===n);if(lec.status!=='ready')return;cur.lecture=n;cur.slide=1;renderLecture();renderRail()}));
+  $('#rail').querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>{const n=+b.dataset.open;const lec=FINALS.lectures.find(x=>x.n===n);if(lec.status!=='ready')return;cur.lecture=n;cur.slide=1;renderLecture();renderRail();setRail(false)}));
+  $('#railClose')?.addEventListener('click',()=>setRail(false));
   const sel=$('#lectureSelect');
   sel.innerHTML=FINALS.lectures.map(l=>`<option value="${l.n}" ${l.n===cur.lecture?'selected':''} ${l.status!=='ready'?'disabled':''}>${String(l.n).padStart(2,'0')}. ${esc(lang==='ar'?l.titleAr:l.titleEn)}${l.status!=='ready'?' — '+esc(t().soon):''}</option>`).join('');
   sel.onchange=()=>{const n=+sel.value;const lec=FINALS.lectures.find(x=>x.n===n);if(lec.status!=='ready')return;cur.lecture=n;cur.slide=1;renderLecture();renderRail()};
@@ -483,6 +490,9 @@ function grade(e){
 }
 
 $('#languageBtn').addEventListener('click',()=>{lang=lang==='ar'?'en':'ar';track=lang;try{localStorage.setItem('study-system:lang',lang)}catch(e){}applyLang();renderRail();renderLecture()});
+$('#railToggle')?.addEventListener('click',()=>setRail(!document.body.classList.contains('rail-open')));
+$('#railBackdrop')?.addEventListener('click',()=>setRail(false));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')setRail(false)});
 applyLang();renderRail();renderLecture();
 </script>
 </body></html>
