@@ -1754,5 +1754,237 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   }
+ },
+ "7": {
+  "1": {
+   "mcq": [
+    {
+     "q": "Conventional cerebral angiography is catheter-based X-ray imaging of what?",
+     "opts": [
+      "The arteries supplying the brain and head/neck",
+      "The coronary arteries",
+      "The renal arteries",
+      "The lower limb arteries"
+     ],
+     "a": 0,
+     "why": "Conventional cerebral angiography is catheter-based X-ray imaging of the arteries supplying the brain and head/neck."
+    }
+   ],
+   "fill": [
+    {
+     "q": "DSA improves visualization of vessels by subtracting background structures such as bone and ______ tissue.",
+     "a": [
+      "soft"
+     ],
+     "sent": "DSA improves visualization of vessels by subtracting background structures such as bone and soft tissue.",
+     "why": "The closing line of the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does cerebral angiography commonly use?",
+     "model": "Fluoroscopy; Digital subtraction angiography (DSA); Selective arterial catheterization; Iodinated contrast media; High-resolution flat-panel detector systems"
+    }
+   ]
+  },
+  "2": {
+   "mcq": [
+    {
+     "q": "Which of these is an indication for cerebral angiography?",
+     "opts": [
+      "Intracranial aneurysm evaluation",
+      "Renal artery stenosis",
+      "Lower limb claudication",
+      "Coronary artery disease"
+     ],
+     "a": 0,
+     "why": "Cerebral angiography may be used for: Intracranial aneurysm evaluation; Arteriovenous malformation (AVM); Dural arteriovenous fistula; Arterial stenosis or occlusion; Collateral circulation assessment; Vasospasm; Vascular malformations; Preoperative vascular mapping; Evaluation following selected cerebrovascular events; Guidance of endovascular treatment"
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the uses of cerebral angiography.",
+     "model": "Intracranial aneurysm evaluation; Arteriovenous malformation (AVM); Dural arteriovenous fistula; Arterial stenosis or occlusion; Collateral circulation assessment; Vasospasm; Vascular malformations; Preoperative vascular mapping; Evaluation following selected cerebrovascular events; Guidance of endovascular treatment"
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "Why is biplane angiography commonly used in neuroangiography?",
+     "opts": [
+      "Simultaneous projections can provide important spatial information",
+      "It removes the need for contrast",
+      "It replaces the detector",
+      "It removes the need for radiation protection"
+     ],
+     "a": 0,
+     "why": "Biplane angiography is commonly used in neuroangiography because simultaneous projections can provide important spatial information and may reduce procedure time and contrast requirements."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does a modern neuroangiography room generally include?",
+     "model": "Fixed angiographic X-ray system; Flat-panel detector; Fluoroscopy; Digital subtraction angiography; Roadmapping capability; Image-storage/archiving system; Injection system; Pressure monitoring; Patient monitoring equipment; Radiation-protection equipment"
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "Which of these is part of the technologist's contribution?",
+     "opts": [
+      "Selection of appropriate imaging programs",
+      "Performing vascular manipulation",
+      "Prescribing medication",
+      "Obtaining informed consent"
+     ],
+     "a": 0,
+     "why": "The technologist contributes to: Room preparation; Equipment and detector preparation; Patient positioning; Sterile-field support; DSA acquisition; Selection of appropriate imaging programs; Contrast-injector preparation according to the physician's protocol; Image processing; Image-quality assessment; Radiation-dose monitoring; Documentation and image archiving; Patient safety and communication"
+    }
+   ],
+   "essay": [
+    {
+     "q": "Within what does the technologist work?",
+     "model": "The technologist works within institutional policy, scope of practice, and the supervising physician's protocol."
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "Who obtains the informed consent, according to the slide?",
+     "opts": [
+      "The responsible clinician",
+      "The technologist",
+      "The receptionist",
+      "The patient's relative"
+     ],
+     "a": 0,
+     "why": "Confirm informed consent has been obtained by the responsible clinician."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the patient preparation steps before the examination.",
+     "model": "Confirm patient identity; Confirm the requested examination and clinical indication; Review relevant history and previous imaging; Check allergies/adverse reactions according to institutional policy; Review renal function and other required laboratory information according to local policy; Establish appropriate IV access when required; Confirm informed consent has been obtained by the responsible clinician; Explain the examination to the patient; Remove metallic objects from the imaging field; Establish appropriate monitoring"
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "What is a major cause of subtraction artifacts?",
+     "opts": [
+      "Patient motion",
+      "Tight collimation",
+      "A good mask image",
+      "A low frame rate"
+     ],
+     "a": 0,
+     "why": "Patient motion is a major cause of subtraction artifacts."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the typical positioning.",
+     "model": "Patient supine; Head positioned straight and immobilized; Midline aligned with the detector; Avoid unnecessary head rotation; Ensure the area of interest is centered within the detector"
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "Which of these is checked before acquisition?",
+     "opts": [
+      "Mask-image quality",
+      "Room temperature",
+      "Detector brand",
+      "Contrast bottle colour"
+     ],
+     "a": 0,
+     "why": "Check: Head position; Detector position; Field of view; Collimation; Immobilization; Mask-image quality"
+    }
+   ],
+   "essay": [
+    {
+     "q": "List what is checked before acquisition.",
+     "model": "Head position; Detector position; Field of view; Collimation; Immobilization; Mask-image quality"
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "What is the basic concept sequence for catheter-based vascular access?",
+     "opts": [
+      "Vascular access → guidewire/catheter navigation → selective vessel catheterization → contrast injection → DSA acquisition",
+      "Contrast injection → vascular access → DSA acquisition",
+      "DSA acquisition → vascular access → contrast injection",
+      "Selective vessel catheterization → vascular access → contrast injection"
+     ],
+     "a": 0,
+     "why": "Vascular access → guidewire/catheter navigation → selective vessel catheterization → contrast injection → DSA acquisition"
+    }
+   ],
+   "essay": [
+    {
+     "q": "Who performs the specific access technique, catheter selection, and vascular manipulation?",
+     "model": "The specific access technique, catheter selection, and vascular manipulation are performed by the appropriately trained physician/operator."
+    }
+   ]
+  },
+  "9": {
+   "mcq": [
+    {
+     "q": "When is the mask image obtained?",
+     "opts": [
+      "Before contrast",
+      "After contrast",
+      "After subtraction",
+      "After archiving"
+     ],
+     "a": 0,
+     "why": "Mask image: Obtained before contrast. Represents the background anatomy."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Bone is largely ______.",
+     "a": [
+      "removed"
+     ],
+     "sent": "Bone is largely removed.",
+     "why": "One of the results of subtraction on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What are the two principal image sets obtained in DSA?",
+     "model": "1. Mask image; 2. Contrast images"
+    }
+   ]
+  },
+  "10": {
+   "mcq": [
+    {
+     "q": "What comes right after acquiring the mask in the DSA acquisition sequence?",
+     "opts": [
+      "Inject contrast",
+      "Acquire the venous phase",
+      "Review subtraction images",
+      "Archive diagnostic images"
+     ],
+     "a": 0,
+     "why": "Acquire mask → Inject contrast → Acquire arterial phase"
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the simplified DSA acquisition sequence.",
+     "model": "Position patient; Select vessel/projection; Acquire mask; Inject contrast; Acquire arterial phase; Acquire capillary/parenchymal phase; Acquire venous phase; Review subtraction images; Archive diagnostic images"
+    }
+   ]
+  }
  }
 };
