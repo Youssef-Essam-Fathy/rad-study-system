@@ -329,6 +329,12 @@ body.overlay-open{overflow:hidden}
 .track-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:9px}
 .track-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 14px;font-size:.8rem;color:var(--text2)}
 .track-btn.active{background:var(--teal);color:#fff;border-color:var(--teal)}
+.speed-row{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:8px}
+.speed-label{font-size:.78rem;color:var(--muted);margin-inline-end:2px}
+.speed-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 11px;font-size:.76rem;color:var(--text2);cursor:pointer;line-height:1.25;font-variant-numeric:tabular-nums}
+.speed-btn:hover{background:#f2f7f7}
+.speed-btn.active{background:var(--teal);color:#fff;border-color:var(--teal)}
+@media(max-width:600px){.speed-btn{padding:4px 9px;font-size:.72rem}}
 .autoplay-label{font-size:.78rem;color:var(--muted);display:flex;align-items:center;gap:6px;margin-inline-start:6px}
 .q-figure{margin:0 0 12px;max-width:540px}
 .q-figure img{width:100%;border:1px solid var(--line);border-radius:6px;display:block}
@@ -354,12 +360,12 @@ try{const raw=localStorage.getItem(KEY);if(raw){const p=JSON.parse(raw);if(p&&ty
 function save(){try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}}
 const TXT={
  en:{ready:'Ready',soon:'Coming soon',railTitle:'Final lectures',slides:'Slides and audio',slidesNote:'Slide image with its voice explanation underneath',
-     slideOf:(n,t)=>`Slide ${n} of ${t}`,prev:'Previous slide',next:'Next slide',openImg:'Open full size',autoNext:'Play next automatically',
+     slideOf:(n,t)=>`Slide ${n} of ${t}`,prev:'Previous slide',next:'Next slide',openImg:'Open full size',autoNext:'Play next automatically',speed:'Speed',
      explanation:'Explanation',trackAr:'عربي',trackEn:'English',objectives:'You will be able to',source:'Source',lectureOf:(n,t)=>`Lecture ${n} / ${t}`,
      quiz:'Lecture quiz',quizNote:'English MCQs — auto-graded, with explanations',submit:'Check answers',retry:'Retry',graded:'Graded',
      answerAll:'Answer all the questions first.',soonNotice:'This lecture is not published yet.',lastScore:(g,t,p)=>`Last score: ${g}/${t} · ${p}%`,saved:'Progress saved on this device'},
  ar:{ready:'متاح',soon:'قريبًا',railTitle:'محاضرات الفاينال',slides:'السلايدات والصوت',slidesNote:'صورة السلايد، وتحتها الشرح بالصوت',
-     slideOf:(n,t)=>`سلايد ${n} من ${t}`,prev:'السلايد اللي فات',next:'السلايد اللي بعده',openImg:'افتح الصورة بحجمها',autoNext:'شغّل اللي بعده لوحده',
+     slideOf:(n,t)=>`سلايد ${n} من ${t}`,prev:'السلايد اللي فات',next:'السلايد اللي بعده',openImg:'افتح الصورة بحجمها',autoNext:'شغّل اللي بعده لوحده',speed:'السرعة',
      explanation:'الشرح',trackAr:'عربي',trackEn:'English',objectives:'هنخرج بإيه',source:'المرجع',lectureOf:(n,t)=>`المحاضرة ${n} / ${t}`,
      quiz:'أسئلة المحاضرة',quizNote:'English MCQs — auto-graded, with explanations',submit:'صحّح الأسئلة',retry:'أعد الأسئلة',graded:'تم التصحيح',
      answerAll:'جاوب على كل الأسئلة الأول.',soonNotice:'المحاضرة دي لسه متنزّلتش.',lastScore:(g,t,p)=>`آخر نتيجة: ${g}/${t} · ${p}%`,saved:'التقدم محفوظ على الجهاز'}};
@@ -420,6 +426,7 @@ function renderLecture(){
       <strong id="trackLabel">${esc(t().explanation)}</strong>
       <div class="la-player"><button class="la-play" id="playBtn" type="button" aria-label="Play">▶</button><div class="la-track" id="trackBar"><span class="la-fill" id="trackFill"></span></div><span class="la-time" id="trackTime">0:00</span></div>
       <div class="track-row"><button class="track-btn" type="button" data-track="ar">عربي</button><button class="track-btn" type="button" data-track="en">English</button><label class="autoplay-label"><input type="checkbox" id="autoNext"> ${esc(t().autoNext)}</label></div>
+      <div class="speed-row" id="speedRow"><span class="speed-label">${esc(t().speed)}</span><button class="speed-btn" type="button" data-rate="0.75" aria-label="0.75×">0.75×</button><button class="speed-btn" type="button" data-rate="1" aria-label="1×">1×</button><button class="speed-btn" type="button" data-rate="1.25" aria-label="1.25×">1.25×</button><button class="speed-btn" type="button" data-rate="1.5" aria-label="1.5×">1.5×</button><button class="speed-btn" type="button" data-rate="2" aria-label="2×">2×</button></div>
     </div></div>
     <p class="slide-caption" id="slideCaption"></p>
     <div class="slide-nav"><button class="secondary" id="prevSlide" type="button">${esc(t().prev)}</button><button class="primary" id="nextSlide" type="button">${esc(t().next)}</button><button class="secondary" id="slideFull" type="button">${esc(t().openImg)}</button></div>
@@ -436,8 +443,10 @@ function renderLecture(){
   $('#prevSlide').addEventListener('click',()=>go(cur.slide-1));
   $('#nextSlide').addEventListener('click',()=>go(cur.slide+1));
   document.querySelectorAll('.track-btn').forEach(b=>b.addEventListener('click',()=>{const wasPlaying=!AUD.paused;track=b.dataset.track;renderSlide();if(wasPlaying)AUD.play().catch(()=>{})}));
+  document.querySelectorAll('.speed-btn').forEach(b=>b.addEventListener('click',()=>{setRate(parseFloat(b.dataset.rate))}));
   $('#playBtn').addEventListener('click',togglePlay);
   $('#trackBar').addEventListener('click',seek);
+  applyRate();
   AUD.addEventListener('timeupdate',paintTime);
   AUD.addEventListener('loadedmetadata',paintTime);
   AUD.addEventListener('ended',()=>{if($('#autoNext').checked)go(cur.slide+1,true);else paintTime()});
@@ -445,6 +454,14 @@ function renderLecture(){
 
 const AUD=new Audio();
 AUD.preload='none';
+const RATE_KEY='study-system:finals:rate';
+const RATES=[0.75,1,1.25,1.5,2];
+let rate=(function(){try{const r=parseFloat(localStorage.getItem(RATE_KEY));if(RATES.indexOf(r)>=0)return r}catch(e){}return 1})();
+function applyRate(){
+  AUD.playbackRate=rate;AUD.defaultPlaybackRate=rate;
+  document.querySelectorAll('.speed-btn').forEach(b=>b.classList.toggle('active',Math.abs(parseFloat(b.dataset.rate)-rate)<0.001));
+}
+function setRate(r){if(RATES.indexOf(r)<0)return;rate=r;try{localStorage.setItem(RATE_KEY,String(r))}catch(e){}applyRate();paintTime()}
 function togglePlay(){if(AUD.paused)AUD.play().catch(()=>{});else AUD.pause()}
 function paintTime(){
   const d=AUD.duration||0,c=AUD.currentTime||0;
@@ -464,6 +481,7 @@ function renderSlide(){
   const img=$('#slideImg');img.src=s.img;img.alt=`Slide ${s.n}: ${s.titleEn}`;
   $('#slideCaption').textContent=lang==='ar'?s.captionAr:s.captionEn;
   AUD.src=track==='ar'?s.audioAr:s.audioEn;
+  applyRate();
   document.querySelectorAll('.track-btn').forEach(b=>b.classList.toggle('active',b.dataset.track===track));
   const ov=$('#slideOverlayImg'); if(ov&&!$('#slideOverlay').hidden) ov.src=s.img;
   $('#prevSlide').disabled=cur.slide===1;
