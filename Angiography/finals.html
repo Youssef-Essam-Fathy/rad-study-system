@@ -1,0 +1,250 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>الفاينال — تصوير الأوعية</title><style>
+:root{--ink:#16232d;--ink2:#22343f;--paper:#edf3f3;--white:#fbfdfc;--line:#d6e0df;--muted:#62727a;--teal:#2f9d96;--teal2:#b7e3db;--amber:#efb657;--red:#bd5748;--good:#287d61;--shadow:0 18px 50px rgba(9,25,33,.09);--serif:Georgia,'Times New Roman',serif;--sans:'Aptos','Segoe UI','Noto Sans Arabic',Tahoma,system-ui,sans-serif}
+*{box-sizing:border-box}html{background:var(--paper);color:var(--ink);font-family:var(--sans)}body{margin:0;min-height:100vh;background:var(--paper)}button,input,textarea{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--amber);outline-offset:3px}a{color:inherit}.topbar{height:68px;background:var(--ink);color:#f7fbfa;display:flex;align-items:center;justify-content:space-between;padding:0 max(20px,calc((100vw - 1440px)/2));position:sticky;top:0;z-index:10}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;letter-spacing:.01em}.brand-mark{width:30px;height:30px;border:1px solid #65c2b5;border-radius:50%;position:relative;display:inline-block}.brand-mark:before,.brand-mark:after{content:'';position:absolute;background:#65c2b5}.brand-mark:before{width:1px;height:22px;top:3px;left:14px}.brand-mark:after{height:1px;width:22px;top:14px;left:3px}.toolbar{display:flex;gap:8px;align-items:center}.tool-btn{border:1px solid rgba(255,255,255,.23);color:#f7fbfa;background:transparent;border-radius:7px;padding:9px 13px;font-size:.88rem}.tool-btn:hover{background:rgba(255,255,255,.1)}.shell{max-width:1440px;margin:0 auto;padding:28px 24px 60px}.hero{background:var(--ink);color:#edf7f5;min-height:210px;border-radius:5px;display:grid;grid-template-columns:minmax(0,1fr) 270px;align-items:center;gap:28px;padding:30px 42px;position:relative;overflow:hidden}.hero:after{content:'';position:absolute;right:100px;top:-105px;width:360px;height:360px;border:1px solid rgba(93,191,177,.32);border-radius:50%;box-shadow:0 0 0 28px rgba(93,191,177,.05),0 0 0 62px rgba(93,191,177,.04),0 0 0 96px rgba(93,191,177,.025)}[dir=rtl] .hero:after{right:auto;left:100px}.hero-copy{position:relative;z-index:1;max-width:760px}.eyebrow{color:var(--teal2);font-size:.82rem;letter-spacing:.08em;margin:0 0 11px}.hero h1{font-family:var(--serif);font-size:clamp(2rem,4vw,3rem);line-height:1.08;max-width:18ch;margin:0 0 12px;font-weight:500}.hero p{color:#cfdddc;line-height:1.6;max-width:66ch;margin:0}.hero-art{position:relative;z-index:1;display:flex;justify-content:center}.scan-figure{width:170px;height:170px;border-radius:50%;border:1px solid rgba(108,204,191,.65);display:grid;place-items:center;position:relative;background:radial-gradient(circle,rgba(57,155,146,.14) 0 30%,transparent 31%)}.scan-figure:before,.scan-figure:after{content:'';position:absolute;border-radius:50%;border:1px dashed rgba(190,229,222,.55)}.scan-figure:before{inset:17px}.scan-figure:after{inset:40px}.scan-core{width:31px;height:31px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 10px rgba(239,182,87,.16)}.scan-ray{position:absolute;width:1px;height:70px;background:linear-gradient(transparent,var(--teal2),transparent);transform-origin:bottom;bottom:50%;left:50%;transform:rotate(45deg)}.stats{display:grid;grid-template-columns:repeat(3,minmax(110px,1fr));gap:0;max-width:610px;margin-top:20px;border-top:1px solid rgba(255,255,255,.17);padding-top:14px}.stat{padding-inline:18px;border-inline-start:1px solid rgba(255,255,255,.16)}.stat:first-child{padding-inline-start:0;border:0}.stat strong{display:block;font-size:1.4rem;font-weight:600;color:#fff}.stat span{color:#b8c8c8;font-size:.82rem}.content-grid{display:grid;grid-template-columns:minmax(255px,310px) minmax(0,1fr);gap:22px;margin-top:22px;align-items:start}.rail{background:#e3eceb;border:1px solid var(--line);padding:17px 14px;position:sticky;top:86px;max-height:calc(100vh - 104px);overflow:auto}.rail-title{font-size:.83rem;color:var(--muted);margin:0 8px 12px}.lesson-link{width:100%;border:0;background:transparent;text-align:inherit;display:flex;gap:12px;align-items:flex-start;padding:11px 9px;border-radius:4px;color:var(--ink);line-height:1.35}.lesson-link:hover{background:#d6e4e3}.lesson-link.active{background:var(--ink);color:#fff}.lesson-num{font-variant-numeric:tabular-nums;font-size:.78rem;color:var(--teal);min-width:22px;padding-top:1px}.lesson-link.active .lesson-num{color:var(--amber)}.lesson-name{font-size:.9rem;flex:1}.lesson-state{font-size:.7rem;color:var(--muted);white-space:nowrap}.lesson-link.active .lesson-state{color:#c9d7d7}.main-panel{min-width:0}.lesson-head{background:var(--white);padding:27px 31px 24px;border:1px solid var(--line);box-shadow:var(--shadow)}.lesson-kicker{font-size:.8rem;color:var(--teal);margin:0 0 8px}.lesson-head h2{font-family:var(--serif);font-weight:500;font-size:clamp(1.65rem,3vw,2.25rem);margin:0 0 12px;line-height:1.18}.summary{font-size:1.03rem;line-height:1.75;max-width:76ch;margin:0;color:#334750}.objectives{display:flex;flex-wrap:wrap;gap:8px;margin-top:17px}.objective{border:1px solid #d7e6e3;background:#f1f8f6;color:#2c5e59;padding:7px 10px;font-size:.82rem;border-radius:2px}.evidence-wrap{margin-top:16px}.evidence-wrap summary{cursor:pointer;color:#306a65;font-weight:600;font-size:.9rem;padding:7px 0}.evidence{background:#f0f5f5;border-inline-start:3px solid var(--teal);padding:12px 14px;margin:9px 0;line-height:1.6}.evidence cite{display:block;color:var(--muted);font-size:.76rem;font-style:normal;margin-bottom:5px}.evidence p{margin:0;max-width:90ch;font-size:.9rem;direction:ltr;text-align:left}.quiz-panel{background:var(--white);border:1px solid var(--line);margin-top:18px;padding:24px 30px;box-shadow:var(--shadow)}.section-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:5px}.section-heading h3{font-size:1.22rem;margin:0}.section-heading p{font-size:.8rem;color:var(--muted);margin:0}.question{padding:18px 0;border-bottom:1px solid #e6eded}.question:last-of-type{border:0}.q-meta{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:.75rem;margin-bottom:8px}.q-type{border-radius:2px;padding:3px 7px;background:#e7f3f0;color:#27756c}.question h4{margin:0 0 11px;font-size:1rem;line-height:1.5}.options{display:grid;gap:7px}.option{display:flex;align-items:flex-start;gap:9px;padding:8px 10px;border:1px solid #e0e9e8;border-radius:3px;line-height:1.45}.option:hover{background:#f4f9f8}.option input{accent-color:var(--teal);margin-top:4px}.answer-input,.essay-input{width:100%;border:1px solid #cbd8d7;border-radius:3px;padding:10px 12px;background:#fff;min-height:44px;color:var(--ink)}.essay-input{min-height:105px;resize:vertical}.feedback{margin-top:8px;padding:10px 12px;border-inline-start:3px solid var(--teal);background:#edf7f4;font-size:.88rem;line-height:1.55}.feedback.wrong{border-color:var(--red);background:#fbefec}.feedback small{display:block;color:var(--muted);margin-top:4px}.check-row{display:flex;align-items:center;gap:12px;margin-top:18px;flex-wrap:wrap}.primary{border:0;background:var(--teal);color:#fff;border-radius:3px;padding:10px 16px;font-weight:650}.primary:hover{background:#237f79}.secondary{border:1px solid var(--line);background:#fff;color:var(--ink);padding:9px 13px;border-radius:3px}.score{color:var(--good);font-weight:700}.score.low{color:var(--red)}.progressline{display:flex;align-items:center;gap:12px;margin-top:15px}.progressbar{height:7px;background:#dbe5e4;flex:1;position:relative}.progressbar span{display:block;height:100%;background:var(--teal);width:0}.progressline small{color:var(--muted);white-space:nowrap}.notice{background:#fff7e7;border:1px solid #f3dfb7;color:#755c2d;padding:12px 14px;line-height:1.5;margin-top:18px;font-size:.86rem}.notice.info{background:#eaf4f3;border-color:#d2e5e2;color:#325a57}.footer{margin-top:20px;color:var(--muted);font-size:.8rem;line-height:1.5}.file-list{display:grid;gap:6px;margin-top:8px}.file-link{font-size:.84rem;color:#2f6c68}.empty{padding:30px;background:var(--white);border:1px solid var(--line);color:var(--muted)}.index-subject{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(170px,.7fr) auto;align-items:center;gap:20px;padding:22px 24px;border-top:1px solid var(--line);background:var(--white)}.index-subject:first-child{border-top:0}.index-subject h2{font-family:var(--serif);font-weight:500;margin:0 0 4px;font-size:1.5rem}.index-subject p{margin:0;color:var(--muted);font-size:.88rem}.subject-tag{font-size:.83rem;color:#42716d}.open-link{display:inline-flex;align-items:center;text-decoration:none;background:var(--ink);color:#fff;padding:10px 14px;border-radius:3px;font-size:.88rem;white-space:nowrap}.open-link:hover{background:var(--teal)}.import-box{background:#f7fbfa;border:1px solid var(--line);padding:18px 20px;margin-top:18px}.import-box h3{margin:0 0 5px}.import-box p{color:var(--muted);font-size:.86rem;line-height:1.5}.import-results{display:grid;gap:8px;margin-top:12px}.import-item{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:8px 0;font-size:.88rem}.mobile-select{display:none;width:100%;padding:10px;border:1px solid var(--line);background:#fff;border-radius:3px;color:var(--ink)}
+.source-visuals{margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}.source-visuals h3{font-size:1rem;margin:0 0 11px;color:#254a51}.visual-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.source-visual{margin:0;background:#edf3f2;border:1px solid #d5e0de}.source-visual img{display:block;width:100%;max-height:300px;object-fit:contain;background:#fff}.source-visual figcaption{padding:7px 9px;color:var(--muted);font-size:.74rem;direction:ltr;text-align:left}.egyptian-note{margin-top:10px;padding:10px 12px;background:#fffdf7;border:1px solid #e9d6a8;border-inline-start:3px solid var(--amber);color:#3f3530;direction:rtl;text-align:right}.egyptian-note strong{display:block;color:#8a5d18;font-size:.75rem;letter-spacing:.02em;margin-bottom:4px}.evidence .egyptian-note p{direction:rtl;text-align:right;font-size:.9rem;line-height:1.7}.quiz-panel{direction:ltr;text-align:left}.quiz-panel .section-heading{direction:ltr}.quiz-panel .question{direction:ltr}.quiz-panel .option{direction:ltr}.quiz-panel .check-row{direction:ltr}
+@media(max-width:900px){.hero{grid-template-columns:1fr 150px;padding:26px}.scan-figure{width:130px;height:130px}.content-grid{grid-template-columns:1fr}.rail{display:none}.mobile-select{display:block;margin:0 0 14px}.index-subject{grid-template-columns:1fr auto}.subject-tag{grid-column:1}.open-link{grid-column:2;grid-row:1/3}}
+@media(max-width:600px){.topbar{height:auto;min-height:58px;padding:10px 14px}.toolbar{gap:5px}.tool-btn{padding:8px 9px;font-size:.78rem}.shell{padding:16px 12px 38px}.hero{grid-template-columns:1fr;padding:22px;min-height:auto}.hero-art{display:none}.hero h1{font-size:2rem}.stats{grid-template-columns:repeat(3,1fr)}.stat{padding-inline:9px}.stat strong{font-size:1.1rem}.stat span{font-size:.72rem}.lesson-head,.quiz-panel{padding:19px 16px}.index-subject{padding:17px 15px;gap:12px}.index-subject h2{font-size:1.25rem}.open-link{font-size:.8rem;padding:9px 10px}.section-heading{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+.finals-banner{display:flex;align-items:center;justify-content:space-between;gap:22px;background:var(--white);border:1px solid var(--line);border-inline-start:4px solid var(--teal);padding:20px 24px;margin-top:18px;box-shadow:var(--shadow)}
+.finals-banner h2{font-family:var(--serif);font-weight:500;font-size:1.45rem;margin:2px 0 6px}
+.finals-banner p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.6}
+.finals-banner .eyebrow{color:var(--teal);margin:0}
+.midterm-drawer{margin-top:18px;border:1px solid var(--line);background:#e9f1f0}
+.midterm-summary{cursor:pointer;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;gap:14px;font-weight:650;list-style:none}
+.midterm-summary::-webkit-details-marker{display:none}
+.midterm-summary:before{content:'▸';color:var(--teal);font-size:1.1rem;margin-inline-end:8px}
+.midterm-drawer[open] .midterm-summary:before{content:'▾'}
+.midterm-hint{font-weight:400;font-size:.82rem;color:var(--muted)}
+.midterm-drawer .content-grid{padding:0 14px 14px}
+@media(max-width:760px){.finals-banner{flex-direction:column;align-items:flex-start}.midterm-hint{display:none}}
+
+.slide-panel{background:var(--white);border:1px solid var(--line);margin-top:18px;padding:24px 30px;box-shadow:var(--shadow)}
+.slide-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:14px 0 10px;flex-wrap:wrap}
+.slide-count{font-size:.84rem;color:var(--muted)}
+.slide-title{font-weight:650;font-size:.95rem;direction:ltr;text-align:left;color:var(--ink2)}
+.slide-frame{background:#0d1a20;border:1px solid var(--line);padding:10px;display:flex;justify-content:center}
+.slide-frame img{max-width:100%;height:auto;display:block}
+.audio-row{display:flex;align-items:center;gap:14px;margin-top:14px;flex-wrap:wrap}
+.audio-row audio{flex:1 1 320px;min-width:240px}
+.autoplay-label{font-size:.82rem;color:var(--muted);display:flex;align-items:center;gap:6px}
+.slide-caption{margin:12px 0 0;color:var(--ink2);line-height:1.7;font-size:.93rem}
+.slide-nav{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:16px}
+.slide-nav button[disabled]{opacity:.45;cursor:default}
+.slide-strip{display:flex;gap:6px;flex-wrap:wrap;margin-top:14px}
+.slide-dot{width:32px;height:30px;border:1px solid var(--line);background:#fff;border-radius:3px;font-size:.78rem;color:var(--ink2)}
+.slide-dot.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.q-figure{margin:0 0 12px;max-width:540px}
+.q-figure img{width:100%;border:1px solid var(--line);display:block;border-radius:2px}
+.option.correct{border-color:var(--good);background:#edf7f4}
+.lesson-link[disabled]{opacity:.55;cursor:default}
+@media(max-width:760px){.slide-panel{padding:18px 15px}}
+.track-row{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.track-label{font-size:.8rem;color:var(--muted)}
+.track-btn{border:1px solid var(--line);background:#fff;border-radius:3px;padding:6px 11px;font-size:.82rem;color:var(--ink2)}
+.track-btn.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+
+@media(max-width:620px){.topbar{height:auto;min-height:64px;padding:10px 14px;flex-wrap:wrap;gap:8px}.toolbar{flex-wrap:wrap;gap:6px}.tool-btn{padding:7px 10px;font-size:.8rem}}
+
+</style></head><body>
+<header class="topbar"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"></span><span>Study System</span></a><div class="toolbar"><button class="tool-btn" id="languageBtn" type="button">English</button><a class="tool-btn" href="angiography.html" id="midtermLink">الميد تيرم</a><a class="tool-btn" href="../index.html" id="homeLink">كل المواد</a></div></header>
+<main class="shell">
+<section class="hero"><div class="hero-copy"><p class="eyebrow" id="heroEyebrow">فاينال تصوير الأوعية</p><h1 id="heroTitle">Finals — Angiography</h1><p id="heroIntro">المحاضرات سلايد سلايد: صورة السلايد، وتحتها صوت الشرح — نسخة مصرية ونسخة إنجليزية — وبعدها أسئلة MCQ بالإنجليزي على المحاضرة وعلى السلايدات نفسها.</p><div class="stats"><div class="stat"><strong id="numLectures">٨</strong><span id="statLectures">محاضرات</span></div><div class="stat"><strong id="numSlides">٣٥</strong><span id="statSlides">سلايد جاهز</span></div><div class="stat"><strong id="numQuestions">٣٥</strong><span id="statQuestions">سؤال جاهز</span></div></div><div class="progressline"><div class="progressbar" aria-label="Finals progress"><span id="progressFill"></span></div><small id="saveStatus">التقدم محفوظ على الجهاز</small></div></div><div class="hero-art" aria-hidden="true"><div class="scan-figure"><span class="scan-ray"></span><span class="scan-core"></span></div></div></section>
+<div class="content-grid"><aside class="rail" id="rail" aria-label="Final lectures"></aside><section class="main-panel"><div id="lecturePanel"></div><div class="notice info" id="noteAudio">الصوت متولّد من شرح المحاضرة نفسها، والمصطلحات الطبية متسابة بالإنجليزي زي ما في السلايدات. الأسئلة كلها MCQ بالإنجليزي وبتتصحح آليًا.</div><div class="notice" id="noteSource">المحتوى متسحب من ملفات المحاضرات الأصلية اللي في مجلد Originals، والصور هي السلايدات نفسها.</div><div class="footer" id="pageFooter">Finals — Angiography. Slides, bilingual voice explanation and English MCQs built from the source presentations.<div class="file-list"><a class="file-link" href="finals.html">finals.html</a><a class="file-link" href="Originals/basic angiographic technique.ppt">basic angiographic technique.ppt</a></div></div></section></div>
+</main>
+<script src="Finals/finals-data.js"></script>
+<script>
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const KEY='study-system:angiography-finals:v1';
+const LANGKEY='study-system:angiography-finals:lang';
+const TXT={
+ ar:{langBtn:'English',midterm:'الميد تيرم',home:'كل المواد',eyebrow:'فاينال تصوير الأوعية',
+     intro:'المحاضرات سلايد سلايد: صورة السلايد، وتحتها صوت الشرح — نسخة مصرية ونسخة إنجليزية — وبعدها أسئلة MCQ بالإنجليزي على المحاضرة وعلى السلايدات نفسها.',
+     statLectures:'محاضرات',statSlides:'سلايد جاهز',statQuestions:'سؤال جاهز',
+     saved:'التقدم محفوظ على الجهاز',lastScore:(g,t,p)=>`آخر نتيجة: ${g}/${t} · ${p}%`,
+     railTitle:'محاضرات الفاينال',ready:'متاح',soon:'قريبًا',
+     slidesHeading:'السلايدات والصوت',slidesNote:'صورة السلايد، وتحتها الشرح بالصوت',
+     slideOf:(n,t)=>`سلايد ${n} من ${t}`,prev:'السلايد اللي فات',next:'السلايد اللي بعده',
+     openImg:'افتح الصورة بحجمها',autoNext:'شغّل اللي بعده لوحده',trackAr:'عربي',trackEn:'English',
+     objectives:'هنخرج بإيه',source:'المرجع',lectureOf:(n,t)=>`المحاضرة ${n} / ${t}`,
+     quizHeading:'أسئلة المحاضرة',quizNote:'English MCQs — auto-graded, with explanations',
+     submit:'صحّح الأسئلة',retry:'أعد الأسئلة',graded:'تم التصحيح',answerAll:'جاوب على كل الأسئلة الأول.',
+     soonNotice:'المحاضرة دي لسه متنزّلتش. هتتعمل بنفس الشكل بالظبط بعد ما تشوف المحاضرة ١ وتوافق عليها.',
+     noteAudio:'الصوت متولّد من شرح المحاضرة نفسها، والمصطلحات الطبية متسابة بالإنجليزي زي ما في السلايدات. الأسئلة كلها MCQ بالإنجليزي وبتتصحح آليًا.',
+     noteSource:'المحتوى متسحب من ملفات المحاضرات الأصلية اللي في مجلد Originals، والصور هي السلايدات نفسها.'},
+ en:{langBtn:'العربية',midterm:'Midterm',home:'All subjects',eyebrow:'Angiography finals',
+     intro:'Lecture by lecture, slide by slide: the slide image, its voice explanation underneath — Egyptian Arabic and English — then English MCQs on the lecture and on the slides themselves.',
+     statLectures:'lectures',statSlides:'slides ready',statQuestions:'questions ready',
+     saved:'Progress saved on this device',lastScore:(g,t,p)=>`Last score: ${g}/${t} · ${p}%`,
+     railTitle:'Final lectures',ready:'Ready',soon:'Coming soon',
+     slidesHeading:'Slides and audio',slidesNote:'Slide image with its voice explanation underneath',
+     slideOf:(n,t)=>`Slide ${n} of ${t}`,prev:'Previous slide',next:'Next slide',
+     openImg:'Open full size',autoNext:'Play next automatically',trackAr:'عربي',trackEn:'English',
+     objectives:'You will be able to',source:'Source',lectureOf:(n,t)=>`Lecture ${n} / ${t}`,
+     quizHeading:'Lecture quiz',quizNote:'English MCQs — auto-graded, with explanations',
+     submit:'Check answers',retry:'Retry',graded:'Graded',answerAll:'Answer all the questions first.',
+     soonNotice:'This lecture is not published yet. It will be built in the same shape once lecture 1 is approved.',
+     noteAudio:'The audio is generated from the lecture content itself, and medical terms stay in English as they appear on the slides. All questions are English MCQs and are graded automatically.',
+     noteSource:'Content is taken from the original lecture files in the Originals folder; the images are the slides themselves.'}
+};
+let store={done:{}};
+try{const raw=localStorage.getItem(KEY);if(raw){const p=JSON.parse(raw);if(p&&typeof p==='object'&&p.done)store=p}}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}}
+let lang='ar';
+try{const l=localStorage.getItem(LANGKEY);if(l==='ar'||l==='en')lang=l}catch(e){}
+let track=lang;
+let ready=FINALS.lectures.find(l=>l.n===1);
+let cur={lecture:1,slide:1};
+const t=()=>TXT[lang];
+
+function applyChrome(){
+  document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+  $('#languageBtn').textContent=t().langBtn;
+  $('#midtermLink').textContent=t().midterm;
+  $('#homeLink').textContent=t().home;
+  $('#heroEyebrow').textContent=t().eyebrow;
+  $('#heroIntro').textContent=t().intro;
+  $('#statLectures').textContent=t().statLectures;
+  $('#statSlides').textContent=t().statSlides;
+  $('#statQuestions').textContent=t().statQuestions;
+  const tot={lec:FINALS.lectures.length,slides:FINALS.lectures.reduce((a,l)=>a+((l.slides||[]).length),0),quiz:FINALS.lectures.reduce((a,l)=>a+((l.quiz||[]).length),0)};
+  const nums=[tot.lec,tot.slides,tot.quiz].map(n=>lang==='ar'?Number(n).toLocaleString('ar-EG'):String(n));
+  $('#numLectures').textContent=nums[0];$('#numSlides').textContent=nums[1];$('#numQuestions').textContent=nums[2];
+  $('#noteAudio').textContent=t().noteAudio;
+  $('#noteSource').textContent=t().noteSource;
+  document.title=lang==='ar'?'الفاينال — تصوير الأوعية':'Finals — Angiography';
+}
+
+function renderRail(){
+  $('#rail').innerHTML=`<p class="rail-title">${esc(t().railTitle)}</p>`+FINALS.lectures.map(l=>{
+    const soon=l.status!=='ready';
+    const state=soon?t().soon:(store.done[l.n]?`${store.done[l.n].pct}%`:t().ready);
+    const name=lang==='ar'?l.titleAr:l.titleEn;
+    return `<button class="lesson-link ${l.n===cur.lecture?'active':''}" data-open="${l.n}" ${soon?'disabled aria-disabled="true"':''}><span class="lesson-num">${String(l.n).padStart(2,'0')}</span><span class="lesson-name">${esc(name)}</span><span class="lesson-state">${esc(state)}</span></button>`;
+  }).join('');
+  $('#rail').querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>{const n=+b.dataset.open;const lec=FINALS.lectures.find(x=>x.n===n);if(lec.status!=='ready')return;cur.lecture=n;cur.slide=1;renderLecture();renderRail()}));
+}
+
+function renderLecture(){
+  const l=FINALS.lectures.find(x=>x.n===cur.lecture);
+  if(l&&l.status==='ready')ready=l;
+  const name=l?(lang==='ar'?l.titleAr:l.titleEn):'';
+  const summary=l?(lang==='ar'?l.summaryAr:l.summaryEn):'';
+  const objs=l?(lang==='ar'?l.objectivesAr:l.objectivesEn):[];
+  const range=l?(lang==='ar'?l.rangeAr:l.rangeEn):'';
+  if(!l||l.status!=='ready'){
+    $('#lecturePanel').innerHTML=`<article class="lesson-head"><p class="lesson-kicker">${esc(t().lectureOf(String(cur.lecture).padStart(2,'0'),(lang==='ar'?'٠٨':'08')))}</p><h2>${esc(name)}</h2><p class="summary">${esc(summary)}</p><div class="objectives"><span class="objective">${esc(t().source)}: ${esc(l?l.source:'')}</span><span class="objective">${esc(range)}</span></div></article><div class="notice">${esc(t().soonNotice)}</div>`;
+    return;
+  }
+  const prior=store.done[l.n];
+  $('#lecturePanel').innerHTML=`
+  <article class="lesson-head">
+    <p class="lesson-kicker">${esc(t().lectureOf(String(l.n).padStart(2,'0'),(lang==='ar'?'٠٨':'08')))}</p>
+    <h2>${esc(name)}</h2>
+    <p class="summary">${esc(summary)}</p>
+    <div class="objectives"><strong>${esc(t().objectives)}</strong>${objs.map(o=>`<span class="objective">${esc(o)}</span>`).join('')}</div>
+    <p class="footer" style="margin-top:14px">${esc(t().source)}: ${esc(l.source)} · ${esc(range)}</p>
+  </article>
+  <section class="slide-panel">
+    <div class="section-heading"><h3>${esc(t().slidesHeading)}</h3><p>${esc(t().slidesNote)}</p></div>
+    <div class="slide-top"><span class="slide-count" id="slideCounter"></span><span class="slide-title" id="slideTitle"></span></div>
+    <div class="slide-frame"><img id="slideImg" alt="Slide"></div>
+    <div class="audio-row"><audio id="slideAudio" controls preload="none"></audio>
+      <div class="track-row"><span class="track-label" id="trackLabel">${esc(lang==='ar'?'الشرح':'Explanation')}</span><button class="track-btn" type="button" data-track="ar">عربي</button><button class="track-btn" type="button" data-track="en">English</button></div>
+    </div>
+    <label class="autoplay-label"><input type="checkbox" id="autoNext"> ${esc(t().autoNext)}</label>
+    <p class="slide-caption" id="slideCaption"></p>
+    <div class="slide-nav">
+      <button class="secondary" id="prevSlide" type="button">${esc(t().prev)}</button>
+      <button class="primary" id="nextSlide" type="button">${esc(t().next)}</button>
+      <a class="secondary" id="slideFull" href="#" target="_blank" rel="noopener" style="text-decoration:none;display:inline-block">${esc(t().openImg)}</a>
+    </div>
+    <div class="slide-strip" id="slideStrip"></div>
+  </section>
+  <section class="quiz-panel">
+    <div class="section-heading"><h3>${esc(t().quizHeading)}</h3><p>${esc(t().quizNote)}</p></div>
+    <form id="quizForm"></form>
+  </section>`;
+  renderSlide();
+  renderQuiz();
+  $('#progressFill').style.width=(prior?prior.pct:0)+'%';
+  $('#saveStatus').textContent=prior?t().lastScore(prior.got,prior.total,prior.pct):t().saved;
+  $('#prevSlide').addEventListener('click',()=>go(cur.slide-1));
+  $('#nextSlide').addEventListener('click',()=>go(cur.slide+1));
+  $('#slideAudio').addEventListener('ended',()=>{if($('#autoNext').checked)go(cur.slide+1,true)});
+  document.querySelectorAll('.track-btn').forEach(b=>b.addEventListener('click',()=>{
+    const wasPlaying=!$('#slideAudio').paused;
+    track=b.dataset.track;renderSlide();if(wasPlaying){const a=$('#slideAudio');a.play().catch(()=>{})}
+  }));
+}
+
+function go(n,play){
+  if(n<1||n>ready.slides.length)return;
+  cur.slide=n;renderSlide();
+  if(play){const a=$('#slideAudio');a.play().catch(()=>{})}
+}
+
+function renderSlide(){
+  const s=ready.slides[cur.slide-1];
+  $('#slideCounter').textContent=t().slideOf(s.n,ready.slides.length);
+  $('#slideTitle').textContent=s.titleEn;
+  const img=$('#slideImg');img.src=s.img;img.alt=`Slide ${s.n}: ${s.titleEn}`;
+  $('#slideCaption').textContent=lang==='ar'?s.captionAr:s.captionEn;
+  const a=$('#slideAudio');a.src=track==='ar'?s.audioAr:s.audioEn;a.load();
+  document.querySelectorAll('.track-btn').forEach(b=>b.classList.toggle('active',b.dataset.track===track));
+  $('#slideFull').href=s.img;
+  $('#prevSlide').disabled=cur.slide===1;
+  $('#nextSlide').disabled=cur.slide===ready.slides.length;
+  $('#slideStrip').innerHTML=ready.slides.map(x=>`<button class="slide-dot ${x.n===s.n?'active':''}" type="button" data-slide="${x.n}" aria-label="Slide ${x.n}">${x.n}</button>`).join('');
+  $('#slideStrip').querySelectorAll('[data-slide]').forEach(b=>b.addEventListener('click',()=>go(+b.dataset.slide)));
+}
+
+function renderQuiz(){
+  const prior=store.done[ready.n];
+  const form=$('#quizForm');
+  form.innerHTML=ready.quiz.map((q,i)=>{
+    const chosen=prior?prior.answers[i]:undefined;
+    const locked=!!prior;
+    const cls=j=>{
+      if(!locked)return 'option';
+      if(j===q.a)return 'option correct';
+      if(chosen===j)return 'option wrong';
+      return 'option';
+    };
+    return `<section class="question" data-q="${i}">
+      <div class="q-meta"><span class="q-type">${esc(q.tag)}</span><span>Q${i+1}</span></div>
+      <h4>${esc(q.q)}</h4>
+      ${q.img?`<figure class="q-figure"><img src="${esc(q.img)}" alt="Slide reference for this question" loading="lazy"></figure>`:''}
+      <div class="options">${q.opts.map((o,j)=>`<label class="${cls(j)}"><input type="radio" name="q${i}" value="${j}" ${chosen===j?'checked':''} ${locked?'disabled':''}><span>${esc(o)}</span></label>`).join('')}</div>
+      ${locked?`<div class="feedback ${chosen===q.a?'':'wrong'}"><strong>${chosen===q.a?'Correct':'Correct answer: '+esc(q.opts[q.a])}</strong><small>${esc(q.ex)}</small></div>`:''}
+    </section>`;
+  }).join('')+`<div class="check-row"><button class="primary" type="submit" ${prior?'disabled':''}>${prior?esc(t().graded):esc(t().submit)}</button>${prior?`<span class="score ${prior.pct<80?'low':''}">Score: ${prior.got}/${prior.total} · ${prior.pct}%</span><button class="secondary" type="button" id="retry">${esc(t().retry)}</button>`:''}</div>`;
+  if(!prior)form.addEventListener('submit',grade);
+  $('#retry')?.addEventListener('click',()=>{delete store.done[ready.n];save();renderQuiz();renderRail()});
+}
+
+function grade(e){
+  e.preventDefault();
+  const answers=[];let got=0;
+  ready.quiz.forEach((q,i)=>{
+    const sel=document.querySelector(`input[name="q${i}"]:checked`);
+    const v=sel?+sel.value:-1;answers.push(v);if(v===q.a)got++;
+  });
+  if(answers.some(a=>a<0)){alert(t().answerAll);return}
+  const pct=Math.round(got/ready.quiz.length*100);
+  store.done[ready.n]={answers,got,total:ready.quiz.length,pct,due:Date.now()+7*864e5};
+  save();renderQuiz();renderRail();
+  $('#progressFill').style.width=pct+'%';
+  $('#saveStatus').textContent=t().lastScore(got,ready.quiz.length,pct);
+}
+
+$('#languageBtn').addEventListener('click',()=>{
+  lang=lang==='ar'?'en':'ar';track=lang;
+  try{localStorage.setItem(LANGKEY,lang)}catch(e){}
+  applyChrome();renderRail();renderLecture();
+});
+
+applyChrome();renderRail();renderLecture();
+</script>
+</body></html>
