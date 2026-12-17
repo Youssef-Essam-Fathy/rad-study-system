@@ -2949,7 +2949,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "This guide covers diagnostic catheter angiography/DSA of the lower extremity, from the ________ vessels through the foot.",
      "a": [
       "aortoiliac"
      ],
@@ -2974,7 +2974,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the arterial pathway.",
+     "q": "The arterial pathway is: Abdominal aorta > common iliac > ________ > common femoral",
      "a": [
       "external iliac"
      ],
@@ -2999,7 +2999,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "External iliac artery: Continues toward the lower limb and becomes the common femoral artery after passing beneath the ________.",
      "a": [
       "inguinal ligament"
      ],
@@ -3030,7 +3030,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Tibioperoneal trunk: Usually divides into the ________ and peroneal (fibular) arteries.",
      "a": [
       "posterior tibial"
      ],
@@ -3055,7 +3055,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Have ________, suction and emergency equipment available.",
      "a": [
       "oxygen"
      ],
@@ -3086,7 +3086,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Acute arterial occlusion or ________.",
      "a": [
       "embolism"
      ],
@@ -3111,7 +3111,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Angiography unit with fluoroscopy and ________ (DSA).",
      "a": [
       "digital subtraction angiography"
      ],
@@ -3136,7 +3136,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Movement produces ________.",
      "a": [
       "subtraction artifacts"
      ],
@@ -3176,7 +3176,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Feet point upward in a ________ position.",
      "a": [
       "neutral"
      ],
@@ -3201,7 +3201,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Keep the groin accessible when ________ is planned.",
      "a": [
       "femoral arterial access"
      ],
@@ -3226,7 +3226,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Keep the knee in the position requested by the proceduralist, usually ________ for the routine runoff series.",
      "a": [
       "extended"
      ],
@@ -3251,7 +3251,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Obtain dedicated ________ or lateral projections when needed.",
      "a": [
       "oblique"
      ],
@@ -3276,7 +3276,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Place the patient ________.",
      "a": [
       "supine"
      ],
@@ -3307,7 +3307,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "The physician advances the catheter under ________ to the required position.",
      "a": [
       "fluoroscopic guidance"
      ],
@@ -3332,7 +3332,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Acquire the ________, including the anterior tibial, posterior tibial and peroneal arteries where visualized.",
      "a": [
       "tibial and pedal vessels"
      ],
@@ -3357,7 +3357,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Confirm image labeling and archiving, record ________, and assist with the post-procedure handover.",
      "a": [
       "radiation dose information"
      ],
@@ -3382,7 +3382,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "The technologist assists with ________.",
      "a": [
       "equipment and imaging"
      ],
@@ -3428,7 +3428,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "An overview examination can be obtained to assess: ________",
      "a": [
       "distal abdominal aorta"
      ],
@@ -3453,7 +3453,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Do not use a ________ for every patient.",
      "a": [
       "fixed oblique angle"
      ],
@@ -3493,7 +3493,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "An oblique view can separate the ________ when they overlap.",
      "a": [
       "SFA and profunda"
      ],
@@ -3518,7 +3518,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "The SFA is a ________, so the entire artery generally cannot be optimally demonstrated in a single small field.",
      "a": [
       "long vessel"
      ],
@@ -3543,7 +3543,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "The SFA becomes the popliteal artery after passing through the ________.",
      "a": [
       "adductor hiatus"
      ],
@@ -3568,7 +3568,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "This is one of the most ________.",
      "a": [
       "technically important portions"
      ],
@@ -3593,7 +3593,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "The ATA originates near the proximal tibia and travels ________.",
      "a": [
       "anteriorly"
      ],
@@ -3618,7 +3618,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "It is important to assess whether the peroneal artery provides significant ________ when the ATA/PTA are diseased.",
      "a": [
       "distal runoff"
      ],
@@ -3643,7 +3643,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "The lateral projection is particularly useful for the ________.",
      "a": [
       "distal tibial and pedal circulation"
      ],
@@ -3668,7 +3668,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Collimate: Include the required anatomy while limiting ________.",
      "a": [
       "unnecessary exposure"
      ],
@@ -3699,7 +3699,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "________ can obscure below-knee arteries, so timing is particularly important in distal runoff studies.",
      "a": [
       "Venous contamination"
      ],
@@ -3724,7 +3724,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Poor collimation: Increases ________.",
      "a": [
       "unnecessary radiation and scatter"
      ],
@@ -3749,7 +3749,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Collimation: Restrict the beam to the ________, especially for focused pelvic, knee and foot acquisitions.",
      "a": [
       "area of interest"
      ],
@@ -3774,7 +3774,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Magnification: Use only when additional detail is needed; magnification can increase ________.",
      "a": [
       "radiation dose"
      ],
@@ -3799,7 +3799,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Access-site bleeding or hematoma: Check for ________ during the procedure and handover.",
      "a": [
       "visible bleeding or swelling"
      ],
@@ -3853,7 +3853,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Although CTA/MRA are used frequently for diagnosis, catheter angiography remains valuable when ________",
      "a": [
       "intervention"
      ],
@@ -3874,16 +3874,6 @@ window.SLIDE_QUESTIONS = {
      ],
      "a": 0,
      "why": "Dialysis fistula assessment is listed among the indications."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Complete the sentence.",
-     "a": [
-      "Arterial stenosis and thrombosis"
-     ],
-     "sent": "Arterial stenosis and thrombosis.",
-     "why": "Arterial stenosis and thrombosis is one of the indications."
     }
    ],
    "essay": [
@@ -3927,16 +3917,6 @@ window.SLIDE_QUESTIONS = {
      "a": 0,
      "why": "Subclavian branches listed include the vertebral artery, internal thoracic artery, thyrocervical trunk and costocervical trunk."
     }
-   ],
-   "fill": [
-    {
-     "q": "Complete the sentence.",
-     "a": [
-      "Dorsal scapular artery"
-     ],
-     "sent": "Dorsal scapular artery",
-     "why": "The dorsal scapular artery is listed under the subclavian branches."
-    }
    ]
   },
   "7": {
@@ -3970,7 +3950,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Review medications, particularly ________.",
      "a": [
       "anticoagulants"
      ],
@@ -3998,16 +3978,6 @@ window.SLIDE_QUESTIONS = {
      "a": 0,
      "why": "The equipment list includes non-ionic iodinated contrast medium."
     }
-   ],
-   "fill": [
-    {
-     "q": "Complete the sentence.",
-     "a": [
-      "Introducer sheath"
-     ],
-     "sent": "Introducer sheath.",
-     "why": "An introducer sheath is part of the required equipment."
-    }
    ]
   },
   "12": {
@@ -4026,7 +3996,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "________, particularly when evaluating small digital vessels",
      "a": [
       "Keep the extremity warm"
      ],
@@ -4057,7 +4027,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "A. ________",
      "a": [
       "common femoral approach"
      ],
@@ -4082,7 +4052,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Advance the guidewire under ________.",
      "a": [
       "fluoroscopic guidance"
      ],
@@ -4107,7 +4077,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Aortic arch : An arch study may be performed in an LAO projection, sometimes called the \"________\" view, to separate the great-vessel origins",
      "a": [
       "candy-cane"
      ],
@@ -4132,7 +4102,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "________ when possible.",
      "a": [
       "Fingers extended and separated"
      ],
@@ -4154,16 +4124,6 @@ window.SLIDE_QUESTIONS = {
      "a": 0,
      "why": "The lateral projection demonstrates vessel overlap and anatomical relationships."
     }
-   ],
-   "fill": [
-    {
-     "q": "Complete the sentence.",
-     "a": [
-      "Avoid unnecessary rotation"
-     ],
-     "sent": "Avoid unnecessary rotation.",
-     "why": "Unnecessary rotation is avoided in the lateral projection."
-    }
    ]
   },
   "29": {
@@ -4182,7 +4142,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "The obliquity should be adjusted according to the vessel being investigated; there is ________ for all upper-limb angiograms",
      "a": [
       "no single mandatory oblique angle"
      ],
@@ -4207,7 +4167,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Fingers separated slightly to ________.",
      "a": [
       "reduce superimposition"
      ],
@@ -4247,7 +4207,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Apply ________.",
      "a": [
       "radiation protection principles"
      ],
@@ -4272,7 +4232,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Post-procedure care is essential to prevent ________ and contrast-related complications.",
      "a": [
       "bleeding, hematoma, arterial injury, thrombosis"
      ],
@@ -4297,7 +4257,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Monitor ________ and the patient's general condition.",
      "a": [
       "vital signs"
      ],
@@ -4319,16 +4279,6 @@ window.SLIDE_QUESTIONS = {
      "a": 0,
      "why": "Observation of the puncture site includes active bleeding, hematoma formation, swelling, bruising, pain and signs of infection."
     }
-   ],
-   "fill": [
-    {
-     "q": "Complete the sentence.",
-     "a": [
-      "Swelling around the puncture site"
-     ],
-     "sent": "Swelling around the puncture site.",
-     "why": "Swelling around the puncture site is one of the signs to observe."
-    }
    ]
   },
   "39": {
@@ -4347,7 +4297,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "This is particularly important following ________.",
      "a": [
       "upper limb angiography"
      ],
@@ -4372,7 +4322,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Skin temperature Warm ________",
      "a": [
       "Cold"
      ],
@@ -4397,7 +4347,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Management: ________; expanding hematomas require urgent evaluation.",
      "a": [
       "Compression and assessment of distal circulation"
      ],
@@ -4422,7 +4372,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Clinical signs: ________, pain and sometimes a bruit.",
      "a": [
       "Pulsatile swelling"
      ],
@@ -4449,16 +4399,6 @@ window.SLIDE_QUESTIONS = {
      ],
      "a": 0,
      "why": "Angiographic findings of dissection: intimal flap, double lumen or contrast tracking within the arterial wall."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Complete the sentence.",
-     "a": [
-      "Surgical emergency"
-     ],
-     "sent": "Surgical emergency",
-     "why": "Compartment syndrome is a surgical emergency."
     }
    ],
    "essay": [
@@ -4505,7 +4445,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "The catheter is positioned in the ________ and DSA demonstrates:",
      "a": [
       "proximal subclavian artery"
      ],
@@ -4530,7 +4470,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "These positions help prevent ________ and improve visualization.",
      "a": [
       "vessel overlap"
      ],
@@ -4555,7 +4495,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "The common interosseous artery usually arises from the ________ and divides into:",
      "a": [
       "proximal ulnar artery"
      ],
@@ -4580,7 +4520,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "The study should include the ________ when assessing digital arterial supply.",
      "a": [
       "distal phalanges"
      ],
@@ -4613,7 +4553,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "C-arm is ________.",
      "a": [
       "directly above the patient"
      ],
@@ -4638,7 +4578,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "C-arm rotates ________.",
      "a": [
       "toward the patient's right"
      ],
@@ -4663,7 +4603,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "C-arm is angled ________.",
      "a": [
       "toward the patient's feet"
      ],
@@ -4690,7 +4630,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Understanding the ________ is essential before starting the examination.",
      "a": [
       "three major mesenteric arterial systems"
      ],
@@ -4715,7 +4655,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Origin: ________ of the abdominal aorta, approximately T12—L1.",
      "a": [
       "anterior surface"
      ],
@@ -4740,7 +4680,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Supplies the ________, including most of the small intestine and proximal two-thirds of the transverse colon.",
      "a": [
       "midgut"
      ],
@@ -4765,7 +4705,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Origin: anterior abdominal aorta, approximately ________.",
      "a": [
       "L3"
      ],
@@ -4790,7 +4730,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Therapeutic: allows ________, vasodilator infusion, or other endovascular treatment.",
      "a": [
       "selective embolization"
      ],
@@ -4815,7 +4755,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Availability of ________.",
      "a": [
       "resuscitation equipment"
      ],
@@ -4861,7 +4801,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Center the abdomen over the ________.",
      "a": [
       "detector"
      ],
@@ -4886,7 +4826,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "The AP view is useful for evaluating the ________ and distal mesenteric arterial circulation.",
      "a": [
       "branching pattern"
      ],
@@ -4911,7 +4851,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Lateral imaging is particularly useful for identifying ________.",
      "a": [
       "vessel origins"
      ],
@@ -4936,7 +4876,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Look for aneurysms, stenosis, abnormal vessels, and ________.",
      "a": [
       "active extravasation"
      ],
@@ -4961,7 +4901,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Delayed images may demonstrate the ________.",
      "a": [
       "portal venous system"
      ],
@@ -4986,7 +4926,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Look for ________ from the SMA.",
      "a": [
       "collateral filling"
      ],
@@ -5026,7 +4966,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Embolization may be performed if an appropriate ________ is identified.",
      "a": [
       "bleeding source"
      ],
@@ -5051,7 +4991,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "In GI bleeding, look for ________ that persists or increases on subsequent images.",
      "a": [
       "contrast extravasation"
      ],
@@ -5076,7 +5016,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Increasing contrast accumulation on ________.",
      "a": [
       "later images"
      ],
@@ -5101,7 +5041,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Focal or ________.",
      "a": [
       "long-segment narrowing"
      ],
@@ -5126,7 +5066,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "________ may be present.",
      "a": [
       "Collateral circulation"
      ],
@@ -5151,7 +5091,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Hematoma at the ________.",
      "a": [
       "puncture site"
      ],
@@ -5182,7 +5122,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Arterial ________.",
      "a": [
       "dissection"
      ],
@@ -5213,7 +5153,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Position the ________ close to the patient.",
      "a": [
       "detector"
      ],
@@ -5238,7 +5178,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Monitor for ________.",
      "a": [
       "retroperitoneal bleeding"
      ],
@@ -5263,7 +5203,7 @@ window.SLIDE_QUESTIONS = {
    ],
    "fill": [
     {
-     "q": "Complete the sentence.",
+     "q": "Monitor contrast volume and ________",
      "a": [
       "radiation dose"
      ],
