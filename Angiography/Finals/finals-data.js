@@ -1712,7 +1712,7 @@ const FINALS = {
   },
   {
    "n": 5,
-   "status": "soon",
+   "status": "ready",
    "titleAr": "المحاضرة ٥ — تصوير الشرايين الكلوية (الجزء الأول)",
    "titleEn": "Lecture 5 — Conventional renal angiography (part 1)",
    "source": "Convetional renal angiography.ppt",
@@ -1720,8 +1720,472 @@ const FINALS = {
    "rangeEn": "Slides 1–23",
    "summaryAr": "تشريح الأوعية الكلوية، الدواعي والموانع، تحضير المريض، واختيار الأجهزة والكاتيتر.",
    "summaryEn": "Renal vascular anatomy, indications and contraindications, patient preparation, and equipment and catheter selection.",
-   "slides": [],
-   "quiz": []
+   "slides": [
+    {
+     "n": 1,
+     "img": "Finals/lecture-05/slide-01.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-01.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-01-en.mp3",
+     "titleEn": "Conventional renal angiography",
+     "captionAr": "عنوان المحاضرة: تصوير الشرايين الكلوية التقليدي.",
+     "captionEn": "Lecture title: conventional renal angiography.",
+     "durAr": 13.8,
+     "durEn": 10.9
+    },
+    {
+     "n": 2,
+     "img": "Finals/lecture-05/slide-02.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-02.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-02-en.mp3",
+     "titleEn": "What renal angiography is",
+     "captionAr": "تعريف الفحص.",
+     "captionEn": "The definition of the examination.",
+     "durAr": 20.4,
+     "durEn": 18.7
+    },
+    {
+     "n": 3,
+     "img": "Finals/lecture-05/slide-03.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-03.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-03-en.mp3",
+     "titleEn": "Renal vascular anatomy",
+     "captionAr": "الأبهر والشرايين الكلوية ومستوى المنشأ.",
+     "captionEn": "The aorta, the renal arteries and their origin.",
+     "durAr": 22.9,
+     "durEn": 21.8
+    },
+    {
+     "n": 4,
+     "img": "Finals/lecture-05/slide-04.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-04.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-04-en.mp3",
+     "titleEn": "Anatomy diagrams",
+     "captionAr": "رسم للكليتين والأبهر والشرايين من الأمام والخلف.",
+     "captionEn": "Anterior and posterior views of the kidneys and arteries.",
+     "durAr": 17.2,
+     "durEn": 13.7
+    },
+    {
+     "n": 5,
+     "img": "Finals/lecture-05/slide-05.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-05.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-05-en.mp3",
+     "titleEn": "Segmental arteries and intrarenal branches",
+     "captionAr": "الشرايين الـ segmental والـ interlobar والـ arcuate والـ nephrogram.",
+     "captionEn": "Segmental, interlobar and arcuate arteries, and the nephrogram.",
+     "durAr": 21.8,
+     "durEn": 18.2
+    },
+    {
+     "n": 6,
+     "img": "Finals/lecture-05/slide-06.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-06.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-06-en.mp3",
+     "titleEn": "Segmental branch diagram",
+     "captionAr": "رسم للفروع الـ segmental والـ interlobar والـ arcuate.",
+     "captionEn": "A detailed diagram of the segmental branches.",
+     "durAr": 18.6,
+     "durEn": 17.5
+    },
+    {
+     "n": 7,
+     "img": "Finals/lecture-05/slide-07.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-07.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-07-en.mp3",
+     "titleEn": "Anterior and posterior divisions",
+     "captionAr": "تقسيم الكلية لـ segments.",
+     "captionEn": "How the kidney is divided into segments.",
+     "durAr": 4.2,
+     "durEn": 12.5
+    },
+    {
+     "n": 8,
+     "img": "Finals/lecture-05/slide-08.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-08.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-08-en.mp3",
+     "titleEn": "Normal anatomy on angiography",
+     "captionAr": "رسم تخطيطي وصورة angiography بتسمية الفروع.",
+     "captionEn": "A schematic plus a labelled angiogram.",
+     "durAr": 19.1,
+     "durEn": 14.3
+    },
+    {
+     "n": 9,
+     "img": "Finals/lecture-05/slide-09.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-09.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-09-en.mp3",
+     "titleEn": "Aortogram and selective injection",
+     "captionAr": "صورة aortogram وصورة selective.",
+     "captionEn": "An aortogram and a selective injection.",
+     "durAr": 16.1,
+     "durEn": 13.6
+    },
+    {
+     "n": 10,
+     "img": "Finals/lecture-05/slide-10.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-10.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-10-en.mp3",
+     "titleEn": "Renal artery branches",
+     "captionAr": "رسم تفصيلي لفروع الشريان الكلوي.",
+     "captionEn": "A detailed drawing of the branches.",
+     "durAr": 18.7,
+     "durEn": 14.1
+    },
+    {
+     "n": 11,
+     "img": "Finals/lecture-05/slide-11.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-11.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-11-en.mp3",
+     "titleEn": "Indications",
+     "captionAr": "الدواعي الأساسية للتصوير الكلوي.",
+     "captionEn": "The main indications.",
+     "durAr": 29.7,
+     "durEn": 30.4
+    },
+    {
+     "n": 12,
+     "img": "Finals/lecture-05/slide-12.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-12.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-12-en.mp3",
+     "titleEn": "Contraindications and precautions",
+     "captionAr": "جدول: كل حالة ومسؤولية الفني.",
+     "captionEn": "The table of situations and the technologist's responsibility.",
+     "durAr": 38.8,
+     "durEn": 37.8
+    },
+    {
+     "n": 13,
+     "img": "Finals/lecture-05/slide-13.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-13.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-13-en.mp3",
+     "titleEn": "Patient preparation, part 1",
+     "captionAr": "مراجعة الطلب والصور والهوية والتحاليل.",
+     "captionEn": "Request, prior imaging, identity and laboratory checks.",
+     "durAr": 38.4,
+     "durEn": 41.7
+    },
+    {
+     "n": 14,
+     "img": "Finals/lecture-05/slide-14.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-14.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-14-en.mp3",
+     "titleEn": "Patient preparation, part 2",
+     "captionAr": "الصيام والسوائل والمراقبة وتحضير مكان الدخول.",
+     "captionEn": "Fasting, hydration, monitoring and access-site preparation.",
+     "durAr": 37.6,
+     "durEn": 36.7
+    },
+    {
+     "n": 15,
+     "img": "Finals/lecture-05/slide-15.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-15.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-15-en.mp3",
+     "titleEn": "The room during a renal case",
+     "captionAr": "صور للغرفة أثناء الإجراء.",
+     "captionEn": "Photographs of the room during the procedure.",
+     "durAr": 10.9,
+     "durEn": 9.6
+    },
+    {
+     "n": 16,
+     "img": "Finals/lecture-05/slide-16.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-16.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-16-en.mp3",
+     "titleEn": "Access set-up",
+     "captionAr": "صورة موضّحة لأدوات الـ access.",
+     "captionEn": "A labelled photograph of the access kit.",
+     "durAr": 19.9,
+     "durEn": 18.6
+    },
+    {
+     "n": 17,
+     "img": "Finals/lecture-05/slide-17.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-17.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-17-en.mp3",
+     "titleEn": "The puncture",
+     "captionAr": "صور للتعامل مع الإبرة والسلك تحت sterile technique.",
+     "captionEn": "Handling the needle and wire under sterile technique.",
+     "durAr": 14.3,
+     "durEn": 10.9
+    },
+    {
+     "n": 18,
+     "img": "Finals/lecture-05/slide-18.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-18.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-18-en.mp3",
+     "titleEn": "Operator at the C-arm",
+     "captionAr": "الطبيب واقف جنب الـ C-arm.",
+     "captionEn": "The operator beside the C-arm.",
+     "durAr": 11.3,
+     "durEn": 9.4
+    },
+    {
+     "n": 19,
+     "img": "Finals/lecture-05/slide-19.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-19.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-19-en.mp3",
+     "titleEn": "The angiography room",
+     "captionAr": "الغرفة كاملة بالـ C-arm والشاشات.",
+     "captionEn": "The whole room with the C-arm and monitors.",
+     "durAr": 13.4,
+     "durEn": 9.4
+    },
+    {
+     "n": 20,
+     "img": "Finals/lecture-05/slide-20.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-20.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-20-en.mp3",
+     "titleEn": "Draping, shielding and sheath length",
+     "captionAr": "الـ draping والـ lead-glass screen وطول الـ sheath.",
+     "captionEn": "Draping, the lead-glass screen and sheath length.",
+     "durAr": 19.3,
+     "durEn": 15.6
+    },
+    {
+     "n": 21,
+     "img": "Finals/lecture-05/slide-21.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-21.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-21-en.mp3",
+     "titleEn": "Equipment and catheter selection",
+     "captionAr": "جدول الأجهزة ووظيفة كل واحد.",
+     "captionEn": "The equipment table and what each item is for.",
+     "durAr": 34.6,
+     "durEn": 36.8
+    },
+    {
+     "n": 22,
+     "img": "Finals/lecture-05/slide-22.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-22.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-22-en.mp3",
+     "titleEn": "The control room",
+     "captionAr": "الفني في غرفة التحكم.",
+     "captionEn": "The technologist in the control room.",
+     "durAr": 10.2,
+     "durEn": 9.8
+    },
+    {
+     "n": 23,
+     "img": "Finals/lecture-05/slide-23.jpg",
+     "audioAr": "Finals/lecture-05/audio/slide-23.mp3",
+     "audioEn": "Finals/lecture-05/audio/slide-23-en.mp3",
+     "titleEn": "Technologist at the console",
+     "captionAr": "لوحة التحكم وصور الإجراء.",
+     "captionEn": "The console and the procedure images.",
+     "durAr": 11.8,
+     "durEn": 10.5
+    }
+   ],
+   "quiz": [
+    {
+     "tag": "Definition",
+     "q": "Conventional renal angiography is:",
+     "opts": [
+      "A catheter-based fluoroscopic examination of the renal arteries after intra-arterial iodinated contrast",
+      "A non-contrast CT of the kidneys",
+      "An ultrasound examination of the renal veins",
+      "A nuclear medicine renal scan"
+     ],
+     "a": 0,
+     "ex": "Slide 2: it is a catheter-based fluoroscopic examination used to visualize the renal arteries and their branches after intra-arterial injection of iodinated contrast.",
+     "img": null
+    },
+    {
+     "tag": "Anatomy",
+     "q": "The renal arteries usually arise from the abdominal aorta at which level?",
+     "opts": [
+      "Around T8-T9",
+      "Around L1-L2",
+      "At the aortic bifurcation",
+      "At the coeliac trunk"
+     ],
+     "a": 1,
+     "ex": "Slide 3: the renal arteries usually originate from the lateral walls of the abdominal aorta around the L1-L2 vertebral level, although normal variants are common.",
+     "img": null
+    },
+    {
+     "tag": "Anatomy",
+     "q": "Which statement about the right renal artery is correct?",
+     "opts": [
+      "It is shorter than the left and passes in front of the IVC",
+      "It usually courses behind the inferior vena cava and is longer",
+      "It arises from the superior mesenteric artery",
+      "It never gives accessory branches"
+     ],
+     "a": 1,
+     "ex": "Slide 3: the right renal artery usually courses behind the inferior vena cava and is longer, while the left is generally shorter. Accessory renal arteries may supply either kidney.",
+     "img": null
+    },
+    {
+     "tag": "Anatomy",
+     "q": "Segmental renal arteries are described as:",
+     "opts": [
+      "Functionally end arteries",
+      "Purely venous channels",
+      "Collateral-rich arteries that never cause infarction",
+      "Branches of the inferior mesenteric artery"
+     ],
+     "a": 0,
+     "ex": "Slide 5: the main renal artery divides into anterior and posterior divisions and then segmental branches; segmental arteries are functionally end arteries.",
+     "img": null
+    },
+    {
+     "tag": "Anatomy",
+     "q": "Which order describes the intrarenal arterial branching?",
+     "opts": [
+      "Arcuate, interlobar, segmental, interlobular",
+      "Segmental, interlobar, arcuate, interlobular",
+      "Interlobular, segmental, arcuate, interlobar",
+      "Interlobar, segmental, interlobular, arcuate"
+     ],
+     "a": 1,
+     "ex": "Slide 5: the segmental arteries give rise to interlobar, then arcuate, then interlobular arteries.",
+     "img": null
+    },
+    {
+     "tag": "Anatomy",
+     "q": "What does the parenchymal (nephrographic) phase show?",
+     "opts": [
+      "Contrast enhancement of the renal tissue",
+      "Only the renal vein",
+      "The ureter only",
+      "Gas in the bowel"
+     ],
+     "a": 0,
+     "ex": "Slide 5: the parenchymal or nephrographic phase shows contrast enhancement of the renal tissue.",
+     "img": null
+    },
+    {
+     "tag": "Indications",
+     "q": "Which of the following is NOT listed as a main indication for renal angiography?",
+     "opts": [
+      "Renal artery stenosis being considered for invasive treatment",
+      "Suspected renovascular hypertension in selected patients",
+      "Renal artery aneurysm or pseudoaneurysm",
+      "Routine screening of every hypertensive patient"
+     ],
+     "a": 3,
+     "ex": "Slide 11: indications include stenosis under consideration for treatment, selected renovascular hypertension, aneurysm/pseudoaneurysm, AVM or fistula, occlusion/trauma/bleeding, anatomical mapping and assessment before angioplasty or stenting.",
+     "img": null
+    },
+    {
+     "tag": "Precautions",
+     "q": "A patient had a previous severe contrast reaction. What is the technologist's responsibility?",
+     "opts": [
+      "Cancel the procedure without telling anyone",
+      "Alert the radiologist and confirm the agreed risk-management plan",
+      "Give the contrast faster to shorten the study",
+      "Nothing, because reactions cannot recur"
+     ],
+     "a": 1,
+     "ex": "Slide 12: for a previous severe contrast reaction the technologist alerts the radiologist and confirms the agreed risk-management plan.",
+     "img": null
+    },
+    {
+     "tag": "Precautions",
+     "q": "In impaired renal function, the technologist should:",
+     "opts": [
+      "Check renal function and help minimize contrast volume",
+      "Increase the contrast volume to improve detail",
+      "Ignore renal function if the patient is young",
+      "Withhold all monitoring"
+     ],
+     "a": 0,
+     "ex": "Slide 12: with impaired renal function the technologist checks renal function and helps minimize contrast volume.",
+     "img": null
+    },
+    {
+     "tag": "Preparation",
+     "q": "Which laboratory values does the preparation slide ask you to review when clinically indicated?",
+     "opts": [
+      "Creatinine/eGFR, blood count and coagulation tests",
+      "Thyroid antibodies only",
+      "Blood group and cross-match only",
+      "Serum calcium only"
+     ],
+     "a": 0,
+     "ex": "Slide 13: review creatinine/eGFR, blood count and coagulation tests when clinically indicated, and make sure the clinical team has addressed abnormal results.",
+     "img": null
+    },
+    {
+     "tag": "Preparation",
+     "q": "Which is part of preparing the access site before renal angiography?",
+     "opts": [
+      "Prepare the skin with sterile technique and document baseline distal pulses",
+      "Shave the whole abdomen routinely",
+      "Start the contrast injection before access",
+      "Remove the ECG electrodes"
+     ],
+     "a": 0,
+     "ex": "Slide 14: depending on the femoral, radial or brachial approach, prepare the skin using sterile technique and document baseline distal pulses.",
+     "img": null
+    },
+    {
+     "tag": "Equipment",
+     "q": "What is the pigtail catheter commonly used for in renal angiography?",
+     "opts": [
+      "Selective cannulation of the renal artery origin",
+      "Non-selective abdominal aortography",
+      "Embolization of a renal artery",
+      "Measuring the renal vein pressure"
+     ],
+     "a": 1,
+     "ex": "Slide 21: the pigtail catheter is commonly used for non-selective abdominal aortography; a selective renal or visceral catheter is used to catheterize the renal artery origin.",
+     "img": null
+    },
+    {
+     "tag": "Equipment",
+     "q": "Which item is used to assess the haemodynamic significance of a suspected stenosis?",
+     "opts": [
+      "A pressure transducer",
+      "A pigtail catheter alone",
+      "A sterile marker",
+      "A hemostat"
+     ],
+     "a": 0,
+     "ex": "Slide 21: the pressure transducer is used, if indicated, for haemodynamic assessment across a suspected stenosis.",
+     "img": null
+    },
+    {
+     "tag": "Image question",
+     "q": "Look at the labelled angiogram of the right renal artery. Which is the largest vessel shown, nearest the origin?",
+     "opts": [
+      "The main renal artery",
+      "The arcuate artery",
+      "The interlobular artery",
+      "The segmental artery"
+     ],
+     "a": 0,
+     "ex": "Slide 8: the labelled image runs main renal artery, segmental artery, interlobar artery, arcuate artery — from largest and most proximal to smallest and most distal.",
+     "img": "Finals/lecture-05/slide-08.jpg"
+    },
+    {
+     "tag": "Image question",
+     "q": "Look at the labelled access set-up. What is the hemostat used for?",
+     "opts": [
+      "Marking the lower edge of the femoral head under fluoroscopy",
+      "Clamping the contrast syringe",
+      "Holding the sterile drape",
+      "Measuring the sheath length"
+     ],
+     "a": 0,
+     "ex": "Slide 16: the labels read ultrasound set up routinely before radial or femoral access, sterile marker, hemostat for marking the lower edge of the femoral head using fluoroscopy, micropuncture needle and micropuncture sheath.",
+     "img": "Finals/lecture-05/slide-16.jpg"
+    }
+   ],
+   "objectivesAr": [
+    "تشرح تشريح الأوعية الكلوية والفروع الـ segmental.",
+    "تعدّد الدواعي الأساسية للتصوير الكلوي.",
+    "تحدد مسؤولية الفني في كل حالة من جدول الموانع.",
+    "تشرح خطوات تحضير المريض والمراقبة.",
+    "تختار الأجهزة والكاتيتر المناسب لكل خطوة."
+   ],
+   "objectivesEn": [
+    "Explain renal vascular anatomy and the segmental branches.",
+    "List the main indications for renal angiography.",
+    "State the technologist's responsibility for each precaution.",
+    "Explain patient preparation and monitoring.",
+    "Choose the right equipment and catheter for each step."
+   ]
   },
   {
    "n": 6,
