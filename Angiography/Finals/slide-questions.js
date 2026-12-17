@@ -1986,5 +1986,950 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   }
+ },
+ "8": {
+  "1": {
+   "mcq": [
+    {
+     "q": "The major arterial supply can be divided into which two circulations?",
+     "opts": [
+      "Anterior and posterior circulation",
+      "Superficial and deep circulation",
+      "Cranial and spinal circulation",
+      "Left and right hemisphere circulation"
+     ],
+     "a": 0,
+     "why": "The major arterial supply can be divided into: Anterior circulation; Posterior circulation"
+    }
+   ],
+   "fill": [
+    {
+     "q": "The anterior and posterior circulations communicate through the ______ of Willis.",
+     "a": [
+      "Circle"
+     ],
+     "sent": "The anterior and posterior circulations communicate through the Circle of Willis.",
+     "why": "The closing line of the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Which arteries make up the posterior circulation?",
+     "model": "Vertebral arteries; Basilar artery; Posterior cerebral arteries"
+    }
+   ]
+  },
+  "2": {
+   "mcq": [
+    {
+     "q": "Which of these is an important ICA segment?",
+     "opts": [
+      "Cavernous segment",
+      "M1 segment",
+      "A1 segment",
+      "P1 segment"
+     ],
+     "a": 0,
+     "why": "Important ICA segments include: Cervical segment; Petrous segment; Cavernous segment; Clinoid/supraclinoid region"
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the terminal ICA branches.",
+     "model": "Anterior cerebral artery; Middle cerebral artery"
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "What does the ACA supply?",
+     "opts": [
+      "Much of the medial frontal and parietal cerebral hemispheres",
+      "The lateral cerebral hemisphere",
+      "The cerebellum",
+      "The brainstem"
+     ],
+     "a": 0,
+     "why": "The ACA supplies much of the medial frontal and parietal cerebral hemispheres."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the important segments of the ACA.",
+     "model": "A1; A2; Distal ACA branches"
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "What is the MCA?",
+     "opts": [
+      "The major lateral cerebral hemisphere artery",
+      "The major medial cerebral hemisphere artery",
+      "The main posterior circulation artery",
+      "A branch of the vertebral artery"
+     ],
+     "a": 0,
+     "why": "The MCA is the major lateral cerebral hemisphere artery."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The MCA is the major lateral cerebral hemisphere ______.",
+     "a": [
+      "artery"
+     ],
+     "sent": "The MCA is the major lateral cerebral hemisphere artery.",
+     "why": "The first line of the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the MCA segments.",
+     "model": "M1 — horizontal segment; M2 — insular segments; M3 — opercular branches; M4 — cortical branches"
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "The vertebral arteries arise from which arteries?",
+     "opts": [
+      "The subclavian arteries",
+      "The carotid arteries",
+      "The aorta",
+      "The basilar artery"
+     ],
+     "a": 0,
+     "why": "The vertebral arteries arise from the subclavian arteries."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the important branches of the vertebral artery.",
+     "model": "Posterior inferior cerebellar artery (PICA); Anterior spinal artery branches"
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "The basilar artery terminates by dividing into what?",
+     "opts": [
+      "Right and left posterior cerebral arteries",
+      "Right and left anterior cerebral arteries",
+      "Right and left middle cerebral arteries",
+      "Right and left vertebral arteries"
+     ],
+     "a": 0,
+     "why": "It terminates by dividing into: Right and left posterior cerebral arteries"
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the important branches of the basilar artery.",
+     "model": "Anterior inferior cerebellar arteries; Pontine branches; Superior cerebellar arteries"
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "What does the Circle of Willis provide?",
+     "opts": [
+      "An arterial communication between the anterior and posterior circulations",
+      "Venous drainage of the brain",
+      "Lymphatic drainage of the brain",
+      "Production of cerebrospinal fluid"
+     ],
+     "a": 0,
+     "why": "The Circle of Willis provides an arterial communication between the anterior and posterior circulations."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the major components of the Circle of Willis.",
+     "model": "Right and left ACA; Anterior communicating artery; Right and left ICA; Right and left posterior communicating arteries; Right and left PCA; Proximal posterior cerebral circulation"
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "What is the purpose of changing projection?",
+     "opts": [
+      "Separate overlapping vessels",
+      "Increase the radiation dose",
+      "Reduce the contrast volume",
+      "Shorten the procedure only"
+     ],
+     "a": 0,
+     "why": "The purpose of changing projection is to: Separate overlapping vessels; Demonstrate aneurysm morphology; Evaluate vessel origins; Define AVM architecture; Improve visualization of vascular relationships"
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the important projection types.",
+     "model": "AP; PA; Lateral; Oblique; Towne-type projections when appropriate; Rotational angiography"
+    }
+   ]
+  },
+  "9": {
+   "mcq": [
+    {
+     "q": "Which of these does the frontal projection provide assessment of?",
+     "opts": [
+      "ACA",
+      "The ICA siphon",
+      "Venous drainage",
+      "The cerebellum only"
+     ],
+     "a": 0,
+     "why": "The frontal projection provides assessment of: ACA; MCA; ICA; Circle of Willis; Major branches; Midline vascular structures"
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the technologist considerations for the AP/PA projection.",
+     "model": "Minimize head rotation; Center the anatomy; Collimate appropriately; Ensure adequate vessel opacification; Avoid motion between mask and contrast acquisition"
+    }
+   ]
+  },
+  "10": {
+   "mcq": [
+    {
+     "q": "What is the lateral projection useful for evaluating?",
+     "opts": [
+      "ICA siphon",
+      "The Circle of Willis only",
+      "The vertebral origins only",
+      "The scalp arteries"
+     ],
+     "a": 0,
+     "why": "The lateral projection is useful for evaluating: ICA siphon; ACA; MCA; PCA; Basilar artery; Major aneurysms; Venous drainage"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Correct head positioning is particularly important because rotation can cause vessel overlap and subtraction ______.",
+     "a": [
+      "artifacts"
+     ],
+     "sent": "Correct head positioning is particularly important because rotation can cause vessel overlap and subtraction artifacts.",
+     "why": "The closing line of the slide."
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "Oblique views can help do what?",
+     "opts": [
+      "Separate overlapping structures",
+      "Remove the need for a mask image",
+      "Replace rotational angiography",
+      "Reduce the study to a single projection"
+     ],
+     "a": 0,
+     "why": "Oblique views can help separate overlapping structures."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What may oblique views be particularly useful for?",
+     "model": "ICA bifurcation; MCA branches; ACA/ACom complex; Aneurysm neck; Vessel origins"
+    }
+   ]
+  },
+  "12": {
+   "mcq": [
+    {
+     "q": "What does rotational DSA acquire?",
+     "opts": [
+      "Multiple projections during rotation of the C-arm",
+      "A single AP projection",
+      "Only venous phase images",
+      "Only mask images"
+     ],
+     "a": 0,
+     "why": "Rotational DSA acquires multiple projections during rotation of the C-arm."
+    }
+   ],
+   "essay": [
+    {
+     "q": "When is rotational angiography particularly useful?",
+     "model": "Rotational angiography is particularly useful when conventional 2D projections do not adequately define complex vascular anatomy"
+    }
+   ]
+  },
+  "13": {
+   "mcq": [
+    {
+     "q": "Contrast injection parameters are selected according to which of these?",
+     "opts": [
+      "Vessel being examined",
+      "Room temperature",
+      "Detector brand",
+      "Patient age only"
+     ],
+     "a": 0,
+     "why": "Contrast injection parameters are selected according to: Vessel being examined; Catheter position; Catheter characteristics; Patient circulation; Clinical question; Operator protocol"
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the important injection parameters.",
+     "model": "Contrast concentration; Injection rate; Injection volume; Injection duration; Imaging frame rate"
+    }
+   ]
+  },
+  "14": {
+   "mcq": [
+    {
+     "q": "Which phase shows tissue vascularity and cerebral blush?",
+     "opts": [
+      "Capillary/parenchymal phase",
+      "Arterial phase",
+      "Venous phase",
+      "Mask phase"
+     ],
+     "a": 0,
+     "why": "Capillary/parenchymal phase: Shows: Tissue vascularity; Cerebral blush"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Correct timing is essential for demonstrating the complete vascular ______.",
+     "a": [
+      "cycle"
+     ],
+     "sent": "Correct timing is essential for demonstrating the complete vascular cycle.",
+     "why": "The closing line of the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the venous phase show?",
+     "model": "Superficial veins; Deep veins; Dural venous sinuses"
+    }
+   ]
+  },
+  "15": {
+   "mcq": [
+    {
+     "q": "A diagnostic cerebral DSA image should demonstrate which of these?",
+     "opts": [
+      "Adequate vessel opacification",
+      "Maximum magnification",
+      "The highest possible frame rate",
+      "The largest possible field of view"
+     ],
+     "a": 0,
+     "why": "A diagnostic cerebral DSA image should demonstrate: Adequate vessel opacification; Appropriate contrast-to-noise ratio; Good spatial resolution; Minimal motion; Appropriate field of view; Adequate subtraction; Complete coverage of the region of interest"
+    }
+   ],
+   "essay": [
+    {
+     "q": "List what a diagnostic cerebral DSA image should demonstrate.",
+     "model": "Adequate vessel opacification; Appropriate contrast-to-noise ratio; Good spatial resolution; Minimal motion; Appropriate field of view; Adequate subtraction; Complete coverage of the region of interest"
+    }
+   ]
+  },
+  "16": {
+   "mcq": [
+    {
+     "q": "What is the cause of misregistration artifact?",
+     "opts": [
+      "Movement between mask and contrast images",
+      "Poor catheter position",
+      "Low contrast concentration",
+      "A high frame rate"
+     ],
+     "a": 0,
+     "why": "Misregistration artifact. Cause: Movement between mask and contrast images"
+    }
+   ],
+   "essay": [
+    {
+     "q": "What can cause motion artifact?",
+     "model": "Patient movement; Swallowing; Breathing/motion"
+    }
+   ]
+  },
+  "17": {
+   "mcq": [
+    {
+     "q": "What can cause inadequate subtraction?",
+     "opts": [
+      "Poor mask",
+      "Inappropriate projection",
+      "Incorrect catheter position",
+      "Timing problem"
+     ],
+     "a": 0,
+     "why": "Inadequate subtraction. Cause: Poor mask; Patient movement; Detector/C-arm movement"
+    }
+   ],
+   "essay": [
+    {
+     "q": "What are the possible causes of poor opacification?",
+     "model": "Incorrect catheter position; Inadequate injection; Timing problem; Vascular pathology"
+    }
+   ]
+  },
+  "18": {
+   "mcq": [
+    {
+     "q": "What is the primary radiation protection principle?",
+     "opts": [
+      "ALARA",
+      "Maximum dose",
+      "A fixed frame rate",
+      "Continuous fluoroscopy"
+     ],
+     "a": 0,
+     "why": "The primary principle is: ALARA. As Low As Reasonably Achievable"
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the technologist strategies for radiation protection.",
+     "model": "Collimate to the region of interest; Use appropriate pulsed fluoroscopy; Use the lowest practical frame rate; Avoid unnecessary repeat runs; Use last-image hold when appropriate; Keep the detector close to the patient; Use appropriate source-to-detector geometry; Monitor cumulative dose; Use protective shielding appropriately"
+    }
+   ]
+  },
+  "19": {
+   "mcq": [
+    {
+     "q": "Which of these affects patient dose?",
+     "opts": [
+      "Fluoroscopy time",
+      "Room temperature",
+      "Contrast brand",
+      "Detector brand"
+     ],
+     "a": 0,
+     "why": "Factors affecting dose include: Fluoroscopy time; DSA acquisition time; Number of angiographic runs; Frame rate; Field size; Magnification; Patient size; Detector geometry; Automatic exposure-control settings"
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the factors affecting patient dose.",
+     "model": "Fluoroscopy time; DSA acquisition time; Number of angiographic runs; Frame rate; Field size; Magnification; Patient size; Detector geometry; Automatic exposure-control settings"
+    }
+   ]
+  },
+  "20": {
+   "mcq": [
+    {
+     "q": "The team should be prepared to recognize which of these?",
+     "opts": [
+      "Mild reactions",
+      "Only severe reactions",
+      "Only extravasation",
+      "Only hemodynamic complications"
+     ],
+     "a": 0,
+     "why": "The team should be prepared to recognize: Mild reactions; Moderate reactions; Severe reactions; Contrast extravasation; Hemodynamic complications"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Iodinated contrast can cause adverse ______.",
+     "a": [
+      "reactions"
+     ],
+     "sent": "Iodinated contrast can cause adverse reactions.",
+     "why": "The first line of the slide."
+    }
+   ]
+  },
+  "21": {
+   "mcq": [
+    {
+     "q": "Which of these is an important infection control measure?",
+     "opts": [
+      "Hand hygiene",
+      "Reusing sharps",
+      "Skipping skin preparation",
+      "Dropping sterile technique for short cases"
+     ],
+     "a": 0,
+     "why": "Important measures include: Hand hygiene; Appropriate sterile technique; Sterile preparation of the procedural field; Sterile catheter/guidewire handling; Appropriate skin preparation; Proper disposal of sharps; Appropriate personal protective equipment; Maintaining sterile connections"
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the important infection control measures.",
+     "model": "Hand hygiene; Appropriate sterile technique; Sterile preparation of the procedural field; Sterile catheter/guidewire handling; Appropriate skin preparation; Proper disposal of sharps; Appropriate personal protective equipment; Maintaining sterile connections"
+    }
+   ]
+  },
+  "22": {
+   "mcq": [
+    {
+     "q": "Which of these is a possible complication?",
+     "opts": [
+      "Access-site bleeding",
+      "Improved spatial resolution",
+      "Reduced fluoroscopy time",
+      "Complete vessel opacification"
+     ],
+     "a": 0,
+     "why": "Potential complications include: Access-site bleeding; Hematoma; Arterial injury; Thromboembolism; Vasospasm; Contrast reaction; Contrast-associated complications; Infection; Neurologic complications; Rarely, stroke or other serious vascular complications"
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the potential complications.",
+     "model": "Access-site bleeding; Hematoma; Arterial injury; Thromboembolism; Vasospasm; Contrast reaction; Contrast-associated complications; Infection; Neurologic complications; Rarely, stroke or other serious vascular complications"
+    }
+   ]
+  },
+  "23": {
+   "mcq": [
+    {
+     "q": "Before completing the examination, which anatomy check is made?",
+     "opts": [
+      "Correct vessel",
+      "Correct labeling",
+      "All required images archived",
+      "Appropriate projection"
+     ],
+     "a": 0,
+     "why": "Anatomy: Correct vessel? Complete territory?"
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the documentation checks before completing the examination.",
+     "model": "Correct patient; Correct side; Correct labeling; All required images archived"
+    }
+   ]
+  }
+ },
+ "9": {
+  "2": {
+   "mcq": [
+    {
+     "q": "What does conventional angiography use?",
+     "opts": [
+      "A catheter, iodinated contrast medium, and fluoroscopic X-ray imaging",
+      "A catheter and ultrasound",
+      "An endoscope and air",
+      "An MRI scanner and gadolinium"
+     ],
+     "a": 0,
+     "why": "Conventional angiography uses a catheter, iodinated contrast medium, and fluoroscopic X-ray imaging to demonstrate blood vessels in real time."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is the main purpose of cerebral angiography?",
+     "model": "Demonstrate intracranial and extracranial cerebral arteries."
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "What is the main purpose of renal angiography?",
+     "opts": [
+      "Demonstrate renal arteries and their branches",
+      "Assess the coronary arteries",
+      "Demonstrate the cerebral arteries",
+      "Assess the lower limb arteries"
+     ],
+     "a": 0,
+     "why": "Renal angiography — Main purpose: Demonstrate renal arteries and their branches."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is the key anatomy for coronary angiography?",
+     "model": "Left main, LAD, circumflex, and right coronary artery."
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "Which of these is part of the pre-procedure checklist?",
+     "opts": [
+      "Verify patient identity, examination, indication and consent status",
+      "Archive the diagnostic images",
+      "Remove the catheter",
+      "Apply hemostasis"
+     ],
+     "a": 0,
+     "why": "Pre-procedure checklist: Verify patient identity, examination, indication and consent status."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the pre-procedure checklist items.",
+     "model": "Verify patient identity, examination, indication and consent status; Review renal function (eGFR/creatinine), previous contrast reactions and relevant laboratory results; Check bleeding risk, platelet count and coagulation tests when indicated; Confirm pregnancy status when relevant and follow radiation-protection procedures; Check fasting instructions, allergies, IV access and prescribed premedication; Review anticoagulants, antiplatelet medicines and other relevant medications with the clinical team; Remove metal objects from the imaging field and position the patient comfortably; Prepare the sterile tray, catheter, guidewire, contrast injector, pressure monitoring and emergency equipment; Confirm the C-arm, detector, table movement, DSA protocol and dose-monitoring systems are ready."
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "Which of these is an indication for cerebral angiography?",
+     "opts": [
+      "Intracranial aneurysm and suspected aneurysmal vascular lesions",
+      "Renal artery stenosis",
+      "Coronary artery disease",
+      "Lower limb claudication"
+     ],
+     "a": 0,
+     "why": "Indications: Intracranial aneurysm and suspected aneurysmal vascular lesions; Arteriovenous malformation (AVM) and dural arteriovenous fistula; Intracranial arterial stenosis or occlusion; Selected cases of acute ischemic stroke requiring endovascular treatment; Assessment of cerebral collateral circulation and pre-/post-treatment vascular anatomy."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the indications for cerebral angiography.",
+     "model": "Intracranial aneurysm and suspected aneurysmal vascular lesions; Arteriovenous malformation (AVM) and dural arteriovenous fistula; Intracranial arterial stenosis or occlusion; Selected cases of acute ischemic stroke requiring endovascular treatment; Assessment of cerebral collateral circulation and pre-/post-treatment vascular anatomy."
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "What does the internal carotid artery supply?",
+     "opts": [
+      "The anterior cerebral circulation",
+      "The posterior circulation",
+      "The occipital lobe",
+      "The cerebellum"
+     ],
+     "a": 0,
+     "why": "Internal carotid artery (ICA): Supplies the anterior cerebral circulation."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the middle cerebral artery supply?",
+     "model": "Supplies much of the lateral cerebral hemisphere."
+    }
+   ]
+  },
+  "9": {
+   "mcq": [
+    {
+     "q": "How is the patient positioned for cerebral angiography?",
+     "opts": [
+      "Supine, with the head centered and supported",
+      "Prone with the head turned",
+      "Sitting upright",
+      "Left lateral decubitus"
+     ],
+     "a": 0,
+     "why": "Patient setup: Supine, with the head centered and supported."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the posterior cerebral artery supply?",
+     "model": "Supplies much of the occipital lobe and parts of the temporal lobe."
+    }
+   ]
+  },
+  "10": {
+   "mcq": [
+    {
+     "q": "What does the lateral projection show?",
+     "opts": [
+      "The anterior and posterior relationships of intracranial arteries",
+      "Vessel symmetry only",
+      "The midline relationships only",
+      "The dural sinuses only"
+     ],
+     "a": 0,
+     "why": "Lateral projection: Shows the anterior and posterior relationships of intracranial arteries and helps localize aneurysms and vascular lesions."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the AP / frontal projection demonstrate?",
+     "model": "Demonstrates the intracranial arterial tree and helps assess vessel symmetry, branching and midline relationships."
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "What are oblique or angled projections used to demonstrate?",
+     "opts": [
+      "The aneurysm neck, arterial origins or posterior circulation",
+      "Only the venous phase",
+      "Only the carotid bifurcation",
+      "Only the occipital lobe"
+     ],
+     "a": 0,
+     "why": "Oblique or angled projections: Used selectively to separate overlapping vessels and better demonstrate the aneurysm neck, arterial origins or posterior circulation."
+    }
+   ],
+   "essay": [
+    {
+     "q": "On what does the exact angle depend?",
+     "model": "The exact angle depends on the target vessel and lesion"
+    }
+   ]
+  },
+  "12": {
+   "mcq": [
+    {
+     "q": "What is step 1 of the procedure workflow?",
+     "opts": [
+      "Confirm the requested vascular territory and the intended DSA protocol",
+      "Acquire mask images",
+      "Apply hemostasis",
+      "Advance the catheter"
+     ],
+     "a": 0,
+     "why": "1. Confirm the requested vascular territory and the intended DSA protocol."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What can obscure small aneurysms and distal branches in cerebral DSA?",
+     "model": "In cerebral DSA, patient motion and poor mask subtraction can obscure small aneurysms and distal branches."
+    }
+   ]
+  },
+  "13": {
+   "mcq": [
+    {
+     "q": "Which of these is an indication for conventional coronary angiography?",
+     "opts": [
+      "Acute coronary syndrome, including selected patients with myocardial infarction",
+      "Renal artery stenosis",
+      "Intracranial aneurysm",
+      "Lower limb claudication"
+     ],
+     "a": 0,
+     "why": "Indications: Acute coronary syndrome, including selected patients with myocardial infarction."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Which coronary indication is listed first?",
+     "model": "Acute coronary syndrome, including selected patients with myocardial infarction."
+    }
+   ]
+  },
+  "14": {
+   "mcq": [
+    {
+     "q": "How is the patient positioned for coronary angiography?",
+     "opts": [
+      "Supine on the angiography table, with the chest centered beneath the detector",
+      "Prone",
+      "Left lateral decubitus",
+      "Sitting upright"
+     ],
+     "a": 0,
+     "why": "Patient setup: Supine on the angiography table, with the chest centered beneath the detector."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is connected for monitoring during coronary angiography?",
+     "model": "ECG leads, blood-pressure monitoring and oxygen-saturation monitoring should be connected."
+    }
+   ]
+  },
+  "15": {
+   "mcq": [
+    {
+     "q": "What is the RAO caudal — spider view useful for?",
+     "opts": [
+      "The left main bifurcation and proximal LAD/LCx relationship",
+      "The RCA ostium",
+      "The distal RCA",
+      "The renal arteries"
+     ],
+     "a": 0,
+     "why": "RAO caudal — spider view: Useful for the left main bifurcation and proximal LAD/LCx relationship."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is the LAO cranial view often useful for?",
+     "model": "Often useful for the LAD, diagonal branches and septal branch separation."
+    }
+   ]
+  },
+  "16": {
+   "mcq": [
+    {
+     "q": "What does the RAO cranial view help demonstrate?",
+     "opts": [
+      "The LAD and diagonal branches with a different degree of overlap",
+      "The left main only",
+      "The RCA ostium only",
+      "The renal arteries"
+     ],
+     "a": 0,
+     "why": "RAO cranial: Helps demonstrate the LAD and diagonal branches with a different degree of overlap."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is the LAO view for the RCA frequently used to show?",
+     "model": "Frequently used to show the RCA course and its branches."
+    }
+   ]
+  },
+  "17": {
+   "mcq": [
+    {
+     "q": "How are these projection angles described?",
+     "opts": [
+      "Illustrative starting ranges, not mandatory settings",
+      "Mandatory settings",
+      "The only permitted projections",
+      "Fixed protocol angles"
+     ],
+     "a": 0,
+     "why": "These angles are illustrative starting ranges, not mandatory settings."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is step 1 of the coronary procedure workflow?",
+     "model": "Prepare the cardiac catheterization lab and ECG/hemodynamic monitoring."
+    }
+   ]
+  },
+  "18": {
+   "mcq": [
+    {
+     "q": "What must coronary images clearly show?",
+     "opts": [
+      "The ostia, proximal segments, major branches and distal vessels",
+      "Only the ostia",
+      "Only the distal vessels",
+      "Only the major branches"
+     ],
+     "a": 0,
+     "why": "Coronary images must clearly show the ostia, proximal segments, major branches and distal vessels."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the technologist tip recommend?",
+     "model": "Coronary images must clearly show the ostia, proximal segments, major branches and distal vessels; Use appropriate collimation and frame rate, avoid unnecessary repeat runs, and follow the lab's contrast and radiation-dose protocols."
+    }
+   ]
+  },
+  "19": {
+   "mcq": [
+    {
+     "q": "Which of these is an indication for conventional renal angiography?",
+     "opts": [
+      "Suspected renal artery stenosis",
+      "Acute coronary syndrome",
+      "Intracranial aneurysm",
+      "Carotid stenosis"
+     ],
+     "a": 0,
+     "why": "Indications: Suspected renal artery stenosis, including selected renovascular hypertension evaluations; Renal artery aneurysm or arteriovenous fistula; Renal vascular injury or active bleeding; Assessment of renal artery anatomy before selected interventions or surgery; Planning or performing angioplasty, stenting or embolization when clinically indicated."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the renal angiography indications.",
+     "model": "Suspected renal artery stenosis, including selected renovascular hypertension evaluations; Renal artery aneurysm or arteriovenous fistula; Renal vascular injury or active bleeding; Assessment of renal artery anatomy before selected interventions or surgery; Planning or performing angioplasty, stenting or embolization when clinically indicated."
+    }
+   ]
+  },
+  "20": {
+   "mcq": [
+    {
+     "q": "Which artery usually arises from the aorta and passes posterior to the inferior vena cava?",
+     "opts": [
+      "Right renal artery",
+      "Left renal artery",
+      "Segmental arteries",
+      "Renal veins"
+     ],
+     "a": 0,
+     "why": "Right renal artery: Usually arises from the aorta and passes posterior to the inferior vena cava."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the nephrographic phase demonstrate?",
+     "model": "Demonstrates renal parenchymal enhancement after arterial filling."
+    }
+   ]
+  },
+  "21": {
+   "mcq": [
+    {
+     "q": "What should the detector position include?",
+     "opts": [
+      "The abdominal aorta and both renal artery origins",
+      "Only the left kidney",
+      "Only the right kidney",
+      "Only the bladder"
+     ],
+     "a": 0,
+     "why": "Position the detector to include the abdominal aorta and both renal artery origins."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What anatomical variants are common?",
+     "model": "Anatomical variants are common, including accessory renal arteries and early branching."
+    }
+   ]
+  },
+  "22": {
+   "mcq": [
+    {
+     "q": "What does the AP projection provide?",
+     "opts": [
+      "An overview of the abdominal aorta, renal artery origins and bilateral renal arterial anatomy",
+      "Only ostial stenosis",
+      "Only accessory arteries",
+      "Only the nephrogram"
+     ],
+     "a": 0,
+     "why": "AP projection: Provides an overview of the abdominal aorta, renal artery origins and bilateral renal arterial anatomy."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What can the AP projection reveal?",
+     "model": "It can reveal vessel asymmetry, ostial disease or accessory arteries."
+    }
+   ]
+  },
+  "23": {
+   "mcq": [
+    {
+     "q": "Why is LAO or RAO rotation selected?",
+     "opts": [
+      "To separate renal artery origins from the aorta and improve assessment of ostial stenosis",
+      "To reduce the field of view",
+      "To remove the need for contrast",
+      "To shorten the procedure only"
+     ],
+     "a": 0,
+     "why": "LAO or RAO rotation is selected to separate renal artery origins from the aorta and improve assessment of ostial stenosis."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is step 1 of the renal procedure workflow?",
+     "model": "Review renal function, contrast history and the clinical question."
+    }
+   ]
+  }
  }
 };
