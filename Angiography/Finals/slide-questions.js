@@ -4248,10 +4248,10 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Complete the sentence.",
      "a": [
-      "Immobilize arm and hand when"
+      "region of interest"
      ],
-     "sent": "Motion Immobilize arm and hand when possible",
-     "why": "Motion is controlled by immobilizing the arm and hand when possible."
+     "sent": "Restrict to the region of interest",
+     "why": "Collimation restricts the field to the region of interest."
     }
    ]
   },
@@ -4385,7 +4385,7 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "What is a normal capillary refill finding?",
      "opts": [
-      "Usually <2 seconds",
+      "Usually ≤2 seconds",
       "Delayed",
       "Absent",
       "More than 5 seconds"
