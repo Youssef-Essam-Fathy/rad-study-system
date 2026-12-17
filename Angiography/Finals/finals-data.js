@@ -2,7 +2,7 @@
    Every slide carries an Arabic (Egyptian) and an English voice explanation; questions stay English. */
 const FINALS ={
  "subject": "angiography",
- "version": 4,
+ "version": 5,
  "lectures": [
   {
    "n": 1,
@@ -37,8 +37,8 @@ const FINALS ={
      "titleEn": "Basic Angiographic Technique",
      "captionAr": "عنوان المحاضرة: تقنية تصوير الأوعية الأساسية — د. عباس العناني.",
      "captionEn": "Lecture title: basic angiographic technique — Dr. Abbas Elanani.",
-     "durAr": 19.5,
-     "durEn": 16.2
+     "durAr": 5.9,
+     "durEn": 5.9
     },
     {
      "n": 2,
@@ -48,8 +48,8 @@ const FINALS ={
      "titleEn": "What is angiography?",
      "captionAr": "التعريف: تصوير بالأشعة السينية للأوعية بعد حقن مادة تباين ظليلة.",
      "captionEn": "Definition: X-ray imaging of vessels after a radiopaque contrast injection.",
-     "durAr": 25.5,
-     "durEn": 19.3
+     "durAr": 6.5,
+     "durEn": 6.3
     },
     {
      "n": 3,
@@ -59,8 +59,8 @@ const FINALS ={
      "titleEn": "Diagnostic and interventional purposes",
      "captionAr": "استخدامات تشخيصية وتداخلية للتصوير.",
      "captionEn": "Diagnostic and interventional uses of angiography.",
-     "durAr": 30.1,
-     "durEn": 27.7
+     "durAr": 3.2,
+     "durEn": 3.9
     },
     {
      "n": 4,
@@ -70,8 +70,8 @@ const FINALS ={
      "titleEn": "What angiography demonstrates",
      "captionAr": "إيه اللي الصورة بتوضحه، ودور الكاتيتر والفلوروسكوبي.",
      "captionEn": "What the image shows, and the role of the catheter and fluoroscopy.",
-     "durAr": 20.0,
-     "durEn": 17.7
+     "durAr": 4.3,
+     "durEn": 4.8
     },
     {
      "n": 5,
@@ -81,8 +81,8 @@ const FINALS ={
      "titleEn": "Contrast attenuation: conventional X-ray vs angiography",
      "captionAr": "مقارنة: الأشعة العادية مقابل تصوير الأوعية.",
      "captionEn": "Comparison: routine X-ray versus conventional angiography.",
-     "durAr": 37.2,
-     "durEn": 31.3
+     "durAr": 4.5,
+     "durEn": 4.9
     },
     {
      "n": 6,
@@ -92,8 +92,8 @@ const FINALS ={
      "titleEn": "Basic principle of image formation",
      "captionAr": "سلسلة تكوين الصورة من الأنبوبة لحد الشاشة.",
      "captionEn": "The image chain from tube to monitor.",
-     "durAr": 28.8,
-     "durEn": 25.5
+     "durAr": 4.2,
+     "durEn": 3.9
     },
     {
      "n": 7,
@@ -103,8 +103,8 @@ const FINALS ={
      "titleEn": "Angiography equipment",
      "captionAr": "مكونات غرفة تصوير الأوعية.",
      "captionEn": "Components of the angiography room.",
-     "durAr": 27.0,
-     "durEn": 23.7
+     "durAr": 2.6,
+     "durEn": 2.9
     },
     {
      "n": 8,
@@ -114,8 +114,8 @@ const FINALS ={
      "titleEn": "Modern integrated systems",
      "captionAr": "الأنظمة الحديثة بتجمع الفلوروسكوبي والتصوير والمعالجة والعرض.",
      "captionEn": "Modern systems combine fluoroscopy, acquisition, processing and display.",
-     "durAr": 17.5,
-     "durEn": 14.3
+     "durAr": 5.8,
+     "durEn": 5.7
     },
     {
      "n": 9,
@@ -125,8 +125,8 @@ const FINALS ={
      "titleEn": "The angiography room in practice",
      "captionAr": "صور حقيقية لغرفة التصوير أثناء العمل.",
      "captionEn": "Real photographs of the room in use.",
-     "durAr": 22.9,
-     "durEn": 19.0
+     "durAr": 3.2,
+     "durEn": 3.1
     },
     {
      "n": 10,
@@ -136,8 +136,8 @@ const FINALS ={
      "titleEn": "C-arm, table and monitors",
      "captionAr": "الـ C-arm والترابيزة والشاشات من زاوية تانية.",
      "captionEn": "The C-arm, table and monitors from another angle.",
-     "durAr": 19.7,
-     "durEn": 16.7
+     "durAr": 4.0,
+     "durEn": 3.8
     },
     {
      "n": 11,
@@ -147,8 +147,8 @@ const FINALS ={
      "titleEn": "Room in use, with labelled layout",
      "captionAr": "رسم بياني بأسامي كل جزء في الغرفة.",
      "captionEn": "A labelled diagram naming every part of the room.",
-     "durAr": 35.4,
-     "durEn": 33.1
+     "durAr": 2.9,
+     "durEn": 3.4
     },
     {
      "n": 12,
@@ -158,8 +158,8 @@ const FINALS ={
      "titleEn": "Layout of the angiographic room",
      "captionAr": "مقاسات وتوزيع الغرفة: CT، C-arm، ترابيزة الفلوروسكوبي، workbench.",
      "captionEn": "Room dimensions: CT, C-arm, fluoroscopy table and workbench.",
-     "durAr": 30.5,
-     "durEn": 26.5
+     "durAr": 6.6,
+     "durEn": 6.5
     },
     {
      "n": 13,
@@ -169,8 +169,8 @@ const FINALS ={
      "titleEn": "C-arm / angiographic gantry parts",
      "captionAr": "الأنبوبة، والكاشف، والـ C-arm.",
      "captionEn": "The tube, the detector and the C-arm.",
-     "durAr": 21.6,
-     "durEn": 20.4
+     "durAr": 3.4,
+     "durEn": 3.4
     },
     {
      "n": 14,
@@ -180,8 +180,8 @@ const FINALS ={
      "titleEn": "Technologist considerations for the gantry",
      "captionAr": "مسؤوليات فني الأشعة مع الجهاز.",
      "captionEn": "The technologist's responsibilities with the equipment.",
-     "durAr": 15.6,
-     "durEn": 11.7
+     "durAr": 2.9,
+     "durEn": 3.5
     },
     {
      "n": 15,
@@ -191,8 +191,8 @@ const FINALS ={
      "titleEn": "Patient table",
      "captionAr": "مواصفات الترابيزة ومسؤوليات الفني.",
      "captionEn": "Table requirements and the technologist's responsibilities.",
-     "durAr": 27.8,
-     "durEn": 23.4
+     "durAr": 2.9,
+     "durEn": 4.2
     },
     {
      "n": 16,
@@ -202,8 +202,8 @@ const FINALS ={
      "titleEn": "Image receptor / flat-panel detector",
      "captionAr": "الكاشف الرقمي ومميزاته.",
      "captionEn": "The digital detector and its advantages.",
-     "durAr": 25.8,
-     "durEn": 24.4
+     "durAr": 2.4,
+     "durEn": 2.6
     },
     {
      "n": 17,
@@ -213,8 +213,8 @@ const FINALS ={
      "titleEn": "Fluoroscopy: uses and radiation rule",
      "captionAr": "الفلوروسكوبي: بتستخدم في إيه، وقاعدة تقليل زمن الأشعة.",
      "captionEn": "What fluoroscopy is used for, and the beam-on time rule.",
-     "durAr": 25.8,
-     "durEn": 22.4
+     "durAr": 5.8,
+     "durEn": 4.3
     }
    ],
    "quiz": [
@@ -468,8 +468,8 @@ const FINALS ={
      "titleEn": "Angiographic materials: vascular access",
      "captionAr": "أماكن الدخول الشرياني والوريدي، وعليه بيتوقف الاختيار.",
      "captionEn": "Arterial and venous access sites, and what drives the choice.",
-     "durAr": 28.8,
-     "durEn": 24.1
+     "durAr": 4.8,
+     "durEn": 4.5
     },
     {
      "n": 19,
@@ -479,8 +479,8 @@ const FINALS ={
      "titleEn": "Needle, guidewire and sheath",
      "captionAr": "التسلسل: needle ← guidewire ← sheath ← catheter.",
      "captionEn": "The sequence: needle, guidewire, sheath, catheter.",
-     "durAr": 23.1,
-     "durEn": 18.3
+     "durAr": 4.5,
+     "durEn": 5.4
     },
     {
      "n": 20,
@@ -490,8 +490,8 @@ const FINALS ={
      "titleEn": "Angiographic catheters",
      "captionAr": "الكاتيتر التشخيصي وأمثلة عليه.",
      "captionEn": "Diagnostic catheters and common examples.",
-     "durAr": 26.2,
-     "durEn": 20.0
+     "durAr": 3.3,
+     "durEn": 3.6
     },
     {
      "n": 21,
@@ -501,8 +501,8 @@ const FINALS ={
      "titleEn": "Contrast medium",
      "captionAr": "وظايف مادة التباين، واللي الفني يتأكد منه.",
      "captionEn": "What contrast does, and what the technologist checks.",
-     "durAr": 32.7,
-     "durEn": 28.4
+     "durAr": 3.4,
+     "durEn": 3.6
     },
     {
      "n": 22,
@@ -512,8 +512,8 @@ const FINALS ={
      "titleEn": "Patient preparation",
      "captionAr": "خطوات تحضير المريض قبل الإجراء.",
      "captionEn": "Preparation steps before the procedure.",
-     "durAr": 30.7,
-     "durEn": 29.5
+     "durAr": 3.0,
+     "durEn": 2.7
     },
     {
      "n": 23,
@@ -523,8 +523,8 @@ const FINALS ={
      "titleEn": "Basic angiography procedure",
      "captionAr": "تسلسل الإجراء من الـ positioning لحد الـ hemostasis.",
      "captionEn": "The sequence from positioning to hemostasis.",
-     "durAr": 49.2,
-     "durEn": 33.3
+     "durAr": 4.5,
+     "durEn": 4.2
     },
     {
      "n": 24,
@@ -534,8 +534,8 @@ const FINALS ={
      "titleEn": "Image acquisition factors",
      "captionAr": "العوامل التقنية اللي بتأثر على التصوير.",
      "captionEn": "The technical factors that shape the image.",
-     "durAr": 19.5,
-     "durEn": 17.3
+     "durAr": 3.2,
+     "durEn": 3.0
     },
     {
      "n": 25,
@@ -545,8 +545,8 @@ const FINALS ={
      "titleEn": "Digital subtraction angiography (DSA)",
      "captionAr": "مبدأ الـ DSA: mask ثم contrast ثم طرح.",
      "captionEn": "DSA: mask, contrast, subtraction.",
-     "durAr": 3.6,
-     "durEn": 31.3
+     "durAr": 5.0,
+     "durEn": 4.0
     },
     {
      "n": 26,
@@ -556,8 +556,8 @@ const FINALS ={
      "titleEn": "DSA principle and advantages",
      "captionAr": "خطوات الـ DSA ومميزاته.",
      "captionEn": "The DSA steps and what they buy you.",
-     "durAr": 28.0,
-     "durEn": 21.3
+     "durAr": 2.4,
+     "durEn": 3.2
     },
     {
      "n": 27,
@@ -567,8 +567,8 @@ const FINALS ={
      "titleEn": "DSA artifacts and technologist actions",
      "captionAr": "أسباب الـ artifacts واللي الفني يعمله.",
      "captionEn": "What causes artifacts, and what the technologist does.",
-     "durAr": 27.9,
-     "durEn": 21.8
+     "durAr": 2.7,
+     "durEn": 3.3
     },
     {
      "n": 28,
@@ -578,8 +578,8 @@ const FINALS ={
      "titleEn": "Role of the angiography technologist",
      "captionAr": "دور الفني قبل وأثناء الإجراء.",
      "captionEn": "The technologist before and during the procedure.",
-     "durAr": 35.3,
-     "durEn": 31.8
+     "durAr": 3.0,
+     "durEn": 3.3
     },
     {
      "n": 29,
@@ -589,8 +589,8 @@ const FINALS ={
      "titleEn": "After the procedure",
      "captionAr": "مهام الفني بعد انتهاء الإجراء.",
      "captionEn": "The technologist's tasks once the case ends.",
-     "durAr": 12.1,
-     "durEn": 10.8
+     "durAr": 2.7,
+     "durEn": 3.1
     },
     {
      "n": 30,
@@ -600,8 +600,8 @@ const FINALS ={
      "titleEn": "Radiation protection",
      "captionAr": "ALARA: time و distance و shielding، ومعدات الوقاية.",
      "captionEn": "ALARA: time, distance, shielding, and the protective kit.",
-     "durAr": 34.1,
-     "durEn": 29.6
+     "durAr": 5.5,
+     "durEn": 5.6
     },
     {
      "n": 31,
@@ -611,8 +611,8 @@ const FINALS ={
      "titleEn": "Factors affecting patient dose",
      "captionAr": "أسباب زيادة جرعة المريض.",
      "captionEn": "What pushes the patient dose up.",
-     "durAr": 18.1,
-     "durEn": 15.6
+     "durAr": 2.9,
+     "durEn": 2.4
     },
     {
      "n": 32,
@@ -622,8 +622,8 @@ const FINALS ={
      "titleEn": "Image quality optimization",
      "captionAr": "خمس عوامل لتحسين جودة الصورة.",
      "captionEn": "Five factors that improve image quality.",
-     "durAr": 38.0,
-     "durEn": 31.4
+     "durAr": 3.4,
+     "durEn": 3.0
     },
     {
      "n": 33,
@@ -633,8 +633,8 @@ const FINALS ={
      "titleEn": "Safety and complications",
      "captionAr": "مضاعفات وعائية، ومتعلقة بالـ contrast، وغيرها.",
      "captionEn": "Vascular, contrast-related and other complications.",
-     "durAr": 25.2,
-     "durEn": 29.5
+     "durAr": 4.3,
+     "durEn": 4.0
     },
     {
      "n": 34,
@@ -644,8 +644,8 @@ const FINALS ={
      "titleEn": "Emergency equipment",
      "captionAr": "معدات الطوارئ المطلوبة في غرفة التصوير.",
      "captionEn": "Emergency equipment the room must have access to.",
-     "durAr": 22.7,
-     "durEn": 20.5
+     "durAr": 2.9,
+     "durEn": 3.5
     },
     {
      "n": 35,
@@ -655,8 +655,8 @@ const FINALS ={
      "titleEn": "Technologist checklist",
      "captionAr": "قوائم الفحص قبل وأثناء وبعد التعريض.",
      "captionEn": "Checklists before, during and after exposure.",
-     "durAr": 39.9,
-     "durEn": 32.5
+     "durAr": 3.7,
+     "durEn": 3.7
     }
    ],
    "quiz": [
@@ -933,8 +933,8 @@ const FINALS ={
      "titleEn": "Conventional coronary angiography",
      "captionAr": "عنوان المحاضرة: تصوير الشرايين التاجية التقليدي — د. عباس العناني.",
      "captionEn": "Lecture title: conventional coronary angiography — Dr. Abbas Elanani.",
-     "durAr": 17.6,
-     "durEn": 15.5
+     "durAr": 5.6,
+     "durEn": 5.7
     },
     {
      "n": 2,
@@ -944,8 +944,8 @@ const FINALS ={
      "titleEn": "What coronary angiography is",
      "captionAr": "تعريف الفحص وليه محتاجين أكتر من projection.",
      "captionEn": "The definition, and why multiple projections are needed.",
-     "durAr": 25.9,
-     "durEn": 26.5
+     "durAr": 3.7,
+     "durEn": 3.8
     },
     {
      "n": 3,
@@ -955,8 +955,8 @@ const FINALS ={
      "titleEn": "Main coronary arteries",
      "captionAr": "شجرة الشرايين التاجية: LM و LAD و LCx و RCA وفروعها.",
      "captionEn": "The coronary tree: LM, LAD, LCx, RCA and their branches.",
-     "durAr": 21.7,
-     "durEn": 17.4
+     "durAr": 7.6,
+     "durEn": 7.4
     },
     {
      "n": 4,
@@ -966,8 +966,8 @@ const FINALS ={
      "titleEn": "Coronary anatomy diagrams",
      "captionAr": "رسم للقلب والشرايين التاجية، ورسم تاني للـ LCA.",
      "captionEn": "Heart and left coronary artery diagrams.",
-     "durAr": 29.6,
-     "durEn": 24.6
+     "durAr": 4.5,
+     "durEn": 3.5
     },
     {
      "n": 5,
@@ -977,8 +977,8 @@ const FINALS ={
      "titleEn": "Posterior and right-sided anatomy",
      "captionAr": "الـ RCA والـ PDA والـ circumflex من منظر خلفي.",
      "captionEn": "RCA, PDA and circumflex from another view.",
-     "durAr": 20.7,
-     "durEn": 16.0
+     "durAr": 4.4,
+     "durEn": 4.2
     },
     {
      "n": 6,
@@ -988,8 +988,8 @@ const FINALS ={
      "titleEn": "Reading a coronary angiogram frame",
      "captionAr": "صورة angiography حقيقية متسمّى عليها الشرايين.",
      "captionEn": "A real angiogram with the arteries labelled.",
-     "durAr": 21.1,
-     "durEn": 17.9
+     "durAr": 3.9,
+     "durEn": 3.0
     },
     {
      "n": 7,
@@ -999,8 +999,8 @@ const FINALS ={
      "titleEn": "Indications",
      "captionAr": "الدواعي الشائعة للتصوير التاجي.",
      "captionEn": "Common indications for coronary angiography.",
-     "durAr": 26.7,
-     "durEn": 27.0
+     "durAr": 2.8,
+     "durEn": 3.6
     },
     {
      "n": 8,
@@ -1010,8 +1010,8 @@ const FINALS ={
      "titleEn": "Contraindications",
      "captionAr": "موانع مطلقة قليلة، لكن فيه عوامل خطر نسبية.",
      "captionEn": "Few absolute contraindications; several relative ones.",
-     "durAr": 29.2,
-     "durEn": 26.6
+     "durAr": 4.6,
+     "durEn": 4.5
     },
     {
      "n": 9,
@@ -1021,8 +1021,8 @@ const FINALS ={
      "titleEn": "Patient preparation",
      "captionAr": "خطوات التحضير قبل الفحص.",
      "captionEn": "Preparation steps before the examination.",
-     "durAr": 31.6,
-     "durEn": 29.0
+     "durAr": 2.4,
+     "durEn": 2.9
     },
     {
      "n": 10,
@@ -1032,8 +1032,8 @@ const FINALS ={
      "titleEn": "Patient instructions",
      "captionAr": "اللي بتقوله للمريض قبل الفحص.",
      "captionEn": "What you tell the patient beforehand.",
-     "durAr": 12.7,
-     "durEn": 11.4
+     "durAr": 2.3,
+     "durEn": 2.0
     },
     {
      "n": 11,
@@ -1043,8 +1043,8 @@ const FINALS ={
      "titleEn": "The cardiac catheterisation room",
      "captionAr": "صور لغرفة القسطرة القلبية.",
      "captionEn": "Photographs of the catheterisation laboratory.",
-     "durAr": 3.0,
-     "durEn": 18.6
+     "durAr": 2.7,
+     "durEn": 3.1
     },
     {
      "n": 12,
@@ -1054,8 +1054,8 @@ const FINALS ={
      "titleEn": "Main equipment",
      "captionAr": "معدات الغرفة الأساسية.",
      "captionEn": "The core equipment of the room.",
-     "durAr": 20.3,
-     "durEn": 16.7
+     "durAr": 2.1,
+     "durEn": 2.1
     },
     {
      "n": 13,
@@ -1065,8 +1065,8 @@ const FINALS ={
      "titleEn": "Patient position",
      "captionAr": "وضعية المريض ومسؤوليات الفني.",
      "captionEn": "Positioning and the technologist's responsibilities.",
-     "durAr": 29.3,
-     "durEn": 26.7
+     "durAr": 2.8,
+     "durEn": 3.4
     },
     {
      "n": 14,
@@ -1076,8 +1076,8 @@ const FINALS ={
      "titleEn": "Vascular access: radial or femoral",
      "captionAr": "الـ radial والـ femoral، وتقسيم الأدوار.",
      "captionEn": "Radial versus femoral access, and who does what.",
-     "durAr": 24.9,
-     "durEn": 26.9
+     "durAr": 3.1,
+     "durEn": 3.7
     },
     {
      "n": 15,
@@ -1087,8 +1087,8 @@ const FINALS ={
      "titleEn": "Basic procedure sequence",
      "captionAr": "تسلسل الإجراء الأساسي.",
      "captionEn": "The nine steps of the procedure.",
-     "durAr": 23.7,
-     "durEn": 26.6
+     "durAr": 2.3,
+     "durEn": 1.9
     },
     {
      "n": 16,
@@ -1098,8 +1098,8 @@ const FINALS ={
      "titleEn": "Contrast injection",
      "captionAr": "حقن التباين، ومسؤوليات الفني.",
      "captionEn": "Injecting contrast, and the technologist's checks.",
-     "durAr": 7.2,
-     "durEn": 27.3
+     "durAr": 3.4,
+     "durEn": 3.8
     }
    ],
    "quiz": [
@@ -1379,8 +1379,8 @@ const FINALS ={
      "titleEn": "Understanding angiographic directions",
      "captionAr": "RAO و LAO و cranial و caudal: يعني إيه C-arm بيتلف فين.",
      "captionEn": "RAO, LAO, cranial and caudal: where the C-arm goes.",
-     "durAr": 26.1,
-     "durEn": 22.3
+     "durAr": 5.6,
+     "durEn": 5.3
     },
     {
      "n": 2,
@@ -1390,8 +1390,8 @@ const FINALS ={
      "titleEn": "Where each projection looks",
      "captionAr": "كل projection بتبص على أنهي جزء من الشريان.",
      "captionEn": "Which part of the artery each projection shows.",
-     "durAr": 21.5,
-     "durEn": 20.4
+     "durAr": 3.3,
+     "durEn": 3.0
     },
     {
      "n": 3,
@@ -1401,8 +1401,8 @@ const FINALS ={
      "titleEn": "RAO, LAO, cranial, caudal",
      "captionAr": "تعريف كل اتجاه بالكلام.",
      "captionEn": "The definition of each direction.",
-     "durAr": 20.9,
-     "durEn": 19.0
+     "durAr": 2.2,
+     "durEn": 2.3
     },
     {
      "n": 4,
@@ -1412,8 +1412,8 @@ const FINALS ={
      "titleEn": "Which view shows what",
      "captionAr": "جدول: كل projection والanatomy اللي بتظهر فيها.",
      "captionEn": "The table of projections and the anatomy they show.",
-     "durAr": 22.1,
-     "durEn": 24.1
+     "durAr": 4.1,
+     "durEn": 3.3
     },
     {
      "n": 5,
@@ -1423,8 +1423,8 @@ const FINALS ={
      "titleEn": "The spider view (LAO caudal)",
      "captionAr": "الـ LAO caudal واسمه spider view.",
      "captionEn": "LAO caudal, known as the spider view.",
-     "durAr": 14.6,
-     "durEn": 16.2
+     "durAr": 3.2,
+     "durEn": 3.0
     },
     {
      "n": 6,
@@ -1434,8 +1434,8 @@ const FINALS ={
      "titleEn": "Spider view example",
      "captionAr": "صورة angiography بتوضح spider view.",
      "captionEn": "A real spider view angiogram.",
-     "durAr": 17.6,
-     "durEn": 12.6
+     "durAr": 4.0,
+     "durEn": 2.6
     },
     {
      "n": 7,
@@ -1445,8 +1445,8 @@ const FINALS ={
      "titleEn": "Left system view",
      "captionAr": "view تانية للشريان الشمال.",
      "captionEn": "Another left system view.",
-     "durAr": 14.0,
-     "durEn": 13.7
+     "durAr": 2.4,
+     "durEn": 2.0
     },
     {
      "n": 8,
@@ -1456,8 +1456,8 @@ const FINALS ={
      "titleEn": "Cranial views",
      "captionAr": "الـ cranial views وأهميتها.",
      "captionEn": "What cranial views are for.",
-     "durAr": 15.6,
-     "durEn": 6.0
+     "durAr": 2.4,
+     "durEn": 2.0
     },
     {
      "n": 9,
@@ -1467,8 +1467,8 @@ const FINALS ={
      "titleEn": "Standard left coronary views",
      "captionAr": "PA cranial و LAO cranial للشريان الشمال.",
      "captionEn": "PA cranial and LAO cranial for the left system.",
-     "durAr": 15.7,
-     "durEn": 14.2
+     "durAr": 3.9,
+     "durEn": 4.1
     },
     {
      "n": 10,
@@ -1478,8 +1478,8 @@ const FINALS ={
      "titleEn": "Cranial angulation",
      "captionAr": "الـ cranial بتستخدم في إيه بالتحديد.",
      "captionEn": "Where cranial angulation is used.",
-     "durAr": 14.7,
-     "durEn": 11.9
+     "durAr": 3.0,
+     "durEn": 2.7
     },
     {
      "n": 11,
@@ -1489,8 +1489,8 @@ const FINALS ={
      "titleEn": "Right coronary artery views",
      "captionAr": "views الشريان الأيمن.",
      "captionEn": "The standard RCA views.",
-     "durAr": 11.1,
-     "durEn": 9.2
+     "durAr": 2.2,
+     "durEn": 2.5
     },
     {
      "n": 12,
@@ -1500,8 +1500,8 @@ const FINALS ={
      "titleEn": "RCA projection table",
      "captionAr": "جدول: كل projection في الـ RCA وبتشوف إيه.",
      "captionEn": "Which RCA projection shows which segment.",
-     "durAr": 12.0,
-     "durEn": 8.4
+     "durAr": 3.5,
+     "durEn": 3.6
     },
     {
      "n": 13,
@@ -1511,8 +1511,8 @@ const FINALS ={
      "titleEn": "Standard RCA views and angles",
      "captionAr": "الزوايا والأجزاء في كل view.",
      "captionEn": "Angles and segments for each RCA view.",
-     "durAr": 21.2,
-     "durEn": 19.6
+     "durAr": 2.4,
+     "durEn": 3.0
     },
     {
      "n": 14,
@@ -1522,8 +1522,8 @@ const FINALS ={
      "titleEn": "Putting the views together",
      "captionAr": "ليه بنصوّر كل شريان أكتر من مرة.",
      "captionEn": "Why every artery is imaged more than once.",
-     "durAr": 20.1,
-     "durEn": 16.5
+     "durAr": 2.7,
+     "durEn": 3.5
     }
    ],
    "quiz": [
@@ -1749,8 +1749,8 @@ const FINALS ={
      "titleEn": "Conventional renal angiography",
      "captionAr": "عنوان المحاضرة: تصوير الشرايين الكلوية التقليدي.",
      "captionEn": "Lecture title: conventional renal angiography.",
-     "durAr": 13.8,
-     "durEn": 10.9
+     "durAr": 3.6,
+     "durEn": 3.6
     },
     {
      "n": 2,
@@ -1760,8 +1760,8 @@ const FINALS ={
      "titleEn": "What renal angiography is",
      "captionAr": "تعريف الفحص.",
      "captionEn": "The definition of the examination.",
-     "durAr": 20.4,
-     "durEn": 18.7
+     "durAr": 1.4,
+     "durEn": 2.9
     },
     {
      "n": 3,
@@ -1771,8 +1771,8 @@ const FINALS ={
      "titleEn": "Renal vascular anatomy",
      "captionAr": "الأبهر والشرايين الكلوية ومستوى المنشأ.",
      "captionEn": "The aorta, the renal arteries and their origin.",
-     "durAr": 22.9,
-     "durEn": 21.8
+     "durAr": 3.7,
+     "durEn": 3.8
     },
     {
      "n": 4,
@@ -1782,8 +1782,8 @@ const FINALS ={
      "titleEn": "Anatomy diagrams",
      "captionAr": "رسم للكليتين والأبهر والشرايين من الأمام والخلف.",
      "captionEn": "Anterior and posterior views of the kidneys and arteries.",
-     "durAr": 17.2,
-     "durEn": 13.7
+     "durAr": 4.2,
+     "durEn": 4.2
     },
     {
      "n": 5,
@@ -1793,8 +1793,8 @@ const FINALS ={
      "titleEn": "Segmental arteries and intrarenal branches",
      "captionAr": "الشرايين الـ segmental والـ interlobar والـ arcuate والـ nephrogram.",
      "captionEn": "Segmental, interlobar and arcuate arteries, and the nephrogram.",
-     "durAr": 21.8,
-     "durEn": 18.2
+     "durAr": 5.4,
+     "durEn": 7.5
     },
     {
      "n": 6,
@@ -1804,8 +1804,8 @@ const FINALS ={
      "titleEn": "Segmental branch diagram",
      "captionAr": "رسم للفروع الـ segmental والـ interlobar والـ arcuate.",
      "captionEn": "A detailed diagram of the segmental branches.",
-     "durAr": 18.6,
-     "durEn": 17.5
+     "durAr": 4.9,
+     "durEn": 3.4
     },
     {
      "n": 7,
@@ -1815,8 +1815,8 @@ const FINALS ={
      "titleEn": "Anterior and posterior divisions",
      "captionAr": "تقسيم الكلية لـ segments.",
      "captionEn": "How the kidney is divided into segments.",
-     "durAr": 4.2,
-     "durEn": 12.5
+     "durAr": 2.6,
+     "durEn": 3.0
     },
     {
      "n": 8,
@@ -1826,8 +1826,8 @@ const FINALS ={
      "titleEn": "Normal anatomy on angiography",
      "captionAr": "رسم تخطيطي وصورة angiography بتسمية الفروع.",
      "captionEn": "A schematic plus a labelled angiogram.",
-     "durAr": 19.1,
-     "durEn": 14.3
+     "durAr": 4.5,
+     "durEn": 3.3
     },
     {
      "n": 9,
@@ -1837,8 +1837,8 @@ const FINALS ={
      "titleEn": "Aortogram and selective injection",
      "captionAr": "صورة aortogram وصورة selective.",
      "captionEn": "An aortogram and a selective injection.",
-     "durAr": 16.1,
-     "durEn": 13.6
+     "durAr": 3.2,
+     "durEn": 2.9
     },
     {
      "n": 10,
@@ -1848,8 +1848,8 @@ const FINALS ={
      "titleEn": "Renal artery branches",
      "captionAr": "رسم تفصيلي لفروع الشريان الكلوي.",
      "captionEn": "A detailed drawing of the branches.",
-     "durAr": 18.7,
-     "durEn": 14.1
+     "durAr": 3.4,
+     "durEn": 2.4
     },
     {
      "n": 11,
@@ -1859,8 +1859,8 @@ const FINALS ={
      "titleEn": "Indications",
      "captionAr": "الدواعي الأساسية للتصوير الكلوي.",
      "captionEn": "The main indications.",
-     "durAr": 29.7,
-     "durEn": 30.4
+     "durAr": 2.6,
+     "durEn": 1.9
     },
     {
      "n": 12,
@@ -1870,8 +1870,8 @@ const FINALS ={
      "titleEn": "Contraindications and precautions",
      "captionAr": "جدول: كل حالة ومسؤولية الفني.",
      "captionEn": "The table of situations and the technologist's responsibility.",
-     "durAr": 38.8,
-     "durEn": 37.8
+     "durAr": 2.6,
+     "durEn": 4.2
     },
     {
      "n": 13,
@@ -1881,8 +1881,8 @@ const FINALS ={
      "titleEn": "Patient preparation, part 1",
      "captionAr": "مراجعة الطلب والصور والهوية والتحاليل.",
      "captionEn": "Request, prior imaging, identity and laboratory checks.",
-     "durAr": 38.4,
-     "durEn": 41.7
+     "durAr": 4.5,
+     "durEn": 5.3
     },
     {
      "n": 14,
@@ -1892,8 +1892,8 @@ const FINALS ={
      "titleEn": "Patient preparation, part 2",
      "captionAr": "الصيام والسوائل والمراقبة وتحضير مكان الدخول.",
      "captionEn": "Fasting, hydration, monitoring and access-site preparation.",
-     "durAr": 37.6,
-     "durEn": 36.7
+     "durAr": 4.7,
+     "durEn": 5.3
     },
     {
      "n": 15,
@@ -1903,8 +1903,8 @@ const FINALS ={
      "titleEn": "The room during a renal case",
      "captionAr": "صور للغرفة أثناء الإجراء.",
      "captionEn": "Photographs of the room during the procedure.",
-     "durAr": 10.9,
-     "durEn": 9.6
+     "durAr": 2.4,
+     "durEn": 3.1
     },
     {
      "n": 16,
@@ -1914,8 +1914,8 @@ const FINALS ={
      "titleEn": "Access set-up",
      "captionAr": "صورة موضّحة لأدوات الـ access.",
      "captionEn": "A labelled photograph of the access kit.",
-     "durAr": 19.9,
-     "durEn": 18.6
+     "durAr": 2.8,
+     "durEn": 2.7
     },
     {
      "n": 17,
@@ -1925,8 +1925,8 @@ const FINALS ={
      "titleEn": "The puncture",
      "captionAr": "صور للتعامل مع الإبرة والسلك تحت sterile technique.",
      "captionEn": "Handling the needle and wire under sterile technique.",
-     "durAr": 14.3,
-     "durEn": 10.9
+     "durAr": 3.9,
+     "durEn": 4.0
     },
     {
      "n": 18,
@@ -1936,8 +1936,8 @@ const FINALS ={
      "titleEn": "Operator at the C-arm",
      "captionAr": "الطبيب واقف جنب الـ C-arm.",
      "captionEn": "The operator beside the C-arm.",
-     "durAr": 11.3,
-     "durEn": 9.4
+     "durAr": 2.3,
+     "durEn": 2.6
     },
     {
      "n": 19,
@@ -1947,8 +1947,8 @@ const FINALS ={
      "titleEn": "The angiography room",
      "captionAr": "الغرفة كاملة بالـ C-arm والشاشات.",
      "captionEn": "The whole room with the C-arm and monitors.",
-     "durAr": 13.4,
-     "durEn": 9.4
+     "durAr": 2.9,
+     "durEn": 3.9
     },
     {
      "n": 20,
@@ -1958,8 +1958,8 @@ const FINALS ={
      "titleEn": "Draping, shielding and sheath length",
      "captionAr": "الـ draping والـ lead-glass screen وطول الـ sheath.",
      "captionEn": "Draping, the lead-glass screen and sheath length.",
-     "durAr": 19.3,
-     "durEn": 15.6
+     "durAr": 3.9,
+     "durEn": 3.9
     },
     {
      "n": 21,
@@ -1969,8 +1969,8 @@ const FINALS ={
      "titleEn": "Equipment and catheter selection",
      "captionAr": "جدول الأجهزة ووظيفة كل واحد.",
      "captionEn": "The equipment table and what each item is for.",
-     "durAr": 34.6,
-     "durEn": 36.8
+     "durAr": 3.1,
+     "durEn": 4.3
     },
     {
      "n": 22,
@@ -1980,8 +1980,8 @@ const FINALS ={
      "titleEn": "The control room",
      "captionAr": "الفني في غرفة التحكم.",
      "captionEn": "The technologist in the control room.",
-     "durAr": 10.2,
-     "durEn": 9.8
+     "durAr": 2.3,
+     "durEn": 2.3
     },
     {
      "n": 23,
@@ -1991,8 +1991,8 @@ const FINALS ={
      "titleEn": "Technologist at the console",
      "captionAr": "لوحة التحكم وصور الإجراء.",
      "captionEn": "The console and the procedure images.",
-     "durAr": 11.8,
-     "durEn": 10.5
+     "durAr": 2.8,
+     "durEn": 2.9
     }
    ],
    "quiz": [
@@ -2231,8 +2231,8 @@ const FINALS ={
      "titleEn": "Step 1 - abdominal aortogram",
      "captionAr": "الخطوة الأولى في تصوير الشرايين الكلوية التقليدي هي عمل abdominal aortogram مبدئي. المريض بيكون supine، والكاتيتر في الأورطي البطني عند مستوى الشرايين الكلوية، وبنعمل DSA run يوضح فتحات الشرايين الكلوية الاتنين وأي accessory arteries أو أمراض في الأورطي. التكنولوجيست يسنتر على الـ renal origins ويضمن التغطية وينسّق الحقن مع التصوير.",
      "captionEn": "Step 1 of conventional renal angiography is the initial abdominal aortogram. The patient is supine, a catheter sits in the abdominal aorta at the renal artery level, and a DSA run outlines both renal artery origins and may reveal accessory arteries or aortic disease. The technologist centres on the renal origins, keeps the coverage adequate and coordinates the injection with the acquisition.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 26.3,
+     "durEn": 26.6
     },
     {
      "n": 2,
@@ -2242,8 +2242,8 @@ const FINALS ={
      "titleEn": "Aortogram of both renal arteries",
      "captionAr": "ده الـ aortogram بتاع الخطوة الأولى. الشرايين الكلوية الاتنين بيتملوا من الأورطي والكليتين بيتلوّنوا، وده بيأكد إن الـ origins داخلة في الفيلم ومفيش accessory artery ضايعة.",
      "captionEn": "This is the aortogram from step one. Both renal arteries fill from the aorta and both kidneys opacify, which confirms that the origins are covered and that no accessory artery is being missed.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 13.6,
+     "durEn": 11.8
     },
     {
      "n": 3,
@@ -2253,8 +2253,8 @@ const FINALS ={
      "titleEn": "Step 2 - selective catheterization",
      "captionAr": "الخطوة التانية هي selective catheterization للشريان الكلوي الأيمن أو الأيسر تحت الـ fluoroscopy. الكاتيتر المناسب بيتعمله engage في الـ ostium عشان نشوف الـ ostium والشريان الكلوي الرئيسي وفروعه من غير ما الأورطي يغطيهم، والتكنولوجيست يحافظ على رؤية فلوروسكوبية واضحة ويبلّغ عن حركة المريض أو مشاكل جودة الصورة.",
      "captionEn": "Step 2 is selective catheterization of the right or left renal artery under fluoroscopy. A suitable catheter is engaged into the ostium so the ostium, the main renal artery and its branches are seen without the aorta overlapping them. The technologist keeps the fluoroscopic view clear and reports patient movement or image-quality problems.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 21.7,
+     "durEn": 22.6
     },
     {
      "n": 4,
@@ -2264,8 +2264,8 @@ const FINALS ={
      "titleEn": "Nonselective aortic injection",
      "captionAr": "الحقن غير الانتقائي في الأورطي بيلوّن الكليتين مع بعض. ده الـ road map قبل الـ selection: بيوريك عدد الشرايين الكلوية ومستواها وزاوية خروجها من الأورطي.",
      "captionEn": "A nonselective aortic injection opacifies both kidneys at once. It is the road map before selection: it shows how many renal arteries there are, at what level they arise and at what angle.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 11.6,
+     "durEn": 14.6
     },
     {
      "n": 5,
@@ -2275,8 +2275,8 @@ const FINALS ={
      "titleEn": "Step 3 - selective arteriogram",
      "captionAr": "الخطوة التالتة هي selective renal arteriogram. الصبغة بتتحقن من خلال الكاتيتر الانتقائي بالإعدادات اللي حددها الأوبريتور، والصور بتوضح الشريان الرئيسي وتشريح الفروع والـ stenosis والـ aneurysm أو أي abnormality في الأوعية. لازم نوقّت الـ arterial phase صح ونقلل الـ repeat runs والصبغة الزيادة.",
      "captionEn": "Step 3 is the selective renal arteriogram. Contrast is injected through the selective catheter with the operator's approved settings, and the images show the main artery, branch anatomy, stenosis, aneurysm or another vascular abnormality. The arterial phase has to be timed and repeat runs and excess contrast kept to a minimum.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 20.5,
+     "durEn": 22.4
     },
     {
      "n": 6,
@@ -2286,8 +2286,8 @@ const FINALS ={
      "titleEn": "Catheter, selective run, branch detail, aortogram",
      "captionAr": "أربع مراحل من نفس الفحص جنب بعض: تركيب الكاتيتر، والـ selective run، وصورة قريبة لتفاصيل الفروع، والـ aortogram اللي وصّل الكاتيتر لمكانه. المقارنة بينهم هي اللي بتوضح الفرق بين صورة عامة وصورة انتقائية.",
      "captionEn": "Four stages of the same study side by side: catheter placement, the selective run, a close view of the branch detail, and the aortogram that put the catheter in place. Comparing them is what separates an overview image from a selective one.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 17.3,
+     "durEn": 17.2
     },
     {
      "n": 7,
@@ -2297,8 +2297,8 @@ const FINALS ={
      "titleEn": "Step 4 - parenchymal and delayed phase",
      "captionAr": "الخطوة الرابعة هي parenchymal and delayed phase. الصور دي بتوضح الـ nephrogram وperfusion الكلية وحجمها وامتلاء الأوعية المتأخر، والتوقيت بيعتمد على السؤال الإكلينيكي وعلى الـ flow اللي شايفه. التكنولوجيست يكمل التصوير بس لما يُطلب ويتأكد إن حدود الكلية كلها داخلة.",
      "captionEn": "Step 4 is the parenchymal and delayed phase. These images show the nephrogram, renal perfusion, kidney size and delayed vascular filling, and the timing depends on the clinical question and on the flow you see. The technologist continues acquisition only as requested and keeps the whole renal outline in the field when it is needed.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 18.9,
+     "durEn": 22.6
     },
     {
      "n": 8,
@@ -2308,8 +2308,8 @@ const FINALS ={
      "titleEn": "Parenchymal phase of both kidneys",
      "captionAr": "الـ parenchymal phase: الكليتين بيتلوّنوا بشكل متساوي وحدودهم كاملة. أي فرق في الـ nephrogram بين كليتين هو أول علامة على مشكلة perfusion في ناحية واحدة.",
      "captionEn": "The parenchymal phase: both kidneys enhance evenly and their outlines are complete. An asymmetric nephrogram is the first sign of a perfusion problem on one side.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 12.0,
+     "durEn": 11.6
     },
     {
      "n": 9,
@@ -2319,8 +2319,8 @@ const FINALS ={
      "titleEn": "Projections - AP view",
      "captionAr": "اختيار الـ projection هو اللي بيحدد إذا كان الـ ostium والـ lesion هيتشافوا من غير overlap أو foreshortening. العرض الأول هو الـ AP: المريض supine، من غير obliquity، والسنترة على renal origins عند L1-L2. بيوريك الـ origins الاتنين والـ accessory arteries وأمراض الأورطي، بس ostial stenosis ممكن يتخفي بالـ overlap.",
      "captionEn": "The projection decides whether the ostium and the lesion are seen without overlap or foreshortening. View 1 is the AP: patient supine, no obliquity, centred on the renal origins around L1 to L2. It shows both origins, accessory arteries and aortic disease, but ostial stenosis can be hidden by overlapping vessels.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 22.4,
+     "durEn": 24.1
     },
     {
      "n": 10,
@@ -2330,8 +2330,8 @@ const FINALS ={
      "titleEn": "AP aortogram",
      "captionAr": "Aortogram عادي بالـ AP. الشرايين الكلوية الاتنين بيخرجوا من الأورطي في نفس المستوى والكليتين بيتلوّنوا، وده الـ overview اللي بنقارن بيه كل oblique view بعد كده.",
      "captionEn": "A plain AP aortogram. Both renal arteries leave the aorta at the same level and both kidneys fill; this is the overview that every oblique view is compared with.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 12.5,
+     "durEn": 11.4
     },
     {
      "n": 11,
@@ -2341,8 +2341,8 @@ const FINALS ={
      "titleEn": "Projections - RAO view",
      "captionAr": "العرض التاني هو الـ RAO. المريض بيفضل supine والـ C-arm بيلف ناحية اليمين الأمامي، ويبدأ حوالي 20 لـ 30 درجة للشريان الكلوي الأيمن ويتظبط حسب الأنانتومي. الهدف إننا نفصل التراكيب المتراكبة ونشوف الـ origin والجزء القريب في profile.",
      "captionEn": "View 2 is the RAO. The patient stays supine and the C-arm rotates toward the patient's right anterior side, starting around 20 to 30 degrees for a right renal artery and adjusted to the anatomy. The aim is to separate overlapping structures and profile the origin and proximal segment.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 20.3,
+     "durEn": 20.4
     },
     {
      "n": 12,
@@ -2352,8 +2352,8 @@ const FINALS ={
      "titleEn": "Ostium seen from two angles",
      "captionAr": "اتنين selective runs. الأسهم على الـ ostium، وفيه stenosis قصير بيختفي في projection ويبان بوضوح في التاني، وعشان كده بنصوّر بأكتر من زاوية قبل ما نحكم على الفتحة.",
      "captionEn": "Two selective runs. The arrows point at the ostium, where a short stenosis can disappear in one projection and show clearly in another. That is why more than one angle is acquired before the origin is judged.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 12.9,
+     "durEn": 12.7
     },
     {
      "n": 13,
@@ -2363,8 +2363,8 @@ const FINALS ={
      "titleEn": "Projections - LAO view",
      "captionAr": "العرض التالت هو الـ LAO: الـ C-arm بيلف ناحية الشمال الأمامي، وغالبًا حوالي 20 لـ 30 درجة. بيبيّن الـ ostium وبيقلل الـ overlap لما الـ AP أو الـ RAO ميكونوش كافيين. وهو مش view ثابت: الأوبريتور بيختار الزاوية اللي بتعمل profile أحسن للشريان.",
      "captionEn": "View 3 is the LAO: the C-arm rotates toward the patient's left anterior side, again often around 20 to 30 degrees. It demonstrates the ostium and reduces overlap when AP or RAO are suboptimal. It is not a fixed view: the operator picks the angle that profiles the vessel best.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 20.1,
+     "durEn": 19.7
     },
     {
      "n": 14,
@@ -2374,8 +2374,8 @@ const FINALS ={
      "titleEn": "Why the LAO angle opens the ostium",
      "captionAr": "الرسمة دي بتوضح ليه الزاوية مهمة: بـ LAO 20 درجة الـ ostium بيتفتح والـ plaque عند الفتحة بتتشاف من الجنب بدل ما تكون face on، فالـ stenosis بيبان.",
      "captionEn": "This diagram shows why the angle matters: at 20 degrees LAO the ostium opens up and the plaque at the origin is seen in profile instead of face on, so the stenosis becomes visible.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 10.9,
+     "durEn": 12.5
     },
     {
      "n": 15,
@@ -2385,8 +2385,8 @@ const FINALS ={
      "titleEn": "Additional oblique or angled view",
      "captionAr": "العرض الرابع هو oblique أو angled projection إضافي بيتحدد حسب الشريان. بنستخدمه لأمراض الفروع، والـ fibromuscular dysplasia المشتبه فيها، والـ aneurysms، أو lesion مخفية بالـ overlap، مع cranial أو caudal tilt لو محتاجين. الهدف إن الـ lesion تبان من غير foreshortening والشريان يبان قبلها وبعدها.",
      "captionEn": "View 4 is an additional oblique or angled projection chosen per vessel. It is used for branch disease, suspected fibromuscular dysplasia, aneurysms or a lesion hidden by overlap, with cranial or caudal tilt when needed. The goal is the lesion without foreshortening, with the vessel shown both proximal and distal to it.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 23.6,
+     "durEn": 20.9
     },
     {
      "n": 16,
@@ -2396,8 +2396,8 @@ const FINALS ={
      "titleEn": "Selective arteriogram of one kidney",
      "captionAr": "Selective arteriogram لكلية واحدة: الكاتيتر داخل الشريان، والشريان الرئيسي وفروع الـ segmental والـ interlobar والـ arcuate بيمتلوا، وحدود الكلية كلها جوه الـ field of view.",
      "captionEn": "A selective arteriogram of one kidney: the catheter is engaged, the main artery and the segmental, interlobar and arcuate branches fill, and the whole renal outline is inside the field of view.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 14.4,
+     "durEn": 14.3
     },
     {
      "n": 17,
@@ -2407,8 +2407,8 @@ const FINALS ={
      "titleEn": "Contrast injection and acquisition",
      "captionAr": "كل acquisition ليه وظيفة. الـ abdominal aortogram بيحدد الـ renal origins والأوعية الـ accessory، والـ selective arteriogram بيوضح الشريان وفروعه، والـ parenchymal phase بيقيّم enhancement الأنسجة، والـ delayed phase بيقيّم الـ perfusion أو الامتلاء المتأخر.",
      "captionEn": "Each acquisition has its own job. The abdominal aortogram locates the renal origins and accessory vessels, the selective arteriogram displays the artery and its branches, the parenchymal phase assesses tissue enhancement, and the delayed phase assesses delayed perfusion or filling.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 17.4,
+     "durEn": 19.7
     },
     {
      "n": 18,
@@ -2418,8 +2418,8 @@ const FINALS ={
      "titleEn": "DSA checklist for technologists",
      "captionAr": "Checklist التكنولوجيست في الـ DSA: field of view بيغطي الشريان وفروعه، وroad map أو صورة قديمة للاسترشاد، وmask صح قبل الحقن، وتنسيق بين الحقن والتصوير عشان نلحق الـ arterial phase، وأقل حركة بين الـ mask والصورة بالصبغة، ومراجعة الـ series للـ accessory arteries وتغطية الكلية، مع pulsed fluoroscopy وخصائص توفير الجرعة.",
      "captionEn": "The technologist's DSA checklist: a field of view that covers the artery and its branches, a road map or prior study for orientation, a correct mask before contrast, injection and acquisition coordinated for the arterial phase, minimal motion between mask and contrast, and a review of the series for accessory arteries and renal coverage, with pulsed fluoroscopy and dose-saving features.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 24.6,
+     "durEn": 27.4
     },
     {
      "n": 19,
@@ -2429,8 +2429,8 @@ const FINALS ={
      "titleEn": "Radiation protection and patient safety",
      "captionAr": "الـ radiation وسلامة المريض: collimation على الأنانتومي المطلوب، والديتكتور قريب من المريض، وpulsed fluoroscopy وlast-image hold بأقل dose مناسب، وتقليل الـ repeat runs والفلوروسكوبي الطويل، ومتابعة كمية الصبغة خصوصًا في ضعف وظائف الكلى. الـ sterile technique ومتابعة الحساسية وتوثيق الـ dose جزء من نفس الخطوة.",
      "captionEn": "Radiation and patient safety: collimate to the anatomy needed, keep the detector close, use pulsed fluoroscopy and last-image hold at the lowest suitable dose, avoid repeat runs and long fluoroscopy, and watch contrast volume especially in impaired renal function. Sterile technique, allergy watch and dose documentation belong to the same step.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 22.8,
+     "durEn": 22.7
     },
     {
      "n": 20,
@@ -2440,8 +2440,8 @@ const FINALS ={
      "titleEn": "Post-procedure care",
      "captionAr": "بعد الفحص: نتأكد إن الكاتيتر والـ sheath اتشالوا أو اتعاملوا حسب الخطة، ونبص على مكان الـ access للـ bleeding أو التورم أو الـ haematoma، ونعيد تقييم الـ distal pulses ومقارنتها بالأساس، ونراقب العلامات الحيوية، ونطبق تعليمات الحركة. أي ألم شديد في البطن أو الظهر، أو نقص perfusion في الطرف، أو عدم استقرار لازم يتبلّغ فورًا.",
      "captionEn": "After the procedure: confirm the catheter and sheath are removed or managed as planned, check the access site for bleeding, swelling or haematoma, reassess distal pulses against baseline, monitor vital signs, and apply the prescribed activity restrictions. Severe abdominal or back pain, reduced limb perfusion or instability is escalated immediately.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 25.4,
+     "durEn": 24.0
     },
     {
      "n": 21,
@@ -2451,8 +2451,8 @@ const FINALS ={
      "titleEn": "Access-site haemostasis",
      "captionAr": "الـ haemostasis بعد الـ femoral access: ضغط يدوي، أو compression device، أو closure device. الطريقة بتحدد المريض هيفضل مستلقي قد إيه وإيه تعليمات الحركة اللي تتبعها.",
      "captionEn": "Haemostasis after femoral access: manual compression, a compression device or a closure device. The method decides how long the patient stays flat and which activity restrictions apply.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 12.4,
+     "durEn": 12.6
     },
     {
      "n": 22,
@@ -2462,8 +2462,8 @@ const FINALS ={
      "titleEn": "Palpation of arterial pulses",
      "captionAr": "جس النبض الشرياني: radial وbrachial وfemoral وpopliteal وdorsalis pedis وposterior tibial. القياس قبل الفحص هو الأساس اللي بنقارن بيه كل فحص بعده.",
      "captionEn": "Palpation of the arterial pulses: radial, brachial, femoral, popliteal, dorsalis pedis and posterior tibial. The pre-procedure set is the baseline every post-procedure check is compared with.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 13.2,
+     "durEn": 16.3
     },
     {
      "n": 23,
@@ -2473,8 +2473,8 @@ const FINALS ={
      "titleEn": "Distal pulses after the procedure",
      "captionAr": "الفحص بعد الإجراء: بنقارن الـ distal pulses وperfusion الطرف بالأساس، مع مكان الـ access وأعراض المريض. طرف بارد أو شاحب أو مؤلم لازم يتبلّغ فورًا.",
      "captionEn": "Post-procedure check: distal pulses and limb perfusion are compared with the baseline, together with the access site and the patient's symptoms. A cold, pale or painful limb is reported at once.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 13.3,
+     "durEn": 13.5
     }
    ],
    "quiz": [
@@ -2739,8 +2739,8 @@ const FINALS ={
      "titleEn": "Cerebral angiographic technique",
      "captionAr": "المحاضرة دي عن تقنية تصوير الشرايين الدماغية للتكنولوجيست. بنمشي فيها خطوة خطوة: إيه هو الـ cerebral angiography، وأمتى بنستخدمه، والأجهزة والتجهيزات، ودور التكنولوجيست، وتجهيز المريض ووضعه، ومبدأ الـ DSA وتسلسل التصوير.",
      "captionEn": "This lecture is the cerebral angiographic technique for technologists. We go step by step: what cerebral angiography is, when it is used, the equipment and the room, the technologist's role, patient preparation and positioning, and the DSA principle with its acquisition sequence.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 18.4,
+     "durEn": 20.1
     },
     {
      "n": 2,
@@ -2750,8 +2750,8 @@ const FINALS ={
      "titleEn": "What cerebral angiography is",
      "captionAr": "الـ conventional cerebral angiography هو تصوير بالأشعة بالقسطرة للشرايين اللي بتغذي المخ والرأس والرقبة. بيعتمد على الـ fluoroscopy والـ digital subtraction angiography والـ selective arterial catheterization وصبغة iodinated، وكل ده على flat-panel detector عالي الدقة.",
      "captionEn": "Conventional cerebral angiography is catheter-based X-ray imaging of the arteries that supply the brain, head and neck. It uses fluoroscopy, digital subtraction angiography, selective arterial catheterization and iodinated contrast, on a high-resolution flat-panel detector system.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 19.1,
+     "durEn": 20.1
     },
     {
      "n": 3,
@@ -2761,8 +2761,8 @@ const FINALS ={
      "titleEn": "Clinical uses",
      "captionAr": "بنستخدمه في تقييم الـ intracranial aneurysm والـ arteriovenous malformation أو AVM والـ dural arteriovenous fistula، وتضيق أو انسداد الشرايين، وتقييم الـ collateral circulation والـ vasospasm والتشوهات الوعائية، وكمان رسم الأوعية قبل الجراحة وبعدها للمتابعة.",
      "captionEn": "It is used for intracranial aneurysm evaluation, arteriovenous malformation, dural arteriovenous fistula, arterial stenosis or occlusion, collateral circulation assessment, vasospasm, vascular malformations, preoperative vascular mapping and follow-up after treatment.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 21.2,
+     "durEn": 23.4
     },
     {
      "n": 4,
@@ -2772,8 +2772,8 @@ const FINALS ={
      "titleEn": "The neuroangiography room",
      "captionAr": "غرفة الـ neuroangiography الحديثة فيها نظام أشعة ثابت وflat-panel detector وfluoroscopy وDSA وroadmapping وتخزين وأرشفة الصور، ونظام حقن، ومتابعة الضغط، وأجهزة مراقبة المريض، وكل ده لازم يكون متجهز ومتظبط قبل الفحص.",
      "captionEn": "A modern neuroangiography room has a fixed angiographic X-ray system with a flat-panel detector, fluoroscopy, DSA and roadmapping, image storage and archiving, an injection system, pressure monitoring and patient monitoring equipment, all prepared and checked before the study.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 20.5,
+     "durEn": 19.7
     },
     {
      "n": 5,
@@ -2783,8 +2783,8 @@ const FINALS ={
      "titleEn": "Role of the technologist",
      "captionAr": "دور التكنولوجيست كبير: تجهيز الغرفة والأجهزة والديتكتور، ووضع المريض، والمساعدة في الـ sterile field، وتنفيذ الـ DSA acquisition، واختيار برامج التصوير المناسبة، وتجهيز الـ contrast injector حسب بروتوكول الطبيب، ومراجعة الصور وأرشفتها.",
      "captionEn": "The technologist's role covers room preparation, equipment and detector preparation, patient positioning, support of the sterile field, DSA acquisition, selection of imaging programs, contrast-injector preparation according to the physician's protocol, and review and archiving of the images.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 18.7,
+     "durEn": 22.3
     },
     {
      "n": 6,
@@ -2794,8 +2794,8 @@ const FINALS ={
      "titleEn": "Patient preparation",
      "captionAr": "قبل الفحص بنأكد هوية المريض ونوع الفحص والدواعي الإكلينيكية، ونراجع التاريخ المرضي والصور القديمة، ونشيك على الحساسية حسب سياسة المستشفى، ووظائف الكلى والتحاليل المطلوبة، والموافقة والتجهيز الوريدي وكل متطلبات الفحص.",
      "captionEn": "Before the examination we confirm the patient's identity, the requested examination and the clinical indication, review history and previous imaging, check allergies and adverse reactions under institutional policy, review renal function and required laboratory results, and complete consent and line preparation.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 17.8,
+     "durEn": 20.6
     },
     {
      "n": 7,
@@ -2805,8 +2805,8 @@ const FINALS ={
      "titleEn": "Patient positioning",
      "captionAr": "وضع المريض في الـ cerebral angiography: مستلقي supine، والرأس مستقيم ومثبّت، والخط الناصف متطابق مع الديتكتور، ومن غير لف غير ضروري للرأس، والمنطقة المطلوبة في وسط الديتكتور. حركة المريض من أكبر أسباب أخطاء الـ subtraction، فالتثبيت مهم جدًا.",
      "captionEn": "Patient positioning for cerebral angiography: supine, head straight and immobilised, midline aligned with the detector, no unnecessary head rotation, and the area of interest centred in the detector. Patient motion is a major cause of subtraction errors, so immobilisation matters.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 22.4,
+     "durEn": 18.2
     },
     {
      "n": 8,
@@ -2816,8 +2816,8 @@ const FINALS ={
      "titleEn": "Pre-mask checklist",
      "captionAr": "قبل ما نعمل الـ mask بنشيك على حاجات محددة: وضع الرأس، ووضع الديتكتور، والـ field of view، والـ collimation، والتثبيت، وجودة صورة الـ mask نفسها. أي خلل هنا بيظهر في كل الصور اللي بعدها.",
      "captionEn": "Before the mask is acquired, check the head position, the detector position, the field of view, the collimation, the immobilisation and the quality of the mask image itself. A fault here shows up in every image that follows.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 15.8,
+     "durEn": 15.0
     },
     {
      "n": 9,
@@ -2827,8 +2827,8 @@ const FINALS ={
      "titleEn": "Seldinger technique and access",
      "captionAr": "الـ cerebral angiography بيعتمد على الـ Seldinger technique: دخول وعائي، ثم توجيه الـ guidewire والكاتيتر، ثم catheterization انتقائي للشريان، ثم حقن الصبغة والتصوير بالـ DSA. أشهر مسارات الدخول هي الـ common femoral artery، وفيه مسارات بديلة حسب الحالة.",
      "captionEn": "Cerebral angiography uses the Seldinger technique: vascular access, guidewire and catheter navigation, selective catheterisation of the vessel, contrast injection and DSA acquisition. The common femoral artery is the usual route, with alternative access routes when needed.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 18.8,
+     "durEn": 19.2
     },
     {
      "n": 10,
@@ -2838,8 +2838,8 @@ const FINALS ={
      "titleEn": "DSA principle",
      "captionAr": "مبدأ الـ DSA: بناخد صورتين، صورة mask قبل الصبغة بتمثل الأنسجة الخلفية، وصور بعد دخول الصبغة. الكمبيوتر بيطرح الـ mask من الصور اللي بعدها، فاللي بيفضل هو الأوعية بالصبغة بس، واللي بيخلي التفاصيل الدقيقة تبان.",
      "captionEn": "The DSA principle: two image sets are obtained. The mask is taken before contrast and represents the background anatomy, and the contrast images are taken after contrast enters the vessels. The computer subtracts the mask from the later images, leaving the opacified vessels and the fine detail they carry.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 20.3,
+     "durEn": 19.7
     },
     {
      "n": 11,
@@ -2849,8 +2849,8 @@ const FINALS ={
      "titleEn": "DSA acquisition sequence",
      "captionAr": "تسلسل الـ DSA acquisition: نضع المريض، ونختار الشريان والـ projection، وناخد الـ mask، وبعدها نحقن الصبغة، ونصور الـ arterial phase ثم الـ capillary أو parenchymal phase ثم الـ venous phase، ونراجع صور الـ subtraction، ونأرشف الصور التشخيصية.",
      "captionEn": "The DSA acquisition sequence: position the patient, select the vessel and projection, acquire the mask, inject contrast, acquire the arterial phase, then the capillary or parenchymal phase, then the venous phase, review the subtraction images and archive the diagnostic images.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 20.3,
+     "durEn": 20.1
     }
    ],
    "quiz": [
@@ -3050,8 +3050,8 @@ const FINALS ={
      "titleEn": "Cerebral arterial anatomy",
      "captionAr": "تغذية المخ الشرايين تنقسم لدورتين: الـ anterior circulation وفيها الـ internal carotid والـ anterior cerebral والـ middle cerebral، والـ posterior circulation وفيها الـ vertebral والـ basilar والـ posterior cerebral. والدورتين بيتواصلوا عن طريق الـ Circle of Willis.",
      "captionEn": "The arterial supply of the brain divides into the anterior circulation, with the internal carotid, anterior cerebral and middle cerebral arteries, and the posterior circulation, with the vertebral, basilar and posterior cerebral arteries. The two communicate through the Circle of Willis.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 18.6,
+     "durEn": 17.9
     },
     {
      "n": 2,
@@ -3061,8 +3061,8 @@ const FINALS ={
      "titleEn": "Internal carotid artery",
      "captionAr": "الـ internal carotid artery ليها أجزاء مهمة: cervical وpetrous وcavernous والـ clinoid أو supraclinoid. وفروعها الرئيسية جوه الجمجمة: الـ ophthalmic والـ posterior communicating والـ anterior choroidal، وفي الآخر بتقسم لـ anterior cerebral وmiddle cerebral.",
      "captionEn": "The internal carotid artery has the cervical, petrous, cavernous and clinoid or supraclinoid segments. Its major intracranial branches are the ophthalmic, posterior communicating and anterior choroidal arteries, and it ends by dividing into the anterior cerebral and middle cerebral arteries.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 19.2,
+     "durEn": 23.2
     },
     {
      "n": 3,
@@ -3072,8 +3072,8 @@ const FINALS ={
      "titleEn": "Anterior cerebral artery",
      "captionAr": "الـ anterior cerebral artery بتغذي معظم الجزء الإنسي من الفص الجبهي والجداري. أجزاؤها المهمة هي A1 وA2 والفروع البعيدة، وفروعها الـ anterior communicating والـ pericallosal والـ callosomarginal.",
      "captionEn": "The anterior cerebral artery supplies much of the medial frontal and parietal hemispheres. Its segments are A1, A2 and the distal branches, and its named branches include the anterior communicating, pericallosal and callosomarginal arteries.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 15.4,
+     "durEn": 17.5
     },
     {
      "n": 4,
@@ -3083,8 +3083,8 @@ const FINALS ={
      "titleEn": "Middle cerebral artery",
      "captionAr": "الـ middle cerebral artery هي أهم شريان للجزء الجانبي من نصف الكرة المخية. أجزاؤها M1 الأفقي وM2 في الـ insula وM3 الفروع الـ opercular وM4 الفروع القشرية، وفروعها الـ superior division والـ inferior division والـ lenticulostriate.",
      "captionEn": "The middle cerebral artery is the major artery of the lateral hemisphere. Its segments are M1 horizontally, M2 in the insula, M3 opercular branches and M4 cortical branches, and its branches include the superior division, the inferior division and the lenticulostriate arteries.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 20.9,
+     "durEn": 22.4
     },
     {
      "n": 5,
@@ -3094,8 +3094,8 @@ const FINALS ={
      "titleEn": "Vertebral artery",
      "captionAr": "الـ vertebral artery بتطلع من الـ subclavian artery وتمشي: subclavian ثم vertebral ثم intracranial vertebral ثم basilar. من فروعها الـ posterior inferior cerebellar artery أو PICA وفروع الـ anterior spinal، والشريانين الاتنين بيتجمعوا ويكوّنوا الـ basilar artery.",
      "captionEn": "The vertebral arteries arise from the subclavian arteries and run subclavian to vertebral to intracranial vertebral to basilar. Their branches include the posterior inferior cerebellar artery, PICA, and anterior spinal branches, and the two vertebrals join to form the basilar artery.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 23.1,
+     "durEn": 21.4
     },
     {
      "n": 6,
@@ -3105,8 +3105,8 @@ const FINALS ={
      "titleEn": "Posterior circulation and basilar artery",
      "captionAr": "الـ basilar artery بتطلع منها الـ anterior inferior cerebellar arteries والفروع الـ pontine والـ superior cerebellar arteries، وفي النهاية بتنقسم لـ posterior cerebral artery يمين وشمال.",
      "captionEn": "The basilar artery gives rise to the anterior inferior cerebellar arteries, pontine branches and superior cerebellar arteries, and it ends by dividing into the right and left posterior cerebral arteries.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 13.7,
+     "durEn": 14.2
     },
     {
      "n": 7,
@@ -3116,8 +3116,8 @@ const FINALS ={
      "titleEn": "Circle of Willis",
      "captionAr": "الـ Circle of Willis بيوصّل الـ anterior circulation بالـ posterior circulation. مكوناته: الـ ACA يمين وشمال والـ anterior communicating والـ ICA يمين وشمال والـ posterior communicating يمين وشمال والـ PCA يمين وشمال، والجزء القريب من الدورة الخلفية.",
      "captionEn": "The Circle of Willis connects the anterior and posterior circulations. Its components are the right and left ACA, the anterior communicating artery, the right and left ICA, the right and left posterior communicating arteries, the right and left PCA and the proximal posterior circulation.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 19.5,
+     "durEn": 22.4
     },
     {
      "n": 8,
@@ -3127,8 +3127,8 @@ const FINALS ={
      "titleEn": "Projection concepts",
      "captionAr": "فيه أكتر من projection: AP وPA وlateral وoblique وTowne لو مناسب، وrotational angiography. الهدف من تغيير الـ projection هو فصل الأوعية المتراكبة وإظهار شكل الـ aneurysm وتقييم منشأ الأوعية وتوضيح بنية الـ AVM وتحسين رؤية العلاقات الوعائية.",
      "captionEn": "Projection types include AP, PA, lateral, oblique, Towne-type projections when appropriate, and rotational angiography. Changing projection separates overlapping vessels, demonstrates aneurysm morphology, evaluates vessel origins, defines AVM architecture and improves the view of vascular relationships.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 21.5,
+     "durEn": 23.8
     },
     {
      "n": 9,
@@ -3138,8 +3138,8 @@ const FINALS ={
      "titleEn": "AP and PA projections",
      "captionAr": "الـ AP أو الـ PA بيدي تقييم للـ ACA والـ MCA والـ ICA والـ Circle of Willis والفروع الكبيرة والتراكيب الوسطية. التكنولوجيست يقلل لف الرأس ويسنتر الأنانتومي ويعمل collimation مناسب ويتأكد من امتلاء الأوعية بالصبغة ومن عدم وجود حركة بين الـ mask والصورة.",
      "captionEn": "The AP or PA projection assesses the ACA, MCA, ICA, Circle of Willis, major branches and midline structures. The technologist minimises head rotation, centres the anatomy, collimates, ensures adequate opacification and avoids motion between mask and contrast.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 21.0,
+     "durEn": 23.0
     },
     {
      "n": 10,
@@ -3149,8 +3149,8 @@ const FINALS ={
      "titleEn": "Lateral projection",
      "captionAr": "الـ lateral projection مفيد في تقييم الـ ICA siphon والـ ACA والـ MCA والـ PCA والـ basilar artery والـ aneurysms الكبيرة والـ venous drainage. وضع الرأس هنا حساس جدًا لأن أي لف بيعمل تراكب للأوعية وartifacts في الـ subtraction.",
      "captionEn": "The lateral projection evaluates the ICA siphon, ACA, MCA, PCA, basilar artery, major aneurysms and venous drainage. Head positioning matters especially here, because rotation causes vessel overlap and subtraction artefacts.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 19.7,
+     "durEn": 18.4
     },
     {
      "n": 11,
@@ -3160,8 +3160,8 @@ const FINALS ={
      "titleEn": "Oblique projections",
      "captionAr": "الـ oblique views بتساعد في فصل التراكيب المتراكبة، وبتفيد خصوصًا في الـ ICA bifurcation وفروع الـ MCA ومجمع الـ ACA والأم كوم والـ aneurysm neck ومنشأ الأوعية. أفضل زاوية بتتحدد حسب الأنانتومي والسؤال التشخيصي.",
      "captionEn": "Oblique views separate overlapping structures and are useful for the ICA bifurcation, MCA branches, the ACA and anterior communicating complex, the aneurysm neck and vessel origins. The best obliquity depends on the vascular anatomy and the diagnostic question.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 17.1,
+     "durEn": 19.0
     },
     {
      "n": 12,
@@ -3171,8 +3171,8 @@ const FINALS ={
      "titleEn": "Rotational angiography",
      "captionAr": "الـ rotational angiography بتاخد صور كتير أثناء دوران الـ C-arm، وبتدي معلومات وعائية في أكتر من مستوى، وإعادة بناء 3D، وشكل الـ aneurysm، والعلاقة بين الـ lesion والشريان الأصلي، ومعلومات إضافية لخطة العلاج. بتفيد لما الصور ثنائية الأبعاد متكفيش.",
      "captionEn": "Rotational angiography acquires multiple projections while the C-arm rotates. It gives multiplanar vascular information, 3D reconstruction, aneurysm morphology, the relationship between lesion and parent vessel and extra information for treatment planning, and it helps when 2D projections do not define complex anatomy.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 19.7,
+     "durEn": 20.6
     },
     {
      "n": 13,
@@ -3182,8 +3182,8 @@ const FINALS ={
      "titleEn": "Contrast injection parameters",
      "captionAr": "إعدادات حقن الصبغة بتتحدد حسب الشريان اللي بنصوره ووضع الكاتيتر وخصائصه ودورة المريض والسؤال الإكلينيكي وبروتوكول الأوبريتور. من أهم الإعدادات: تركيز الصبغة ومعدل الحقن وحجمه ومدته ومعدل الفريمات في التصوير.",
      "captionEn": "Contrast injection parameters are chosen by the vessel examined, catheter position and characteristics, the patient's circulation, the clinical question and the operator's protocol. The important parameters are contrast concentration, injection rate, volume and duration, and the imaging frame rate.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 17.4,
+     "durEn": 20.2
     },
     {
      "n": 14,
@@ -3193,8 +3193,8 @@ const FINALS ={
      "titleEn": "Arterial, capillary and venous phases",
      "captionAr": "الـ arterial phase بتوضح الشرايين الكبيرة والفروع وامتلاء الـ aneurysm والـ arteriovenous shunting. الـ capillary أو parenchymal phase بتوضح vascularity الأنسجة والـ cerebral blush. الـ venous phase بتوضح الأوردة السطحية والعميقة والـ dural venous sinuses. التوقيت الصح أساسي عشان نشوف الدورة كاملة.",
      "captionEn": "The arterial phase shows the major arteries, their branches, aneurysm filling and arteriovenous shunting. The capillary or parenchymal phase shows tissue vascularity and cerebral blush. The venous phase shows superficial and deep veins and the dural venous sinuses. Correct timing is essential for the complete vascular cycle.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 22.2,
+     "durEn": 22.2
     },
     {
      "n": 15,
@@ -3204,8 +3204,8 @@ const FINALS ={
      "titleEn": "Image quality",
      "captionAr": "صورة الـ cerebral DSA التشخيصية لازم يكون فيها امتلاء كافي للأوعية وcontrast-to-noise ratio مناسب ودقة مكانية كويسة وأقل حركة ممكنة وfield of view مناسب وsubtraction سليمة وتغطية كاملة للمنطقة المطلوبة.",
      "captionEn": "A diagnostic cerebral DSA image shows adequate vessel opacification, an appropriate contrast-to-noise ratio, good spatial resolution, minimal motion, an appropriate field of view, adequate subtraction and complete coverage of the region of interest.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 15.4,
+     "durEn": 17.5
     },
     {
      "n": 16,
@@ -3215,8 +3215,8 @@ const FINALS ={
      "titleEn": "Motion and misregistration artefacts",
      "captionAr": "من أشهر artifacts في الـ DSA: الـ motion artifact بسبب حركة المريض أو البلع أو التنفس، والـ misregistration artifact بسبب حركة بين صورة الـ mask وصورة الصبغة.",
      "captionEn": "Common DSA artefacts: motion artefact from patient movement, swallowing or breathing, and misregistration artefact from movement between the mask and the contrast images.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 12.7,
+     "durEn": 12.4
     },
     {
      "n": 17,
@@ -3226,8 +3226,8 @@ const FINALS ={
      "titleEn": "Subtraction and overlap artefacts",
      "captionAr": "فيه كمان inadequate subtraction بسبب mask سيئة أو حركة المريض أو حركة الديتكتور أو الـ C-arm، والـ vessel overlap بسبب projection غير مناسب أو امتلاء ضعيف. الامتلاء الضعيف أسبابه وضع كاتيتر غلط أو حقن غير كافي أو مشكلة توقيت أو مرض وعائي.",
      "captionEn": "There is also inadequate subtraction, caused by a poor mask, patient movement or detector and C-arm movement, and vessel overlap caused by an inappropriate projection or poor opacification. Poor opacification can come from incorrect catheter position, inadequate injection, a timing problem or vascular pathology.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 21.8,
+     "durEn": 24.7
     },
     {
      "n": 18,
@@ -3237,8 +3237,8 @@ const FINALS ={
      "titleEn": "Radiation protection - ALARA",
      "captionAr": "في الحماية من الإشعاع المبدأ الأساسي هو ALARA، يعني أقل جرعة معقولة. التكنولوجيست بيعمل collimation على المنطقة المطلوبة، ويستخدم pulsed fluoroscopy بأقل frame rate عملي، ويقلل الـ repeat runs، ويستخدم last-image hold، ويقرّب الديتكتور من المريض، ويتابع الجرعة التراكمية ويستخدم الحماية المناسبة.",
      "captionEn": "The primary radiation principle is ALARA, as low as reasonably achievable. The technologist collimates to the region of interest, uses pulsed fluoroscopy at the lowest practical frame rate, avoids unnecessary repeat runs, uses last-image hold, keeps the detector close, uses appropriate source-to-detector geometry, monitors cumulative dose and uses shielding.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 21.0,
+     "durEn": 28.1
     },
     {
      "n": 19,
@@ -3248,8 +3248,8 @@ const FINALS ={
      "titleEn": "Patient radiation dose",
      "captionAr": "جرعة المريض بتتأثر بزمن الفلوروسكوبي وزمن تصوير الـ DSA وعدد الـ runs ومعدل الفريمات وحجم الـ field والماجنيفيكيشن وحجم المريض وهندسة الديتكتور وإعدادات الـ automatic exposure control.",
      "captionEn": "Patient dose depends on fluoroscopy time, DSA acquisition time, the number of angiographic runs, frame rate, field size, magnification, patient size, detector geometry and automatic exposure-control settings.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 14.9,
+     "durEn": 15.8
     },
     {
      "n": 20,
@@ -3259,8 +3259,8 @@ const FINALS ={
      "titleEn": "Contrast safety",
      "captionAr": "الصبغة الـ iodinated ممكن تعمل تفاعلات، والفريق لازم يكون جاهز يتعرف على التفاعلات الخفيفة والمتوسطة والشديدة والـ extravasation والمضاعفات الديناميكية. لازم يكون فيه أجهزة طوارئ وأدوية جاهزة حسب سياسة المستشفى.",
      "captionEn": "Iodinated contrast can cause adverse reactions. The team must be ready to recognise mild, moderate and severe reactions, contrast extravasation and haemodynamic complications, and must have emergency equipment and medication available under institutional policy.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 16.4,
+     "durEn": 17.7
     },
     {
      "n": 21,
@@ -3270,8 +3270,8 @@ const FINALS ={
      "titleEn": "Infection control",
      "captionAr": "مكافحة العدوى: نظافة اليدين، والـ sterile technique، وتجهيز المكان بالطريقة المعقمة، والتعامل المعقم مع الكاتيتر والـ guidewire، وتجهيز الجلد بشكل صحيح، والتخلص الآمن من الـ sharps، ووearPPE المناسب، والحفاظ على الوصلات معقمة. التكنولوجيست جزء أساسي من البيئة المعقمة.",
      "captionEn": "Infection control: hand hygiene, sterile technique, sterile preparation of the procedural field, sterile handling of catheters and guidewires, correct skin preparation, safe disposal of sharps, appropriate personal protective equipment and sterile connections. The technologist plays an important part in keeping the field sterile.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 22.2,
+     "durEn": 22.4
     },
     {
      "n": 22,
@@ -3281,8 +3281,8 @@ const FINALS ={
      "titleEn": "Possible complications",
      "captionAr": "من المضاعفات المحتملة: نزيف أو hematoma في مكان الدخول، وإصابة شريانية، وthromboembolism، وvasospasm، وتفاعل للصبغة، ومضاعفات مرتبطة بالصبغة، وعدوى، ومضاعفات عصبية، ونادرًا stroke أو مضاعفات وعائية خطيرة.",
      "captionEn": "Possible complications include access-site bleeding, haematoma, arterial injury, thromboembolism, vasospasm, contrast reaction, contrast-associated complications, infection and neurologic complications, and rarely stroke or other serious vascular complications.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 19.6,
+     "durEn": 20.9
     },
     {
      "n": 23,
@@ -3292,8 +3292,8 @@ const FINALS ={
      "titleEn": "Technologist's image review",
      "captionAr": "مراجعة التكنولوجيست للصور قبل ما يخلص الفحص: هل الشريان صح والتغطية كاملة، وهل الصبغة والتوقيت والـ projection مناسبين، وهل فيه حركة أو artifacts في الـ subtraction، وهل الدقة كافية، وهل بيانات المريض والجهة والتعليم والأرشفة كلها صح.",
      "captionEn": "The technologist's image review before the examination is completed: is it the correct vessel and a complete territory, is the contrast and timing right, is the projection appropriate, is there motion or subtraction artefact, is resolution adequate, and are the patient details, side, labelling and archiving all correct.",
-     "durAr": 0,
-     "durEn": 0
+     "durAr": 19.2,
+     "durEn": 23.6
     }
    ],
    "quiz": [
