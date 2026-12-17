@@ -335,6 +335,39 @@ body.overlay-open{overflow:hidden}
 .speed-btn:hover{background:#f2f7f7}
 .speed-btn.active{background:var(--teal);color:#fff;border-color:var(--teal)}
 @media(max-width:600px){.speed-btn{padding:4px 9px;font-size:.72rem}}
+.slide-q{margin:16px 0 0;border:1px solid var(--line);border-radius:var(--radius-sm);background:#fbfdfd;padding:14px 16px}
+.slide-q[hidden]{display:none}
+.sq-head{font-size:.92rem;color:var(--text2);margin-bottom:10px}
+.sq-block{border-top:1px solid var(--line);padding:12px 0 6px}
+.sq-block:first-of-type{border-top:none;padding-top:2px}
+.sq-tag{display:inline-block;font-size:.68rem;letter-spacing:.04em;text-transform:uppercase;color:var(--teal);font-weight:700;margin-bottom:6px}
+.sq-stem{margin:0 0 8px;font-size:.92rem;color:var(--text);line-height:1.6}
+.sq-opts{display:grid;gap:6px}
+.sq-opt{display:flex;gap:8px;align-items:flex-start;text-align:start;border:1px solid var(--line);background:#fff;border-radius:8px;padding:8px 11px;font-size:.88rem;color:var(--text2);cursor:pointer;line-height:1.45;font-family:inherit}
+.sq-opt:hover{background:var(--teal-softer)}
+.sq-key{font-weight:700;color:var(--muted);min-width:1em}
+.sq-opt.correct{border-color:var(--good);background:#eef8f1}
+.sq-opt.wrong{border-color:var(--red);background:var(--red-soft)}
+.sq-fb{margin-top:8px;font-size:.85rem;line-height:1.6;color:var(--text2);background:var(--teal-softer);border-radius:8px;padding:8px 11px}
+.sq-fb b.ok{color:var(--good)}
+.sq-fb b.no{color:var(--red)}
+.sq-fb.model{background:var(--amber-soft)}
+.sq-fill-row{display:flex;gap:8px;flex-wrap:wrap}
+.sq-input{flex:1 1 220px;border:1px solid var(--line);border-radius:8px;padding:8px 11px;font-size:.88rem;background:#fff;font-family:inherit;color:var(--text)}
+.sq-input.good{border-color:var(--good);background:#eef8f1}
+.sq-input.bad{border-color:var(--red);background:var(--red-soft)}
+.sq-btn{border:1px solid var(--teal);background:var(--teal);color:#fff;border-radius:999px;padding:7px 16px;font-size:.82rem;cursor:pointer;font-family:inherit}
+.sq-btn.ghost{background:#fff;color:var(--teal)}
+.gate-note{margin:10px 0 0;font-size:.84rem;color:var(--amber-ink);background:var(--amber-soft);border:1px solid #f0dcb4;border-radius:8px;padding:8px 11px}
+.gate-note.flash{animation:gatePulse .7s ease}
+.quiz-lock{margin-top:6px}
+.lock-card{border:1px dashed #e0cfa6;background:var(--amber-soft);border-radius:var(--radius-sm);padding:16px 18px;color:var(--amber-ink)}
+.lock-card strong{display:block;font-size:.95rem;margin-bottom:4px}
+.lock-card p{margin:0;font-size:.88rem;line-height:1.6}
+.lock-bar{margin-top:10px;height:6px;border-radius:999px;background:#efe0bf;overflow:hidden}
+.lock-bar span{display:block;height:100%;background:var(--amber);border-radius:999px;transition:width .25s}
+@keyframes gatePulse{0%{transform:scale(1)}40%{transform:scale(1.015)}100%{transform:scale(1)}}
+@media(max-width:600px){.sq-opt{font-size:.84rem}.slide-q{padding:12px}}
 .autoplay-label{font-size:.78rem;color:var(--muted);display:flex;align-items:center;gap:6px;margin-inline-start:6px}
 .q-figure{margin:0 0 12px;max-width:540px}
 .q-figure img{width:100%;border:1px solid var(--line);border-radius:6px;display:block}
@@ -350,6 +383,7 @@ body.overlay-open{overflow:hidden}
 <div id="slideOverlay" class="slide-overlay" hidden role="dialog" aria-modal="true" aria-label="Slide"><button class="slide-overlay-close" id="slideOverlayClose" type="button" aria-label="Close">✕</button><img id="slideOverlayImg" alt=""></div>
 </main>
 <script src="Finals/finals-data.js"></script>
+<script src="Finals/slide-questions.js"></script>
 <script>
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -362,11 +396,19 @@ const TXT={
  en:{ready:'Ready',soon:'Coming soon',railTitle:'Final lectures',slides:'Slides and audio',slidesNote:'Slide image with its voice explanation underneath',
      slideOf:(n,t)=>`Slide ${n} of ${t}`,prev:'Previous slide',next:'Next slide',openImg:'Open full size',autoNext:'Play next automatically',speed:'Speed',
      explanation:'Explanation',trackAr:'عربي',trackEn:'English',objectives:'You will be able to',source:'Source',lectureOf:(n,t)=>`Lecture ${n} / ${t}`,
+     speed:'Speed',slideQ:'Slide questions',sqMcq:'Multiple choice',sqFill:'Fill in the blank',sqEssay:'Short answer',
+     quizLockedTitle:'Lecture quiz locked',quizLockedBody:(d,t)=>`Finish the slides first — ${d} of ${t} slides done. The quiz opens when every slide in the lecture is answered.`,
+     check:'Check',showModel:'Show model answer',hideModel:'Hide model answer',correct:'Correct',incorrect:'Incorrect',
+     modelAnswer:'Model answer',gateHint:'Answer the multiple-choice question to unlock the next slide',yourAnswer:'Your answer',
      quiz:'Lecture quiz',quizNote:'English MCQs — auto-graded, with explanations',submit:'Check answers',retry:'Retry',graded:'Graded',
      answerAll:'Answer all the questions first.',soonNotice:'This lecture is not published yet.',lastScore:(g,t,p)=>`Last score: ${g}/${t} · ${p}%`,saved:'Progress saved on this device'},
  ar:{ready:'متاح',soon:'قريبًا',railTitle:'محاضرات الفاينال',slides:'السلايدات والصوت',slidesNote:'صورة السلايد، وتحتها الشرح بالصوت',
      slideOf:(n,t)=>`سلايد ${n} من ${t}`,prev:'السلايد اللي فات',next:'السلايد اللي بعده',openImg:'افتح الصورة بحجمها',autoNext:'شغّل اللي بعده لوحده',speed:'السرعة',
      explanation:'الشرح',trackAr:'عربي',trackEn:'English',objectives:'هنخرج بإيه',source:'المرجع',lectureOf:(n,t)=>`المحاضرة ${n} / ${t}`,
+     speed:'السرعة',slideQ:'أسئلة السلايد',sqMcq:'اختيار من متعدد',sqFill:'أكمل',sqEssay:'سؤال قصير',
+     quizLockedTitle:'أسئلة المحاضرة مقفولة',quizLockedBody:(d,t)=>`خلّص السلايدات الأول — خلّصت ${d} من ${t} سلايد. الكويز بيفتح لما تخلص كل سلايدات المحاضرة.`,
+     check:'تحقق',showModel:'اعرض الإجابة النموذجية',hideModel:'اخفي الإجابة النموذجية',correct:'صح',incorrect:'غلط',
+     modelAnswer:'الإجابة النموذجية',gateHint:'جاوب سؤال الاختيار عشان تفتح السلايد اللي بعدها',yourAnswer:'إجابتك',
      quiz:'أسئلة المحاضرة',quizNote:'English MCQs — auto-graded, with explanations',submit:'صحّح الأسئلة',retry:'أعد الأسئلة',graded:'تم التصحيح',
      answerAll:'جاوب على كل الأسئلة الأول.',soonNotice:'المحاضرة دي لسه متنزّلتش.',lastScore:(g,t,p)=>`آخر نتيجة: ${g}/${t} · ${p}%`,saved:'التقدم محفوظ على الجهاز'}};
 const t=()=>TXT[lang];
@@ -429,11 +471,14 @@ function renderLecture(){
       <div class="speed-row" id="speedRow"><span class="speed-label">${esc(t().speed)}</span><button class="speed-btn" type="button" data-rate="0.75" aria-label="0.75×">0.75×</button><button class="speed-btn" type="button" data-rate="1" aria-label="1×">1×</button><button class="speed-btn" type="button" data-rate="1.25" aria-label="1.25×">1.25×</button><button class="speed-btn" type="button" data-rate="1.5" aria-label="1.5×">1.5×</button><button class="speed-btn" type="button" data-rate="2" aria-label="2×">2×</button></div>
     </div></div>
     <p class="slide-caption" id="slideCaption"></p>
+    <section class="slide-q" id="slideQ" hidden></section>
     <div class="slide-nav"><button class="secondary" id="prevSlide" type="button">${esc(t().prev)}</button><button class="primary" id="nextSlide" type="button">${esc(t().next)}</button><button class="secondary" id="slideFull" type="button">${esc(t().openImg)}</button></div>
+    <p class="gate-note" id="gateNote" hidden></p>
     <div class="slide-strip" id="slideStrip"></div>
   </section>
   <section class="quiz-panel">
     <div class="section-heading"><h3>${esc(t().quiz)}</h3><p>${esc(t().quizNote)}</p></div>
+    <div class="quiz-lock" id="quizLock" hidden></div>
     <form id="quizForm"></form>
   </section>`;
   renderSlide();
@@ -453,7 +498,7 @@ function renderLecture(){
 }
 
 const AUD=new Audio();
-AUD.preload='none';
+AUD.preload='metadata';
 const RATE_KEY='study-system:finals:rate';
 const RATES=[0.75,1,1.25,1.5,2];
 let rate=(function(){try{const r=parseFloat(localStorage.getItem(RATE_KEY));if(RATES.indexOf(r)>=0)return r}catch(e){}return 1})();
@@ -472,7 +517,9 @@ function paintTime(){
 }
 function seek(e){const r=e.currentTarget.getBoundingClientRect();const p=(e.clientX-r.left)/r.width;if(AUD.duration)AUD.currentTime=p*AUD.duration}
 
-function go(n,play){if(n<1||n>ready.slides.length)return;cur.slide=n;renderSlide();if(play)AUD.play().catch(()=>{})}
+function go(n,play){if(n<1||n>ready.slides.length)return;
+  if(n>cur.slide&&!mcqDone(ready.slides[cur.slide-1])){gateHintFlash();return}
+  cur.slide=n;renderSlide();if(play)AUD.play().catch(()=>{})}
 
 function renderSlide(){
   const s=ready.slides[cur.slide-1];
@@ -485,13 +532,87 @@ function renderSlide(){
   document.querySelectorAll('.track-btn').forEach(b=>b.classList.toggle('active',b.dataset.track===track));
   const ov=$('#slideOverlayImg'); if(ov&&!$('#slideOverlay').hidden) ov.src=s.img;
   $('#prevSlide').disabled=cur.slide===1;
-  $('#nextSlide').disabled=cur.slide===ready.slides.length;
+  const gated=!mcqDone(s);
+  $('#nextSlide').disabled=cur.slide===ready.slides.length||gated;
+  renderSlideQ(s);
+  $('#gateNote').hidden=!gated;
+  $('#gateNote').textContent=gated?t().gateHint:'';
   $('#slideStrip').innerHTML=ready.slides.map(x=>`<button class="slide-dot ${x.n===s.n?'active':''}" type="button" data-slide="${x.n}">${x.n}</button>`).join('');
   $('#slideStrip').querySelectorAll('[data-slide]').forEach(b=>b.addEventListener('click',()=>go(+b.dataset.slide)));
   paintTime();
 }
 
+const SQ_KEY='study-system:finals:sq';
+let sqStore={};try{const r=localStorage.getItem(SQ_KEY);if(r)sqStore=JSON.parse(r)||{}}catch(e){}
+function sqSave(){try{localStorage.setItem(SQ_KEY,JSON.stringify(sqStore))}catch(e){}}
+function sqFor(L,n){const a=(window.SLIDE_QUESTIONS||{})[String(L)];return a?a[String(n)]:null}
+function sqAns(L,n){sqStore[L]=sqStore[L]||{};sqStore[L][n]=sqStore[L][n]||{mcq:{},fill:{},fillOk:{},essay:{}};return sqStore[L][n]}
+function mcqDone(s){const q=sqFor(cur.lecture,s.n);if(!q||!q.mcq||!q.mcq.length)return true;const a=sqAns(cur.lecture,s.n).mcq;return q.mcq.every((_,i)=>a[i]!==undefined)}
+function slideQCount(L){const a=(window.SLIDE_QUESTIONS||{})[String(L)];return a?Object.keys(a).length:0}
+function slideProgress(){const n=ready.slides.length;let d=0;ready.slides.forEach(s=>{if(mcqDone(s))d++});return {done:d,total:n}}
+function quizLocked(){if(!slideQCount(cur.lecture))return false;const st=slideProgress();return st.done<st.total}
+function refreshGate(s){const gated=!mcqDone(s);$('#nextSlide').disabled=cur.slide===ready.slides.length||gated;const n=$('#gateNote');if(n){n.hidden=!gated;n.textContent=gated?t().gateHint:''}}
+function gateHintFlash(){const n=$('#gateNote');if(n){n.hidden=false;n.textContent=t().gateHint;n.classList.add('flash');setTimeout(()=>n.classList.remove('flash'),700)}}
+const sqNorm=v=>String(v||'').toLowerCase().replace(/[.,;:!?'"()\[\]]/g,' ').replace(/\s+/g,' ').trim();
+
+function renderSlideQ(s){
+  const box=$('#slideQ');if(!box)return;
+  const q=sqFor(cur.lecture,s.n);
+  if(!q){box.hidden=true;box.innerHTML='';return}
+  const ans=sqAns(cur.lecture,s.n);
+  box.hidden=false;
+  let h=`<div class="sq-head"><strong>${esc(t().slideQ)}</strong></div>`;
+  (q.mcq||[]).forEach((m,qi)=>{
+    const chosen=ans.mcq[qi];
+    h+=`<div class="sq-block" data-kind="mcq" data-qi="${qi}"><div class="sq-tag">${esc(t().sqMcq)}</div><p class="sq-stem">${esc(m.q)}</p><div class="sq-opts">`;
+    m.opts.forEach((o,oi)=>{
+      let cls='sq-opt';
+      if(chosen!==undefined){if(oi===m.a)cls+=' correct';else if(oi===chosen)cls+=' wrong'}
+      h+=`<button class="${cls}" type="button" data-oi="${oi}"><span class="sq-key">${'ABCD'[oi]}</span>${esc(o)}</button>`;
+    });
+    h+='</div>';
+    if(chosen!==undefined)h+=`<div class="sq-fb">${chosen===m.a?'<b class="ok">'+esc(t().correct)+'</b>':'<b class="no">'+esc(t().incorrect)+'</b>'} ${esc(m.why)}</div>`;
+    h+='</div>';
+  });
+  (q.fill||[]).forEach((f,fi)=>{
+    const v=ans.fill[fi]||'',ok=ans.fillOk[fi];
+    h+=`<div class="sq-block" data-kind="fill" data-fi="${fi}"><div class="sq-tag">${esc(t().sqFill)}</div><p class="sq-stem">${esc(f.q)}</p><div class="sq-fill-row"><input class="sq-input${ok===true?' good':ok===false?' bad':''}" type="text" value="${esc(v)}" placeholder="${esc(t().yourAnswer)}" autocomplete="off"><button class="sq-btn" type="button" data-check="${fi}">${esc(t().check)}</button></div>`;
+    if(ok!==undefined)h+=`<div class="sq-fb">${ok?'<b class="ok">'+esc(t().correct)+'</b>':'<b class="no">'+esc(t().incorrect)+'</b>'} <span class="sq-model">${esc(t().modelAnswer)}: ${esc(f.a[0])}</span> ${esc(f.why)}</div>`;
+    h+='</div>';
+  });
+  (q.essay||[]).forEach((e,ei)=>{
+    const shown=!!ans.essay[ei];
+    h+=`<div class="sq-block" data-kind="essay" data-ei="${ei}"><div class="sq-tag">${esc(t().sqEssay)}</div><p class="sq-stem">${esc(e.q)}</p><button class="sq-btn ghost" type="button" data-model="${ei}">${esc(shown?t().hideModel:t().showModel)}</button>`;
+    if(shown)h+=`<div class="sq-fb model"><b>${esc(t().modelAnswer)}</b> ${esc(e.model)}</div>`;
+    h+='</div>';
+  });
+  box.innerHTML=h;
+  box.querySelectorAll('[data-kind="mcq"]').forEach(blk=>{
+    const qi=+blk.dataset.qi, m=q.mcq[qi];
+    blk.querySelectorAll('.sq-opt').forEach(btn=>btn.addEventListener('click',()=>{
+      if(ans.mcq[qi]!==undefined)return;
+      ans.mcq[qi]=+btn.dataset.oi;sqSave();renderSlideQ(s);refreshGate(s);renderQuiz();
+    }));
+  });
+  box.querySelectorAll('[data-check]').forEach(btn=>btn.addEventListener('click',()=>{
+    const fi=+btn.dataset.check,f=q.fill[fi];
+    const blk=box.querySelector(`[data-kind="fill"][data-fi="${fi}"]`);
+    const input=blk.querySelector('.sq-input');
+    const val=input.value;
+    const ok=(f.a||[]).some(a=>sqNorm(a)===sqNorm(val));
+    ans.fill[fi]=val;ans.fillOk[fi]=ok;sqSave();renderSlideQ(s);
+  }));
+  box.querySelectorAll('[data-model]').forEach(btn=>btn.addEventListener('click',()=>{
+    const ei=+btn.dataset.model;ans.essay[ei]=!ans.essay[ei];sqSave();renderSlideQ(s);
+  }));
+}
+
 function renderQuiz(){
+  const lockBox=$('#quizLock'),formEl=$('#quizForm');
+  const locked=quizLocked();
+  if(lockBox){lockBox.hidden=!locked;if(locked){const st=slideProgress();lockBox.innerHTML=`<div class="lock-card"><strong>${esc(t().quizLockedTitle)}</strong><p>${esc(t().quizLockedBody(st.done,st.total))}</p><div class="lock-bar"><span style="width:${st.total?Math.round(st.done/st.total*100):0}%"></span></div></div>`}}
+  if(formEl)formEl.hidden=locked;
+  if(locked)return;
   const prior=store.done[ready.n];
   const form=$('#quizForm');
   form.innerHTML=ready.quiz.map((q,i)=>{
