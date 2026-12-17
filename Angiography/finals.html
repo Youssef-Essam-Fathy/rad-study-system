@@ -297,6 +297,15 @@ body.focus-mode{overflow:hidden}
 .focus-done .fc-actions{margin-top:6px}
 @media(max-width:600px){.focus-clock{font-size:1.5rem}.focus-top{padding:12px 14px}.focus-progress{top:64px}}
 
+.slide-frame img{cursor:zoom-in}
+.slide-overlay{position:fixed;inset:0;z-index:120;background:rgba(8,17,23,.95);display:flex;align-items:center;justify-content:center;padding:18px;overflow:auto}
+.slide-overlay[hidden]{display:none}
+.slide-overlay img{max-width:100%;max-height:calc(100vh - 36px);width:auto;height:auto;border-radius:8px;background:#fff;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.slide-overlay-close{position:fixed;top:14px;inset-inline-end:14px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.14);color:#fff;font-size:1.05rem;line-height:1;cursor:pointer;z-index:121}
+.slide-overlay-close:hover{background:rgba(255,255,255,.26)}
+body.overlay-open{overflow:hidden}
+@media(max-width:600px){.slide-overlay{padding:8px}.slide-overlay img{max-height:calc(100vh - 16px)}.slide-overlay-close{top:8px;inset-inline-end:8px;width:40px;height:40px}}
+
 .mobile-lessons{display:none}
 @media(max-width:900px){.mobile-lessons{display:block}}
 .burger-btn{display:inline-flex;align-items:center;justify-content:center}
@@ -327,6 +336,7 @@ body.focus-mode{overflow:hidden}
 <div class="rail-backdrop" id="railBackdrop"></div>
 <section class="hero"><div class="hero-copy"><p class="eyebrow" data-ar="فاينال تصوير الأوعية" data-en="Angiography finals">Angiography finals</p><h1 data-ar="فاينال تصوير الأوعية" data-en="Angiography finals">Angiography finals</h1><p data-ar="المحاضرات سلايد سلايد: صورة السلايد، وتحتها الشرح بالصوت — عربي وإنجليزي — وبعدها أسئلة MCQ بالإنجليزي على المحاضرة وعلى السلايدات نفسها." data-en="Lecture by lecture, slide by slide: the slide image, its voice explanation underneath — Arabic and English — then English MCQs on the lecture and on the slides themselves.">Lecture by lecture, slide by slide: the slide image, its voice explanation underneath — Arabic and English — then English MCQs on the lecture and on the slides themselves.</p><div class="stats"><div class="stat"><strong id="numLectures">8</strong><span data-ar="أجزاء محاضرات" data-en="Lecture parts">Lecture parts</span></div><div class="stat"><strong id="numSlides">0</strong><span data-ar="سلايد جاهز" data-en="Slides ready">Slides ready</span></div><div class="stat"><strong id="numQuestions">0</strong><span data-ar="سؤال جاهز" data-en="Questions ready">Questions ready</span></div></div><div class="progressline"><div class="progressbar" aria-label="Finals progress"><span id="progressFill"></span></div><small id="saveStatus" data-ar="التقدم محفوظ على الجهاز" data-en="Progress saved on this device">Progress saved on this device</small></div></div><div class="hero-art" aria-hidden="true"><div class="scan-figure"><span class="scan-ray"></span><span class="scan-core"></span></div></div></section>
 <div class="content-grid"><aside class="rail" id="rail" aria-label="Final lectures"></aside><section class="main-panel"><div class="mobile-lessons"><label class="footer" for="lectureSelect" data-ar="اختر محاضرة" data-en="Choose a lecture">Choose a lecture</label><select class="mobile-select" id="lectureSelect" aria-label="Final lectures"></select></div><div id="lecturePanel"></div><div class="notice info" data-ar="الصوت متولّد من شرح المحاضرة نفسها، والمصطلحات الطبية متسابة بالإنجليزي زي ما في السلايدات. الأسئلة كلها MCQ بالإنجليزي وبتتصحح آليًا." data-en="The audio is generated from the lecture content itself, and medical terms stay in English as they appear on the slides. All questions are English MCQs and are graded automatically.">The audio is generated from the lecture content itself, and medical terms stay in English as they appear on the slides. All questions are English MCQs and are graded automatically.</div><div class="notice" data-ar="المحتوى متسحب من ملفات المحاضرات الأصلية، والصور هي السلايدات نفسها." data-en="Content is taken from the original lecture files; the images are the slides themselves.">Content is taken from the original lecture files; the images are the slides themselves.</div><div class="footer"><span data-ar="الفاينال — تصوير الأوعية. سلايدات وصوت وأسئلة مبنية على ملفات المحاضرات الأصلية." data-en="Finals — Angiography. Slides, voice explanations and MCQs built from the original lecture files.">Finals — Angiography. Slides, voice explanations and MCQs built from the original lecture files.</span></div></section></div>
+<div id="slideOverlay" class="slide-overlay" hidden role="dialog" aria-modal="true" aria-label="Slide"><button class="slide-overlay-close" id="slideOverlayClose" type="button" aria-label="Close">✕</button><img id="slideOverlayImg" alt=""></div>
 </main>
 <script src="Finals/finals-data.js"></script>
 <script>
@@ -407,7 +417,7 @@ function renderLecture(){
       <div class="track-row"><button class="track-btn" type="button" data-track="ar">عربي</button><button class="track-btn" type="button" data-track="en">English</button><label class="autoplay-label"><input type="checkbox" id="autoNext"> ${esc(t().autoNext)}</label></div>
     </div></div>
     <p class="slide-caption" id="slideCaption"></p>
-    <div class="slide-nav"><button class="secondary" id="prevSlide" type="button">${esc(t().prev)}</button><button class="primary" id="nextSlide" type="button">${esc(t().next)}</button><a class="secondary" id="slideFull" href="#" target="_blank" rel="noopener" style="text-decoration:none;display:inline-block">${esc(t().openImg)}</a></div>
+    <div class="slide-nav"><button class="secondary" id="prevSlide" type="button">${esc(t().prev)}</button><button class="primary" id="nextSlide" type="button">${esc(t().next)}</button><button class="secondary" id="slideFull" type="button">${esc(t().openImg)}</button></div>
     <div class="slide-strip" id="slideStrip"></div>
   </section>
   <section class="quiz-panel">
@@ -450,7 +460,7 @@ function renderSlide(){
   $('#slideCaption').textContent=lang==='ar'?s.captionAr:s.captionEn;
   AUD.src=track==='ar'?s.audioAr:s.audioEn;
   document.querySelectorAll('.track-btn').forEach(b=>b.classList.toggle('active',b.dataset.track===track));
-  $('#slideFull').href=s.img;
+  const ov=$('#slideOverlayImg'); if(ov&&!$('#slideOverlay').hidden) ov.src=s.img;
   $('#prevSlide').disabled=cur.slide===1;
   $('#nextSlide').disabled=cur.slide===ready.slides.length;
   $('#slideStrip').innerHTML=ready.slides.map(x=>`<button class="slide-dot ${x.n===s.n?'active':''}" type="button" data-slide="${x.n}">${x.n}</button>`).join('');
@@ -490,6 +500,12 @@ function grade(e){
 }
 
 $('#languageBtn').addEventListener('click',()=>{lang=lang==='ar'?'en':'ar';track=lang;try{localStorage.setItem('study-system:lang',lang)}catch(e){}applyLang();renderRail();renderLecture()});
+function openSlideOverlay(){const src=$('#slideImg').currentSrc||$('#slideImg').src;if(!src)return;$('#slideOverlayImg').src=src;const o=$('#slideOverlay');o.hidden=false;document.body.classList.add('overlay-open');$('#slideOverlayClose').focus()}
+function closeSlideOverlay(){const o=$('#slideOverlay');if(!o||o.hidden)return;o.hidden=true;$('#slideOverlayImg').removeAttribute('src');document.body.classList.remove('overlay-open');const f=$('#slideFull');if(f)f.focus()}
+document.addEventListener('click',e=>{if(e.target.closest('#slideImg')||e.target.closest('#slideFull')){e.preventDefault();openSlideOverlay()}});
+$('#slideOverlayClose')?.addEventListener('click',closeSlideOverlay);
+$('#slideOverlay')?.addEventListener('click',e=>{if(e.target.id==='slideOverlay')closeSlideOverlay()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeSlideOverlay();setRail(false)}});
 $('#railToggle')?.addEventListener('click',()=>setRail(!document.body.classList.contains('rail-open')));
 $('#railBackdrop')?.addEventListener('click',()=>setRail(false));
 document.addEventListener('keydown',e=>{if(e.key==='Escape')setRail(false)});
