@@ -1108,5 +1108,651 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   }
+ },
+ "4": {
+  "3": {
+   "mcq": [
+    {
+     "q": "What does RAO stand for?",
+     "opts": [
+      "Right Anterior Oblique",
+      "Left Anterior Oblique",
+      "Right Atrial Oblique",
+      "Rotated Anterior Oblique"
+     ],
+     "a": 0,
+     "why": "RAO: Right Anterior Oblique; Image intensifier rotated toward the patient's right side."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Cranial: detector/C-arm angled toward the ______.",
+     "a": [
+      "head"
+     ],
+     "sent": "Detector/C-arm angled toward the head.",
+     "why": "The definition of cranial angulation on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does LAO stand for, and what does it mean?",
+     "model": "Left Anterior Oblique; Image intensifier rotated toward the patient's left side"
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "Which projection demonstrates the left main bifurcation / proximal LAD and LCx?",
+     "opts": [
+      "LAO caudal",
+      "RAO cranial",
+      "AP cranial",
+      "RAO/AP caudal"
+     ],
+     "a": 0,
+     "why": "LAO caudal: Left main bifurcation / proximal LAD and LCx"
+    }
+   ],
+   "essay": [
+    {
+     "q": "Which anatomy does the LAO cranial projection demonstrate?",
+     "model": "LAD, diagonals, septals"
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "Which projection is commonly called the SPIDER VIEW?",
+     "opts": [
+      "The LAO-caudal projection",
+      "The RAO-cranial projection",
+      "The AP-cranial projection",
+      "The LAO-cranial projection"
+     ],
+     "a": 0,
+     "why": "The LAO-caudal projection is commonly called the: SPIDER VIEW"
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is the SPIDER VIEW particularly useful for demonstrating?",
+     "model": "Left main coronary artery; LM bifurcation; Proximal LAD; Proximal LCx; Ramus intermedius when present"
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "Cranial angulation is particularly useful for which branches?",
+     "opts": [
+      "Septal branches",
+      "Acute marginal branches",
+      "Obtuse marginal branches",
+      "Posterolateral branches"
+     ],
+     "a": 0,
+     "why": "Cranial angulation: Particularly useful for: LAD; Diagonal branches; Septal branches; Distal LAD"
+    }
+   ],
+   "essay": [
+    {
+     "q": "Cranial angulation is particularly useful for which structures?",
+     "model": "LAD; Diagonal branches; Septal branches; Distal LAD"
+    }
+   ]
+  },
+  "13": {
+   "mcq": [
+    {
+     "q": "Which projection demonstrates the RCA ostium and proximal RCA?",
+     "opts": [
+      "LAO",
+      "RAO",
+      "LAO cranial",
+      "AP cranial"
+     ],
+     "a": 0,
+     "why": "LAO: RCA ostium and proximal RCA"
+    }
+   ],
+   "essay": [
+    {
+     "q": "Which anatomy does the AP cranial projection demonstrate?",
+     "model": "Distal RCA bifurcation/PDA"
+    }
+   ]
+  },
+  "14": {
+   "mcq": [
+    {
+     "q": "What does LAO 30–45° demonstrate?",
+     "opts": [
+      "RCA ostium",
+      "Distal RCA",
+      "PDA",
+      "Posterolateral branches"
+     ],
+     "a": 0,
+     "why": "LAO 30–45° Demonstrates: RCA ostium; Proximal RCA; Mid RCA"
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does RAO 20–30° demonstrate?",
+     "model": "Mid RCA; Distal RCA; PDA"
+    }
+   ]
+  }
+ },
+ "5": {
+  "1": {
+   "mcq": [
+    {
+     "q": "Conventional renal angiography is a catheter-based fluoroscopic examination used to visualize what?",
+     "opts": [
+      "The renal arteries and their branches",
+      "The coronary arteries",
+      "The mesenteric arteries",
+      "The cerebral arteries"
+     ],
+     "a": 0,
+     "why": "Conventional renal angiography is a catheter-based fluoroscopic examination used to visualize the renal arteries and their branches after intra-arterial injection of iodinated contrast medium."
+    }
+   ],
+   "fill": [
+    {
+     "q": "It provides detailed information about renal arterial stenosis, aneurysms, vascular malformations, and other renal vascular ______.",
+     "a": [
+      "abnormalities"
+     ],
+     "sent": "It provides detailed information about renal arterial stenosis, aneurysms, vascular malformations, and other renal vascular abnormalities.",
+     "why": "The second line of the definition."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Define conventional renal angiography.",
+     "model": "Conventional renal angiography is a catheter-based fluoroscopic examination used to visualize the renal arteries and their branches after intra-arterial injection of iodinated contrast medium."
+    }
+   ]
+  },
+  "2": {
+   "mcq": [
+    {
+     "q": "Where do the renal arteries usually originate?",
+     "opts": [
+      "From its lateral walls",
+      "From the anterior surface",
+      "From the common iliac artery",
+      "From the superior mesenteric artery"
+     ],
+     "a": 0,
+     "why": "The renal arteries usually originate from its lateral walls, around the L1–L2 vertebral level, although normal variants are common."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The renal arteries usually originate from its lateral walls, around the ______ vertebral level.",
+     "a": [
+      "L1–L2",
+      "L1-L2",
+      "L1 to L2"
+     ],
+     "sent": "The renal arteries usually originate from its lateral walls, around the L1–L2 vertebral level, although normal variants are common.",
+     "why": "The origin line on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is stated about the right and left main renal arteries?",
+     "model": "The right renal artery usually courses behind the inferior vena cava (IVC) and is longer; The left renal artery is generally shorter; Accessory renal arteries may supply either kidney"
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "Segmental arteries are functionally what?",
+     "opts": [
+      "End arteries",
+      "Veins",
+      "Lymphatic vessels",
+      "Collateral vessels"
+     ],
+     "a": 0,
+     "why": "Segmental arteries are functionally end arteries."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The parenchymal or nephrographic phase shows contrast ______ of the renal tissue.",
+     "a": [
+      "enhancement"
+     ],
+     "sent": "The parenchymal or nephrographic phase shows contrast enhancement of the renal tissue.",
+     "why": "The last line of the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Which arteries do the segmental arteries give rise to?",
+     "model": "Interlobar, arcuate, and interlobular arteries"
+    }
+   ]
+  },
+  "10": {
+   "mcq": [
+    {
+     "q": "Which of these is a main indication for renal angiography?",
+     "opts": [
+      "Renal artery stenosis",
+      "Severe aortic atherosclerosis",
+      "Pregnancy or possible pregnancy",
+      "Infection at proposed access site"
+     ],
+     "a": 0,
+     "why": "Main indications: Renal artery stenosis, particularly when invasive assessment or treatment is being considered; Suspected renovascular hypertension in appropriately selected patients; Renal artery aneurysm or pseudoaneurysm; Renal arteriovenous malformation or fistula; Renal arterial occlusion, trauma, or selected cases of active bleeding; Mapping renal arterial anatomy before selected vascular or surgical procedures; Assessment before or during renal artery angioplasty and stenting."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the main indications for renal angiography.",
+     "model": "Renal artery stenosis, particularly when invasive assessment or treatment is being considered; Suspected renovascular hypertension in appropriately selected patients; Renal artery aneurysm or pseudoaneurysm; Renal arteriovenous malformation or fistula; Renal arterial occlusion, trauma, or selected cases of active bleeding; Mapping renal arterial anatomy before selected vascular or surgical procedures; Assessment before or during renal artery angioplasty and stenting"
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "For infection at the proposed access site, what is the technologist's responsibility?",
+     "opts": [
+      "Notify the procedural team.",
+      "Check renal function and help minimize contrast volume.",
+      "Alert the radiologist and confirm the agreed risk-management plan.",
+      "Verify coagulation results and medication instructions."
+     ],
+     "a": 0,
+     "why": "Infection at proposed access site: Notify the procedural team."
+    }
+   ]
+  },
+  "12": {
+   "mcq": [
+    {
+     "q": "What is reviewed in previous imaging for renal artery assessment?",
+     "opts": [
+      "Renal artery origins, accessory arteries, stenosis, aortic calcification, and kidney size",
+      "Kidney size only",
+      "Aortic calcification only",
+      "Accessory arteries only"
+     ],
+     "a": 0,
+     "why": "Confirm the indication and review CTA, MRA, or Doppler findings for renal artery origins, accessory arteries, stenosis, aortic calcification, and kidney size."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Medication changes must be directed by the ______ team.",
+     "a": [
+      "treating"
+     ],
+     "sent": "Medication changes must be directed by the treating team.",
+     "why": "The closing line of the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is reviewed in the laboratory results?",
+     "model": "Creatinine/eGFR, blood count, and coagulation tests when clinically indicated."
+    }
+   ]
+  },
+  "13": {
+   "mcq": [
+    {
+     "q": "What should be documented for the access site?",
+     "opts": [
+      "Baseline distal pulses",
+      "Room temperature",
+      "Detector size",
+      "Contrast brand"
+     ],
+     "a": 0,
+     "why": "Document baseline distal pulses."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Assess hydration and any fluid restrictions in patients with renal or ______ disease.",
+     "a": [
+      "cardiac"
+     ],
+     "sent": "Assess hydration and any fluid restrictions in patients with renal or cardiac disease.",
+     "why": "The hydration line on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is prepared for monitoring?",
+     "model": "Establish IV access as ordered; monitor ECG, blood pressure, oxygen saturation, and patient symptoms as appropriate"
+    }
+   ]
+  },
+  "20": {
+   "mcq": [
+    {
+     "q": "Which catheter is commonly used for nonselective abdominal aortography?",
+     "opts": [
+      "Pigtail catheter",
+      "Selective renal/visceral catheter",
+      "Guidewire and vascular sheath",
+      "Pressure transducer"
+     ],
+     "a": 0,
+     "why": "Pigtail catheter: Commonly used for nonselective abdominal aortography"
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is the selective renal/visceral catheter used for?",
+     "model": "Catheterization of a renal artery origin"
+    }
+   ]
+  }
+ },
+ "6": {
+  "1": {
+   "mcq": [
+    {
+     "q": "In step 1, where is the catheter positioned?",
+     "opts": [
+      "In the abdominal aorta at the renal artery level",
+      "In the renal vein",
+      "In the inferior vena cava",
+      "In the femoral vein"
+     ],
+     "a": 0,
+     "why": "A catheter is positioned in the abdominal aorta at the renal artery level under fluoroscopy."
+    }
+   ],
+   "fill": [
+    {
+     "q": "A DSA run outlines both renal artery origins and may reveal accessory arteries, aortic disease, or abnormal vessel ______.",
+     "a": [
+      "anatomy"
+     ],
+     "sent": "A DSA run outlines both renal artery origins and may reveal accessory arteries, aortic disease, or abnormal vessel anatomy.",
+     "why": "The DSA run line on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the technologist do in step 1?",
+     "model": "Center on the renal artery origins, ensure adequate coverage, and coordinate the acquisition and injection with the operator."
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "What can selective imaging improve visualization of?",
+     "opts": [
+      "The ostium, main renal artery, and branches",
+      "The renal vein",
+      "The urinary bladder",
+      "The ureter"
+     ],
+     "a": 0,
+     "why": "Selective imaging can improve visualization of the ostium, main renal artery, and branches."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the technologist do in step 2?",
+     "model": "Maintain clear fluoroscopic visualization, communicate patient movement or image-quality issues, and prepare the requested DSA run"
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "In step 3, contrast is injected using what?",
+     "opts": [
+      "The operator's approved injection settings",
+      "The manufacturer's default settings",
+      "The technologist's own settings",
+      "The lowest possible pressure"
+     ],
+     "a": 0,
+     "why": "Contrast is injected into the selected renal artery using the operator's approved injection settings."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the technologist do in step 3?",
+     "model": "Acquire the arterial phase with suitable timing and avoid unnecessary repeat runs or excessive contrast."
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "Which images may show the nephrogram, renal perfusion, kidney size, and delayed vascular filling?",
+     "opts": [
+      "Additional images",
+      "The mask image",
+      "The scout image",
+      "The last-image hold"
+     ],
+     "a": 0,
+     "why": "Additional images may show the nephrogram, renal perfusion, kidney size, and delayed vascular filling."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The required timing depends on the clinical question and the observed ______.",
+     "a": [
+      "flow"
+     ],
+     "sent": "The required timing depends on the clinical question and the observed flow.",
+     "why": "The timing line on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the technologist do in step 4?",
+     "model": "Continue acquisition only as requested and ensure the complete renal outline is included when needed."
+    }
+   ]
+  },
+  "9": {
+   "mcq": [
+    {
+     "q": "What is the purpose of the AP view?",
+     "opts": [
+      "Identify both renal artery origins, accessory arteries, aortic disease, and overall anatomy",
+      "Assess the nephrogram",
+      "Measure kidney size only",
+      "Evaluate the bladder"
+     ],
+     "a": 0,
+     "why": "Purpose: Identify both renal artery origins, accessory arteries, aortic disease, and overall anatomy."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The projection should be selected to display the renal artery ostium and lesion with minimal vessel overlap and ______.",
+     "a": [
+      "foreshortening"
+     ],
+     "sent": "The projection should be selected to display the renal artery ostium and lesion with minimal vessel overlap and foreshortening.",
+     "why": "The opening line of the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is the limitation of the AP view?",
+     "model": "Ostial stenosis may be obscured by vessel overlap or the angle of origin."
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "What is the purpose of the RAO view?",
+     "opts": [
+      "Separate overlapping structures and better display the renal artery origin and proximal segment",
+      "Display the nephrogram",
+      "Assess delayed filling",
+      "Measure the kidney length"
+     ],
+     "a": 0,
+     "why": "Purpose: Separate overlapping structures and better display the renal artery origin and proximal segment."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Approximately 20–30° RAO may be useful for a right renal artery study; adjust according to ______.",
+     "a": [
+      "anatomy"
+     ],
+     "sent": "Approximately 20–30° RAO may be useful for a right renal artery study; adjust according to anatomy.",
+     "why": "The starting-angle line on the slide."
+    }
+   ]
+  },
+  "13": {
+   "mcq": [
+    {
+     "q": "When is the LAO view useful?",
+     "opts": [
+      "When AP or RAO is suboptimal",
+      "Only for the right kidney",
+      "Only after stenting",
+      "Only in children"
+     ],
+     "a": 0,
+     "why": "Purpose: Demonstrate the renal artery ostium and reduce overlap when AP or RAO is suboptimal."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Is the LAO view a fixed universal view for the left renal artery?",
+     "model": "This is not a fixed universal view for the left renal artery; the operator selects the angle that best profiles the vessel."
+    }
+   ]
+  },
+  "15": {
+   "mcq": [
+    {
+     "q": "What may the additional oblique projection evaluate?",
+     "opts": [
+      "Branch disease, suspected fibromuscular dysplasia, aneurysms, or a lesion hidden by overlap",
+      "Only the main renal artery",
+      "Only the nephrogram",
+      "Only the access site"
+     ],
+     "a": 0,
+     "why": "Purpose: Evaluate branch disease, suspected fibromuscular dysplasia, aneurysms, or a lesion hidden by overlap."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is the image goal of the additional oblique projection?",
+     "model": "Display the lesion without foreshortening and show the vessel both proximal and distal to it."
+    }
+   ]
+  },
+  "17": {
+   "mcq": [
+    {
+     "q": "Which phase uses timed DSA or follow-up acquisition?",
+     "opts": [
+      "Parenchymal phase",
+      "Delayed phase",
+      "Selective renal arteriogram",
+      "Abdominal aortogram"
+     ],
+     "a": 0,
+     "why": "Parenchymal phase: Timed DSA or follow-up acquisition. Assess renal tissue enhancement."
+    }
+   ]
+  },
+  "18": {
+   "mcq": [
+    {
+     "q": "What should be ensured before contrast injection?",
+     "opts": [
+      "Correct mask acquisition",
+      "Room temperature",
+      "Detector brand",
+      "Patient blood pressure"
+     ],
+     "a": 0,
+     "why": "Ensure correct mask acquisition before contrast injection."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the DSA acquisition checklist for technologists.",
+     "model": "Select an appropriate field of view covering the relevant renal artery and its branches; Use the available DSA road map or prior imaging to assist with orientation; Ensure correct mask acquisition before contrast injection; Coordinate the injection and image acquisition to capture the arterial phase; Minimize motion between mask and contrast images; Check for adequate vessel opacification, contrast timing, and image noise; Review the series for accessory arteries, branch filling, and adequate renal coverage; Use pulsed fluoroscopy and dose-saving features according to the laboratory protocol"
+    }
+   ]
+  },
+  "19": {
+   "mcq": [
+    {
+     "q": "When should appropriate magnification be used?",
+     "opts": [
+      "Only when needed",
+      "Always",
+      "Never",
+      "Only in children"
+     ],
+     "a": 0,
+     "why": "Collimate to the required anatomy and use appropriate magnification only when needed."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the radiation protection and patient safety points.",
+     "model": "Collimate to the required anatomy and use appropriate magnification only when needed; Keep the detector close to the patient and avoid unnecessary geometric magnification; Use pulsed fluoroscopy, last-image hold, and the lowest suitable dose settings; Avoid unnecessary repeat DSA runs and prolonged fluoroscopy; Monitor contrast use carefully, especially in patients with impaired renal function; Maintain sterile technique and monitor for allergic-like reactions, hemodynamic changes, and access-site complications; Follow local dose-alert procedures and document radiation dose indicators"
+    }
+   ]
+  },
+  "20": {
+   "mcq": [
+    {
+     "q": "What should be observed at the access site?",
+     "opts": [
+      "Bleeding, swelling, or hematoma",
+      "Room temperature",
+      "Contrast brand",
+      "Detector position"
+     ],
+     "a": 0,
+     "why": "Observe the access site for bleeding, swelling, or hematoma."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Reassess distal pulses and limb perfusion compared with ______.",
+     "a": [
+      "baseline"
+     ],
+     "sent": "Reassess distal pulses and limb perfusion compared with baseline.",
+     "why": "The distal pulse line on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the post-procedure care points.",
+     "model": "Confirm that the catheter and sheath have been removed or managed according to the procedure plan; Observe the access site for bleeding, swelling, or hematoma; Reassess distal pulses and limb perfusion compared with baseline; Monitor vital signs and symptoms according to local recovery protocol; Follow the prescribed activity restrictions based on the access route and hemostasis method; Ensure that hydration and renal-function follow-up are addressed when clinically indicated; Escalate new severe abdominal or back pain, reduced limb perfusion, significant bleeding, breathing difficulty, or hemodynamic instability immediately"
+    }
+   ]
+  }
  }
 };
