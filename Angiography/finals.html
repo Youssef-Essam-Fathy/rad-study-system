@@ -551,7 +551,7 @@ function sqFor(L,n){const a=(window.SLIDE_QUESTIONS||{})[String(L)];return a?a[S
 function sqAns(L,n){sqStore[L]=sqStore[L]||{};sqStore[L][n]=sqStore[L][n]||{mcq:{},fill:{},fillOk:{},essay:{}};return sqStore[L][n]}
 function mcqDone(s){const q=sqFor(cur.lecture,s.n);if(!q||!q.mcq||!q.mcq.length)return true;const a=sqAns(cur.lecture,s.n).mcq;return q.mcq.every((_,i)=>a[i]!==undefined)}
 function slideQCount(L){const a=(window.SLIDE_QUESTIONS||{})[String(L)];return a?Object.keys(a).length:0}
-function slideProgress(){const n=ready.slides.length;let d=0;ready.slides.forEach(s=>{if(mcqDone(s))d++});return {done:d,total:n}}
+function slideProgress(){let d=0,t=0;ready.slides.forEach(s=>{const q=sqFor(cur.lecture,s.n);if(q&&q.mcq&&q.mcq.length){t++;if(mcqDone(s))d++}});return {done:d,total:t}}
 function quizLocked(){if(!slideQCount(cur.lecture))return false;const st=slideProgress();return st.done<st.total}
 function refreshGate(s){const gated=!mcqDone(s);$('#nextSlide').disabled=cur.slide===ready.slides.length||gated;const n=$('#gateNote');if(n){n.hidden=!gated;n.textContent=gated?t().gateHint:''}}
 function gateHintFlash(){const n=$('#gateNote');if(n){n.hidden=false;n.textContent=t().gateHint;n.classList.add('flash');setTimeout(()=>n.classList.remove('flash'),700)}}
