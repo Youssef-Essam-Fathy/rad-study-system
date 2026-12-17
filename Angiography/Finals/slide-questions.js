@@ -3582,13 +3582,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "What does the anterior tibial artery continue as at the ankle?",
      "opts": [
-      "Dorsalis pedis artery",
+      "Dorsalispedis artery",
       "Posterior tibial artery",
       "Peroneal artery",
       "Popliteal artery"
      ],
      "a": 0,
-     "why": "The ATA continues at the ankle as the dorsalis pedis artery."
+     "why": "The ATA continues at the ankle as: Dorsalispedis artery."
     }
    ],
    "fill": [
@@ -3632,7 +3632,7 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "What does a frontal/AP projection of the foot demonstrate?",
      "opts": [
-      "Dorsalis pedis",
+      "Dorsalispedis",
       "Popliteal artery",
       "Common femoral artery",
       "Aortic bifurcation"
@@ -3907,14 +3907,10 @@ window.SLIDE_QUESTIONS = {
      "why": "The pathway shows SUBCLAVIAN at the lateral border of 1st rib, then AXILLARY at the inferior border of teres major."
     }
    ],
-   "fill": [
+   "essay": [
     {
-     "q": "Complete the sentence.",
-     "a": [
-      "cubital fossa"
-     ],
-     "sent": "BRACHIAL 1 (cubital fossa)",
-     "why": "The brachial artery is marked at the cubital fossa."
+     "q": "At which landmark does the subclavian artery become the axillary artery?",
+     "model": "inferior border of teres major"
     }
    ]
   },
@@ -3955,16 +3951,6 @@ window.SLIDE_QUESTIONS = {
      ],
      "a": 0,
      "why": "Brachial: Terminates as radial + ulnar arteries."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Complete the sentence.",
-     "a": [
-      "anterior and posterior interosseous"
-     ],
-     "sent": "Common interosseous — anterior and posterior interosseous arteries",
-     "why": "The common interosseous divides into anterior and posterior interosseous arteries."
     }
    ]
   },
@@ -4242,16 +4228,6 @@ window.SLIDE_QUESTIONS = {
      ],
      "a": 0,
      "why": "Imaging mode: Digital subtraction angiography."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Complete the sentence.",
-     "a": [
-      "region of interest"
-     ],
-     "sent": "Restrict to the region of interest",
-     "why": "Collimation restricts the field to the region of interest."
     }
    ]
   },
@@ -4606,35 +4582,18 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Complete the sentence.",
      "a": [
-      "fingers separated"
+      "distal phalanges"
      ],
-     "sent": "Palm up — fingers separated",
-     "why": "The hand is positioned palm up with the fingers separated."
+     "sent": "The study should include the distal phalanges when assessing digital arterial supply.",
+     "why": "The study should include the distal phalanges when assessing digital arterial supply."
     }
    ]
   },
   "52": {
-   "mcq": [
+   "essay": [
     {
-     "q": "In the stepped technique, which region is covered by the axillary station?",
-     "opts": [
-      "Shoulder — proximal arm",
-      "Mid-arm — elbow",
-      "Elbow — mid-forearm",
-      "Wrist — fingertips"
-     ],
-     "a": 0,
-     "why": "The axillary station covers the shoulder to the proximal arm."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Complete the sentence.",
-     "a": [
-      "Wrist — fingertips"
-     ],
-     "sent": "Brachial/forearm Wrist — fingertips",
-     "why": "The last step covers the wrist to the fingertips."
+     "q": "What is the stepped technique described as?",
+     "model": "A useful way to remember the examination"
     }
    ]
   },
@@ -4656,10 +4615,10 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Complete the sentence.",
      "a": [
-      "anterior — posterior"
+      "directly above the patient"
      ],
-     "sent": "X-ray beam travels anterior — posterior.",
-     "why": "In the AP projection the beam travels anterior to posterior."
+     "sent": "C-arm is directly above the patient.",
+     "why": "In the AP projection the C-arm is directly above the patient."
     }
    ]
   },
