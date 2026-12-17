@@ -1,8 +1,8 @@
 /* Finals — Angiography. Built from the source presentations in Angiography/Originals.
    Every slide carries an Arabic (Egyptian) and an English voice explanation; questions stay English. */
-const FINALS = {
+const FINALS ={
  "subject": "angiography",
- "version": 2,
+ "version": 3,
  "lectures": [
   {
    "n": 1,
@@ -2189,42 +2189,1315 @@ const FINALS = {
   },
   {
    "n": 6,
-   "status": "soon",
-   "titleAr": "المحاضرة ٦ — تصوير الشرايين الكلوية (الجزء الثاني)",
+   "status": "ready",
+   "titleAr": "المحاضرة ٦ — تصوير الشرايين الكلوية التقليدي (الجزء الثاني)",
    "titleEn": "Lecture 6 — Conventional renal angiography (part 2)",
    "source": "Convetional renal angiography.ppt",
    "rangeAr": "سلايدات ٢٤–٤٦",
    "rangeEn": "Slides 24–46",
-   "summaryAr": "خطوات الإجراء، الـ views والـ projections، الـ acquisition، الحماية من الإشعاع والرعاية بعد الإجراء.",
-   "summaryEn": "The procedure steps, views and projections, acquisition, radiation protection and post-procedure care.",
-   "slides": [],
-   "quiz": []
+   "summaryAr": "خطوات الفحص الأربعة، والـ projections، وإعدادات الحقن، وchecklist الـ DSA، والحماية من الإشعاع، والرعاية بعد الإجراء.",
+   "summaryEn": "The four procedure steps, projections, injection settings, the DSA checklist, radiation protection and post-procedure care.",
+   "slides": [
+    {
+     "n": 1,
+     "img": "Finals/lecture-06/slide-01.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-01.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-01-en.mp3",
+     "titleEn": "Step 1 - abdominal aortogram",
+     "captionAr": "الخطوة الأولى في تصوير الشرايين الكلوية التقليدي هي عمل abdominal aortogram مبدئي. المريض بيكون supine، والكاتيتر في الأورطي البطني عند مستوى الشرايين الكلوية، وبنعمل DSA run يوضح فتحات الشرايين الكلوية الاتنين وأي accessory arteries أو أمراض في الأورطي. التكنولوجيست يسنتر على الـ renal origins ويضمن التغطية وينسّق الحقن مع التصوير.",
+     "captionEn": "Step 1 of conventional renal angiography is the initial abdominal aortogram. The patient is supine, a catheter sits in the abdominal aorta at the renal artery level, and a DSA run outlines both renal artery origins and may reveal accessory arteries or aortic disease. The technologist centres on the renal origins, keeps the coverage adequate and coordinates the injection with the acquisition.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 2,
+     "img": "Finals/lecture-06/slide-02.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-02.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-02-en.mp3",
+     "titleEn": "Aortogram of both renal arteries",
+     "captionAr": "ده الـ aortogram بتاع الخطوة الأولى. الشرايين الكلوية الاتنين بيتملوا من الأورطي والكليتين بيتلوّنوا، وده بيأكد إن الـ origins داخلة في الفيلم ومفيش accessory artery ضايعة.",
+     "captionEn": "This is the aortogram from step one. Both renal arteries fill from the aorta and both kidneys opacify, which confirms that the origins are covered and that no accessory artery is being missed.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 3,
+     "img": "Finals/lecture-06/slide-03.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-03.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-03-en.mp3",
+     "titleEn": "Step 2 - selective catheterization",
+     "captionAr": "الخطوة التانية هي selective catheterization للشريان الكلوي الأيمن أو الأيسر تحت الـ fluoroscopy. الكاتيتر المناسب بيتعمله engage في الـ ostium عشان نشوف الـ ostium والشريان الكلوي الرئيسي وفروعه من غير ما الأورطي يغطيهم، والتكنولوجيست يحافظ على رؤية فلوروسكوبية واضحة ويبلّغ عن حركة المريض أو مشاكل جودة الصورة.",
+     "captionEn": "Step 2 is selective catheterization of the right or left renal artery under fluoroscopy. A suitable catheter is engaged into the ostium so the ostium, the main renal artery and its branches are seen without the aorta overlapping them. The technologist keeps the fluoroscopic view clear and reports patient movement or image-quality problems.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 4,
+     "img": "Finals/lecture-06/slide-04.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-04.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-04-en.mp3",
+     "titleEn": "Nonselective aortic injection",
+     "captionAr": "الحقن غير الانتقائي في الأورطي بيلوّن الكليتين مع بعض. ده الـ road map قبل الـ selection: بيوريك عدد الشرايين الكلوية ومستواها وزاوية خروجها من الأورطي.",
+     "captionEn": "A nonselective aortic injection opacifies both kidneys at once. It is the road map before selection: it shows how many renal arteries there are, at what level they arise and at what angle.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 5,
+     "img": "Finals/lecture-06/slide-05.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-05.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-05-en.mp3",
+     "titleEn": "Step 3 - selective arteriogram",
+     "captionAr": "الخطوة التالتة هي selective renal arteriogram. الصبغة بتتحقن من خلال الكاتيتر الانتقائي بالإعدادات اللي حددها الأوبريتور، والصور بتوضح الشريان الرئيسي وتشريح الفروع والـ stenosis والـ aneurysm أو أي abnormality في الأوعية. لازم نوقّت الـ arterial phase صح ونقلل الـ repeat runs والصبغة الزيادة.",
+     "captionEn": "Step 3 is the selective renal arteriogram. Contrast is injected through the selective catheter with the operator's approved settings, and the images show the main artery, branch anatomy, stenosis, aneurysm or another vascular abnormality. The arterial phase has to be timed and repeat runs and excess contrast kept to a minimum.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 6,
+     "img": "Finals/lecture-06/slide-06.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-06.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-06-en.mp3",
+     "titleEn": "Catheter, selective run, branch detail, aortogram",
+     "captionAr": "أربع مراحل من نفس الفحص جنب بعض: تركيب الكاتيتر، والـ selective run، وصورة قريبة لتفاصيل الفروع، والـ aortogram اللي وصّل الكاتيتر لمكانه. المقارنة بينهم هي اللي بتوضح الفرق بين صورة عامة وصورة انتقائية.",
+     "captionEn": "Four stages of the same study side by side: catheter placement, the selective run, a close view of the branch detail, and the aortogram that put the catheter in place. Comparing them is what separates an overview image from a selective one.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 7,
+     "img": "Finals/lecture-06/slide-07.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-07.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-07-en.mp3",
+     "titleEn": "Step 4 - parenchymal and delayed phase",
+     "captionAr": "الخطوة الرابعة هي parenchymal and delayed phase. الصور دي بتوضح الـ nephrogram وperfusion الكلية وحجمها وامتلاء الأوعية المتأخر، والتوقيت بيعتمد على السؤال الإكلينيكي وعلى الـ flow اللي شايفه. التكنولوجيست يكمل التصوير بس لما يُطلب ويتأكد إن حدود الكلية كلها داخلة.",
+     "captionEn": "Step 4 is the parenchymal and delayed phase. These images show the nephrogram, renal perfusion, kidney size and delayed vascular filling, and the timing depends on the clinical question and on the flow you see. The technologist continues acquisition only as requested and keeps the whole renal outline in the field when it is needed.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 8,
+     "img": "Finals/lecture-06/slide-08.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-08.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-08-en.mp3",
+     "titleEn": "Parenchymal phase of both kidneys",
+     "captionAr": "الـ parenchymal phase: الكليتين بيتلوّنوا بشكل متساوي وحدودهم كاملة. أي فرق في الـ nephrogram بين كليتين هو أول علامة على مشكلة perfusion في ناحية واحدة.",
+     "captionEn": "The parenchymal phase: both kidneys enhance evenly and their outlines are complete. An asymmetric nephrogram is the first sign of a perfusion problem on one side.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 9,
+     "img": "Finals/lecture-06/slide-09.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-09.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-09-en.mp3",
+     "titleEn": "Projections - AP view",
+     "captionAr": "اختيار الـ projection هو اللي بيحدد إذا كان الـ ostium والـ lesion هيتشافوا من غير overlap أو foreshortening. العرض الأول هو الـ AP: المريض supine، من غير obliquity، والسنترة على renal origins عند L1-L2. بيوريك الـ origins الاتنين والـ accessory arteries وأمراض الأورطي، بس ostial stenosis ممكن يتخفي بالـ overlap.",
+     "captionEn": "The projection decides whether the ostium and the lesion are seen without overlap or foreshortening. View 1 is the AP: patient supine, no obliquity, centred on the renal origins around L1 to L2. It shows both origins, accessory arteries and aortic disease, but ostial stenosis can be hidden by overlapping vessels.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 10,
+     "img": "Finals/lecture-06/slide-10.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-10.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-10-en.mp3",
+     "titleEn": "AP aortogram",
+     "captionAr": "Aortogram عادي بالـ AP. الشرايين الكلوية الاتنين بيخرجوا من الأورطي في نفس المستوى والكليتين بيتلوّنوا، وده الـ overview اللي بنقارن بيه كل oblique view بعد كده.",
+     "captionEn": "A plain AP aortogram. Both renal arteries leave the aorta at the same level and both kidneys fill; this is the overview that every oblique view is compared with.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 11,
+     "img": "Finals/lecture-06/slide-11.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-11.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-11-en.mp3",
+     "titleEn": "Projections - RAO view",
+     "captionAr": "العرض التاني هو الـ RAO. المريض بيفضل supine والـ C-arm بيلف ناحية اليمين الأمامي، ويبدأ حوالي 20 لـ 30 درجة للشريان الكلوي الأيمن ويتظبط حسب الأنانتومي. الهدف إننا نفصل التراكيب المتراكبة ونشوف الـ origin والجزء القريب في profile.",
+     "captionEn": "View 2 is the RAO. The patient stays supine and the C-arm rotates toward the patient's right anterior side, starting around 20 to 30 degrees for a right renal artery and adjusted to the anatomy. The aim is to separate overlapping structures and profile the origin and proximal segment.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 12,
+     "img": "Finals/lecture-06/slide-12.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-12.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-12-en.mp3",
+     "titleEn": "Ostium seen from two angles",
+     "captionAr": "اتنين selective runs. الأسهم على الـ ostium، وفيه stenosis قصير بيختفي في projection ويبان بوضوح في التاني، وعشان كده بنصوّر بأكتر من زاوية قبل ما نحكم على الفتحة.",
+     "captionEn": "Two selective runs. The arrows point at the ostium, where a short stenosis can disappear in one projection and show clearly in another. That is why more than one angle is acquired before the origin is judged.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 13,
+     "img": "Finals/lecture-06/slide-13.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-13.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-13-en.mp3",
+     "titleEn": "Projections - LAO view",
+     "captionAr": "العرض التالت هو الـ LAO: الـ C-arm بيلف ناحية الشمال الأمامي، وغالبًا حوالي 20 لـ 30 درجة. بيبيّن الـ ostium وبيقلل الـ overlap لما الـ AP أو الـ RAO ميكونوش كافيين. وهو مش view ثابت: الأوبريتور بيختار الزاوية اللي بتعمل profile أحسن للشريان.",
+     "captionEn": "View 3 is the LAO: the C-arm rotates toward the patient's left anterior side, again often around 20 to 30 degrees. It demonstrates the ostium and reduces overlap when AP or RAO are suboptimal. It is not a fixed view: the operator picks the angle that profiles the vessel best.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 14,
+     "img": "Finals/lecture-06/slide-14.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-14.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-14-en.mp3",
+     "titleEn": "Why the LAO angle opens the ostium",
+     "captionAr": "الرسمة دي بتوضح ليه الزاوية مهمة: بـ LAO 20 درجة الـ ostium بيتفتح والـ plaque عند الفتحة بتتشاف من الجنب بدل ما تكون face on، فالـ stenosis بيبان.",
+     "captionEn": "This diagram shows why the angle matters: at 20 degrees LAO the ostium opens up and the plaque at the origin is seen in profile instead of face on, so the stenosis becomes visible.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 15,
+     "img": "Finals/lecture-06/slide-15.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-15.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-15-en.mp3",
+     "titleEn": "Additional oblique or angled view",
+     "captionAr": "العرض الرابع هو oblique أو angled projection إضافي بيتحدد حسب الشريان. بنستخدمه لأمراض الفروع، والـ fibromuscular dysplasia المشتبه فيها، والـ aneurysms، أو lesion مخفية بالـ overlap، مع cranial أو caudal tilt لو محتاجين. الهدف إن الـ lesion تبان من غير foreshortening والشريان يبان قبلها وبعدها.",
+     "captionEn": "View 4 is an additional oblique or angled projection chosen per vessel. It is used for branch disease, suspected fibromuscular dysplasia, aneurysms or a lesion hidden by overlap, with cranial or caudal tilt when needed. The goal is the lesion without foreshortening, with the vessel shown both proximal and distal to it.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 16,
+     "img": "Finals/lecture-06/slide-16.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-16.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-16-en.mp3",
+     "titleEn": "Selective arteriogram of one kidney",
+     "captionAr": "Selective arteriogram لكلية واحدة: الكاتيتر داخل الشريان، والشريان الرئيسي وفروع الـ segmental والـ interlobar والـ arcuate بيمتلوا، وحدود الكلية كلها جوه الـ field of view.",
+     "captionEn": "A selective arteriogram of one kidney: the catheter is engaged, the main artery and the segmental, interlobar and arcuate branches fill, and the whole renal outline is inside the field of view.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 17,
+     "img": "Finals/lecture-06/slide-17.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-17.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-17-en.mp3",
+     "titleEn": "Contrast injection and acquisition",
+     "captionAr": "كل acquisition ليه وظيفة. الـ abdominal aortogram بيحدد الـ renal origins والأوعية الـ accessory، والـ selective arteriogram بيوضح الشريان وفروعه، والـ parenchymal phase بيقيّم enhancement الأنسجة، والـ delayed phase بيقيّم الـ perfusion أو الامتلاء المتأخر.",
+     "captionEn": "Each acquisition has its own job. The abdominal aortogram locates the renal origins and accessory vessels, the selective arteriogram displays the artery and its branches, the parenchymal phase assesses tissue enhancement, and the delayed phase assesses delayed perfusion or filling.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 18,
+     "img": "Finals/lecture-06/slide-18.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-18.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-18-en.mp3",
+     "titleEn": "DSA checklist for technologists",
+     "captionAr": "Checklist التكنولوجيست في الـ DSA: field of view بيغطي الشريان وفروعه، وroad map أو صورة قديمة للاسترشاد، وmask صح قبل الحقن، وتنسيق بين الحقن والتصوير عشان نلحق الـ arterial phase، وأقل حركة بين الـ mask والصورة بالصبغة، ومراجعة الـ series للـ accessory arteries وتغطية الكلية، مع pulsed fluoroscopy وخصائص توفير الجرعة.",
+     "captionEn": "The technologist's DSA checklist: a field of view that covers the artery and its branches, a road map or prior study for orientation, a correct mask before contrast, injection and acquisition coordinated for the arterial phase, minimal motion between mask and contrast, and a review of the series for accessory arteries and renal coverage, with pulsed fluoroscopy and dose-saving features.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 19,
+     "img": "Finals/lecture-06/slide-19.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-19.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-19-en.mp3",
+     "titleEn": "Radiation protection and patient safety",
+     "captionAr": "الـ radiation وسلامة المريض: collimation على الأنانتومي المطلوب، والديتكتور قريب من المريض، وpulsed fluoroscopy وlast-image hold بأقل dose مناسب، وتقليل الـ repeat runs والفلوروسكوبي الطويل، ومتابعة كمية الصبغة خصوصًا في ضعف وظائف الكلى. الـ sterile technique ومتابعة الحساسية وتوثيق الـ dose جزء من نفس الخطوة.",
+     "captionEn": "Radiation and patient safety: collimate to the anatomy needed, keep the detector close, use pulsed fluoroscopy and last-image hold at the lowest suitable dose, avoid repeat runs and long fluoroscopy, and watch contrast volume especially in impaired renal function. Sterile technique, allergy watch and dose documentation belong to the same step.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 20,
+     "img": "Finals/lecture-06/slide-20.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-20.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-20-en.mp3",
+     "titleEn": "Post-procedure care",
+     "captionAr": "بعد الفحص: نتأكد إن الكاتيتر والـ sheath اتشالوا أو اتعاملوا حسب الخطة، ونبص على مكان الـ access للـ bleeding أو التورم أو الـ haematoma، ونعيد تقييم الـ distal pulses ومقارنتها بالأساس، ونراقب العلامات الحيوية، ونطبق تعليمات الحركة. أي ألم شديد في البطن أو الظهر، أو نقص perfusion في الطرف، أو عدم استقرار لازم يتبلّغ فورًا.",
+     "captionEn": "After the procedure: confirm the catheter and sheath are removed or managed as planned, check the access site for bleeding, swelling or haematoma, reassess distal pulses against baseline, monitor vital signs, and apply the prescribed activity restrictions. Severe abdominal or back pain, reduced limb perfusion or instability is escalated immediately.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 21,
+     "img": "Finals/lecture-06/slide-21.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-21.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-21-en.mp3",
+     "titleEn": "Access-site haemostasis",
+     "captionAr": "الـ haemostasis بعد الـ femoral access: ضغط يدوي، أو compression device، أو closure device. الطريقة بتحدد المريض هيفضل مستلقي قد إيه وإيه تعليمات الحركة اللي تتبعها.",
+     "captionEn": "Haemostasis after femoral access: manual compression, a compression device or a closure device. The method decides how long the patient stays flat and which activity restrictions apply.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 22,
+     "img": "Finals/lecture-06/slide-22.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-22.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-22-en.mp3",
+     "titleEn": "Palpation of arterial pulses",
+     "captionAr": "جس النبض الشرياني: radial وbrachial وfemoral وpopliteal وdorsalis pedis وposterior tibial. القياس قبل الفحص هو الأساس اللي بنقارن بيه كل فحص بعده.",
+     "captionEn": "Palpation of the arterial pulses: radial, brachial, femoral, popliteal, dorsalis pedis and posterior tibial. The pre-procedure set is the baseline every post-procedure check is compared with.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 23,
+     "img": "Finals/lecture-06/slide-23.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-23.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-23-en.mp3",
+     "titleEn": "Distal pulses after the procedure",
+     "captionAr": "الفحص بعد الإجراء: بنقارن الـ distal pulses وperfusion الطرف بالأساس، مع مكان الـ access وأعراض المريض. طرف بارد أو شاحب أو مؤلم لازم يتبلّغ فورًا.",
+     "captionEn": "Post-procedure check: distal pulses and limb perfusion are compared with the baseline, together with the access site and the patient's symptoms. A cold, pale or painful limb is reported at once.",
+     "durAr": 0,
+     "durEn": 0
+    }
+   ],
+   "quiz": [
+    {
+     "tag": "Definition",
+     "q": "In conventional renal angiography, the first step is:",
+     "opts": [
+      "An abdominal aortogram with the catheter at the renal artery level",
+      "A selective injection of the right renal artery",
+      "A delayed parenchymal acquisition",
+      "A CT of the abdomen"
+     ],
+     "a": 0,
+     "ex": "Slide 1: step 1 is the initial abdominal aortogram, catheter in the abdominal aorta at the renal artery level.",
+     "img": null
+    },
+    {
+     "tag": "Technique",
+     "q": "The main purpose of the initial abdominal aortogram is to:",
+     "opts": [
+      "Outline both renal artery origins and show accessory arteries",
+      "Measure renal function",
+      "Assess the venous phase only",
+      "Replace selective catheterization"
+     ],
+     "a": 0,
+     "ex": "Slide 1: the DSA run outlines both renal artery origins and may reveal accessory arteries, aortic disease or abnormal anatomy.",
+     "img": null
+    },
+    {
+     "tag": "Image question",
+     "q": "Look at this aortogram. Both kidneys opacify from a single aortic injection. This appearance confirms that:",
+     "opts": [
+      "Both renal arteries fill and both kidneys are covered",
+      "Only the left kidney is perfused",
+      "The catheter is selectively engaged",
+      "The venous phase has started"
+     ],
+     "a": 0,
+     "ex": "Slide 2: both renal arteries fill from the aorta and both kidneys opacify, confirming coverage of the origins.",
+     "img": "Finals/lecture-06/slide-02.jpg"
+    },
+    {
+     "tag": "Technique",
+     "q": "Selective renal artery catheterization is performed to:",
+     "opts": [
+      "Improve visualization of the ostium, main artery and branches without aortic overlap",
+      "Reduce contrast volume to zero",
+      "Avoid the need for a mask image",
+      "Image the renal vein"
+     ],
+     "a": 0,
+     "ex": "Slide 3: selective imaging improves visualization of the ostium, main renal artery and branches.",
+     "img": null
+    },
+    {
+     "tag": "Image question",
+     "q": "In this four-panel figure, which panel shows the aortogram that placed the catheter before the selective run?",
+     "opts": [
+      "Panel D",
+      "Panel A",
+      "Panel B",
+      "Panel C"
+     ],
+     "a": 0,
+     "ex": "Slide 6: the panels run catheter placement, selective run, branch detail and the aortogram that placed the catheter (panel D).",
+     "img": "Finals/lecture-06/slide-06.jpg"
+    },
+    {
+     "tag": "Technique",
+     "q": "The arterial phase in a selective renal arteriogram should be:",
+     "opts": [
+      "Timed correctly, with repeat runs and excess contrast kept to a minimum",
+      "Acquired without any mask",
+      "Repeated at least five times",
+      "Delayed by two minutes"
+     ],
+     "a": 0,
+     "ex": "Slide 5: acquire the arterial phase with suitable timing and avoid unnecessary repeat runs or excessive contrast.",
+     "img": null
+    },
+    {
+     "tag": "Definition",
+     "q": "The parenchymal and delayed phase of renal angiography shows:",
+     "opts": [
+      "The nephrogram, renal perfusion, kidney size and delayed filling",
+      "Only the renal veins",
+      "Only the aorta",
+      "Bone detail of the lumbar spine"
+     ],
+     "a": 0,
+     "ex": "Slide 7: these images may show the nephrogram, renal perfusion, kidney size and delayed vascular filling.",
+     "img": null
+    },
+    {
+     "tag": "Image question",
+     "q": "This parenchymal phase shows both kidneys enhancing evenly. An asymmetric nephrogram would indicate:",
+     "opts": [
+      "A perfusion problem on one side",
+      "A normal variant only",
+      "An error in the mask",
+      "Contrast in the bladder"
+     ],
+     "a": 0,
+     "ex": "Slide 8: an asymmetric nephrogram is the first sign of a unilateral perfusion problem.",
+     "img": "Finals/lecture-06/slide-08.jpg"
+    },
+    {
+     "tag": "Positioning",
+     "q": "The AP view for renal angiography is centred on:",
+     "opts": [
+      "The renal artery origins, usually around L1-L2",
+      "The symphysis pubis",
+      "The diaphragm",
+      "The femoral heads"
+     ],
+     "a": 0,
+     "ex": "Slide 9: centring is on the renal artery origins, usually around L1-L2.",
+     "img": null
+    },
+    {
+     "tag": "Positioning",
+     "q": "A 20 to 30 degree RAO is used mainly to:",
+     "opts": [
+      "Separate overlapping structures and profile the renal artery origin",
+      "Rotate the patient prone",
+      "Move the catheter into the vein",
+      "Increase the field of view"
+     ],
+     "a": 0,
+     "ex": "Slide 11: the RAO separates overlapping structures and better displays the origin and proximal segment.",
+     "img": null
+    },
+    {
+     "tag": "Image question",
+     "q": "In these two selective runs the arrows point at the ostium. Why are two projections acquired?",
+     "opts": [
+      "A short ostial stenosis can disappear in one projection and show in another",
+      "To double the contrast dose",
+      "To image the veins",
+      "To avoid using a mask"
+     ],
+     "a": 0,
+     "ex": "Slide 12: a short stenosis can disappear in one projection and appear clearly in another, so more than one angle is acquired.",
+     "img": "Finals/lecture-06/slide-12.jpg"
+    },
+    {
+     "tag": "Positioning",
+     "q": "Which statement about the LAO view is correct?",
+     "opts": [
+      "It is not a fixed universal view; the operator chooses the angle that profiles the vessel best",
+      "It is always exactly 20 degrees for every patient",
+      "It replaces the AP view",
+      "It is used only for the left kidney"
+     ],
+     "a": 0,
+     "ex": "Slide 13: it is not a fixed view; the operator selects the angle that best profiles the vessel.",
+     "img": null
+    },
+    {
+     "tag": "Image question",
+     "q": "This diagram shows a 20 degree LAO. What does the angle achieve?",
+     "opts": [
+      "The ostium is opened up and the plaque is seen in profile",
+      "The kidney is moved out of the field",
+      "The contrast is diluted",
+      "The catheter is removed"
+     ],
+     "a": 0,
+     "ex": "Slide 14: at 20 degrees LAO the ostium opens and the plaque at the origin is seen in profile instead of face on.",
+     "img": "Finals/lecture-06/slide-14.jpg"
+    },
+    {
+     "tag": "Acquisition",
+     "q": "Which acquisition assesses tissue enhancement rather than vessel anatomy?",
+     "opts": [
+      "The parenchymal phase",
+      "The abdominal aortogram",
+      "The selective arteriogram",
+      "The mask image"
+     ],
+     "a": 0,
+     "ex": "Slide 17: the parenchymal phase assesses renal tissue enhancement.",
+     "img": null
+    },
+    {
+     "tag": "Technique",
+     "q": "Before contrast injection, the technologist must ensure that:",
+     "opts": [
+      "A correct mask has been acquired and injection is coordinated with acquisition",
+      "The patient is prone",
+      "The detector is as far as possible",
+      "Fluoroscopy is continuous"
+     ],
+     "a": 0,
+     "ex": "Slide 18: the checklist includes a correct mask before contrast and coordinated injection and acquisition.",
+     "img": null
+    },
+    {
+     "tag": "Safety",
+     "q": "Which practice reduces radiation dose during renal DSA?",
+     "opts": [
+      "Collimation, pulsed fluoroscopy and last-image hold",
+      "Continuous fluoroscopy at high frame rate",
+      "Repeating every run",
+      "Increasing geometric magnification"
+     ],
+     "a": 0,
+     "ex": "Slide 19: collimate, keep the detector close, use pulsed fluoroscopy, last-image hold and the lowest suitable dose.",
+     "img": null
+    },
+    {
+     "tag": "Safety",
+     "q": "After femoral access, distal pulses are reassessed because:",
+     "opts": [
+      "They are compared with the pre-procedure baseline to detect reduced limb perfusion",
+      "They measure contrast volume",
+      "They replace vital-sign monitoring",
+      "They confirm the mask quality"
+     ],
+     "a": 0,
+     "ex": "Slide 20 and 22: distal pulses are compared with the baseline, and a cold, pale or painful limb is reported at once.",
+     "img": null
+    }
+   ],
+   "objectivesAr": [
+    "تنفيذ خطوات الفحص الأربعة بالترتيب.",
+    "اختيار الـ projection المناسب لكل شريان.",
+    "تجهيز الحقن والتصوير قبل كل run.",
+    "تطبيق قواعد الحماية من الإشعاع.",
+    "متابعة المريض ومكان الدخول بعد الإجراء."
+   ],
+   "objectivesEn": [
+    "Carry out the four procedure steps in order.",
+    "Choose the right projection for each artery.",
+    "Prepare injection and acquisition before every run.",
+    "Apply radiation-protection rules.",
+    "Follow up the patient and access site after the procedure."
+   ]
   },
   {
    "n": 7,
-   "status": "soon",
-   "titleAr": "المحاضرة ٧ — تصوير الشرايين الدماغية (الجزء الأول)",
-   "titleEn": "Lecture 7 — Cerebral angiography (part 1)",
-   "source": "Cerebral_angiographic_technique_for_technologists_power_point.ppt",
+   "status": "ready",
+   "titleAr": "المحاضرة ٧ — تقنية تصوير الشرايين الدماغية (الجزء الأول)",
+   "titleEn": "Lecture 7 — Cerebral angiographic technique (part 1)",
+   "source": "Cerebral angiographic technique for technologists.ppt",
    "rangeAr": "سلايدات ١–١١",
    "rangeEn": "Slides 1–11",
-   "summaryAr": "دواعي تصوير الشرايين الدماغية، تجهيز الغرفة والمريض، خطوات الإجراء، ومبدأ الـ DSA وتسلسل التصوير.",
-   "summaryEn": "Indications for cerebral angiography, room and patient preparation, the procedure steps, and the DSA principle and acquisition sequence.",
-   "slides": [],
-   "quiz": []
+   "summaryAr": "تعريف الـ cerebral angiography ودواعيه والأجهزة ودور التكنولوجيست وتجهيز المريض ووضعه ومبدأ الـ DSA وتسلسل التصوير.",
+   "summaryEn": "What cerebral angiography is, its indications, the room, the technologist's role, patient preparation and positioning, and the DSA principle and sequence.",
+   "slides": [
+    {
+     "n": 1,
+     "img": "Finals/lecture-07/slide-01.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-01.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-01-en.mp3",
+     "titleEn": "Cerebral angiographic technique",
+     "captionAr": "المحاضرة دي عن تقنية تصوير الشرايين الدماغية للتكنولوجيست. بنمشي فيها خطوة خطوة: إيه هو الـ cerebral angiography، وأمتى بنستخدمه، والأجهزة والتجهيزات، ودور التكنولوجيست، وتجهيز المريض ووضعه، ومبدأ الـ DSA وتسلسل التصوير.",
+     "captionEn": "This lecture is the cerebral angiographic technique for technologists. We go step by step: what cerebral angiography is, when it is used, the equipment and the room, the technologist's role, patient preparation and positioning, and the DSA principle with its acquisition sequence.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 2,
+     "img": "Finals/lecture-07/slide-02.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-02.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-02-en.mp3",
+     "titleEn": "What cerebral angiography is",
+     "captionAr": "الـ conventional cerebral angiography هو تصوير بالأشعة بالقسطرة للشرايين اللي بتغذي المخ والرأس والرقبة. بيعتمد على الـ fluoroscopy والـ digital subtraction angiography والـ selective arterial catheterization وصبغة iodinated، وكل ده على flat-panel detector عالي الدقة.",
+     "captionEn": "Conventional cerebral angiography is catheter-based X-ray imaging of the arteries that supply the brain, head and neck. It uses fluoroscopy, digital subtraction angiography, selective arterial catheterization and iodinated contrast, on a high-resolution flat-panel detector system.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 3,
+     "img": "Finals/lecture-07/slide-03.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-03.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-03-en.mp3",
+     "titleEn": "Clinical uses",
+     "captionAr": "بنستخدمه في تقييم الـ intracranial aneurysm والـ arteriovenous malformation أو AVM والـ dural arteriovenous fistula، وتضيق أو انسداد الشرايين، وتقييم الـ collateral circulation والـ vasospasm والتشوهات الوعائية، وكمان رسم الأوعية قبل الجراحة وبعدها للمتابعة.",
+     "captionEn": "It is used for intracranial aneurysm evaluation, arteriovenous malformation, dural arteriovenous fistula, arterial stenosis or occlusion, collateral circulation assessment, vasospasm, vascular malformations, preoperative vascular mapping and follow-up after treatment.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 4,
+     "img": "Finals/lecture-07/slide-04.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-04.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-04-en.mp3",
+     "titleEn": "The neuroangiography room",
+     "captionAr": "غرفة الـ neuroangiography الحديثة فيها نظام أشعة ثابت وflat-panel detector وfluoroscopy وDSA وroadmapping وتخزين وأرشفة الصور، ونظام حقن، ومتابعة الضغط، وأجهزة مراقبة المريض، وكل ده لازم يكون متجهز ومتظبط قبل الفحص.",
+     "captionEn": "A modern neuroangiography room has a fixed angiographic X-ray system with a flat-panel detector, fluoroscopy, DSA and roadmapping, image storage and archiving, an injection system, pressure monitoring and patient monitoring equipment, all prepared and checked before the study.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 5,
+     "img": "Finals/lecture-07/slide-05.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-05.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-05-en.mp3",
+     "titleEn": "Role of the technologist",
+     "captionAr": "دور التكنولوجيست كبير: تجهيز الغرفة والأجهزة والديتكتور، ووضع المريض، والمساعدة في الـ sterile field، وتنفيذ الـ DSA acquisition، واختيار برامج التصوير المناسبة، وتجهيز الـ contrast injector حسب بروتوكول الطبيب، ومراجعة الصور وأرشفتها.",
+     "captionEn": "The technologist's role covers room preparation, equipment and detector preparation, patient positioning, support of the sterile field, DSA acquisition, selection of imaging programs, contrast-injector preparation according to the physician's protocol, and review and archiving of the images.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 6,
+     "img": "Finals/lecture-07/slide-06.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-06.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-06-en.mp3",
+     "titleEn": "Patient preparation",
+     "captionAr": "قبل الفحص بنأكد هوية المريض ونوع الفحص والدواعي الإكلينيكية، ونراجع التاريخ المرضي والصور القديمة، ونشيك على الحساسية حسب سياسة المستشفى، ووظائف الكلى والتحاليل المطلوبة، والموافقة والتجهيز الوريدي وكل متطلبات الفحص.",
+     "captionEn": "Before the examination we confirm the patient's identity, the requested examination and the clinical indication, review history and previous imaging, check allergies and adverse reactions under institutional policy, review renal function and required laboratory results, and complete consent and line preparation.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 7,
+     "img": "Finals/lecture-07/slide-07.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-07.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-07-en.mp3",
+     "titleEn": "Patient positioning",
+     "captionAr": "وضع المريض في الـ cerebral angiography: مستلقي supine، والرأس مستقيم ومثبّت، والخط الناصف متطابق مع الديتكتور، ومن غير لف غير ضروري للرأس، والمنطقة المطلوبة في وسط الديتكتور. حركة المريض من أكبر أسباب أخطاء الـ subtraction، فالتثبيت مهم جدًا.",
+     "captionEn": "Patient positioning for cerebral angiography: supine, head straight and immobilised, midline aligned with the detector, no unnecessary head rotation, and the area of interest centred in the detector. Patient motion is a major cause of subtraction errors, so immobilisation matters.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 8,
+     "img": "Finals/lecture-07/slide-08.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-08.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-08-en.mp3",
+     "titleEn": "Pre-mask checklist",
+     "captionAr": "قبل ما نعمل الـ mask بنشيك على حاجات محددة: وضع الرأس، ووضع الديتكتور، والـ field of view، والـ collimation، والتثبيت، وجودة صورة الـ mask نفسها. أي خلل هنا بيظهر في كل الصور اللي بعدها.",
+     "captionEn": "Before the mask is acquired, check the head position, the detector position, the field of view, the collimation, the immobilisation and the quality of the mask image itself. A fault here shows up in every image that follows.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 9,
+     "img": "Finals/lecture-07/slide-09.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-09.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-09-en.mp3",
+     "titleEn": "Seldinger technique and access",
+     "captionAr": "الـ cerebral angiography بيعتمد على الـ Seldinger technique: دخول وعائي، ثم توجيه الـ guidewire والكاتيتر، ثم catheterization انتقائي للشريان، ثم حقن الصبغة والتصوير بالـ DSA. أشهر مسارات الدخول هي الـ common femoral artery، وفيه مسارات بديلة حسب الحالة.",
+     "captionEn": "Cerebral angiography uses the Seldinger technique: vascular access, guidewire and catheter navigation, selective catheterisation of the vessel, contrast injection and DSA acquisition. The common femoral artery is the usual route, with alternative access routes when needed.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 10,
+     "img": "Finals/lecture-07/slide-10.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-10.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-10-en.mp3",
+     "titleEn": "DSA principle",
+     "captionAr": "مبدأ الـ DSA: بناخد صورتين، صورة mask قبل الصبغة بتمثل الأنسجة الخلفية، وصور بعد دخول الصبغة. الكمبيوتر بيطرح الـ mask من الصور اللي بعدها، فاللي بيفضل هو الأوعية بالصبغة بس، واللي بيخلي التفاصيل الدقيقة تبان.",
+     "captionEn": "The DSA principle: two image sets are obtained. The mask is taken before contrast and represents the background anatomy, and the contrast images are taken after contrast enters the vessels. The computer subtracts the mask from the later images, leaving the opacified vessels and the fine detail they carry.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 11,
+     "img": "Finals/lecture-07/slide-11.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-11.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-11-en.mp3",
+     "titleEn": "DSA acquisition sequence",
+     "captionAr": "تسلسل الـ DSA acquisition: نضع المريض، ونختار الشريان والـ projection، وناخد الـ mask، وبعدها نحقن الصبغة، ونصور الـ arterial phase ثم الـ capillary أو parenchymal phase ثم الـ venous phase، ونراجع صور الـ subtraction، ونأرشف الصور التشخيصية.",
+     "captionEn": "The DSA acquisition sequence: position the patient, select the vessel and projection, acquire the mask, inject contrast, acquire the arterial phase, then the capillary or parenchymal phase, then the venous phase, review the subtraction images and archive the diagnostic images.",
+     "durAr": 0,
+     "durEn": 0
+    }
+   ],
+   "quiz": [
+    {
+     "tag": "Definition",
+     "q": "Conventional cerebral angiography is:",
+     "opts": [
+      "Catheter-based X-ray imaging of the arteries supplying the brain, head and neck",
+      "A non-contrast CT of the brain",
+      "An MRI sequence of the brain",
+      "An ultrasound of the neck veins"
+     ],
+     "a": 0,
+     "ex": "Slide 2: it is catheter-based X-ray imaging of the arteries supplying the brain and head/neck.",
+     "img": null
+    },
+    {
+     "tag": "Indications",
+     "q": "Which of these is an accepted indication for cerebral angiography?",
+     "opts": [
+      "Intracranial aneurysm evaluation",
+      "Routine screening of healthy adults",
+      "Measuring intracranial pressure",
+      "Assessing thyroid function"
+     ],
+     "a": 0,
+     "ex": "Slide 3: indications include intracranial aneurysm, AVM, dural AV fistula, stenosis or occlusion, vasospasm and preoperative mapping.",
+     "img": null
+    },
+    {
+     "tag": "Equipment",
+     "q": "Which capability is essential in a modern neuroangiography room?",
+     "opts": [
+      "Digital subtraction angiography with roadmapping",
+      "A dedicated CT gantry",
+      "An ultrasound probe only",
+      "A mammography unit"
+     ],
+     "a": 0,
+     "ex": "Slide 4: the room includes fluoroscopy, DSA, roadmapping, image archiving, injection and monitoring systems.",
+     "img": null
+    },
+    {
+     "tag": "Role",
+     "q": "Preparing the contrast injector according to the physician's protocol is the responsibility of:",
+     "opts": [
+      "The technologist",
+      "The patient",
+      "The ward clerk",
+      "Nobody; it is preset"
+     ],
+     "a": 0,
+     "ex": "Slide 5: the technologist prepares the contrast injector according to the physician's protocol.",
+     "img": null
+    },
+    {
+     "tag": "Preparation",
+     "q": "Which check belongs to patient preparation before cerebral angiography?",
+     "opts": [
+      "Allergies and renal function",
+      "Shoe size",
+      "Visual acuity",
+      "Hair colour"
+     ],
+     "a": 0,
+     "ex": "Slide 6: check allergies, renal function and required laboratory results, and review history and previous imaging.",
+     "img": null
+    },
+    {
+     "tag": "Positioning",
+     "q": "Correct head positioning for cerebral DSA matters because:",
+     "opts": [
+      "Motion and rotation are major causes of subtraction errors",
+      "It changes the contrast concentration",
+      "It reduces the number of catheters",
+      "It speeds up the injection"
+     ],
+     "a": 0,
+     "ex": "Slide 7: patient motion is a major cause of subtraction errors; the head is straight and immobilised.",
+     "img": null
+    },
+    {
+     "tag": "Positioning",
+     "q": "Which item is checked before the mask is acquired?",
+     "opts": [
+      "Head position, collimation, immobilisation and mask quality",
+      "The patient's blood group",
+      "The report from the previous admission",
+      "The number of catheters in stock"
+     ],
+     "a": 0,
+     "ex": "Slide 8: check head position, detector position, field of view, collimation, immobilisation and mask-image quality.",
+     "img": null
+    },
+    {
+     "tag": "Technique",
+     "q": "The Seldinger technique sequence is:",
+     "opts": [
+      "Vascular access, guidewire and catheter navigation, selective catheterization, contrast injection, DSA acquisition",
+      "Contrast injection, access, imaging",
+      "Imaging, access, contrast",
+      "Access, imaging, contrast, catheterization"
+     ],
+     "a": 0,
+     "ex": "Slide 9: access, guidewire/catheter navigation, selective catheterization, contrast injection, DSA acquisition.",
+     "img": null
+    },
+    {
+     "tag": "Definition",
+     "q": "In DSA, the mask image is:",
+     "opts": [
+      "Obtained before contrast and subtracted from the later images",
+      "Obtained after contrast",
+      "A photograph of the patient's face",
+      "The venous phase"
+     ],
+     "a": 0,
+     "ex": "Slide 10: the mask is obtained before contrast and represents the background anatomy, then subtracted.",
+     "img": null
+    },
+    {
+     "tag": "Acquisition",
+     "q": "Which phase comes immediately after the arterial phase in the DSA acquisition sequence?",
+     "opts": [
+      "The capillary or parenchymal phase",
+      "The venous phase",
+      "The mask",
+      "The scout image"
+     ],
+     "a": 0,
+     "ex": "Slide 11: the sequence is mask, arterial phase, capillary/parenchymal phase, venous phase, review, archive.",
+     "img": null
+    },
+    {
+     "tag": "Technique",
+     "q": "Which access route is commonly used for cerebral angiography?",
+     "opts": [
+      "Common femoral artery",
+      "Radial vein",
+      "Jugular vein only",
+      "Direct carotid puncture in every case"
+     ],
+     "a": 0,
+     "ex": "Slide 9: common access routes include the common femoral artery, with alternatives when needed.",
+     "img": null
+    },
+    {
+     "tag": "Safety",
+     "q": "Before completing the examination the technologist should confirm that:",
+     "opts": [
+      "The diagnostic images are reviewed and archived with correct labelling",
+      "The patient has eaten",
+      "The room is dark",
+      "The catheter is left in place"
+     ],
+     "a": 0,
+     "ex": "Slide 11: review the subtraction images and archive the diagnostic images as part of the sequence.",
+     "img": null
+    }
+   ],
+   "objectivesAr": [
+    "تعريف الـ cerebral angiography ودواعيه.",
+    "تجهيز الغرفة والمريض قبل الفحص.",
+    "وضع الرأس والتثبيت بشكل صحيح.",
+    "شرح مبدأ الـ DSA وطرح الـ mask.",
+    "تنفيذ تسلسل الـ acquisition بالترتيب."
+   ],
+   "objectivesEn": [
+    "Define cerebral angiography and its indications.",
+    "Prepare the room and the patient.",
+    "Position and immobilise the head correctly.",
+    "Explain the DSA principle and mask subtraction.",
+    "Carry out the acquisition sequence in order."
+   ]
   },
   {
    "n": 8,
-   "status": "soon",
-   "titleAr": "المحاضرة ٨ — تصوير الشرايين الدماغية (الجزء الثاني)",
-   "titleEn": "Lecture 8 — Cerebral angiography (part 2)",
-   "source": "Cerebral_angiographic_technique_for_technologists_power_point.ppt",
-   "rangeAr": "سلايدات ١٢–٣٥",
-   "rangeEn": "Slides 12–35",
-   "summaryAr": "تشريح ICA و ACA و MCA والدوران الخلفي، الـ projections، أطوار التصوير، جودة الصورة، الـ artifacts، والحماية والمضاعفات.",
-   "summaryEn": "ICA, ACA, MCA and posterior circulation anatomy, projections, imaging phases, image quality, artifacts, protection and complications.",
-   "slides": [],
-   "quiz": []
+   "status": "ready",
+   "titleAr": "المحاضرة ٨ — تقنية تصوير الشرايين الدماغية (الجزء الثاني)",
+   "titleEn": "Lecture 8 — Cerebral angiographic technique (part 2)",
+   "source": "Cerebral angiographic technique for technologists.ppt",
+   "rangeAr": "سلايدات ١٢–٣٤",
+   "rangeEn": "Slides 12–34",
+   "summaryAr": "تشريح الشرايين الدماغية، والـ projections، والـ rotational angiography، وإعدادات الحقن، والمراحل الوعائية، وجودة الصورة والـ artifacts، والحماية والسلامة والمضاعفات.",
+   "summaryEn": "Cerebral arterial anatomy, projections, rotational angiography, injection settings, vascular phases, image quality and artefacts, radiation and contrast safety, infection control and complications.",
+   "slides": [
+    {
+     "n": 1,
+     "img": "Finals/lecture-08/slide-01.jpg",
+     "audioAr": "Finals/lecture-08/audio/slide-01.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-01-en.mp3",
+     "titleEn": "Cerebral arterial anatomy",
+     "captionAr": "تغذية المخ الشرايين تنقسم لدورتين: الـ anterior circulation وفيها الـ internal carotid والـ anterior cerebral والـ middle cerebral، والـ posterior circulation وفيها الـ vertebral والـ basilar والـ posterior cerebral. والدورتين بيتواصلوا عن طريق الـ Circle of Willis.",
+     "captionEn": "The arterial supply of the brain divides into the anterior circulation, with the internal carotid, anterior cerebral and middle cerebral arteries, and the posterior circulation, with the vertebral, basilar and posterior cerebral arteries. The two communicate through the Circle of Willis.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 2,
+     "img": "Finals/lecture-08/slide-02.jpg",
+     "audioAr": "Finals/lecture-08/audio/slide-02.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-02-en.mp3",
+     "titleEn": "Internal carotid artery",
+     "captionAr": "الـ internal carotid artery ليها أجزاء مهمة: cervical وpetrous وcavernous والـ clinoid أو supraclinoid. وفروعها الرئيسية جوه الجمجمة: الـ ophthalmic والـ posterior communicating والـ anterior choroidal، وفي الآخر بتقسم لـ anterior cerebral وmiddle cerebral.",
+     "captionEn": "The internal carotid artery has the cervical, petrous, cavernous and clinoid or supraclinoid segments. Its major intracranial branches are the ophthalmic, posterior communicating and anterior choroidal arteries, and it ends by dividing into the anterior cerebral and middle cerebral arteries.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 3,
+     "img": "Finals/lecture-08/slide-03.jpg",
+     "audioAr": "Finals/lecture-08/audio/slide-03.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-03-en.mp3",
+     "titleEn": "Anterior cerebral artery",
+     "captionAr": "الـ anterior cerebral artery بتغذي معظم الجزء الإنسي من الفص الجبهي والجداري. أجزاؤها المهمة هي A1 وA2 والفروع البعيدة، وفروعها الـ anterior communicating والـ pericallosal والـ callosomarginal.",
+     "captionEn": "The anterior cerebral artery supplies much of the medial frontal and parietal hemispheres. Its segments are A1, A2 and the distal branches, and its named branches include the anterior communicating, pericallosal and callosomarginal arteries.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 4,
+     "img": "Finals/lecture-08/slide-04.jpg",
+     "audioAr": "Finals/lecture-08/audio/slide-04.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-04-en.mp3",
+     "titleEn": "Middle cerebral artery",
+     "captionAr": "الـ middle cerebral artery هي أهم شريان للجزء الجانبي من نصف الكرة المخية. أجزاؤها M1 الأفقي وM2 في الـ insula وM3 الفروع الـ opercular وM4 الفروع القشرية، وفروعها الـ superior division والـ inferior division والـ lenticulostriate.",
+     "captionEn": "The middle cerebral artery is the major artery of the lateral hemisphere. Its segments are M1 horizontally, M2 in the insula, M3 opercular branches and M4 cortical branches, and its branches include the superior division, the inferior division and the lenticulostriate arteries.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 5,
+     "img": "Finals/lecture-08/slide-05.jpg",
+     "audioAr": "Finals/lecture-08/audio/slide-05.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-05-en.mp3",
+     "titleEn": "Vertebral artery",
+     "captionAr": "الـ vertebral artery بتطلع من الـ subclavian artery وتمشي: subclavian ثم vertebral ثم intracranial vertebral ثم basilar. من فروعها الـ posterior inferior cerebellar artery أو PICA وفروع الـ anterior spinal، والشريانين الاتنين بيتجمعوا ويكوّنوا الـ basilar artery.",
+     "captionEn": "The vertebral arteries arise from the subclavian arteries and run subclavian to vertebral to intracranial vertebral to basilar. Their branches include the posterior inferior cerebellar artery, PICA, and anterior spinal branches, and the two vertebrals join to form the basilar artery.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 6,
+     "img": "Finals/lecture-08/slide-06.jpg",
+     "audioAr": "Finals/lecture-08/audio/slide-06.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-06-en.mp3",
+     "titleEn": "Posterior circulation and basilar artery",
+     "captionAr": "الـ basilar artery بتطلع منها الـ anterior inferior cerebellar arteries والفروع الـ pontine والـ superior cerebellar arteries، وفي النهاية بتنقسم لـ posterior cerebral artery يمين وشمال.",
+     "captionEn": "The basilar artery gives rise to the anterior inferior cerebellar arteries, pontine branches and superior cerebellar arteries, and it ends by dividing into the right and left posterior cerebral arteries.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 7,
+     "img": "Finals/lecture-08/slide-07.jpg",
+     "audioAr": "Finals/lecture-08/audio/slide-07.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-07-en.mp3",
+     "titleEn": "Circle of Willis",
+     "captionAr": "الـ Circle of Willis بيوصّل الـ anterior circulation بالـ posterior circulation. مكوناته: الـ ACA يمين وشمال والـ anterior communicating والـ ICA يمين وشمال والـ posterior communicating يمين وشمال والـ PCA يمين وشمال، والجزء القريب من الدورة الخلفية.",
+     "captionEn": "The Circle of Willis connects the anterior and posterior circulations. Its components are the right and left ACA, the anterior communicating artery, the right and left ICA, the right and left posterior communicating arteries, the right and left PCA and the proximal posterior circulation.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 8,
+     "img": "Finals/lecture-08/slide-08.jpg",
+     "audioAr": "Finals/lecture-08/audio/slide-08.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-08-en.mp3",
+     "titleEn": "Projection concepts",
+     "captionAr": "فيه أكتر من projection: AP وPA وlateral وoblique وTowne لو مناسب، وrotational angiography. الهدف من تغيير الـ projection هو فصل الأوعية المتراكبة وإظهار شكل الـ aneurysm وتقييم منشأ الأوعية وتوضيح بنية الـ AVM وتحسين رؤية العلاقات الوعائية.",
+     "captionEn": "Projection types include AP, PA, lateral, oblique, Towne-type projections when appropriate, and rotational angiography. Changing projection separates overlapping vessels, demonstrates aneurysm morphology, evaluates vessel origins, defines AVM architecture and improves the view of vascular relationships.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 9,
+     "img": "Finals/lecture-08/slide-09.jpg",
+     "audioAr": "Finals/lecture-08/audio/slide-09.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-09-en.mp3",
+     "titleEn": "AP and PA projections",
+     "captionAr": "الـ AP أو الـ PA بيدي تقييم للـ ACA والـ MCA والـ ICA والـ Circle of Willis والفروع الكبيرة والتراكيب الوسطية. التكنولوجيست يقلل لف الرأس ويسنتر الأنانتومي ويعمل collimation مناسب ويتأكد من امتلاء الأوعية بالصبغة ومن عدم وجود حركة بين الـ mask والصورة.",
+     "captionEn": "The AP or PA projection assesses the ACA, MCA, ICA, Circle of Willis, major branches and midline structures. The technologist minimises head rotation, centres the anatomy, collimates, ensures adequate opacification and avoids motion between mask and contrast.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 10,
+     "img": "Finals/lecture-08/slide-10.jpg",
+     "audioAr": "Finals/lecture-08/audio/slide-10.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-10-en.mp3",
+     "titleEn": "Lateral projection",
+     "captionAr": "الـ lateral projection مفيد في تقييم الـ ICA siphon والـ ACA والـ MCA والـ PCA والـ basilar artery والـ aneurysms الكبيرة والـ venous drainage. وضع الرأس هنا حساس جدًا لأن أي لف بيعمل تراكب للأوعية وartifacts في الـ subtraction.",
+     "captionEn": "The lateral projection evaluates the ICA siphon, ACA, MCA, PCA, basilar artery, major aneurysms and venous drainage. Head positioning matters especially here, because rotation causes vessel overlap and subtraction artefacts.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 11,
+     "img": "Finals/lecture-08/slide-11.jpg",
+     "audioAr": "Finals/lecture-08/audio/slide-11.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-11-en.mp3",
+     "titleEn": "Oblique projections",
+     "captionAr": "الـ oblique views بتساعد في فصل التراكيب المتراكبة، وبتفيد خصوصًا في الـ ICA bifurcation وفروع الـ MCA ومجمع الـ ACA والأم كوم والـ aneurysm neck ومنشأ الأوعية. أفضل زاوية بتتحدد حسب الأنانتومي والسؤال التشخيصي.",
+     "captionEn": "Oblique views separate overlapping structures and are useful for the ICA bifurcation, MCA branches, the ACA and anterior communicating complex, the aneurysm neck and vessel origins. The best obliquity depends on the vascular anatomy and the diagnostic question.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 12,
+     "img": "Finals/lecture-08/slide-12.jpg",
+     "audioAr": "Finals/lecture-08/audio/slide-12.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-12-en.mp3",
+     "titleEn": "Rotational angiography",
+     "captionAr": "الـ rotational angiography بتاخد صور كتير أثناء دوران الـ C-arm، وبتدي معلومات وعائية في أكتر من مستوى، وإعادة بناء 3D، وشكل الـ aneurysm، والعلاقة بين الـ lesion والشريان الأصلي، ومعلومات إضافية لخطة العلاج. بتفيد لما الصور ثنائية الأبعاد متكفيش.",
+     "captionEn": "Rotational angiography acquires multiple projections while the C-arm rotates. It gives multiplanar vascular information, 3D reconstruction, aneurysm morphology, the relationship between lesion and parent vessel and extra information for treatment planning, and it helps when 2D projections do not define complex anatomy.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 13,
+     "img": "Finals/lecture-08/slide-13.jpg",
+     "audioAr": "Finals/lecture-08/audio/slide-13.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-13-en.mp3",
+     "titleEn": "Contrast injection parameters",
+     "captionAr": "إعدادات حقن الصبغة بتتحدد حسب الشريان اللي بنصوره ووضع الكاتيتر وخصائصه ودورة المريض والسؤال الإكلينيكي وبروتوكول الأوبريتور. من أهم الإعدادات: تركيز الصبغة ومعدل الحقن وحجمه ومدته ومعدل الفريمات في التصوير.",
+     "captionEn": "Contrast injection parameters are chosen by the vessel examined, catheter position and characteristics, the patient's circulation, the clinical question and the operator's protocol. The important parameters are contrast concentration, injection rate, volume and duration, and the imaging frame rate.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 14,
+     "img": "Finals/lecture-08/slide-14.jpg",
+     "audioAr": "Finals/lecture-08/audio/slide-14.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-14-en.mp3",
+     "titleEn": "Arterial, capillary and venous phases",
+     "captionAr": "الـ arterial phase بتوضح الشرايين الكبيرة والفروع وامتلاء الـ aneurysm والـ arteriovenous shunting. الـ capillary أو parenchymal phase بتوضح vascularity الأنسجة والـ cerebral blush. الـ venous phase بتوضح الأوردة السطحية والعميقة والـ dural venous sinuses. التوقيت الصح أساسي عشان نشوف الدورة كاملة.",
+     "captionEn": "The arterial phase shows the major arteries, their branches, aneurysm filling and arteriovenous shunting. The capillary or parenchymal phase shows tissue vascularity and cerebral blush. The venous phase shows superficial and deep veins and the dural venous sinuses. Correct timing is essential for the complete vascular cycle.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 15,
+     "img": "Finals/lecture-08/slide-15.jpg",
+     "audioAr": "Finals/lecture-08/audio/slide-15.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-15-en.mp3",
+     "titleEn": "Image quality",
+     "captionAr": "صورة الـ cerebral DSA التشخيصية لازم يكون فيها امتلاء كافي للأوعية وcontrast-to-noise ratio مناسب ودقة مكانية كويسة وأقل حركة ممكنة وfield of view مناسب وsubtraction سليمة وتغطية كاملة للمنطقة المطلوبة.",
+     "captionEn": "A diagnostic cerebral DSA image shows adequate vessel opacification, an appropriate contrast-to-noise ratio, good spatial resolution, minimal motion, an appropriate field of view, adequate subtraction and complete coverage of the region of interest.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 16,
+     "img": "Finals/lecture-08/slide-16.jpg",
+     "audioAr": "Finals/lecture-08/audio/slide-16.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-16-en.mp3",
+     "titleEn": "Motion and misregistration artefacts",
+     "captionAr": "من أشهر artifacts في الـ DSA: الـ motion artifact بسبب حركة المريض أو البلع أو التنفس، والـ misregistration artifact بسبب حركة بين صورة الـ mask وصورة الصبغة.",
+     "captionEn": "Common DSA artefacts: motion artefact from patient movement, swallowing or breathing, and misregistration artefact from movement between the mask and the contrast images.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 17,
+     "img": "Finals/lecture-08/slide-17.jpg",
+     "audioAr": "Finals/lecture-08/audio/slide-17.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-17-en.mp3",
+     "titleEn": "Subtraction and overlap artefacts",
+     "captionAr": "فيه كمان inadequate subtraction بسبب mask سيئة أو حركة المريض أو حركة الديتكتور أو الـ C-arm، والـ vessel overlap بسبب projection غير مناسب أو امتلاء ضعيف. الامتلاء الضعيف أسبابه وضع كاتيتر غلط أو حقن غير كافي أو مشكلة توقيت أو مرض وعائي.",
+     "captionEn": "There is also inadequate subtraction, caused by a poor mask, patient movement or detector and C-arm movement, and vessel overlap caused by an inappropriate projection or poor opacification. Poor opacification can come from incorrect catheter position, inadequate injection, a timing problem or vascular pathology.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 18,
+     "img": "Finals/lecture-08/slide-18.jpg",
+     "audioAr": "Finals/lecture-08/audio/slide-18.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-18-en.mp3",
+     "titleEn": "Radiation protection - ALARA",
+     "captionAr": "في الحماية من الإشعاع المبدأ الأساسي هو ALARA، يعني أقل جرعة معقولة. التكنولوجيست بيعمل collimation على المنطقة المطلوبة، ويستخدم pulsed fluoroscopy بأقل frame rate عملي، ويقلل الـ repeat runs، ويستخدم last-image hold، ويقرّب الديتكتور من المريض، ويتابع الجرعة التراكمية ويستخدم الحماية المناسبة.",
+     "captionEn": "The primary radiation principle is ALARA, as low as reasonably achievable. The technologist collimates to the region of interest, uses pulsed fluoroscopy at the lowest practical frame rate, avoids unnecessary repeat runs, uses last-image hold, keeps the detector close, uses appropriate source-to-detector geometry, monitors cumulative dose and uses shielding.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 19,
+     "img": "Finals/lecture-08/slide-19.jpg",
+     "audioAr": "Finals/lecture-08/audio/slide-19.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-19-en.mp3",
+     "titleEn": "Patient radiation dose",
+     "captionAr": "جرعة المريض بتتأثر بزمن الفلوروسكوبي وزمن تصوير الـ DSA وعدد الـ runs ومعدل الفريمات وحجم الـ field والماجنيفيكيشن وحجم المريض وهندسة الديتكتور وإعدادات الـ automatic exposure control.",
+     "captionEn": "Patient dose depends on fluoroscopy time, DSA acquisition time, the number of angiographic runs, frame rate, field size, magnification, patient size, detector geometry and automatic exposure-control settings.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 20,
+     "img": "Finals/lecture-08/slide-20.jpg",
+     "audioAr": "Finals/lecture-08/audio/slide-20.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-20-en.mp3",
+     "titleEn": "Contrast safety",
+     "captionAr": "الصبغة الـ iodinated ممكن تعمل تفاعلات، والفريق لازم يكون جاهز يتعرف على التفاعلات الخفيفة والمتوسطة والشديدة والـ extravasation والمضاعفات الديناميكية. لازم يكون فيه أجهزة طوارئ وأدوية جاهزة حسب سياسة المستشفى.",
+     "captionEn": "Iodinated contrast can cause adverse reactions. The team must be ready to recognise mild, moderate and severe reactions, contrast extravasation and haemodynamic complications, and must have emergency equipment and medication available under institutional policy.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 21,
+     "img": "Finals/lecture-08/slide-21.jpg",
+     "audioAr": "Finals/lecture-08/audio/slide-21.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-21-en.mp3",
+     "titleEn": "Infection control",
+     "captionAr": "مكافحة العدوى: نظافة اليدين، والـ sterile technique، وتجهيز المكان بالطريقة المعقمة، والتعامل المعقم مع الكاتيتر والـ guidewire، وتجهيز الجلد بشكل صحيح، والتخلص الآمن من الـ sharps، ووearPPE المناسب، والحفاظ على الوصلات معقمة. التكنولوجيست جزء أساسي من البيئة المعقمة.",
+     "captionEn": "Infection control: hand hygiene, sterile technique, sterile preparation of the procedural field, sterile handling of catheters and guidewires, correct skin preparation, safe disposal of sharps, appropriate personal protective equipment and sterile connections. The technologist plays an important part in keeping the field sterile.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 22,
+     "img": "Finals/lecture-08/slide-22.jpg",
+     "audioAr": "Finals/lecture-08/audio/slide-22.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-22-en.mp3",
+     "titleEn": "Possible complications",
+     "captionAr": "من المضاعفات المحتملة: نزيف أو hematoma في مكان الدخول، وإصابة شريانية، وthromboembolism، وvasospasm، وتفاعل للصبغة، ومضاعفات مرتبطة بالصبغة، وعدوى، ومضاعفات عصبية، ونادرًا stroke أو مضاعفات وعائية خطيرة.",
+     "captionEn": "Possible complications include access-site bleeding, haematoma, arterial injury, thromboembolism, vasospasm, contrast reaction, contrast-associated complications, infection and neurologic complications, and rarely stroke or other serious vascular complications.",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 23,
+     "img": "Finals/lecture-08/slide-23.jpg",
+     "audioAr": "Finals/lecture-08/audio/slide-23.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-23-en.mp3",
+     "titleEn": "Technologist's image review",
+     "captionAr": "مراجعة التكنولوجيست للصور قبل ما يخلص الفحص: هل الشريان صح والتغطية كاملة، وهل الصبغة والتوقيت والـ projection مناسبين، وهل فيه حركة أو artifacts في الـ subtraction، وهل الدقة كافية، وهل بيانات المريض والجهة والتعليم والأرشفة كلها صح.",
+     "captionEn": "The technologist's image review before the examination is completed: is it the correct vessel and a complete territory, is the contrast and timing right, is the projection appropriate, is there motion or subtraction artefact, is resolution adequate, and are the patient details, side, labelling and archiving all correct.",
+     "durAr": 0,
+     "durEn": 0
+    }
+   ],
+   "quiz": [
+    {
+     "tag": "Anatomy",
+     "q": "The anterior circulation of the brain is supplied by:",
+     "opts": [
+      "Internal carotid, anterior cerebral and middle cerebral arteries",
+      "Vertebral and basilar arteries only",
+      "Posterior cerebral arteries only",
+      "External carotid branches only"
+     ],
+     "a": 0,
+     "ex": "Slide 1: the anterior circulation includes the ICA, ACA and MCA; the posterior circulation includes the vertebral, basilar and PCA.",
+     "img": null
+    },
+    {
+     "tag": "Anatomy",
+     "q": "The terminal branches of the internal carotid artery are:",
+     "opts": [
+      "The anterior cerebral and middle cerebral arteries",
+      "The vertebral and basilar arteries",
+      "The ophthalmic and choroidal arteries",
+      "The posterior inferior cerebellar arteries"
+     ],
+     "a": 0,
+     "ex": "Slide 2: terminal ICA branches are the anterior cerebral artery and the middle cerebral artery.",
+     "img": null
+    },
+    {
+     "tag": "Anatomy",
+     "q": "The M1 segment of the middle cerebral artery is:",
+     "opts": [
+      "The horizontal segment",
+      "The insular segment",
+      "The opercular branch",
+      "The cortical branch"
+     ],
+     "a": 0,
+     "ex": "Slide 4: M1 is the horizontal segment, M2 the insular segments, M3 opercular branches and M4 cortical branches.",
+     "img": null
+    },
+    {
+     "tag": "Anatomy",
+     "q": "The posterior inferior cerebellar artery arises from the:",
+     "opts": [
+      "Vertebral artery",
+      "Middle cerebral artery",
+      "Anterior cerebral artery",
+      "Ophthalmic artery"
+     ],
+     "a": 0,
+     "ex": "Slide 5: vertebral artery branches include PICA and anterior spinal branches.",
+     "img": null
+    },
+    {
+     "tag": "Anatomy",
+     "q": "The basilar artery terminates by dividing into:",
+     "opts": [
+      "The right and left posterior cerebral arteries",
+      "The right and left middle cerebral arteries",
+      "The anterior spinal arteries",
+      "The ophthalmic arteries"
+     ],
+     "a": 0,
+     "ex": "Slide 6: the basilar artery terminates by dividing into the right and left posterior cerebral arteries.",
+     "img": null
+    },
+    {
+     "tag": "Anatomy",
+     "q": "The Circle of Willis connects:",
+     "opts": [
+      "The anterior and posterior circulations",
+      "The venous sinuses to the jugular veins",
+      "The external carotid to the face",
+      "The cervical spine to the skull base"
+     ],
+     "a": 0,
+     "ex": "Slide 7: the Circle of Willis provides arterial communication between the anterior and posterior circulations.",
+     "img": null
+    },
+    {
+     "tag": "Positioning",
+     "q": "Which projection best evaluates the ICA siphon and the basilar artery?",
+     "opts": [
+      "The lateral projection",
+      "The AP projection",
+      "The Towne projection",
+      "The PA projection"
+     ],
+     "a": 0,
+     "ex": "Slide 10: the lateral projection is useful for the ICA siphon, ACA, MCA, PCA, basilar artery, aneurysms and venous drainage.",
+     "img": null
+    },
+    {
+     "tag": "Positioning",
+     "q": "Why are oblique projections used in cerebral angiography?",
+     "opts": [
+      "To separate overlapping structures such as the aneurysm neck and vessel origins",
+      "To reduce contrast volume",
+      "To avoid using a mask",
+      "To image the skull base only"
+     ],
+     "a": 0,
+     "ex": "Slide 11: obliques separate overlapping structures, useful at the ICA bifurcation, MCA branches, ACom complex and aneurysm neck.",
+     "img": null
+    },
+    {
+     "tag": "Technique",
+     "q": "Rotational angiography is most useful when:",
+     "opts": [
+      "Conventional 2D projections do not adequately define complex vascular anatomy",
+      "The patient cannot lie flat",
+      "Contrast is contraindicated",
+      "Only the venous phase is needed"
+     ],
+     "a": 0,
+     "ex": "Slide 12: rotational angiography provides 3D information and is useful when 2D projections do not define complex anatomy.",
+     "img": null
+    },
+    {
+     "tag": "Technique",
+     "q": "Contrast injection parameters depend on:",
+     "opts": [
+      "The vessel, catheter position and characteristics, patient circulation and operator protocol",
+      "The patient's hair colour",
+      "The room temperature",
+      "The number of staff present"
+     ],
+     "a": 0,
+     "ex": "Slide 13: parameters are selected by vessel, catheter, circulation, clinical question and operator protocol.",
+     "img": null
+    },
+    {
+     "tag": "Technique",
+     "q": "The venous phase of a cerebral DSA shows:",
+     "opts": [
+      "Superficial veins, deep veins and dural venous sinuses",
+      "Only the arterial branches",
+      "The mask image",
+      "The capillary blush"
+     ],
+     "a": 0,
+     "ex": "Slide 14: the venous phase shows superficial veins, deep veins and the dural venous sinuses.",
+     "img": null
+    },
+    {
+     "tag": "Quality",
+     "q": "Which finding indicates a non-diagnostic cerebral DSA image?",
+     "opts": [
+      "Motion between the mask and the contrast images",
+      "Adequate vessel opacification",
+      "Complete coverage of the region of interest",
+      "Appropriate field of view"
+     ],
+     "a": 0,
+     "ex": "Slide 15 and 16: diagnostic images need minimal motion and adequate subtraction; misregistration between mask and contrast is an artefact.",
+     "img": null
+    },
+    {
+     "tag": "Quality",
+     "q": "Misregistration artefact is caused by:",
+     "opts": [
+      "Movement between the mask and the contrast images",
+      "Too much contrast",
+      "Too low a frame rate only",
+      "A large field of view"
+     ],
+     "a": 0,
+     "ex": "Slide 16: misregistration is caused by movement between the mask and the contrast images.",
+     "img": null
+    },
+    {
+     "tag": "Safety",
+     "q": "ALARA means:",
+     "opts": [
+      "As low as reasonably achievable",
+      "A low angle rotational acquisition",
+      "Automatic low attenuation radiation adjustment",
+      "All lesions are radiographically assessed"
+     ],
+     "a": 0,
+     "ex": "Slide 18: the primary principle is ALARA, as low as reasonably achievable.",
+     "img": null
+    },
+    {
+     "tag": "Safety",
+     "q": "Which factor increases patient radiation dose?",
+     "opts": [
+      "A higher frame rate and more angiographic runs",
+      "Smaller field size",
+      "Collimation to the region of interest",
+      "Last-image hold"
+     ],
+     "a": 0,
+     "ex": "Slide 19: dose factors include fluoroscopy time, DSA time, number of runs, frame rate, field size and magnification.",
+     "img": null
+    },
+    {
+     "tag": "Safety",
+     "q": "A possible complication of cerebral angiography is:",
+     "opts": [
+      "Thromboembolism and vasospasm",
+      "Cataract",
+      "Hearing loss",
+      "Dental caries"
+     ],
+     "a": 0,
+     "ex": "Slide 22: complications include access-site bleeding, haematoma, arterial injury, thromboembolism, vasospasm, contrast reaction and neurologic complications.",
+     "img": null
+    },
+    {
+     "tag": "Review",
+     "q": "Before finishing the examination the technologist should confirm:",
+     "opts": [
+      "The correct vessel and territory, adequate timing, no artefact, and correct labelling and archiving",
+      "Only that the patient is comfortable",
+      "Only that the contrast was injected",
+      "Only the room temperature"
+     ],
+     "a": 0,
+     "ex": "Slide 23: the image review covers anatomy, technique, image quality and documentation.",
+     "img": null
+    }
+   ],
+   "objectivesAr": [
+    "وصف الدورة الأمامية والخلفية والـ Circle of Willis.",
+    "اختيار الـ projection حسب الشريان.",
+    "التمييز بين المراحل الوعائية وتوقيتها.",
+    "التعرف على أسباب الـ artifacts وإصلاحها.",
+    "تطبيق قواعد الجرعة والصبغة ومكافحة العدوى."
+   ],
+   "objectivesEn": [
+    "Describe the anterior and posterior circulations and the Circle of Willis.",
+    "Choose the projection for each vessel.",
+    "Distinguish the vascular phases and their timing.",
+    "Recognise the causes of artefacts and correct them.",
+    "Apply dose, contrast and infection-control rules."
+   ]
   }
  ]
 };
