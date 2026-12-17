@@ -2,13 +2,13 @@
    Every slide carries an Arabic (Egyptian) and an English voice explanation; questions stay English. */
 const FINALS ={
  "subject": "angiography",
- "version": 3,
+ "version": 4,
  "lectures": [
   {
    "n": 1,
    "status": "ready",
-   "titleAr": "المحاضرة ١ — أساسيات تقنية تصوير الأوعية (الجزء الأول)",
-   "titleEn": "Lecture 1 — Basic angiographic technique (part 1)",
+   "titleAr": "المحاضرة ١ — الجزء الأول: تقنية تصوير الأوعية الأساسية",
+   "titleEn": "Lecture 1 part 1 — Basic angiographic technique",
    "source": "basic angiographic technique.ppt",
    "rangeAr": "سلايدات ١–١٧",
    "rangeEn": "Slides 1–17",
@@ -426,13 +426,18 @@ const FINALS ={
      "ex": "Slide 2: X-ray -> contrast injection -> vessel opacification -> image acquisition.",
      "img": null
     }
-   ]
+   ],
+   "partLecture": 1,
+   "part": 1,
+   "label": "1.1",
+   "kickerEn": "Lecture 1 part 1 of 4",
+   "kickerAr": "المحاضرة ١ — الجزء الأول من ٤"
   },
   {
    "n": 2,
    "status": "ready",
-   "titleAr": "المحاضرة ٢ — تقنية تصوير الأوعية (الجزء الثاني)",
-   "titleEn": "Lecture 2 — Basic angiographic technique (part 2)",
+   "titleAr": "المحاضرة ١ — الجزء الثاني: تقنية تصوير الأوعية الأساسية",
+   "titleEn": "Lecture 1 part 2 — Basic angiographic technique",
    "source": "basic angiographic technique.ppt",
    "rangeAr": "سلايدات ١٨–٣٥",
    "rangeEn": "Slides 18–35",
@@ -902,13 +907,18 @@ const FINALS ={
      "ex": "Slide 35: before exposure the checklist covers correct patient, procedure and side/site, equipment checked, detector and patient positioned, contrast prepared and injector checked.",
      "img": null
     }
-   ]
+   ],
+   "partLecture": 1,
+   "part": 2,
+   "label": "1.2",
+   "kickerEn": "Lecture 1 part 2 of 4",
+   "kickerAr": "المحاضرة ١ — الجزء الثاني من ٤"
   },
   {
    "n": 3,
    "status": "ready",
-   "titleAr": "المحاضرة ٣ — تصوير الشرايين التاجية (الجزء الأول)",
-   "titleEn": "Lecture 3 — Conventional coronary angiography (part 1)",
+   "titleAr": "المحاضرة ٢ — الجزء الأول: تصوير الشرايين التاجية",
+   "titleEn": "Lecture 2 part 1 — Conventional coronary angiography",
    "source": "convetional cloronary angiography.ppt",
    "rangeAr": "سلايدات ١–١٦",
    "rangeEn": "Slides 1–16",
@@ -1343,13 +1353,18 @@ const FINALS ={
     "Explain patient preparation and instructions.",
     "Compare radial and femoral access.",
     "State the procedure steps and the technologist's role during contrast injection."
-   ]
+   ],
+   "partLecture": 2,
+   "part": 1,
+   "label": "2.1",
+   "kickerEn": "Lecture 2 part 1 of 4",
+   "kickerAr": "المحاضرة ٢ — الجزء الأول من ٤"
   },
   {
    "n": 4,
    "status": "ready",
-   "titleAr": "المحاضرة ٤ — تصوير الشرايين التاجية (الجزء الثاني)",
-   "titleEn": "Lecture 4 — Conventional coronary angiography (part 2)",
+   "titleAr": "المحاضرة ٢ — الجزء الثاني: تصوير الشرايين التاجية",
+   "titleEn": "Lecture 2 part 2 — Conventional coronary angiography",
    "source": "convetional cloronary angiography.ppt",
    "rangeAr": "سلايدات ١٧–٣٠",
    "rangeEn": "Slides 17–30",
@@ -1708,13 +1723,18 @@ const FINALS ={
     "Explain the spider view and why it matters.",
     "Choose the right views for the left system.",
     "Choose the right views for the right coronary artery."
-   ]
+   ],
+   "partLecture": 2,
+   "part": 2,
+   "label": "2.2",
+   "kickerEn": "Lecture 2 part 2 of 4",
+   "kickerAr": "المحاضرة ٢ — الجزء الثاني من ٤"
   },
   {
    "n": 5,
    "status": "ready",
-   "titleAr": "المحاضرة ٥ — تصوير الشرايين الكلوية (الجزء الأول)",
-   "titleEn": "Lecture 5 — Conventional renal angiography (part 1)",
+   "titleAr": "المحاضرة ٣ — الجزء الأول: تصوير الشرايين الكلوية",
+   "titleEn": "Lecture 3 part 1 — Conventional renal angiography",
    "source": "Convetional renal angiography.ppt",
    "rangeAr": "سلايدات ١–٢٣",
    "rangeEn": "Slides 1–23",
@@ -2185,13 +2205,18 @@ const FINALS ={
     "State the technologist's responsibility for each precaution.",
     "Explain patient preparation and monitoring.",
     "Choose the right equipment and catheter for each step."
-   ]
+   ],
+   "partLecture": 3,
+   "part": 1,
+   "label": "3.1",
+   "kickerEn": "Lecture 3 part 1 of 4",
+   "kickerAr": "المحاضرة ٣ — الجزء الأول من ٤"
   },
   {
    "n": 6,
    "status": "ready",
-   "titleAr": "المحاضرة ٦ — تصوير الشرايين الكلوية التقليدي (الجزء الثاني)",
-   "titleEn": "Lecture 6 — Conventional renal angiography (part 2)",
+   "titleAr": "المحاضرة ٣ — الجزء الثاني: تصوير الشرايين الكلوية",
+   "titleEn": "Lecture 3 part 2 — Conventional renal angiography",
    "source": "Convetional renal angiography.ppt",
    "rangeAr": "سلايدات ٢٤–٤٦",
    "rangeEn": "Slides 24–46",
@@ -2688,13 +2713,18 @@ const FINALS ={
     "Prepare injection and acquisition before every run.",
     "Apply radiation-protection rules.",
     "Follow up the patient and access site after the procedure."
-   ]
+   ],
+   "partLecture": 3,
+   "part": 2,
+   "label": "3.2",
+   "kickerEn": "Lecture 3 part 2 of 4",
+   "kickerAr": "المحاضرة ٣ — الجزء الثاني من ٤"
   },
   {
    "n": 7,
    "status": "ready",
-   "titleAr": "المحاضرة ٧ — تقنية تصوير الشرايين الدماغية (الجزء الأول)",
-   "titleEn": "Lecture 7 — Cerebral angiographic technique (part 1)",
+   "titleAr": "المحاضرة ٤ — الجزء الأول: تقنية تصوير الشرايين الدماغية",
+   "titleEn": "Lecture 4 part 1 — Cerebral angiographic technique",
    "source": "Cerebral angiographic technique for technologists.ppt",
    "rangeAr": "سلايدات ١–١١",
    "rangeEn": "Slides 1–11",
@@ -2994,13 +3024,18 @@ const FINALS ={
     "Position and immobilise the head correctly.",
     "Explain the DSA principle and mask subtraction.",
     "Carry out the acquisition sequence in order."
-   ]
+   ],
+   "partLecture": 4,
+   "part": 1,
+   "label": "4.1",
+   "kickerEn": "Lecture 4 part 1 of 4",
+   "kickerAr": "المحاضرة ٤ — الجزء الأول من ٤"
   },
   {
    "n": 8,
    "status": "ready",
-   "titleAr": "المحاضرة ٨ — تقنية تصوير الشرايين الدماغية (الجزء الثاني)",
-   "titleEn": "Lecture 8 — Cerebral angiographic technique (part 2)",
+   "titleAr": "المحاضرة ٤ — الجزء الثاني: تقنية تصوير الشرايين الدماغية",
+   "titleEn": "Lecture 4 part 2 — Cerebral angiographic technique",
    "source": "Cerebral angiographic technique for technologists.ppt",
    "rangeAr": "سلايدات ١٢–٣٤",
    "rangeEn": "Slides 12–34",
@@ -3497,7 +3532,12 @@ const FINALS ={
     "Distinguish the vascular phases and their timing.",
     "Recognise the causes of artefacts and correct them.",
     "Apply dose, contrast and infection-control rules."
-   ]
+   ],
+   "partLecture": 4,
+   "part": 2,
+   "label": "4.2",
+   "kickerEn": "Lecture 4 part 2 of 4",
+   "kickerAr": "المحاضرة ٤ — الجزء الثاني من ٤"
   }
  ]
 };
