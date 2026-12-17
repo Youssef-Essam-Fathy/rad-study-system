@@ -2,7 +2,7 @@
    Every slide carries an Arabic (Egyptian) and an English voice explanation; questions stay English. */
 const FINALS ={
  "subject": "angiography",
- "version": 6,
+ "version": 7,
  "lectures": [
   {
    "n": 1,
@@ -3538,6 +3538,2534 @@ const FINALS ={
    "label": "4.2",
    "kickerEn": "Lecture 4 part 2 of 4",
    "kickerAr": "المحاضرة ٤ — الجزء الثاني من ٤"
+  },
+  {
+   "n": 9,
+   "status": "ready",
+   "titleAr": "المحاضرة ٥: ملخص تصوير الأوعية التقليدي — المخ والقلب والكلى",
+   "titleEn": "Lecture 5 — Conventional angiography summary: cerebral, coronary and renal",
+   "source": "summary coventional angiography.doc",
+   "rangeAr": "سلايدات ١–٢٣",
+   "rangeEn": "Slides 1–23",
+   "summaryAr": "ملخص للمحاضرات الأربع السابقة: المخ والقلب والكلى — الدواعي والأنانتومي والوضعيات والـ projections وخطوات العمل والحماية من الإشعاع.",
+   "summaryEn": "A summary of the four earlier lectures: cerebral, coronary and renal angiography — indications, anatomy, positioning, projections, workflow and radiation protection.",
+   "objectivesAr": [
+    "الفرق بين الفحوصات التلاتة وأهدافها.",
+    "تجهيز المريض وتشيك ليست السلامة قبل أي فحص.",
+    "الأنانتومي الأساسي للمخ والقلب والكلى.",
+    "الوضعيات والـ projections لكل فحص.",
+    "الحماية من الإشعاع وتقييم جودة الصورة."
+   ],
+   "objectivesEn": [
+    "Distinguish the three procedures and their aims.",
+    "Prepare the patient and run the safety checklist.",
+    "Recall the key anatomy of brain, heart and kidneys.",
+    "Set the position and projections for each study.",
+    "Apply radiation protection and judge image quality."
+   ],
+   "slides": [
+    {
+     "n": 1,
+     "img": "Finals/lecture-09/slide-01.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-01.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-01-en.mp3",
+     "titleEn": "What conventional angiography is",
+     "captionAr": "الملخص ده بيبدأ بتعريف التصوير الوعائي التقليدي: كاتيتر وصبغة يودية وتصوير فلوروسكوبي بالأشعة لإظهار الأوعية في الوقت الحقيقي. ودور التكنولوجيست فيه تجهيز الغرفة والأجهزة، ووضع المريض، واختيار الـ projections، والمساعدة في الحماية من الإشعاع، والتأكد من جودة الصورة التشخيصية تحت بروتوكول الطبيب المسؤول.",
+     "captionEn": "The summary starts with a definition: conventional angiography uses a catheter, iodinated contrast and fluoroscopic X-ray imaging to show vessels in real time. The technologist prepares the room and equipment, positions the patient, selects projections, assists with radiation protection and ensures diagnostic image quality under the supervising physician's protocol.",
+     "durAr": 23.3,
+     "durEn": 23.6
+    },
+    {
+     "n": 2,
+     "img": "Finals/lecture-09/slide-02.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-02.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-02-en.mp3",
+     "titleEn": "Coronary and renal angiography at a glance",
+     "captionAr": "نظرة سريعة على التلات فحوصات: cerebral angiography هدفه إظهار شرايين المخ، ودواعيه aneurysm وAVM وتضيق الشرايين وحالات مختارة من الجلطة، والدخول عادة femoral أو radial. وcoronary angiography هدفه تقييم الشرايين التاجية، ودواعيه المتلازمات التاجية الحادة واشتباه CAD والذبحة المستمرة، والدخول radial أو femoral. وrenal angiography هدفه إظهار الشرايين الكلوية وفروعها، ودواعيه اشتباه stenosis وتقييم hypertension وعائي وaneurysm وإصابة وعائية، والدخول عادة femoral.",
+     "captionEn": "A quick overview of the three procedures. Cerebral angiography demonstrates intracranial and extracranial cerebral arteries, with indications including aneurysm, AVM, arterial stenosis and selected stroke workups, usually through femoral or radial access. Coronary angiography assesses the coronary arteries for narrowing or occlusion, with indications including acute coronary syndromes, suspected coronary artery disease and persistent angina, through radial or femoral access. Renal angiography demonstrates the renal arteries and branches, with indications including suspected renal artery stenosis, renovascular hypertension, aneurysm and vascular injury, usually through femoral access.",
+     "durAr": 38.1,
+     "durEn": 45.4
+    },
+    {
+     "n": 3,
+     "img": "Finals/lecture-09/slide-03.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-03.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-03-en.mp3",
+     "titleEn": "Patient preparation and safety checklist",
+     "captionAr": "تشيك ليست المريض قبل أي فحص من التلاتة: تأكيد الهوية والفحص والدواعي والموافقة، ومراجعة وظائف الكلى وتفاعلات الصبغة السابقة والتحاليل، وتقييم خطر النزيف وعدد الصفائح والـ coagulation لما يكون مطلوب، وتأكيد حالة الحمل لما يلزم، ومراجعة الصيام والحساسية والخط الوريدي والأدوية المسبقة، وشيل المعادن من مجال التصوير، وتجهيز التراي المعقم والكاتيتر والـ guidewire والـ injector ومعدات الطوارئ، والتأكد من الـ C-arm والديتكتور وحركة الترابيزة وبروتوكول الـ DSA ونظام قياس الجرعة. ومهم: الصيام والترطيب ومراجعة الأدوية بتختلف حسب الحالة وسياسة المستشفى، ومينفعش نأجل فحص طارئ عشان صيام روتيني، وتفاعل صبغة سابق مش معناه حساسية يود، والقصور الكلوي محتاج تقييم فردي مش إلغاء تلقائي.",
+     "captionEn": "The pre-procedure checklist for all three studies: verify identity, examination, indication and consent; review renal function, previous contrast reactions and relevant laboratory results; check bleeding risk, platelets and coagulation when indicated; confirm pregnancy status when relevant; check fasting, allergies, IV access and premedication; review anticoagulants and antiplatelet drugs with the clinical team; remove metal from the imaging field; prepare the sterile tray, catheter, guidewire, injector, pressure monitoring and emergency equipment; and confirm the C-arm, detector, table movement, DSA protocol and dose monitoring are ready. Note that fasting, hydration and medication rules vary with urgency and hospital policy, emergency angiography is not delayed for routine fasting, a previous contrast reaction is not the same as an iodine allergy, and renal impairment needs individual assessment rather than automatic cancellation.",
+     "durAr": 48.2,
+     "durEn": 59.1
+    },
+    {
+     "n": 4,
+     "img": "Finals/lecture-09/slide-04.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-04.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-04-en.mp3",
+     "titleEn": "Cerebral angiography - section start",
+     "captionAr": "قسم الـ cerebral angiography: الفحص ده بيعمل DSA للشرايين داخل وخارج الجمجمة، وأهميته إنه بيشخّص ويخطّط لعلاج الـ aneurysms والـ AVM والتضيقات والجلطات المختارة. السلايدات الجاية بتفصّل الدواعي والأنانتومي والوضعيات وخطوات العمل.",
+     "captionEn": "The cerebral angiography section: this study performs DSA of the intracranial and extracranial cerebral arteries and is central to diagnosing and planning treatment of aneurysms, AVMs, stenoses and selected strokes. The following slides detail indications, anatomy, positioning and workflow.",
+     "durAr": 18.2,
+     "durEn": 19.4
+    },
+    {
+     "n": 5,
+     "img": "Finals/lecture-09/slide-05.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-05.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-05-en.mp3",
+     "titleEn": "Cerebral angiography - indications",
+     "captionAr": "دواعي الـ cerebral angiography: aneurysm داخل الجمجمة وأي آفات وعائية مشتبهة، والـ AVM والـ dural arteriovenous fistula، والتضيق أو الانسداد الشرياني داخل الجمجمة، وحالات مختارة من الجلطة الإقفارية الحادة المحتاجة علاج داخلي وعائي، وتقييم الدورة الجانبية والأنانتومي الوعائية قبل وبعد العلاج.",
+     "captionEn": "Indications for cerebral angiography: intracranial aneurysm and suspected aneurysmal lesions, arteriovenous malformation and dural arteriovenous fistula, intracranial arterial stenosis or occlusion, selected acute ischaemic stroke requiring endovascular treatment, and assessment of collateral circulation and vascular anatomy before and after treatment.",
+     "durAr": 24.8,
+     "durEn": 25.0
+    },
+    {
+     "n": 6,
+     "img": "Finals/lecture-09/slide-06.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-06.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-06-en.mp3",
+     "titleEn": "Cerebral vessels and their significance",
+     "captionAr": "الأوعية الدماغية ومعناها: الـ common carotid بيتقسم لـ internal وexternal، والـ internal بيغذي الدورة الأمامية، والـ anterior cerebral بيغذي المناطق الأمامية الوسطى، والـ middle cerebral بيغذي معظم النصف المخي الجانبي. معرفة كل وعاء بيغذي إيه بتخليك تفهم مكان الآفة من الصورة.",
+     "captionEn": "The cerebral vessels and their significance: the common carotid divides into internal and external carotid arteries, the internal carotid supplies the anterior circulation, the anterior cerebral artery supplies the medial frontal and parietal regions, and the middle cerebral artery supplies much of the lateral hemisphere. Knowing what each vessel supplies is what lets you localise a lesion on the image.",
+     "durAr": 19.2,
+     "durEn": 25.1
+    },
+    {
+     "n": 7,
+     "img": "Finals/lecture-09/slide-07.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-07.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-07-en.mp3",
+     "titleEn": "Posterior circulation and patient setup",
+     "captionAr": "الـ vertebral arteries بيتحدوا ويكوّنوا الـ basilar artery اللي بيغذي الدورة الخلفية بفروعه، والـ posterior cerebral artery بيغذي معظم الفص القذالي وجزء من الفص الصدغي، والـ circle of Willis هو الاتصال بين الدورة الأمامية والخلفية. ووضع المريض: supine والراس في النص ومسنودة، ومحافظة على الوضع neutral إلا لو الطبيب طلب دوران معين، وتثبيت الراس لتقليل الحركة أثناء الـ DSA، وسنترة المنطقة المطلوبة مع تغطية الإقليم الوعائي بالكامل.",
+     "captionEn": "The vertebral arteries join to form the basilar artery, which supplies the posterior circulation through its branches, and the posterior cerebral artery supplies much of the occipital lobe and parts of the temporal lobe, with the circle of Willis connecting the anterior and posterior circulations. For positioning, the patient is supine with the head centred and supported, the head stays neutral unless the physician requests rotation, the head is secured to reduce motion during DSA, and the region of interest is centred with the whole vascular territory included.",
+     "durAr": 32.2,
+     "durEn": 30.9
+    },
+    {
+     "n": 8,
+     "img": "Finals/lecture-09/slide-08.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-08.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-08-en.mp3",
+     "titleEn": "Cerebral projections - AP and lateral",
+     "captionAr": "الـ AP أو frontal projection بيوضح شجرة الشرايين داخل الجمجمة وبيساعد في تقييم تماثل الأوعية والتفرعات والعلاقات مع خط الوسط. والـ lateral projection بيوضح العلاقات الأمامية والخلفية للشرايين ويساعد في تحديد مكان الـ aneurysms والآفات الوعائية.",
+     "captionEn": "The AP or frontal projection demonstrates the intracranial arterial tree and helps assess vessel symmetry, branching and midline relationships. The lateral projection shows the anterior and posterior relationships of intracranial arteries and helps localise aneurysms and vascular lesions.",
+     "durAr": 19.9,
+     "durEn": 18.2
+    },
+    {
+     "n": 9,
+     "img": "Finals/lecture-09/slide-09.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-09.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-09-en.mp3",
+     "titleEn": "Cerebral projections - oblique and angled",
+     "captionAr": "الـ oblique أو angled projections بتتستخدم بشكل اختياري لفصل الأوعية المتراكبة وإظهار رقبة الـ aneurysm أو مناشئ الشرايين أو الدورة الخلفية بشكل أوضح. الزاوية بتتحدد حسب الوعاء والآفة المستهدفة، ومفيش زاوية واحدة ثابتة.",
+     "captionEn": "Oblique or angled projections are used selectively to separate overlapping vessels and to show the aneurysm neck, arterial origins or posterior circulation more clearly. The exact angle depends on the target vessel and lesion, so there is no single fixed angle.",
+     "durAr": 18.8,
+     "durEn": 16.0
+    },
+    {
+     "n": 10,
+     "img": "Finals/lecture-09/slide-10.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-10.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-10-en.mp3",
+     "titleEn": "Cerebral procedure workflow",
+     "captionAr": "خطوات العمل في الـ cerebral DSA: تأكيد الإقليم الوعائي المطلوب وبروتوكول الـ DSA، والمساعدة في التجهيز المعقم والدخول الشرياني عادة femoral أو radial، والطبيب بيمشي الكاتيتر تحت الفلوروسكوبي للشريان السباتي أو الفقري المطلوب، وبعدها صور mask وruns بالصبغة في الـ projections المطلوبة، وتشمل المراحل الشريانية والشعيرية والوريدية لما تحتاجها المسألة التشخيصية، ومراجعة التغطية والحركة والـ artifacts قبل نهاية التصوير، وبعد سحب الكاتيتر hemostasis والمتابعة حسب بروتوكول مكان الدخول. وتيب مهم: الحركة وضعف الـ subtraction ممكن يخفي aneurysms صغيرة وفروع بعيدة، فثبّت الراس وقلل الحركة وتأكد من التغطية الكاملة.",
+     "captionEn": "The cerebral DSA workflow: confirm the vascular territory and DSA protocol, assist with sterile preparation and arterial access, usually femoral or radial, then the physician advances the catheter under fluoroscopy into the selected carotid or vertebral artery. Acquire masks and contrast runs in the requested projections, include arterial, capillary and venous phases when the diagnostic question requires them, and check coverage, motion and subtraction artefacts before ending. After catheter removal, apply the prescribed haemostasis and monitor according to the access-site protocol. Technologist tip: motion and poor subtraction can hide small aneurysms and distal branches, so stabilise the head and verify full coverage.",
+     "durAr": 50.6,
+     "durEn": 43.7
+    },
+    {
+     "n": 11,
+     "img": "Finals/lecture-09/slide-11.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-11.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-11-en.mp3",
+     "titleEn": "Coronary angiography - indications",
+     "captionAr": "قسم الـ coronary angiography: الدواعي بتبدأ بالمتلازمة التاجية الحادة بما فيها حالات مختارة من احتشاء عضلة القلب. الفحص ده هو الأساس اللي بيتحدد عليه هل فيه تضيق أو انسداد في الشرايين التاجية.",
+     "captionEn": "The coronary angiography section begins with indications: acute coronary syndrome, including selected patients with myocardial infarction. This study is the basis for deciding whether there is coronary narrowing or occlusion.",
+     "durAr": 15.0,
+     "durEn": 13.2
+    },
+    {
+     "n": 12,
+     "img": "Finals/lecture-09/slide-12.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-12.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-12-en.mp3",
+     "titleEn": "Coronary indications and patient setup",
+     "captionAr": "تكملة دواعي الـ coronary: اشتباه CAD مع دواعي إكلينيكية مناسبة، والذبحة المستمرة أو الشديدة رغم العلاج الدوائي، وتقييم أنانتومي الشرايين قبل عمليات أو تدخلات قلبية مختارة، وتقييم العيوب الخلقية المختارة أو مضاعفات إجراءات سابقة. والوضع: supine على الترابيزة والصدر في نص الديتكتور، مع توصيل ECG ومراقبة الضغط والتشبع، والذراع على arm board لو الدخول radial، والـ C-arm بيلف حول المريض لعرض شرائح مختلفة من الشرايين من غير تراكب زائد.",
+     "captionEn": "Coronary indications continue with suspected coronary artery disease in patients with appropriate clinical indications, persistent or severe angina despite medical therapy, assessment of coronary anatomy before selected cardiac operations or interventions, and evaluation of selected congenital coronary anomalies or complications of prior procedures. For setup the patient is supine with the chest centred under the detector, ECG, blood pressure and oxygen saturation are connected, the arm is on an arm board for radial access, and the C-arm rotates around the patient to show different coronary segments without excessive overlap.",
+     "durAr": 32.6,
+     "durEn": 37.7
+    },
+    {
+     "n": 13,
+     "img": "Finals/lecture-09/slide-13.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-13.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-13-en.mp3",
+     "titleEn": "Coronary views - RAO caudal and LAO cranial",
+     "captionAr": "أشهر الـ views التاجية: الـ RAO caudal أو spider view بيفيد في bifurcation الـ left main وعلاقة proximal LAD بالـ LCx، والزاوية المبدئية RAO 30 وcaudal 20 لـ 30 درجة. والـ LAO cranial بيفيد في LAD والفروع الـ diagonal وفصل الـ septal، والزاوية المبدئية LAO 40 لـ 50 وcranial 20 لـ 30.",
+     "captionEn": "Common coronary views: the RAO caudal or spider view is useful for the left main bifurcation and the proximal LAD to LCx relationship, with a starting example of RAO 30 and caudal 20 to 30 degrees. LAO cranial is often useful for the LAD, diagonal branches and septal separation, with a starting example of LAO 40 to 50 and cranial 20 to 30 degrees.",
+     "durAr": 24.6,
+     "durEn": 26.6
+    },
+    {
+     "n": 14,
+     "img": "Finals/lecture-09/slide-14.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-14.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-14-en.mp3",
+     "titleEn": "Coronary views - RAO cranial and LAO for RCA",
+     "captionAr": "تكملة الـ views: الـ RAO cranial بيوضح LAD والفروع الـ diagonal بدرجة تراكب مختلفة، والزاوية المبدئية RAO 20 لـ 30 وcranial 20 لـ 30. والـ LAO view للـ RCA بيتستخدم كتير لعرض مسار الـ RCA وفروعه، والزاوية المبدئية LAO 30 لـ 45 مع إمكانية إضافة cranial أو caudal.",
+     "captionEn": "More coronary views: RAO cranial demonstrates the LAD and diagonal branches with a different degree of overlap, starting around RAO 20 to 30 with cranial 20 to 30 degrees. The LAO view for the RCA is frequently used to show the RCA course and its branches, starting around LAO 30 to 45 degrees with cranial or caudal tilt added as needed.",
+     "durAr": 24.2,
+     "durEn": 23.7
+    },
+    {
+     "n": 15,
+     "img": "Finals/lecture-09/slide-15.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-15.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-15-en.mp3",
+     "titleEn": "Coronary views and procedure workflow",
+     "captionAr": "الـ RAO view للـ RCA بيكمّل الـ LAO بفصل أجزاء من الـ RCA والفروع البعيدة. ومهم إن الزوايا دي نقط بداية تعليمية مش إعدادات إلزامية، لأن الكارديولوجيست بيختار الـ projections حسب الأنانتومي وشكل الجسم والمرض والسؤال الإكلينيكي، وممكن يحتاج views إضافية. وخطوات العمل: تجهيز معمل القسطرة ومراقبة ECG والـ hemodynamics، والمساعدة في الدخول المعقم، وتوصيل الكاتيتر لمنشأ الشريان التاجي، وعمل runs في عدة projections، وتعديل الـ C-arm لتقليل foreshortening والتراكب، ومتابعة جودة الصورة والـ ECG وحالة المريض، وبعد الفحص إدارة مكان الدخول والنقل لمنطقة المراقبة.",
+     "captionEn": "The RAO view for the RCA complements the LAO view by separating portions of the RCA and its distal branches. These angles are illustrative starting ranges, not mandatory settings: the cardiologist selects projections according to coronary anatomy, body habitus, pathology and the clinical question, and additional views may be needed. The workflow runs from preparing the lab and ECG and haemodynamic monitoring, through sterile access, positioning the catheter at the coronary ostium, obtaining cine runs in multiple projections, adjusting the C-arm to reduce foreshortening and overlap, monitoring image quality, ECG and patient status, to access-site management and transfer for monitoring.",
+     "durAr": 41.0,
+     "durEn": 40.8
+    },
+    {
+     "n": 16,
+     "img": "Finals/lecture-09/slide-16.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-16.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-16-en.mp3",
+     "titleEn": "Coronary technologist tip and renal section",
+     "captionAr": "تيب للتكنولوجيست في الـ coronary: الصور لازم توضح الـ ostia والقطاعات القريبة والفروع الكبيرة والأوعية البعيدة، مع collimation ومعدل فريمات مناسب، ومن غير runs متكررة بلا داعي، ومع الالتزام ببروتوكولات الصبغة والجرعة. وبعد كده بيبدأ قسم الـ renal angiography.",
+     "captionEn": "Technologist tip for coronary work: images must clearly show the ostia, proximal segments, major branches and distal vessels, with appropriate collimation and frame rate, avoiding unnecessary repeat runs and following the lab's contrast and radiation dose protocols. The renal angiography section starts next.",
+     "durAr": 20.5,
+     "durEn": 19.9
+    },
+    {
+     "n": 17,
+     "img": "Finals/lecture-09/slide-17.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-17.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-17-en.mp3",
+     "titleEn": "Renal angiography - indications",
+     "captionAr": "دواعي الـ renal angiography: اشتباه تضيق الشريان الكلوي بما فيه تقييمات hypertension الوعائي الكلوي، وaneurysm أو AV fistula في الشريان الكلوي، وإصابة وعائية أو نزيف نشط، وتقييم الأنانتومي قبل تدخلات أو جراحة مختارة، والتخطيط أو تنفيذ angioplasty أو stenting أو embolization لما يكون مطلوب إكلينيكيًا.",
+     "captionEn": "Indications for renal angiography: suspected renal artery stenosis including selected renovascular hypertension workups, renal artery aneurysm or arteriovenous fistula, renal vascular injury or active bleeding, assessment of renal artery anatomy before selected interventions or surgery, and planning or performing angioplasty, stenting or embolization when clinically indicated.",
+     "durAr": 24.6,
+     "durEn": 25.5
+    },
+    {
+     "n": 18,
+     "img": "Finals/lecture-09/slide-18.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-18.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-18-en.mp3",
+     "titleEn": "Renal vascular anatomy",
+     "captionAr": "الأنانتومي الوعائية الكلوية بالتفصيل: الأورطي البطني هو المصدر، والشريان الكلوي الأيمن غالبًا بيعدي خلف الوريد الأجوف السفلي، والأيسر بيتجه للـ hilum الشمال. الـ ostium مهم في تقييم التضيق، والشريان الرئيسي بيتقسم قريب من الـ hilum لsegmental arteries، والـ renal veins بتصرف على الـ IVC ومش الهدف الأساسي للتصوير الشرياني، والـ nephrographic phase بتوضح إنهاء التغذية البارانشيمية بعد امتلاء الشرايين.",
+     "captionEn": "Detailed renal vascular anatomy: the abdominal aorta is the source; the right renal artery usually passes posterior to the inferior vena cava and the left passes toward the left renal hilum. The ostium matters when evaluating ostial stenosis, the main renal artery divides near the hilum into segmental branches, the renal veins drain to the inferior vena cava and are not the primary target of arterial angiography, and the nephrographic phase shows parenchymal enhancement after arterial filling.",
+     "durAr": 29.4,
+     "durEn": 31.0
+    },
+    {
+     "n": 19,
+     "img": "Finals/lecture-09/slide-19.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-19.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-19-en.mp3",
+     "titleEn": "Renal variants and patient setup",
+     "captionAr": "التنويعات الأنانتومية شائعة زي الشرايين الكلوية الزائدة والتفرع المبكر، ولازم نقيم الكليتين حسب الدواعي وناخد الشرايين الزائدة في الاعتبار لما تكون مهمة. والوضع: supine والبطن في النص، والديتكتور بيشمل الأورطي البطني ومنشأ الشريانين الكلويين، والشعاع المركزي على منطقة الأورطي العلوي حسب البروتوكول، مع فلوروسكوبي لتحديد الـ ostia قبل الـ selective catheterization.",
+     "captionEn": "Anatomical variants are common, including accessory renal arteries and early branching, so both kidneys are assessed for the requested indication and accessory vessels are considered when relevant. For setup the patient is supine with the abdomen centred, the detector includes the abdominal aorta and both renal artery origins, the central ray is directed to the upper abdominal aortic and renal artery region per protocol, and fluoroscopy localises the renal ostia before selective catheterisation.",
+     "durAr": 25.6,
+     "durEn": 29.6
+    },
+    {
+     "n": 20,
+     "img": "Finals/lecture-09/slide-20.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-20.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-20-en.mp3",
+     "titleEn": "Renal projections - AP and oblique",
+     "captionAr": "الـ AP projection بيدي نظرة عامة على الأورطي البطني ومناشئ الشرايين الكلوية والأنانتومي الشريانية على الجانبين، وبيبان فيه عدم التماثل أو مرض الـ ostium أو الشرايين الزائدة. والـ oblique projection بيبدأ بعد كده وهو اللي بيفصل المناشئ عن الأورطي.",
+     "captionEn": "The AP projection gives an overview of the abdominal aorta, the renal artery origins and bilateral renal arterial anatomy, and can reveal vessel asymmetry, ostial disease or accessory arteries. The oblique projection follows and is the one that separates the origins from the aorta.",
+     "durAr": 16.0,
+     "durEn": 18.6
+    },
+    {
+     "n": 21,
+     "img": "Finals/lecture-09/slide-21.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-21.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-21-en.mp3",
+     "titleEn": "Renal oblique, selective imaging and workflow",
+     "captionAr": "الـ LAO أو RAO بيتختار لفصل مناشئ الشرايين الكلوية عن الأورطي وتحسين تقييم تضيق الـ ostium، والزاوية بتختلف حسب أنانتومي المريض. والـ selective runs بتوضح الشريان الرئيسي والفروع، والصور المتأخرة ممكن توضح الـ parenchymal enhancement. وخطوات العمل: مراجعة وظائف الكلى وتاريخ الصبغة والسؤال الإكلينيكي، والوضع supine وسنترة البطن، والدخول عادة femoral والكاتيتر للأورطي البطني، وعمل run أورطوجرافي عام أو selective حسب الطلب، واستخدام AP والـ oblique المناسب لرؤية الـ ostia، وصور selective للتضيق أو الـ aneurysm أو الأنانتومي، ومراقبة إصابة الأوعية ومضاعفات الصبغة والنزيف من مكان الدخول، وإكمال المتابعة والفحوصات المطلوبة.",
+     "captionEn": "LAO or RAO rotation is chosen to separate the renal artery origins from the aorta and improve assessment of ostial stenosis, and the angle varies with the patient's anatomy. Selective runs demonstrate the main artery and branches, and later images may show parenchymal enhancement. The workflow: review renal function, contrast history and the clinical question; position supine and centre the abdomen; gain access usually through the femoral artery and advance a catheter to the abdominal aorta; perform an overview aortogram or selective runs as requested; use AP and appropriate obliques for the ostia and main arteries; acquire selective images for stenosis, aneurysms, branch anatomy or the target lesion; monitor for vessel injury, contrast complications and access-site bleeding; and complete post-procedure monitoring and access-site checks.",
+     "durAr": 46.1,
+     "durEn": 56.9
+    },
+    {
+     "n": 22,
+     "img": "Finals/lecture-09/slide-22.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-22.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-22-en.mp3",
+     "titleEn": "Quick comparison and radiation protection",
+     "captionAr": "السلايد دي مقارنة سريعة للمراجعة: cerebral هدفه شرايين المخ ودخوله femoral أو radial ووضعه supine والراس مثبتة وviews AP وlateral وoblique مختارة وأنانتومي ICA وACA وMCA والـ vertebrobasilar ومشكلة الجودة الحركة والـ subtraction. والـ coronary هدفه الشرايين التاجية ودخوله radial أو femoral ووضعه supine مع ECG وviews RAO وLAO وcranial وcaudal وأنانتومي LM وLAD وLCx وRCA ومشكلة الجودة التراكب والـ foreshortening. والـ renal هدفه الشرايين الكلوية ودخوله femoral ووضعه supine والبطن في النص وviews AP وoblique وأنانتومي الأورطي والـ ostia والشرايين الرئيسية والـ segmental ومشكلة الجودة تراكب الـ ostium والتغطية الناقصة للفروع. وبعدها قسم الجودة والحماية من الإشعاع: قبل التعرض نتأكد من الهوية والـ projection وfield of view ووضع الديتكتور وبروتوكول الصبغة وجاهزية الأجهزة، وأثناء التصوير نخلي الديتكتور قريب ونعمل collimation ونستخدم فلوروسكوبي نبضي ونتجنب runs غير ضرورية، وفي السلامة الإشعاعية نستخدم الحماية ونبعد عن مصدر الأشعة ونقلل زمن الفلوروسكوبي ونلتزم بقياس الجرعة، ومينفعش نحط حماية في الشعاع الأساسي لو هتعطل الـ automatic exposure control.",
+     "captionEn": "This comparison slide is for revision. Cerebral: target cerebral arteries, access femoral or radial, supine with the head secured, views AP, lateral and selected obliques, key anatomy ICA, ACA, MCA and the vertebrobasilar system, main quality concern motion and subtraction artefacts. Coronary: target coronary arteries, access radial or femoral, supine with ECG monitoring, views RAO, LAO and cranial or caudal angulations, key anatomy LM, LAD, LCx and RCA, main quality concern overlap and foreshortening. Renal: target renal arteries, access femoral with alternatives, supine with the abdomen centred, views AP and RAO or LAO obliques, key anatomy aorta, renal ostia, main and segmental arteries, main quality concern ostial overlap and incomplete branch coverage. Then image quality and radiation protection: before exposure verify identity, projection, field of view, detector position, contrast protocol and equipment; during acquisition keep the detector close, collimate, use pulsed fluoroscopy and avoid unnecessary runs; for radiation safety use shielding, maximise distance, minimise fluoroscopy time and follow dose monitoring, and never put shielding in the primary beam if it would interfere with automatic exposure control.",
+     "durAr": 89.3,
+     "durEn": 93.6
+    },
+    {
+     "n": 23,
+     "img": "Finals/lecture-09/slide-23.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-23.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-23-en.mp3",
+     "titleEn": "After the procedure",
+     "captionAr": "بعد الإجراء: نتأكد من كمال الصور، ونوثّق معلومات الإشعاع والصبغة المطلوبة، ونتبع بروتوكول التسليم ومراقبة مكان الدخول في القسم. ده الجزء اللي بيقفل الفحص بشكل آمن ومكتمل.",
+     "captionEn": "After the procedure: confirm image completeness, document the required radiation and contrast information, and follow the department's handover and post-access monitoring protocol. This is the step that closes the examination safely and completely.",
+     "durAr": 13.2,
+     "durEn": 15.2
+    }
+   ],
+   "quiz": [
+    {
+     "tag": "Overview",
+     "q": "Which three components does conventional angiography combine?",
+     "opts": [
+      "Ultrasound probe, gel and Doppler",
+      "Catheter, iodinated contrast and fluoroscopic X-ray imaging",
+      "MRI magnet, coils and gadolinium",
+      "CT gantry, detector and iodine"
+     ],
+     "a": 1,
+     "ex": "Conventional angiography demonstrates vessels in real time using a catheter, iodinated contrast medium and fluoroscopic X-ray imaging."
+    },
+    {
+     "tag": "Overview",
+     "q": "Which access route is typical for cerebral angiography?",
+     "opts": [
+      "Common femoral or radial artery",
+      "Direct carotid puncture only",
+      "Antecubital vein",
+      "Femoral vein"
+     ],
+     "a": 0,
+     "ex": "Cerebral angiography is usually performed through common femoral or radial arterial access, depending on anatomy and local practice."
+    },
+    {
+     "tag": "Overview",
+     "q": "Which arteries are the key anatomy for coronary angiography?",
+     "opts": [
+      "ICA, ACA, MCA",
+      "Left main, LAD, circumflex and RCA",
+      "Celiac, SMA, IMA",
+      "Renal ostia and segmental arteries"
+     ],
+     "a": 1,
+     "ex": "Coronary angiography targets the left main, LAD, circumflex and right coronary arteries."
+    },
+    {
+     "tag": "Preparation",
+     "q": "A patient reports a previous contrast reaction. What is the correct approach?",
+     "opts": [
+      "Cancel the study automatically",
+      "Treat it as an iodine allergy and stop",
+      "Review it with the team, since a previous reaction is not the same as an iodine allergy",
+      "Ignore it if the study is urgent"
+     ],
+     "a": 2,
+     "ex": "A previous contrast reaction is not the same as an iodine allergy; it is reviewed with the clinical team and premedication decided per protocol."
+    },
+    {
+     "tag": "Preparation",
+     "q": "An urgent angiography is requested but the patient has not fasted. What should happen?",
+     "opts": [
+      "Delay the study for routine fasting",
+      "Do not delay emergency angiography for routine fasting",
+      "Cancel and reschedule",
+      "Give oral contrast instead"
+     ],
+     "a": 1,
+     "ex": "Emergency angiography is not delayed for routine fasting. Fasting rules vary with urgency, sedation and hospital policy."
+    },
+    {
+     "tag": "Preparation",
+     "q": "Which item belongs on the pre-procedure checklist?",
+     "opts": [
+      "Confirming the DSA protocol and dose monitoring are ready",
+      "Setting the C-arm to a fixed angle for every patient",
+      "Removing the ECG leads for all studies",
+      "Choosing the catheter before reviewing the indication"
+     ],
+     "a": 0,
+     "ex": "The checklist includes identity, indication, consent, renal function, bleeding risk, allergies, IV access, sterile equipment, and confirmation that the C-arm, detector, DSA protocol and dose monitoring are ready."
+    },
+    {
+     "tag": "Cerebral",
+     "q": "Which vessel supplies much of the lateral cerebral hemisphere?",
+     "opts": [
+      "Anterior cerebral artery",
+      "Middle cerebral artery",
+      "Posterior cerebral artery",
+      "Basilar artery"
+     ],
+     "a": 1,
+     "ex": "The middle cerebral artery supplies much of the lateral cerebral hemisphere, while the anterior cerebral supplies medial frontal and parietal regions."
+    },
+    {
+     "tag": "Cerebral",
+     "q": "Which projection best shows the anterior and posterior relationships of intracranial arteries?",
+     "opts": [
+      "AP",
+      "Lateral",
+      "Caudal",
+      "Townes"
+     ],
+     "a": 1,
+     "ex": "The lateral projection shows anterior and posterior relationships and helps localise aneurysms and vascular lesions; AP assesses symmetry, branching and midline relationships."
+    },
+    {
+     "tag": "Cerebral",
+     "q": "Why is head immobilisation critical in cerebral DSA?",
+     "opts": [
+      "It speeds contrast transit",
+      "Motion and poor mask subtraction can obscure small aneurysms and distal branches",
+      "It reduces contrast volume",
+      "It removes the need for collimation"
+     ],
+     "a": 1,
+     "ex": "Head movement between mask and contrast frames degrades subtraction and can hide small aneurysms and distal branches."
+    },
+    {
+     "tag": "Coronary",
+     "q": "The RAO caudal projection is also called which view, and what does it show?",
+     "opts": [
+      "Spider view, for the left main bifurcation and proximal LAD/LCx",
+      "Candy-cane view, for the arch",
+      "Four-chamber view, for the RCA",
+      "Swimmer view, for the LAD"
+     ],
+     "a": 0,
+     "ex": "RAO caudal is the spider view, useful for the left main bifurcation and the proximal LAD to LCx relationship."
+    },
+    {
+     "tag": "Coronary",
+     "q": "Coronary angulation angles quoted in the lecture are best described as what?",
+     "opts": [
+      "Mandatory settings",
+      "Illustrative starting ranges chosen per patient and question",
+      "Fixed manufacturer defaults",
+      "Limits set by the injector"
+     ],
+     "a": 1,
+     "ex": "The angles are illustrative starting ranges, not mandatory settings. The cardiologist selects projections according to anatomy, body habitus, pathology and the clinical question."
+    },
+    {
+     "tag": "Coronary",
+     "q": "Which monitoring must be connected for coronary angiography?",
+     "opts": [
+      "Only pulse oximetry",
+      "ECG, blood pressure and oxygen saturation",
+      "Only a blood pressure cuff",
+      "No monitoring is needed for diagnostic runs"
+     ],
+     "a": 1,
+     "ex": "ECG leads, blood pressure monitoring and oxygen saturation are connected, with the arm on an arm board when radial access is used."
+    },
+    {
+     "tag": "Renal",
+     "q": "Which statement about the right renal artery is correct?",
+     "opts": [
+      "It passes anterior to the inferior vena cava",
+      "It usually passes posterior to the inferior vena cava",
+      "It arises from the SMA",
+      "It supplies the left kidney"
+     ],
+     "a": 1,
+     "ex": "The right renal artery usually arises from the aorta and passes posterior to the inferior vena cava, while the left passes toward the left renal hilum."
+    },
+    {
+     "tag": "Renal",
+     "q": "Why is an oblique projection used in renal angiography?",
+     "opts": [
+      "To increase magnification",
+      "To separate the renal artery origins from the aorta and assess ostial stenosis",
+      "To show the renal veins",
+      "To reduce the number of runs"
+     ],
+     "a": 1,
+     "ex": "LAO or RAO rotation separates the renal origins from the aorta and improves assessment of ostial stenosis, but excessive rotation or poor centring can obscure the origin."
+    },
+    {
+     "tag": "Radiation",
+     "q": "Which practice follows radiation protection principles during acquisition?",
+     "opts": [
+      "Keep the detector as far from the patient as possible",
+      "Collimate to the required anatomy and use pulsed fluoroscopy",
+      "Use magnification for every run",
+      "Place shielding in the primary beam"
+     ],
+     "a": 1,
+     "ex": "Collimate to the required anatomy, use pulsed fluoroscopy and appropriate settings, avoid unnecessary runs, and never place shielding in the primary beam if it interferes with automatic exposure control."
+    }
+   ],
+   "partLecture": 5,
+   "part": null,
+   "label": "5",
+   "kickerEn": "Lecture 5",
+   "kickerAr": "المحاضرة ٥"
+  },
+  {
+   "n": 10,
+   "status": "ready",
+   "titleAr": "المحاضرة ٦: تصوير الأطراف السفلية التقليدي",
+   "titleEn": "Lecture 6 — Conventional lower limb angiography",
+   "source": "Lower limb angiography convetional.ppt",
+   "rangeAr": "سلايدات ١–٤٥",
+   "rangeEn": "Slides 1–45",
+   "summaryAr": "تصوير الشرايين الطرفية السفلية: الأنانتومي، التجهيز، الوضعيات، الأربع محطات، الـ DSA والصبغة، الأخطاء الشائعة والمضاعفات.",
+   "summaryEn": "Lower limb angiography: anatomy, preparation, positioning, the four stations, DSA and contrast timing, artefacts and complications.",
+   "objectivesAr": [
+    "مسار الشريان من الأورطي لحد القدم.",
+    "تجهيز المريض والغرفة والأجهزة.",
+    "وضعيات المريض والـ projections لكل محطة.",
+    "خطوات الفحص والـ DSA وتوقيت الصبغة.",
+    "الأخطاء الشائعة والمضاعفات والسلامة."
+   ],
+   "objectivesEn": [
+    "Trace the arterial pathway from aorta to foot.",
+    "Prepare the patient, room and equipment.",
+    "Position the patient and choose projections per station.",
+    "Run the procedure steps, DSA and contrast timing.",
+    "Avoid common artefacts and handle complications safely."
+   ],
+   "slides": [
+    {
+     "n": 1,
+     "img": "Finals/lecture-10/slide-01.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-01.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-01-en.mp3",
+     "titleEn": "Lower limb angiography",
+     "captionAr": "المحاضرة دي عن تصوير الشرايين الطرفية السفلية التقليدي، من الأورطي والحوض لحد القدم. بنغطي الأنانتومي، وتجهيز المريض والغرفة، والوضعيات، وخطوات الفحص، والـ projections لكل منطقة، والـ DSA والصبغة، والأخطاء الشائعة، والسلامة.",
+     "captionEn": "This lecture covers conventional lower limb angiography, from the aortoiliac vessels down to the foot. It goes through the anatomy, patient and room preparation, positioning, the procedure steps, projections for each station, DSA and contrast timing, common artefacts and safety.",
+     "durAr": 16.5,
+     "durEn": 18.5
+    },
+    {
+     "n": 2,
+     "img": "Finals/lecture-10/slide-02.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-02.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-02-en.mp3",
+     "titleEn": "What the study covers",
+     "captionAr": "الفحص ده catheter angiography أو DSA للطرف السفلي، من الأوعية الـ aortoiliac لحد القدم. اختيار الكاتيتر ومسار الدخول وحجم الصبغة ومعدل الفريمات والـ projections بيتحدد حسب الحالة والبروتوكول، مش رقم ثابت لكل مريض.",
+     "captionEn": "The study is catheter angiography or DSA of the lower extremity, from the aortoiliac vessels to the foot. Catheter choice, access route, contrast volume and rate, frame rate and projections are set by the case and the protocol, not by one fixed number for every patient.",
+     "durAr": 17.7,
+     "durEn": 18.0
+    },
+    {
+     "n": 3,
+     "img": "Finals/lecture-10/slide-03.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-03.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-03-en.mp3",
+     "titleEn": "Lower-limb arterial pathway",
+     "captionAr": "مسار الشريان في الطرف السفلي: الأورطي البطني، ثم common iliac، ثم external iliac، ثم common femoral، وبعدها superficial femoral وprofunda femoris، ثم popliteal، وبعده anterior tibial وtibioperoneal trunk، وأخيرًا posterior tibial وperoneal.",
+     "captionEn": "The arterial pathway is abdominal aorta, common iliac, external iliac, common femoral, then superficial femoral and profunda femoris, then popliteal, then anterior tibial and the tibioperoneal trunk, and finally posterior tibial and peroneal.",
+     "durAr": 19.3,
+     "durEn": 19.0
+    },
+    {
+     "n": 4,
+     "img": "Finals/lecture-10/slide-04.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-04.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-04-en.mp3",
+     "titleEn": "Aortoiliac arteries",
+     "captionAr": "شرايين الـ aortoiliac: الأورطي البطني هو المصدر الرئيسي للطرفين، والـ common iliac بيتفرع يمين وشمال من bifurcation الأورطي. الـ internal iliac بيغذي الحوض والجلوتيال، والـ external iliac بيكمل لحد ما يبقى common femoral.",
+     "captionEn": "The aortoiliac arteries: the abdominal aorta is the main supply to both limbs, and the common iliac arteries branch right and left at the aortic bifurcation. The internal iliac supplies the pelvis and gluteal region, and the external iliac continues to become the common femoral artery.",
+     "durAr": 16.1,
+     "durEn": 17.9
+    },
+    {
+     "n": 5,
+     "img": "Finals/lecture-10/slide-05.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-05.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-05-en.mp3",
+     "titleEn": "Knee and leg arteries",
+     "captionAr": "شرايين الركبة والساق: الـ popliteal هو استمرار الـ superficial femoral خلف الركبة. الـ anterior tibial بيمشي في الـ anterior compartment ويكمل عند الكاحل باسم dorsalis pedis، والـ tibioperoneal trunk بيتقسم لـ posterior tibial وperoneal.",
+     "captionEn": "Knee and leg arteries: the popliteal artery is the continuation of the superficial femoral behind the knee. The anterior tibial runs in the anterior compartment and continues as the dorsalis pedis at the ankle, and the tibioperoneal trunk divides into the posterior tibial and peroneal arteries.",
+     "durAr": 16.8,
+     "durEn": 18.9
+    },
+    {
+     "n": 6,
+     "img": "Finals/lecture-10/slide-06.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-06.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-06-en.mp3",
+     "titleEn": "Labelled arterial anatomy",
+     "captionAr": "الشكل ده بيوضح مسار الشرايين كله بعلامات: common iliac وinternal وexternal iliac، والـ femoral وprofunda والـ popliteal، وبعدهم anterior tibial وperoneal وposterior tibial، وأخيرًا شرايين القدم والـ dorsal digital arteries.",
+     "captionEn": "This figure labels the whole pathway: common, internal and external iliac arteries, the femoral artery and profunda, the popliteal artery, then anterior tibial, peroneal and posterior tibial, and finally the foot arteries and dorsal digital branches.",
+     "durAr": 17.6,
+     "durEn": 18.8
+    },
+    {
+     "n": 7,
+     "img": "Finals/lecture-10/slide-07.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-07.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-07-en.mp3",
+     "titleEn": "Labelled angiograms",
+     "captionAr": "الـ angiograms دي بتوضح نفس الأنانتومي على صور حقيقية: في اليمين الأورطي والـ iliac والـ femoral، وفي الشمال الـ tibioperoneal trunk والـ anterior tibial والـ posterior tibial والـ peroneal. التعرف على الأسماء على الصورة هو نص شغل التكنولوجيست.",
+     "captionEn": "These angiograms show the same anatomy on real images: the aorta, iliac and femoral vessels on the right, and the tibioperoneal trunk, anterior tibial, posterior tibial and peroneal arteries on the left. Naming these vessels on the image is a core part of the technologist's work.",
+     "durAr": 17.0,
+     "durEn": 17.8
+    },
+    {
+     "n": 8,
+     "img": "Finals/lecture-10/slide-08.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-08.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-08-en.mp3",
+     "titleEn": "Patient preparation",
+     "captionAr": "تجهيز المريض قبل الفحص: نتأكد من الهوية ونوع الفحص والموافقة، ونراجع التاريخ المرضي وأي تفاعل سابق مع الصبغة، ووظائف الكلى لما تكون مطلوبة، والحساسية، والعلامات الحيوية، والخط الوريدي، وأي تجهيز خاص حسب سياسة المستشفى.",
+     "captionEn": "Patient preparation: confirm identity, the requested procedure and consent, review medical history and any previous contrast reaction, check renal function when clinically required and allergies, and record vital signs, intravenous access and any other preparation required by institutional policy.",
+     "durAr": 19.7,
+     "durEn": 19.8
+    },
+    {
+     "n": 9,
+     "img": "Finals/lecture-10/slide-09.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-09.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-09-en.mp3",
+     "titleEn": "Indications",
+     "captionAr": "الدواعي الشائعة: مرض الشرايين الطرفية والعرج المتقطع، ونقص التروية الحرج بألم الراحة والقرح اللي مش بتشفى، والانسداد الشرياني الحاد، وتقييم قبل أو بعد التدخل، وتقييم الـ bypass grafts، وتشخيص الأورام الوعائية أو التشوهات.",
+     "captionEn": "Common indications include peripheral arterial disease with intermittent claudication, critical limb-threatening ischaemia with rest pain and non-healing ulcers, acute arterial occlusion, assessment before or after intervention, evaluation of bypass grafts, and vascular tumours or malformations.",
+     "durAr": 19.2,
+     "durEn": 18.5
+    },
+    {
+     "n": 10,
+     "img": "Finals/lecture-10/slide-10.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-10.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-10-en.mp3",
+     "titleEn": "Equipment the technologist prepares",
+     "captionAr": "التكنولوجيست بيجهز ويتأكد من: جهاز الأشعة بالفلوروسكوبي والـ DSA، والديتكتور الـ flat-panel وحركة الترابيزة ونظام التصوير، والكاتيترات والـ guidewires المناسبة، والـ contrast injector، وأجهزة المراقبة، وكل ده قبل أول حقن.",
+     "captionEn": "The technologist prepares and checks the angiography unit with fluoroscopy and DSA, the flat-panel detector, table movement and image-acquisition system, the appropriate catheters and guidewires, the contrast injector and the monitoring equipment, all before the first injection.",
+     "durAr": 18.3,
+     "durEn": 17.2
+    },
+    {
+     "n": 11,
+     "img": "Finals/lecture-10/slide-11.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-11.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-11-en.mp3",
+     "titleEn": "Patient positioning",
+     "captionAr": "وضع المريض: عادة supine على ترابيزة الأشعة، ولو الفحص لناحية واحدة تفضل الرجل المصابة مستقيمة ومرتاحة. الأهم إن الرجل والقدم يفضلوا ثابتين تمامًا أثناء الـ DSA، لأن أي حركة بتعمل misregistration.",
+     "captionEn": "Positioning is usually supine on the angiography table, and for a unilateral study the affected leg is straight and comfortable. The leg and foot must stay as still as possible during DSA, because movement causes misregistration and a poor subtraction.",
+     "durAr": 15.6,
+     "durEn": 14.8
+    },
+    {
+     "n": 12,
+     "img": "Finals/lecture-10/slide-12.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-12.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-12-en.mp3",
+     "titleEn": "Room preparation checklist",
+     "captionAr": "تجهيز الغرفة: نشيك على الفلوروسكوبي والـ DSA وحركة الـ C-arm والترابيزة والديتكتور ومعالجة الصور والـ PACS وشاشة الجرعة، وعلى الـ injector: السرنجة والصبغة والتوصيلات والـ stopcocks ومونيتور الضغط، وكل حاجة متوصلة وآمنة.",
+     "captionEn": "Room preparation: check fluoroscopy, DSA, C-arm and table movement, the detector, image processing, PACS and the dose display, and on the injector check the syringe, contrast, tubing, stopcocks and pressure monitoring, with every connection secure.",
+     "durAr": 17.7,
+     "durEn": 18.4
+    },
+    {
+     "n": 13,
+     "img": "Finals/lecture-10/slide-13.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-13.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-13-en.mp3",
+     "titleEn": "Standard supine AP position",
+     "captionAr": "الوضع القياسي لتصوير الطرف السفلي هو supine والترابيزة مسطحة. الوضع الأساسي AP: الحوض مستقيم والرجلين ممدودتين، والرجلين مرتاحين ومثبتين، والـ detector متسنتر على المنطقة المطلوبة.",
+     "captionEn": "The standard position is supine with the table flat. The standard AP position has the pelvis straight and the legs extended, both legs comfortable and immobilised, and the detector centred on the anatomy of interest.",
+     "durAr": 15.8,
+     "durEn": 13.2
+    },
+    {
+     "n": 14,
+     "img": "Finals/lecture-10/slide-14.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-14.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-14-en.mp3",
+     "titleEn": "Patient on the angiography table",
+     "captionAr": "الصورة دي بتوضح المريض supine على ترابيزة الأشعة والـ C-arm حوالين المنطقة، والرجلين ممدودتين ومستقيمتين. الوضع الصح بيقلل الحركة وبيخلي السنترة والتغطية أسهل على كل station.",
+     "captionEn": "This photograph shows the patient supine on the angiography table with the C-arm around the region and both legs extended and straight. Correct positioning reduces motion and makes centring and coverage easier at every station.",
+     "durAr": 15.0,
+     "durEn": 14.7
+    },
+    {
+     "n": 15,
+     "img": "Finals/lecture-10/slide-15.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-15.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-15-en.mp3",
+     "titleEn": "Pelvic and groin views",
+     "captionAr": "صور الحوض والأربية: نحافظ على AP مستقيم للـ aortoiliac والـ femoral overview، والسنترة على الأنانتومي المطلوب. ممكن يُطلب oblique لفصل أوعية الـ iliac المتراكبة أو لتوضيح حاجة معينة.",
+     "captionEn": "Pelvic and groin views: keep a straight AP position for the aortoiliac and femoral overview, and centre the detector on the relevant anatomy. Oblique projections may be requested to separate overlapping iliac vessels or to clarify a specific finding.",
+     "durAr": 15.5,
+     "durEn": 15.6
+    },
+    {
+     "n": 16,
+     "img": "Finals/lecture-10/slide-16.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-16.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-16-en.mp3",
+     "titleEn": "Arm support and immobilisation",
+     "captionAr": "الصورة دي بتوضح تثبيت الذراع على arm board والمريض على الترابيزة. تثبيت الأطراف وتهيئة المريض بيقللوا الحركة أثناء التصوير وبيخلوا الـ subtraction أنضف.",
+     "captionEn": "This photograph shows the arm supported on an arm board with the patient on the table. Immobilising the limbs and preparing the patient properly reduce motion during acquisition and keep the subtraction cleaner.",
+     "durAr": 11.2,
+     "durEn": 12.9
+    },
+    {
+     "n": 17,
+     "img": "Finals/lecture-10/slide-17.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-17.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-17-en.mp3",
+     "titleEn": "Knee and popliteal region",
+     "captionAr": "منطقة الركبة والـ popliteal: الـ AP هو البداية المعتادة، وممكن نضيف lateral أو oblique لحالات معينة. الركبة تفضل في الوضع اللي طلبه الأوبريتور، وغالبًا ممدودة، مع سنترة على الـ popliteal ومراعاة تغطية الجزء القريب والبعيد.",
+     "captionEn": "The knee and popliteal region: AP is the usual first view, with a lateral or oblique added for selected lesions. Keep the knee in the position the proceduralist requests, usually extended, centre on the popliteal artery and cover the segments above and below it.",
+     "durAr": 16.0,
+     "durEn": 16.4
+    },
+    {
+     "n": 18,
+     "img": "Finals/lecture-10/slide-18.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-18.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-18-en.mp3",
+     "titleEn": "Ankle and foot views",
+     "captionAr": "الكاحل والقدم: القدم في وضع AP محايد للصورة الأولى، وبعدها oblique أو lateral لما نحتاج. السنترة تكون قريبة عشان نبين الكاحل والـ pedal arch والشرايين الرقمية من غير ما نضيع التفاصيل.",
+     "captionEn": "Ankle and foot views: keep the foot in a neutral AP position for the first image, then add oblique or lateral projections when needed. Centre tightly enough to show the ankle, the pedal arch and the digital vessels without losing detail.",
+     "durAr": 15.6,
+     "durEn": 13.3
+    },
+    {
+     "n": 19,
+     "img": "Finals/lecture-10/slide-19.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-19.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-19-en.mp3",
+     "titleEn": "Labelled foot angiogram",
+     "captionAr": "الـ angiogram دي بتوضح شرايين القدم بعلامات: anterior tibial وposterior tibial وdorsal pedis والـ lateral والـ medial plantar. الشكل ده هو اللي بيتقيّم فيه الـ runoff قبل أي تدخل.",
+     "captionEn": "This angiogram labels the foot arteries: anterior tibial, posterior tibial, dorsalis pedis, and the lateral and medial plantar arteries. This is the runoff that is assessed before any intervention.",
+     "durAr": 12.8,
+     "durEn": 13.2
+    },
+    {
+     "n": 20,
+     "img": "Finals/lecture-10/slide-20.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-20.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-20-en.mp3",
+     "titleEn": "Step 1 - position and checks",
+     "captionAr": "الخطوة الأولى: نضع المريض supine، ونتأكد من مدى الفحص ومكان الدخول المختار ومراقبة المريض وعلامات الجهة (side markers) وتوافر المستلزمات. أي خطأ في الجهة أو المدى هنا بيكلف إعادة الفحص كله.",
+     "captionEn": "Step 1: place the patient supine and confirm the examination extent, the chosen access site, patient monitoring, correct side markers and that all required equipment is available. An error in side or extent here costs a repeat of the whole study.",
+     "durAr": 17.4,
+     "durEn": 15.6
+    },
+    {
+     "n": 21,
+     "img": "Finals/lecture-10/slide-21.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-21.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-21-en.mp3",
+     "titleEn": "Step 3 - catheter positioning",
+     "captionAr": "الخطوة التالتة: الطبيب بيمشي بالكاتيتر تحت الفلوروسكوبي لحد الوضع المطلوب، والتكنولوجيست بيساعد في التصوير وحركة الترابيزة والديتكتور والـ collimation، وبيتابع وضع الكاتيتر وجودة الصورة.",
+     "captionEn": "Step 3: the physician advances the catheter under fluoroscopic guidance to the required position, while the technologist assists with image acquisition, table and detector movement and collimation, and keeps watching catheter position and image quality.",
+     "durAr": 12.8,
+     "durEn": 15.0
+    },
+    {
+     "n": 22,
+     "img": "Finals/lecture-10/slide-22.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-22.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-22-en.mp3",
+     "titleEn": "Steps 5 and 6 - thigh, knee, calf",
+     "captionAr": "الخطوة الخامسة: تصوير الفخذ والركبة، مع التأكد من تغطية common femoral bifurcation ومنشأ profunda والـ superficial femoral والـ popliteal. الخطوة السادسة: تصوير الساق والقدم وتقييم الـ runoff.",
+     "captionEn": "Step 5 images the thigh and knee, checking coverage of the common femoral bifurcation, the profunda origin, the superficial femoral artery and the popliteal artery. Step 6 images the calf and foot and assesses the distal runoff.",
+     "durAr": 17.2,
+     "durEn": 15.9
+    },
+    {
+     "n": 23,
+     "img": "Finals/lecture-10/slide-23.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-23.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-23-en.mp3",
+     "titleEn": "Steps 7 and 8 - review and complete",
+     "captionAr": "الخطوة السابعة: مراجعة كمال الصور — امتلاء الشرايين والتغطية الأنانتومية والحركة وartifacts الـ subtraction وظهور الـ distal runoff، والتكرار يكون للحاجة الضرورية بس. الخطوة الثامنة: إكمال الفحص والأرشفة.",
+     "captionEn": "Step 7 reviews completeness: arterial opacification, anatomical coverage, motion, subtraction artefacts and the visibility of distal runoff, repeating only the acquisitions that are necessary. Step 8 completes the examination and archives the images.",
+     "durAr": 16.9,
+     "durEn": 16.9
+    },
+    {
+     "n": 24,
+     "img": "Finals/lecture-10/slide-24.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-24.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-24-en.mp3",
+     "titleEn": "Vascular access",
+     "captionAr": "مسارات الدخول: الـ common femoral artery هو المسار الشائع، وفيه مسار radial في بعض الممارسات، ومسارات أخرى حسب الأنانتومي والإجراء. الأوبريتور بيعمل الدخول، والتكنولوجيست بيساعد ويحافظ على التعقيم.",
+     "captionEn": "Access routes include the common femoral artery, the radial artery in selected practices, and other routes depending on anatomy and procedure. The operator performs arterial access while the technologist assists and maintains the sterile field.",
+     "durAr": 15.0,
+     "durEn": 14.8
+    },
+    {
+     "n": 25,
+     "img": "Finals/lecture-10/slide-25.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-25.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-25-en.mp3",
+     "titleEn": "The four angiographic stations",
+     "captionAr": "فكر في الفحص الكامل على إنه أربع محطات: aortoiliac (الأورطي والـ iliac)، femoral (common femoral والـ superficial والـ profunda)، popliteal/calf (الـ popliteal والـ tibial)، والقدم. كل محطة ليها سنترة وتغطية خاصة.",
+     "captionEn": "Think of a complete lower-limb angiogram as four stations: aortoiliac with the aorta and iliac arteries, femoral with the common femoral, superficial femoral and profunda, popliteal and calf with the popliteal and tibial vessels, and the foot. Each station has its own centring and coverage.",
+     "durAr": 17.9,
+     "durEn": 18.0
+    },
+    {
+     "n": 26,
+     "img": "Finals/lecture-10/slide-26.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-26.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-26-en.mp3",
+     "titleEn": "Initial aortoiliac angiography",
+     "captionAr": "صورة aortoiliac الأولية بتقيّم الأورطي البطني البعيد والـ bifurcation والـ common iliac يمين وشمال والـ external والـ internal iliac. الـ DSA overview هنا بتحدد شكل الأوعية قبل ما ننزل للتفاصيل.",
+     "captionEn": "The initial aortoiliac run assesses the distal abdominal aorta, the aortic bifurcation, the right and left common iliac arteries and the external and internal iliac arteries. This DSA overview defines the anatomy before the detail runs.",
+     "durAr": 14.6,
+     "durEn": 15.3
+    },
+    {
+     "n": 27,
+     "img": "Finals/lecture-10/slide-27.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-27.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-27-en.mp3",
+     "titleEn": "Aortoiliac projections",
+     "captionAr": "الـ AP أو PA هو البداية عادة للـ overview: بيوضح الأورطي والـ bifurcation والـ common والـ external iliac. الـ oblique بيتطلب لما الأوعية تتراكب أو نحتاج نفصل منشأ فرع معين.",
+     "captionEn": "AP or PA is usually the starting projection for the overview, showing the aorta, the bifurcation, and the common and external iliac arteries. Oblique projections are requested when vessels overlap or a specific origin needs separating.",
+     "durAr": 13.6,
+     "durEn": 15.3
+    },
+    {
+     "n": 28,
+     "img": "Finals/lecture-10/slide-28.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-28.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-28-en.mp3",
+     "titleEn": "Femoral angiography",
+     "captionAr": "بعد الـ iliac بنقيّم الفخذ: common femoral، ثم profunda femoris، ثم superficial femoral. كل فرع ليه أهمية مختلفة، والـ profunda بالذات مهم في حال انسداد الـ SFA لأنه بيغذي الفخذ.",
+     "captionEn": "After the iliac region the examination evaluates the thigh: common femoral, then profunda femoris, then superficial femoral. Each branch matters differently, and the profunda is especially important when the superficial femoral is occluded, because it supplies the thigh.",
+     "durAr": 14.4,
+     "durEn": 16.6
+    },
+    {
+     "n": 29,
+     "img": "Finals/lecture-10/slide-29.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-29.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-29-en.mp3",
+     "titleEn": "AP and oblique femoral views",
+     "captionAr": "الـ AP مفيد للرؤية العامة للـ common femoral والـ SFA والـ profunda. الـ oblique بيفصل الـ SFA عن الـ profunda لما يتراكبوا، وده مهم قبل الحكم على منشأ الـ profunda أو وجود تضيق.",
+     "captionEn": "The AP view gives a general view of the common femoral, superficial femoral and profunda. An oblique view separates the superficial femoral from the profunda when they overlap, which matters before judging the profunda origin or a stenosis.",
+     "durAr": 13.4,
+     "durEn": 14.2
+    },
+    {
+     "n": 30,
+     "img": "Finals/lecture-10/slide-30.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-30.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-30-en.mp3",
+     "titleEn": "Superficial femoral artery imaging",
+     "captionAr": "الـ SFA شريان طويل، فمش ممكن يبان كامل في field صغير واحد. التكنولوجيست بيحتاج أكتر من station أو إعادة توجيه للترابيزة والـ C-arm حسب طول الشريان، مع الحفاظ على تغطية متصلة من غير فجوات.",
+     "captionEn": "The superficial femoral is a long vessel, so the whole artery cannot be shown optimally in one small field. The technologist may need several stations or repositioning of the table and C-arm along its length, keeping the coverage continuous without gaps.",
+     "durAr": 15.6,
+     "durEn": 16.4
+    },
+    {
+     "n": 31,
+     "img": "Finals/lecture-10/slide-31.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-31.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-31-en.mp3",
+     "titleEn": "Popliteal angiography",
+     "captionAr": "الـ popliteal هو استمرار الـ SFA بعد الـ adductor hiatus، وبنقيّم فيه التضيق أو الانسداد أو الـ aneurysm والأوعية الجانبية والـ distal runoff. أي فجوة بين محطة الركبة والركبة اللي بعدها ممكن تخفي إصابة مهمة.",
+     "captionEn": "The popliteal artery is the continuation of the superficial femoral after the adductor hiatus, and it is assessed for stenosis, occlusion, aneurysm, collateral vessels and distal runoff. A gap between the knee station and the next one can hide a significant lesion.",
+     "durAr": 16.2,
+     "durEn": 18.3
+    },
+    {
+     "n": 32,
+     "img": "Finals/lecture-10/slide-32.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-32.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-32-en.mp3",
+     "titleEn": "Below-knee angiography",
+     "captionAr": "تصوير ما تحت الركبة من أهم الأجزاء تقنيًا: بنقيّم popliteal ثم anterior tibial وtibioperoneal trunk ثم posterior tibial وperoneal. للشرايين الـ tibial بنستخدم عادة AP أو frontal، وممكن slight anterior oblique حسب الحاجة.",
+     "captionEn": "Below-knee imaging is one of the most technically important parts: assess the popliteal, then the anterior tibial and tibioperoneal trunk, then the posterior tibial and peroneal. For the tibial vessels frontal or AP imaging is usual, with a slight anterior oblique when needed.",
+     "durAr": 18.6,
+     "durEn": 18.2
+    },
+    {
+     "n": 33,
+     "img": "Finals/lecture-10/slide-33.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-33.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-33-en.mp3",
+     "titleEn": "Labelled below-knee angiograms",
+     "captionAr": "الصور دي بتوضح تسمية شرايين الساق على الـ angiogram: popliteal وtibioperoneal trunk وanterior tibial وposterior tibial وperoneal. المقارنة بين الصورتين بتدرب العين على نفس الأوعية في مشاهد مختلفة.",
+     "captionEn": "These angiograms label the calf arteries: popliteal, tibioperoneal trunk, anterior tibial, posterior tibial and peroneal. Comparing the two images trains the eye on the same vessels seen in different projections.",
+     "durAr": 15.9,
+     "durEn": 15.0
+    },
+    {
+     "n": 34,
+     "img": "Finals/lecture-10/slide-34.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-34.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-34-en.mp3",
+     "titleEn": "Anterior and posterior tibial arteries",
+     "captionAr": "الـ anterior tibial بيطلع قريب من أعلى الظنبوب ويمشي أماميًا، وبيكمل عند الكاحل باسم dorsalis pedis. الـ posterior tibial بيمشي في الناحية الخلفية الإنسية وينزل لحد أخمص القدم، وهو من أهم أوعية التغذية للقدم.",
+     "captionEn": "The anterior tibial artery arises near the proximal tibia and travels anteriorly, continuing at the ankle as the dorsalis pedis artery. The posterior tibial travels down the posterior and medial aspect of the leg to the sole of the foot and is a major supply to the foot.",
+     "durAr": 17.3,
+     "durEn": 16.4
+    },
+    {
+     "n": 35,
+     "img": "Finals/lecture-10/slide-35.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-35.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-35-en.mp3",
+     "titleEn": "Variability of foot anatomy",
+     "captionAr": "الشكل ده بيوضح إن أنانتومي القدم متغيرة جدًا: anterior tibial وposterior tibial والـ lateral plantar والـ dorsalis pedis والـ pedal loop والشرايين الرقمية. عشان كده كل قدم بتتقيّم لوحدها مش على أساس شكل ثابت.",
+     "captionEn": "This figure shows how variable foot arterial anatomy is: anterior tibial, posterior tibial, lateral plantar, dorsalis pedis, the pedal loop and the digital vessels. Each foot is assessed on its own rather than against a fixed pattern.",
+     "durAr": 15.7,
+     "durEn": 18.0
+    },
+    {
+     "n": 36,
+     "img": "Finals/lecture-10/slide-36.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-36.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-36-en.mp3",
+     "titleEn": "Peroneal artery",
+     "captionAr": "الـ peroneal أو fibular artery بيطلع من الـ tibioperoneal trunk ويمشي في الناحية الجانبية العميقة من الساق، وبيدي فروع collateral بعيدة. مهم نعرف إذا كان الـ peroneal هو اللي مغذي القدم في حالة انسداد الـ anterior والـ posterior tibial.",
+     "captionEn": "The peroneal or fibular artery arises from the tibioperoneal trunk and runs down the lateral and deep aspect of the leg, giving distal collateral branches. It matters to know when the peroneal is supplying the foot because the anterior and posterior tibial arteries are occluded.",
+     "durAr": 16.3,
+     "durEn": 17.5
+    },
+    {
+     "n": 37,
+     "img": "Finals/lecture-10/slide-37.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-37.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-37-en.mp3",
+     "titleEn": "Foot projections",
+     "captionAr": "تصوير القدم AP بيوضح dorsalis pedis والـ pedal arch والفروع الـ plantar والشرايين الرقمية. الـ pedal loop بيبين قد إيه أنانتومي القدم متغيرة، والـ lateral view بيضيف رؤية للقوس والأوعية العميقة.",
+     "captionEn": "A frontal or AP foot projection shows the dorsalis pedis, the pedal arch, the plantar branches and the digital arteries. A pedal-loop angiogram shows how variable foot anatomy can be, and a lateral foot view adds the arch and the deeper vessels.",
+     "durAr": 16.7,
+     "durEn": 17.0
+    },
+    {
+     "n": 38,
+     "img": "Finals/lecture-10/slide-38.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-38.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-38-en.mp3",
+     "titleEn": "Starting view by region",
+     "captionAr": "الجدول ده بيلخص بداية كل منطقة: aortoiliac بـ AP/PA، والـ CFA بـ AP وipsilateral oblique لو محتاج، والـ SFA بـ AP وoblique، والـ popliteal بـ AP وoblique أو lateral، والشرايين الـ tibial بـ AP وميل أمامي بسيط، والكاحل والقدم بـ AP وoblique.",
+     "captionEn": "This table lists the starting view per region: AP or PA for aortoiliac, AP with ipsilateral oblique if needed for the common femoral, AP with oblique for the superficial femoral, AP with oblique or lateral for the popliteal, AP with a slight anterior oblique for the tibial arteries, and AP with oblique for the ankle and foot.",
+     "durAr": 21.0,
+     "durEn": 21.9
+    },
+    {
+     "n": 39,
+     "img": "Finals/lecture-10/slide-39.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-39.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-39-en.mp3",
+     "titleEn": "DSA technique at each station",
+     "captionAr": "خطوات الـ DSA لكل station: نسنتر على المنطقة الوعائية، ونعمل collimation على الأنانتومي المطلوب، ونتأكد بالفلوروسكوبي من الوضع، وناخد mask صح، وبعدها الحقن والتصوير بتوقيت مناسب، ومراجعة الصور قبل الانتقال.",
+     "captionEn": "DSA technique at every station: centre the vascular territory, collimate to the required anatomy while limiting exposure, confirm anatomy and catheter position with fluoroscopy, acquire a correct mask, then inject and acquire with suitable timing, and review the images before moving on.",
+     "durAr": 18.0,
+     "durEn": 19.2
+    },
+    {
+     "n": 40,
+     "img": "Finals/lecture-10/slide-40.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-40.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-40-en.mp3",
+     "titleEn": "Contrast timing",
+     "captionAr": "توقيت الصبغة في الطرف السفلي بيتغير كتير من مريض لمريض، والتدفق البطيء شائع في مرض الشرايين الطرفية الشديد. عشان كده مانفترضش زمن عبور طبيعي، ونتابع الصبغة بالفلوروسكوبي ونظبط التوقيت على اللي شايفينه.",
+     "captionEn": "Contrast timing in the lower limb varies considerably between patients, and slow flow is common in severe peripheral arterial disease. Never assume a normal transit time: watch the contrast on fluoroscopy and set the timing on what you actually see.",
+     "durAr": 15.3,
+     "durEn": 16.0
+    },
+    {
+     "n": 41,
+     "img": "Finals/lecture-10/slide-41.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-41.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-41-en.mp3",
+     "titleEn": "Common artefacts",
+     "captionAr": "أشهر artifacts: الحركة، لما الرجل تتحرك بين الـ mask وصورة الصبغة فيحصل misregistration وsubtraction سيئة، والوقاية بشرح أهمية الثبات وتثبيت الرجل والقدم. والـ metallic artifact من الشرائح أو الأجهزة المزروعة.",
+     "captionEn": "Common artefacts: motion, when the leg moves between the mask and the contrast image, causing misregistration and bad subtraction, prevented by explaining why stillness matters and immobilising the leg and foot; and metallic artefact from orthopaedic hardware or implants.",
+     "durAr": 17.1,
+     "durEn": 17.2
+    },
+    {
+     "n": 42,
+     "img": "Finals/lecture-10/slide-42.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-42.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-42-en.mp3",
+     "titleEn": "Technical factors",
+     "captionAr": "العوامل التقنية مبنية على مبادئ مش أرقام ثابتة: نستخدم بروتوكول التصوير الوعائي المعتمد في القسم والـ automatic exposure control، ونختار معدل الفريمات المناسب لكل مرحلة، ونوازن بين الجودة والجرعة.",
+     "captionEn": "Technical factors rest on principles rather than fixed numbers: use the department's validated vascular imaging protocol and automatic exposure control where available, choose a frame rate that suits each phase, and balance image quality against dose.",
+     "durAr": 16.3,
+     "durEn": 14.9
+    },
+    {
+     "n": 43,
+     "img": "Finals/lecture-10/slide-43.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-43.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-43-en.mp3",
+     "titleEn": "Magnification, table and processing",
+     "captionAr": "الماجنيفيكيشن نستخدمه بس لما نحتاج تفاصيل إضافية لأنه بيزود الجرعة. حركة الترابيزة بين المحطات تتنسق مع توقيت الصبغة وتغطية الديتكتور، ومعالجة الصور بتراجع قبل الأرشفة.",
+     "captionEn": "Use magnification only when extra detail is needed, because it increases radiation dose. Coordinate table movement between stations with contrast timing and detector coverage, and review image processing before archiving.",
+     "durAr": 13.6,
+     "durEn": 15.0
+    },
+    {
+     "n": 44,
+     "img": "Finals/lecture-10/slide-44.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-44.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-44-en.mp3",
+     "titleEn": "Complications",
+     "captionAr": "المضاعفات: نزيف أو hematoma في مكان الدخول، أو انسداد وعائي، أو تفاعل للصبغة، أو مضاعفات عصبية أو كلوية. دور التكنولوجيست إنه يلاحظ ويبلّغ فورًا، والتشخيص والعلاج مسؤولية الفريق الإكليني.",
+     "captionEn": "Complications include access-site bleeding or haematoma, vascular occlusion, contrast reaction, and neurologic or renal complications. The technologist recognises and promptly communicates concerns; diagnosis and treatment belong to the clinical team.",
+     "durAr": 19.0,
+     "durEn": 17.2
+    },
+    {
+     "n": 45,
+     "img": "Finals/lecture-10/slide-45.jpg",
+     "audioAr": "Finals/lecture-10/audio/slide-45.mp3",
+     "audioEn": "Finals/lecture-10/audio/slide-45-en.mp3",
+     "titleEn": "Contrast injector safety",
+     "captionAr": "سلامة الـ contrast injector قبل كل حقن: نتأكد من الصبغة الصح والسرنجة والكاتيتر والتوصيلات المحكمة وعدم وجود هواء وبرنامج الحقن الصح وحد الضغط المناسب للجهاز والكاتيتر، وإن كل حاجة متظبطة قبل ما نضغط.",
+     "captionEn": "Contrast injector safety before every injection: check the correct contrast, syringe and catheter, secure connections, no air, the correct injector program and a pressure limit appropriate to the system and catheter, with everything confirmed before anyone presses inject.",
+     "durAr": 17.2,
+     "durEn": 18.1
+    }
+   ],
+   "quiz": [
+    {
+     "tag": "Anatomy",
+     "q": "Which artery continues the superficial femoral artery behind the knee?",
+     "opts": [
+      "Anterior tibial artery",
+      "Popliteal artery",
+      "Profunda femoris",
+      "Peroneal artery"
+     ],
+     "a": 1,
+     "ex": "The popliteal artery is the continuation of the superficial femoral artery after it passes through the adductor hiatus behind the knee. The anterior tibial and tibioperoneal trunk arise from it below the knee."
+    },
+    {
+     "tag": "Anatomy",
+     "q": "The tibioperoneal trunk divides into which two arteries?",
+     "opts": [
+      "Anterior tibial and dorsalis pedis",
+      "Posterior tibial and peroneal",
+      "Anterior tibial and posterior tibial",
+      "Peroneal and lateral plantar"
+     ],
+     "a": 1,
+     "ex": "The tibioperoneal trunk gives the posterior tibial and peroneal arteries. The anterior tibial arises separately, just below the popliteal artery."
+    },
+    {
+     "tag": "Anatomy",
+     "q": "The anterior tibial artery continues at the ankle as which vessel?",
+     "opts": [
+      "Dorsalis pedis artery",
+      "Posterior tibial artery",
+      "Medial plantar artery",
+      "Pedal arch"
+     ],
+     "a": 0,
+     "ex": "The anterior tibial artery crosses the ankle anteriorly and becomes the dorsalis pedis artery, which runs on the dorsum of the foot."
+    },
+    {
+     "tag": "Anatomy",
+     "q": "Which artery supplies the thigh when the superficial femoral artery is occluded?",
+     "opts": [
+      "Peroneal artery",
+      "Profunda femoris",
+      "Internal iliac artery",
+      "Popliteal artery"
+     ],
+     "a": 1,
+     "ex": "The profunda femoris gives the deep thigh supply and important collaterals, so its origin and patency matter most when the superficial femoral artery is occluded."
+    },
+    {
+     "tag": "Indications",
+     "q": "Which finding is classified as critical limb-threatening ischaemia?",
+     "opts": [
+      "Intermittent claudication after 500 m",
+      "Rest pain or a non-healing ulcer",
+      "Cold feet in winter",
+      "A palpable popliteal pulse"
+     ],
+     "a": 1,
+     "ex": "Rest pain, non-healing ulcers or gangrene indicate critical limb-threatening ischaemia. Claudication is exertional and is not the same category."
+    },
+    {
+     "tag": "Positioning",
+     "q": "What is the standard patient position for lower limb angiography?",
+     "opts": [
+      "Prone with knees flexed",
+      "Supine with the table flat",
+      "Lateral decubitus",
+      "Sitting upright"
+     ],
+     "a": 1,
+     "ex": "Lower limb angiography is performed supine with the table flat. The affected leg is straight, comfortable and immobilised so the DSA subtraction stays clean."
+    },
+    {
+     "tag": "Artifacts",
+     "q": "The leg moves between the mask and the contrast image. What is the result?",
+     "opts": [
+      "Higher contrast density",
+      "Misregistration and poor subtraction",
+      "Faster contrast transit",
+      "Improved collimation"
+     ],
+     "a": 1,
+     "ex": "Movement between mask and contrast frames produces misregistration, so the subtraction is degraded. Prevention is immobilisation and explaining to the patient why stillness matters."
+    },
+    {
+     "tag": "Technique",
+     "q": "Why should a normal contrast transit time not be assumed in the lower limb?",
+     "opts": [
+      "Contrast always flows faster distally",
+      "Slow flow is common in severe peripheral arterial disease",
+      "The injector cannot be programmed",
+      "DSA does not show contrast"
+     ],
+     "a": 1,
+     "ex": "Transit time varies widely and slow flow is common in severe peripheral arterial disease, so timing is set by watching the contrast rather than by assuming a normal rate."
+    },
+    {
+     "tag": "Technique",
+     "q": "What is the main disadvantage of using magnification?",
+     "opts": [
+      "It blurs the image",
+      "It increases radiation dose",
+      "It prevents subtraction",
+      "It reduces vessel contrast"
+     ],
+     "a": 1,
+     "ex": "Magnification improves detail but increases radiation dose, so it is used only when the extra detail is needed."
+    },
+    {
+     "tag": "Procedure",
+     "q": "Which arteries should an initial aortoiliac run assess?",
+     "opts": [
+      "Only the common iliac arteries",
+      "The distal aorta, bifurcation, common and external iliac arteries",
+      "Only the internal iliac arteries",
+      "The popliteal and tibial arteries"
+     ],
+     "a": 1,
+     "ex": "The initial aortoiliac run covers the distal abdominal aorta, the aortic bifurcation, and the common and external iliac arteries on both sides."
+    },
+    {
+     "tag": "Procedure",
+     "q": "An oblique projection in the femoral region is most useful for which purpose?",
+     "opts": [
+      "Separating the superficial femoral from the profunda femoris",
+      "Showing the pedal arch",
+      "Measuring renal function",
+      "Reducing contrast volume"
+     ],
+     "a": 0,
+     "ex": "The oblique separates the superficial femoral artery from the profunda when they overlap, which matters for judging the profunda origin and stenoses."
+    },
+    {
+     "tag": "Anatomy",
+     "q": "Which statement about foot arterial anatomy is correct?",
+     "opts": [
+      "It is identical in every patient",
+      "It is highly variable, including the pedal loop",
+      "It has no digital branches",
+      "It is supplied only by the peroneal artery"
+     ],
+     "a": 1,
+     "ex": "Foot arterial anatomy is variable, and the pedal loop is a good example, so each foot is assessed individually rather than against a fixed pattern."
+    },
+    {
+     "tag": "Safety",
+     "q": "Which check belongs to contrast injector safety before an injection?",
+     "opts": [
+      "Confirming no air in the tubing and secure connections",
+      "Increasing the frame rate",
+      "Removing the side marker",
+      "Repeating the mask"
+     ],
+     "a": 0,
+     "ex": "Before injecting, confirm the correct contrast, syringe and catheter, secure connections, no air, the correct program and a pressure limit appropriate to the system and catheter."
+    },
+    {
+     "tag": "Role",
+     "q": "A patient becomes hypotensive and tachycardic during the procedure. What is the technologist's role?",
+     "opts": [
+      "Diagnose and treat the cause",
+      "Recognise it and communicate it promptly to the clinical team",
+      "Continue imaging and note it later",
+      "Adjust the injector pressure"
+     ],
+     "a": 1,
+     "ex": "The technologist recognises and promptly communicates complications. Diagnosis and treatment belong to the clinical team."
+    },
+    {
+     "tag": "Technique",
+     "q": "Which combination correctly matches a region with its starting projection?",
+     "opts": [
+      "Aortoiliac - lateral only",
+      "Ankle and foot - AP, adding oblique as needed",
+      "Tibial arteries - prone lateral",
+      "Popliteal - PA only"
+     ],
+     "a": 1,
+     "ex": "The ankle and foot start with AP and add oblique projections as needed. Aortoiliac starts with AP or PA, and the popliteal uses AP with oblique or lateral as required."
+    }
+   ],
+   "partLecture": 6,
+   "part": null,
+   "label": "6",
+   "kickerEn": "Lecture 6",
+   "kickerAr": "المحاضرة ٦"
+  },
+  {
+   "n": 11,
+   "status": "ready",
+   "titleAr": "المحاضرة ٧: تصوير الأطراف العلوية التقليدي",
+   "titleEn": "Lecture 7 — Conventional upper limb angiography",
+   "source": "upper limbangio.pptx",
+   "rangeAr": "سلايدات ١–٥٨",
+   "rangeEn": "Slides 1–58",
+   "summaryAr": "تصوير الأطراف العلوية: الدواعي والأنانتومي وتجهيز المريض ومسارات الدخول والـ projections والـ stepped DSA والرعاية بعد الفحص والمضاعفات.",
+   "summaryEn": "Upper limb angiography: indications, anatomy, preparation, access routes, projections, stepped DSA, after-care and complications.",
+   "objectivesAr": [
+    "مسار الشريان من القوس الأورطي لشرايين اليد.",
+    "تجهيز المريض والوضعيات ومسارات الدخول.",
+    "الـ projections وطريقة الـ stepped DSA.",
+    "الرعاية بعد الفحص وتقييم الدورة البعيدة.",
+    "المضاعفات الوعائية ومضاعفات الصبغة."
+   ],
+   "objectivesEn": [
+    "Trace the pathway from the arch to the hand arteries.",
+    "Prepare the patient, positions and access routes.",
+    "Use the projections and the stepped DSA approach.",
+    "Give after-care and assess distal circulation.",
+    "Recognise vascular and contrast complications."
+   ],
+   "slides": [
+    {
+     "n": 1,
+     "img": "Finals/lecture-11/slide-01.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-01.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-01-en.mp3",
+     "titleEn": "Upper limb angiography",
+     "captionAr": "المحاضرة دي عن تصوير الأطراف العلوية التقليدي بالـ catheter angiography وDSA، من الـ subclavian لحد شرايين اليد. بنمشي على الدواعي، والأنانتومي، وتجهيز المريض والوضعيات، ومسارات الدخول، والـ projections، وطريقة الـ stepped DSA، والرعاية بعد الفحص والمضاعفات.",
+     "captionEn": "This lecture covers conventional upper limb angiography with catheter angiography and DSA, from the subclavian artery to the arteries of the hand. It goes through indications, anatomy, patient preparation and positioning, access routes, projections, the stepped DSA approach, and post-procedure care and complications.",
+     "durAr": 19.0,
+     "durEn": 19.8
+    },
+    {
+     "n": 2,
+     "img": "Finals/lecture-11/slide-02.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-02.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-02-en.mp3",
+     "titleEn": "What the study covers",
+     "captionAr": "التصوير التقليدي للطرف العلوي هو catheter DSA للـ subclavian والـ axillary والـ brachial والـ radial والـ ulnar وشرايين اليد. الـ CTA والـ MRA بيتستخدموا كتير في التشخيص، لكن الـ catheter angiography بيفضل مهم لما يكون فيه تدخل أو نقص تروية حاد أو trauma أو مشكلة في fistula الحوار أو vasculitis أو محتاجين تفاصيل الأوعية البعيدة.",
+     "captionEn": "Conventional upper extremity angiography is catheter digital subtraction angiography of the subclavian, axillary, brachial, radial, ulnar and hand arteries. CTA and MRA are used frequently for diagnosis, but catheter angiography remains valuable when intervention, acute ischaemia, trauma, dialysis access problems, vasculitis or detailed distal vessel assessment is required.",
+     "durAr": 24.4,
+     "durEn": 28.3
+    },
+    {
+     "n": 3,
+     "img": "Finals/lecture-11/slide-03.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-03.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-03-en.mp3",
+     "titleEn": "Indications",
+     "captionAr": "الدواعي: مرض الشرايين الطرفية المسدود، ونقص تروية الطرف العلوي، والتضيق والجلطات الشريانية، وإصابات الشرايين بالـ trauma، والـ aneurysms والـ pseudoaneurysms، والتشوهات الشريانية الوريدية AVM، وتقييم fistula الغسيل، والانضغاط الشرياني في thoracic outlet، والتخطيط قبل الجراحة.",
+     "captionEn": "Indications include peripheral arterial occlusive disease, upper limb ischaemia, arterial stenosis and thrombosis, traumatic arterial injury, aneurysms and pseudoaneurysms, arteriovenous malformations, dialysis fistula assessment, thoracic outlet arterial compression and preoperative vascular mapping.",
+     "durAr": 23.8,
+     "durEn": 22.0
+    },
+    {
+     "n": 4,
+     "img": "Finals/lecture-11/slide-04.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-04.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-04-en.mp3",
+     "titleEn": "Arterial anatomy of the upper limb",
+     "captionAr": "الشكل ده بيوضح أنانتومي الطرف العلوي كاملة: aortic arch وbrachiocephalic وsubclavian وvertebral وinternal thoracic وthyrocervical وcostocervical، ثم axillary وbrachial وdeep brachial، وبعدها radial وulnar وinterosseous، وأخيرًا الـ palmar arches والشرايين الرقمية.",
+     "captionEn": "This figure maps the whole upper limb arterial tree: the aortic arch, brachiocephalic, subclavian, vertebral, internal thoracic, thyrocervical and costocervical arteries, then axillary, brachial and deep brachial, then radial, ulnar and interosseous arteries, and finally the palmar arches and digital arteries.",
+     "durAr": 22.8,
+     "durEn": 21.7
+    },
+    {
+     "n": 5,
+     "img": "Finals/lecture-11/slide-05.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-05.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-05-en.mp3",
+     "titleEn": "Arterial pathway",
+     "captionAr": "مسار الشريان: من aortic arch يطلع brachiocephalic على اليمين وleft subclavian على الشمال، والـ right subclavian بيطلع من الـ brachiocephalic. الـ subclavian بيتحول لـ axillary عند الحد الجانبي للضلع الأول، والـ axillary بيتحول لـ brachial عند الحد السفلي للـ teres major، والـ brachial بيكمل لحد الـ cubital fossa.",
+     "captionEn": "The arterial pathway runs from the aortic arch to the brachiocephalic trunk on the right and the left subclavian on the left, with the right subclavian arising from the brachiocephalic. The subclavian becomes the axillary artery at the lateral border of the first rib, the axillary becomes the brachial at the inferior border of teres major, and the brachial continues to the cubital fossa.",
+     "durAr": 22.7,
+     "durEn": 21.5
+    },
+    {
+     "n": 6,
+     "img": "Finals/lecture-11/slide-06.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-06.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-06-en.mp3",
+     "titleEn": "Subclavian and axillary branches",
+     "captionAr": "فروع الـ subclavian: vertebral وinternal thoracic وthyrocervical trunk وcostocervical trunk وdorsal scapular. وفروع الـ axillary: superior thoracic وthoracoacromial وlateral thoracic وsubscapular وanterior وposterior circumflex humeral.",
+     "captionEn": "Subclavian branches are the vertebral, internal thoracic, thyrocervical trunk, costocervical trunk and dorsal scapular arteries. Axillary branches are the superior thoracic, thoracoacromial, lateral thoracic, subscapular, and anterior and posterior circumflex humeral arteries.",
+     "durAr": 21.4,
+     "durEn": 19.2
+    },
+    {
+     "n": 7,
+     "img": "Finals/lecture-11/slide-07.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-07.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-07-en.mp3",
+     "titleEn": "Brachial, forearm and hand branches",
+     "captionAr": "الـ brachial بيدي profunda brachii والـ superior والـ inferior ulnar collateral، وبينتهي بالـ radial والـ ulnar. في الساعد: radial وulnar والـ common interosseous اللي بيتقسم لـ anterior وposterior interosseous، وفي اليد: superficial وdeep palmar arch والشرايين الرقمية.",
+     "captionEn": "The brachial artery gives the profunda brachii and the superior and inferior ulnar collateral arteries and terminates as the radial and ulnar arteries. In the forearm the radial and ulnar arteries give the common interosseous, which divides into anterior and posterior interosseous, and in the hand the superficial and deep palmar arches give the digital arteries.",
+     "durAr": 19.2,
+     "durEn": 22.9
+    },
+    {
+     "n": 8,
+     "img": "Finals/lecture-11/slide-08.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-08.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-08-en.mp3",
+     "titleEn": "Labelled arm and forearm angiograms",
+     "captionAr": "الصور دي angiograms معلَّمة للذراع والساعد: في الشمال الـ axillary والـ subscapular والـ circumflex والـ brachial والـ muscular branches، وفي اليمين الـ brachial والـ radial والـ ulnar والـ interosseous والـ anterior وposterior interosseous.",
+     "captionEn": "These labelled angiograms show the arm and forearm: on the left the axillary, subscapular, circumflex, brachial and muscular branches, and on the right the brachial, radial, ulnar and interosseous arteries.",
+     "durAr": 16.7,
+     "durEn": 15.0
+    },
+    {
+     "n": 9,
+     "img": "Finals/lecture-11/slide-09.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-09.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-09-en.mp3",
+     "titleEn": "Labelled forearm angiogram",
+     "captionAr": "الـ angiogram دي للساعد وبتوضح brachial artery عند الكوع، وradial وulnar وinterosseous artery. التعرف على التفرع ده مهم لأن أي انسداد قريب من الكوع بيغيّر مسار التغذية للساعد واليد.",
+     "captionEn": "This forearm angiogram labels the brachial artery at the elbow with the radial, ulnar and interosseous arteries. Knowing this branching pattern matters because any occlusion near the elbow changes how the forearm and hand are supplied.",
+     "durAr": 15.0,
+     "durEn": 13.6
+    },
+    {
+     "n": 10,
+     "img": "Finals/lecture-11/slide-10.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-10.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-10-en.mp3",
+     "titleEn": "Patient preparation",
+     "captionAr": "تجهيز المريض: نتأكد من الهوية والفحص المطلوب، ونشرح الفحص وناخد الموافقة حسب سياسة القسم، ونراجع وظائف الكلى وتاريخ الحساسية للصبغة، ونتحقق من الـ coagulation لما يكون مطلوب، ونراجع الأدوية خصوصًا الـ anticoagulants، ونعمل خط وريدي لو محتاجين، ونشيل أي حاجة معدنية من المنطقة.",
+     "captionEn": "Patient preparation: confirm identity and the requested examination, explain the procedure and obtain consent per department policy, review renal function and contrast allergy history, check coagulation when indicated, review medications especially anticoagulants, establish IV access if required, and remove metal items from the region.",
+     "durAr": 22.0,
+     "durEn": 21.6
+    },
+    {
+     "n": 11,
+     "img": "Finals/lecture-11/slide-11.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-11.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-11-en.mp3",
+     "titleEn": "Equipment required",
+     "captionAr": "الأجهزة المطلوبة: وحدة DSA وترابيزة التصوير ونظام الفلوروسكوبي والديتكتور، والكاتيتر والـ guidewire والـ introducer sheath، والـ power injector أو نظام الحقن اليدوي المنضبط، والصبغة الـ non-ionic iodinated، والأغطية والمستلزمات المعقمة.",
+     "captionEn": "Equipment includes the DSA unit, angiographic table, fluoroscopy system and detector, angiographic catheter, guidewire, introducer sheath, power injector or controlled hand injection system, non-ionic iodinated contrast medium, and sterile drapes and accessories.",
+     "durAr": 19.0,
+     "durEn": 18.3
+    },
+    {
+     "n": 12,
+     "img": "Finals/lecture-11/slide-12.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-12.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-12-en.mp3",
+     "titleEn": "Patient positioning",
+     "captionAr": "الوضع القياسي للفحص أحادي الجانب: المريض supine، والذراع على arm board شفاف للأشعة، والكف لأعلى والساعد في وضع supinated، والصوابع مفرودة وبسيط بينها مسافات، ومن غير ضغط زائد على اليد. نخلي الطرف دافي خصوصًا لما نقيّم الشرايين الرقمية الصغيرة.",
+     "captionEn": "Standard position for a unilateral study: the patient is supine, the arm of interest rests on a radiolucent arm board, the palm faces upward with the forearm supinated, the fingers are gently separated, and excessive pressure over the hand is avoided. Keep the extremity warm, especially when assessing small digital vessels.",
+     "durAr": 19.4,
+     "durEn": 20.3
+    },
+    {
+     "n": 13,
+     "img": "Finals/lecture-11/slide-13.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-13.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-13-en.mp3",
+     "titleEn": "Access routes",
+     "captionAr": "مسارات الدخول: common femoral approach بندخل الكاتيتر من الشريان الفخذي ونطلعه للأ aortic arch وبعدها نعمل selective catheterization للـ subclavian، وده مفيد لما نقيّم الطرف كله. وفيه radial approach في حالات مختارة، وbrachial approach في حالات محددة مع مراعاة مكان الدخول والمضاعفات. الاختيار بيعتمد على الدواعي والأنانتومي والعمليات السابقة وتفضيل الأوبريتور.",
+     "captionEn": "Access routes: the common femoral approach advances a catheter to the aortic arch and then selectively catheterises the subclavian, useful when the whole extremity is assessed. A radial approach suits selected interventions, and a brachial approach is used in selected cases with careful consideration of the access site and complication profile. The route depends on indication, anatomy, previous procedures and operator preference.",
+     "durAr": 25.6,
+     "durEn": 26.4
+    },
+    {
+     "n": 14,
+     "img": "Finals/lecture-11/slide-14.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-14.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-14-en.mp3",
+     "titleEn": "Catheter route from the groin",
+     "captionAr": "الشكل ده بيوضح مسار الكاتيتر من الشريان الفخذي والـ vascular sheath في الأربية، طالع في الأورطي لحد الـ aortic arch. الاختيار ده بيسمح بتصوير الطرف كله من نقطة واحدة، وبيبان فيه الفرق بين femoral access وbrachial access.",
+     "captionEn": "This diagram shows the catheter path from the common femoral artery and vascular sheath in the groin, up through the aorta to the aortic arch. One access point allows the whole limb to be imaged, and the diagram contrasts femoral with brachial access.",
+     "durAr": 15.4,
+     "durEn": 16.3
+    },
+    {
+     "n": 15,
+     "img": "Finals/lecture-11/slide-15.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-15.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-15-en.mp3",
+     "titleEn": "Pathway summary",
+     "captionAr": "ملخص مسار الشريان بالترتيب: aortic arch ثم subclavian ثم axillary ثم brachial ثم radial وulnar ثم interosseous ثم palmar arches ثم digital arteries. الترتيب ده هو اللي بنمشي عليه في التصوير من القريب للبعيد.",
+     "captionEn": "A summary of the pathway in order: aortic arch, subclavian, axillary, brachial, radial and ulnar, interosseous, palmar arches and digital arteries. Imaging follows the same proximal-to-distal order.",
+     "durAr": 19.4,
+     "durEn": 16.8
+    },
+    {
+     "n": 16,
+     "img": "Finals/lecture-11/slide-16.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-16.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-16-en.mp3",
+     "titleEn": "Basic procedure",
+     "captionAr": "الإجراء الأساسي: ندخل الشريان بطريقة Seldinger، ونمشي الـ guidewire تحت الفلوروسكوبي، وندخل الكاتيتر ونوصلّه للوضع المطلوب، ونعمل run أولي، ونحقن الصبغة لإظهار الشجرة الشريانية، ونصوّر DSA في الـ projections المناسبة، ونعمل selective catheterization لو محتاجين.",
+     "captionEn": "The basic procedure: obtain arterial access using the Seldinger technique, advance the guidewire under fluoroscopy, introduce the catheter and position it in the appropriate proximal artery, perform a preliminary run, inject contrast to demonstrate the arterial tree, acquire DSA images in suitable projections, and catheterise selectively when needed.",
+     "durAr": 19.8,
+     "durEn": 22.4
+    },
+    {
+     "n": 17,
+     "img": "Finals/lecture-11/slide-17.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-17.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-17-en.mp3",
+     "titleEn": "Aortic arch projection",
+     "captionAr": "الـ aortic arch: الـ arch study بيتعمل في الغالب في LAO projection، وبيتسمى candy-cane view، عشان نفصل مناشئ الأوعية الكبيرة عن بعضها. الوضع ده مهم قبل أي selective catheterization للـ subclavian.",
+     "captionEn": "For the aortic arch an arch study is often performed in an LAO projection, sometimes called the candy-cane view, to separate the origins of the great vessels. It is usually done before selective catheterisation of the subclavian.",
+     "durAr": 14.7,
+     "durEn": 13.3
+    },
+    {
+     "n": 18,
+     "img": "Finals/lecture-11/slide-18.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-18.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-18-en.mp3",
+     "titleEn": "Normal forearm angiography",
+     "captionAr": "الصور دي بتوضح الساعد الطبيعي بعلامات AB للـ brachial، وAR للـ radial، وAU للـ ulnar، وAIC للـ anterior interosseous، وفي الصورة التانية بيبان الـ ACNM. المقارنة بين الوضعين بتساعد على فهم التفرع حول الكوع.",
+     "captionEn": "These images show normal forearm angiography labelled AB for brachial, AR for radial, AU for ulnar and AIC for anterior interosseous, with ACNM visible in the second image. Comparing the two views helps in understanding the branching around the elbow.",
+     "durAr": 20.4,
+     "durEn": 17.7
+    },
+    {
+     "n": 19,
+     "img": "Finals/lecture-11/slide-19.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-19.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-19-en.mp3",
+     "titleEn": "Forearm and hand anatomy with DSA",
+     "captionAr": "الشكل بيعرض أنانتومي الساعد واليد بالكامل جنب DSA حقيقية: radial وulnar وcommon وanterior وposterior interosseous، والـ recurrent branches، والـ palmar arches والشرايين الرقمية. الربط بين الرسم والصورة هو أهم مهارة في تقييم الفحص.",
+     "captionEn": "This figure pairs forearm and hand anatomy with real DSA: radial, ulnar, common, anterior and posterior interosseous arteries, the recurrent branches, the palmar arches and the digital arteries. Relating the drawing to the image is the core skill in reading the study.",
+     "durAr": 19.2,
+     "durEn": 18.8
+    },
+    {
+     "n": 20,
+     "img": "Finals/lecture-11/slide-20.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-20.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-20-en.mp3",
+     "titleEn": "Labelled hand angiogram",
+     "captionAr": "الـ angiogram دي لليد بعلامات للشرايين: digital arteries والـ common والـ proper، والـ superficial وdeep palmar arch، والـ metacarpal arteries، وradial وulnar، وartery of the thumb والـ radialis indicis. الأسماء هنا بالاسبانى في السلايد لكن المعنى واحد.",
+     "captionEn": "This hand angiogram labels the digital arteries, both common and proper, the superficial and deep palmar arches, the palmar metacarpal arteries, the radial and ulnar arteries, and the arteries of the thumb and index finger. The labels are in Spanish on the slide but the anatomy is the same.",
+     "durAr": 17.5,
+     "durEn": 17.7
+    },
+    {
+     "n": 21,
+     "img": "Finals/lecture-11/slide-21.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-21.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-21-en.mp3",
+     "titleEn": "AP projection",
+     "captionAr": "الـ AP projection هو الـ routine: المريض supine، والذراع ممدودة ومبعّدة بشكل مرتاح، والساعد supinated، والكف لأعلى، والصوابع مفرودة ومبعدة لما نقدر، والـ central ray عمودي على الديتكتور ومتمركز على المنطقة. بيوضح subclavian وaxillary وbrachial وradial وulnar والـ palmar arches والشرايين الرقمية.",
+     "captionEn": "The AP projection is the routine view: the patient is supine, the arm is extended and comfortably abducted, the forearm supinated, the palm upward, and the fingers extended and separated where possible, with the central ray perpendicular to the detector and centred on the region. It demonstrates the subclavian, axillary, brachial, radial and ulnar arteries, the palmar arches and the digital arteries.",
+     "durAr": 25.2,
+     "durEn": 25.9
+    },
+    {
+     "n": 22,
+     "img": "Finals/lecture-11/slide-22.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-22.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-22-en.mp3",
+     "titleEn": "Hand DSA with palmar arch",
+     "captionAr": "الـ DSA دي لليد وبتوضح radial وulnar وsuperficial palmar arch وcommon digital arteries. الـ superficial palmar arch غالبًا بيكمل من الـ ulnar، والـ deep arch من الـ radial، وده اللي بيفسّر ليه تقييم القوسين مهم قبل أي تدخل.",
+     "captionEn": "This hand DSA shows the radial and ulnar arteries, the superficial palmar arch and the common digital arteries. The superficial arch is usually completed mainly by the ulnar artery and the deep arch by the radial artery, which is why both arches are assessed before intervention.",
+     "durAr": 17.1,
+     "durEn": 18.0
+    },
+    {
+     "n": 23,
+     "img": "Finals/lecture-11/slide-23.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-23.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-23-en.mp3",
+     "titleEn": "Comparing two angiographic series",
+     "captionAr": "الصورتين دول بيقارنوا سلسلة تصوير كاملة: في (a) subclavian وaxillary وbrachial وradial وulnar، وفي (b) صورة تانية لنفس الطرف بتبين اختلاف التغذية والفروع. المقارنة بتفيد في تشخيص الانسدادات وتحديد الـ collaterals.",
+     "captionEn": "These images compare two full angiographic series: in (a) the subclavian, axillary, brachial, radial and ulnar arteries, and in (b) the same limb with a different supply pattern and branches. The comparison helps in diagnosing occlusions and identifying collaterals.",
+     "durAr": 17.5,
+     "durEn": 17.8
+    },
+    {
+     "n": 24,
+     "img": "Finals/lecture-11/slide-24.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-24.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-24-en.mp3",
+     "titleEn": "Lateral projection",
+     "captionAr": "الـ lateral projection: الذراع بتتظبط لتعطي lateral حقيقي للمنطقة، والكوع والرسغ بيتعدلوا حسب الحاجة من غير دوران غير ضروري. الفايدة إنه بيبين تراكب الأوعية والعلاقات الأنانتومية وبيساعد في تقييم بعض الحالات لما الـ AP مش كفاية.",
+     "captionEn": "For a lateral projection the arm is positioned to give a true lateral of the region, adjusting the elbow and wrist as needed without unnecessary rotation. It demonstrates vessel overlap and anatomical relationships and helps evaluate selected abnormalities when AP images are not enough.",
+     "durAr": 16.8,
+     "durEn": 19.0
+    },
+    {
+     "n": 25,
+     "img": "Finals/lecture-11/slide-25.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-25.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-25-en.mp3",
+     "titleEn": "Radial loop and ulnar sheath",
+     "captionAr": "الصورة دي لساعد فيه radial artery مع arterial loop، وanterior interosseous، وulnar artery، وulnar sheath. الـ sheath نفسه ممكن يعمل transient occlusion للشريان، وده سبب شائع لعدم ظهور شريان في الـ run.",
+     "captionEn": "This forearm image shows the radial artery with an arterial loop, the anterior interosseous artery, the ulnar artery and the ulnar sheath. The sheath itself can temporarily occlude the artery, a common reason for a vessel not opacifying on the run.",
+     "durAr": 14.3,
+     "durEn": 16.3
+    },
+    {
+     "n": 26,
+     "img": "Finals/lecture-11/slide-26.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-26.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-26-en.mp3",
+     "titleEn": "Forearm DSA series",
+     "captionAr": "السلسلة دي أربع لقطات DSA لنفس الساعد من مراحل مختلفة، وبتوضح إزاي التغير في الوضع أو التدخل بيغيّر شكل الأوعية. مراجعة السلسلة كوحدة أهم من الحكم على لقطة واحدة.",
+     "captionEn": "These four DSA panels show the same forearm at different stages. Reviewing the series as a whole matters more than judging a single frame, because position and intervention change how the vessels appear.",
+     "durAr": 12.9,
+     "durEn": 12.0
+    },
+    {
+     "n": 27,
+     "img": "Finals/lecture-11/slide-27.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-27.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-27-en.mp3",
+     "titleEn": "Normal forearm angiography",
+     "captionAr": "السلايد دي تكرار لصورة الساعد الطبيعي بعلامات AB وAR وAU وAIC، وهدفها تثبيت الأسماء قبل الانتقال للـ oblique والـ hand imaging.",
+     "captionEn": "This slide repeats the normal forearm angiogram labelled AB, AR, AU and AIC to reinforce the names before moving on to oblique and hand imaging.",
+     "durAr": 12.6,
+     "durEn": 10.7
+    },
+    {
+     "n": 28,
+     "img": "Finals/lecture-11/slide-28.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-28.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-28-en.mp3",
+     "titleEn": "Oblique projections",
+     "captionAr": "الـ oblique projections في الطرف العلوي مش ليها زاوية واحدة ثابتة، وبتتظبط حسب الوعاء اللي بنبحث عنه. الفكرة إنها تفصل الأوعية المتراكبة وتوضح منشأ فرع معين بشكل أوضح.",
+     "captionEn": "Oblique projections in the upper limb have no single fixed angle and are adjusted to the vessel being investigated. Their purpose is to separate overlapping arteries and show a specific origin more clearly.",
+     "durAr": 12.4,
+     "durEn": 12.0
+    },
+    {
+     "n": 29,
+     "img": "Finals/lecture-11/slide-29.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-29.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-29-en.mp3",
+     "titleEn": "Purpose of oblique projections",
+     "captionAr": "الغرض من الـ oblique: فصل الشرايين المتراكبة، وتحسين رؤية فروع معينة، وإظهار التضيق والدورة الجانبية ومنشأ الوعاء. الزاوية بتتعدل حسب الوعاء، ومفيش زاوية إلزامية واحدة لكل الفحوصات.",
+     "captionEn": "The purpose of oblique projections: separate overlapping arteries, improve visualisation of selected branches, and demonstrate stenosis, collateral circulation and vessel origin. The obliquity is adjusted per vessel, and there is no single mandatory angle for every upper limb angiogram.",
+     "durAr": 14.3,
+     "durEn": 17.5
+    },
+    {
+     "n": 30,
+     "img": "Finals/lecture-11/slide-30.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-30.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-30-en.mp3",
+     "titleEn": "Hand and digital angiography",
+     "captionAr": "تصوير اليد والشرايين الرقمية: الساعد مسنود، والرسغ في وضع neutral، والكف مسطح على الديتكتور، والصوابع مبعدة شوية لتقليل التراكب. الفحص بيوضح radial وulnar عند الرسغ والـ superficial وdeep palmar arch والشرايين الرقمية.",
+     "captionEn": "Hand and digital angiography: the forearm is supported, the wrist is neutral, the hand lies flat on the detector and the fingers are slightly separated to reduce superimposition. The study demonstrates the radial and ulnar arteries at the wrist, the superficial and deep palmar arches, and the common and proper digital arteries.",
+     "durAr": 18.5,
+     "durEn": 21.4
+    },
+    {
+     "n": 31,
+     "img": "Finals/lecture-11/slide-31.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-31.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-31-en.mp3",
+     "titleEn": "Hand DSA with palmar arch",
+     "captionAr": "الـ DSA دي لليد بعلامات radial وulnar وsuperficial palmar arch وcommon digital arteries. لازم نتأكد إن الصورة بتشمل الـ distal phalanges لو بنقيّم تغذية الشرايين الرقمية.",
+     "captionEn": "This hand DSA labels the radial and ulnar arteries, the superficial palmar arch and the common digital arteries. The study must include the distal phalanges when digital arterial supply is assessed.",
+     "durAr": 12.0,
+     "durEn": 12.5
+    },
+    {
+     "n": 32,
+     "img": "Finals/lecture-11/slide-32.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-32.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-32-en.mp3",
+     "titleEn": "Technical factors and DSA",
+     "captionAr": "العوامل التقنية في الـ DSA: التصوير الوعائي الرقمي كـ imaging mode، والـ AP في البداية مع views إضافية حسب الحاجة، والـ collimation على المنطقة المطلوبة، ومعدل الفريمات حسب سرعة التدفق والدواعي، والصبغة الـ non-ionic iodinated، والماجنيفيكيشن للأوعية الصغيرة بس، وتثبيت الذراع واليد، والفلوروسكوبي النبضي وتحسين الجرعة.",
+     "captionEn": "Technical factors for DSA: digital subtraction angiography as the imaging mode, AP first with additional views as required, collimation restricted to the region of interest, frame rate matched to arterial flow and clinical indication, non-ionic iodinated contrast, magnification used selectively for small vessels, the arm and hand immobilised, and pulsed fluoroscopy with dose optimisation.",
+     "durAr": 24.7,
+     "durEn": 27.4
+    },
+    {
+     "n": 33,
+     "img": "Finals/lecture-11/slide-33.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-33.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-33-en.mp3",
+     "titleEn": "Technologist responsibilities",
+     "captionAr": "مسؤوليات التكنولوجيست: وضع المريض الصحيح، والحفاظ على التعقيم، واختيار حقول التصوير المناسبة، وتجنب motion artifacts، وتنسيق التصوير مع حقن الصبغة، والتأكد من رؤية الشرايين البعيدة، والـ masking والـ subtraction الصح، وتطبيق مبادئ الحماية من الإشعاع، ومراقبة الجودة وتنبيه الراديولوجيست لو التغطية ناقصة.",
+     "captionEn": "Technologist responsibilities: correct patient positioning, maintaining sterility, selecting appropriate imaging fields, avoiding motion artefacts, coordinating acquisition with contrast injection, ensuring distal arteries are visualised, correct DSA masking and subtraction, applying radiation protection, and monitoring image quality and alerting the radiologist to incomplete coverage.",
+     "durAr": 22.9,
+     "durEn": 24.2
+    },
+    {
+     "n": 34,
+     "img": "Finals/lecture-11/slide-34.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-34.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-34-en.mp3",
+     "titleEn": "Post-angiography care",
+     "captionAr": "الرعاية بعد الفحص أساسية لمنع النزيف والـ hematoma وإصابة الشريان والجلطات ومضاعفات الصبغة. السلايدات الجاية بتفصّل الرعاية الفورية والمضاعفات المحتملة.",
+     "captionEn": "Post-procedure care is essential to prevent bleeding, haematoma, arterial injury, thrombosis and contrast-related complications. The following slides detail immediate care and the possible complications.",
+     "durAr": 13.4,
+     "durEn": 13.3
+    },
+    {
+     "n": 35,
+     "img": "Finals/lecture-11/slide-35.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-35.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-35-en.mp3",
+     "titleEn": "After-care following the study",
+     "captionAr": "قسم الرعاية بعد تصوير الطرف العلوي: بنتكلم عن الرعاية الفورية بعد سحب الكاتيتر، ومراقبة مكان الدخول، وتقييم الدورة البعيدة، والمضاعفات المحلية والمتعلقة بالصبغة.",
+     "captionEn": "This section covers after-care following upper limb angiography: immediate care after catheter removal, monitoring the puncture site, assessing distal circulation, and the local and contrast-related complications.",
+     "durAr": 13.8,
+     "durEn": 13.7
+    },
+    {
+     "n": 36,
+     "img": "Finals/lecture-11/slide-36.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-36.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-36-en.mp3",
+     "titleEn": "Immediate post-procedure care",
+     "captionAr": "بعد سحب الكاتيتر فورًا: نتأكد إن الكاتيتر والـ guidewire اتسحبوا بالكامل، ونعمل hemostasis مناسب حسب مكان الدخول بالضغط اليدوي أو جهاز ضغط معتمد، ونفحص مكان الدخول للنزيف أو الـ hematoma، ونقيّم الدورة البعيدة ونقارنها بما قبل الفحص، ونراقب العلامات الحيوية والحالة العامة، ونوثّق الإجراء ومكان الدخول وأي مضاعفات.",
+     "captionEn": "Immediately after catheter removal: confirm the catheter and guidewire are completely removed, apply arterial haemostasis appropriate to the access site using manual compression or an approved compression device, inspect the puncture site for bleeding or haematoma, assess distal circulation and compare with the pre-procedure examination, monitor vital signs and general condition, and document the procedure, access site and any complications.",
+     "durAr": 23.8,
+     "durEn": 27.2
+    },
+    {
+     "n": 37,
+     "img": "Finals/lecture-11/slide-37.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-37.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-37-en.mp3",
+     "titleEn": "Monitoring the puncture site",
+     "captionAr": "مراقبة مكان الدخول جزء أساسي من الرعاية، خصوصًا في الـ radial وbrachial access لأن المضاعفات المحلية فيه أكتر. المراقبة بتكمل في فترة ما بعد الفحص وبتتوثق.",
+     "captionEn": "Monitoring the puncture site is a core part of after-care, particularly for radial and brachial access where local complications are more common. Monitoring continues through the post-procedure period and is documented.",
+     "durAr": 12.4,
+     "durEn": 12.7
+    },
+    {
+     "n": 38,
+     "img": "Finals/lecture-11/slide-38.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-38.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-38-en.mp3",
+     "titleEn": "What to observe",
+     "captionAr": "نراقب: نزيف نشط، أو تكوّن hematoma، أو تورم حول مكان الدخول، أو كدمات وecchymosis، أو ألم وحساسية، وعلامات عدوى في المتابعة بعد كده. أي تورم متزايد محتاج تقييم عاجل.",
+     "captionEn": "Observe for active bleeding, haematoma formation, swelling around the puncture site, bruising or ecchymosis, pain or tenderness, and signs of infection on later follow-up. An expanding swelling needs urgent assessment.",
+     "durAr": 16.5,
+     "durEn": 15.0
+    },
+    {
+     "n": 39,
+     "img": "Finals/lecture-11/slide-39.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-39.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-39-en.mp3",
+     "titleEn": "Assessing distal circulation",
+     "captionAr": "تقييم الدورة البعيدة مهم بشكل خاص بعد تصوير الطرف العلوي، لأن أي تغير في النبض أو اللون أو الإحساس معناه إن فيه مشكلة وعائية محتاجة تدخل.",
+     "captionEn": "Assessment of distal circulation is particularly important after upper limb angiography, because any change in pulse, colour or sensation means a vascular problem that needs attention.",
+     "durAr": 11.8,
+     "durEn": 11.5
+    },
+    {
+     "n": 40,
+     "img": "Finals/lecture-11/slide-40.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-40.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-40-en.mp3",
+     "titleEn": "Distal circulation findings",
+     "captionAr": "الجدول بيقارن الطبيعي وغير الطبيعي: لون الجلد وردي مقابل شاحب أو مزرق، ودرجة الحرارة دافي مقابل بارد، وcapillary refill ثانيتين أو أقل مقابل متأخر، ونبض radial وulnar محسوس مقابل ضعيف أو غايب، والإحساس طبيعي مقابل تنميل، والحركة طبيعية مقابل ضعف.",
+     "captionEn": "This table compares normal with abnormal findings: skin colour pink versus pale, blue or cyanotic; temperature warm versus cold; capillary refill about two seconds or less versus delayed; radial and ulnar pulses palpable when appropriate versus weak or absent; sensation normal versus numbness or tingling; and finger movement normal versus weakness.",
+     "durAr": 22.3,
+     "durEn": 28.1
+    },
+    {
+     "n": 41,
+     "img": "Finals/lecture-11/slide-41.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-41.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-41-en.mp3",
+     "titleEn": "Neurological and vascular assessment",
+     "captionAr": "اللوحة دي أداة تقييم كاملة: فحص حركي للأعصاب median وulnar وradial وAIN وPIN بدرجات intact أو reduced أو absent، وفحص حسي لكل عصب، وتقييم وعائي لحرارة اليد ولونها وزمن الـ capillary refill والنبض. التقييم ده بيتسجل قبل وبعد الفحص للمقارنة.",
+     "captionEn": "This chart is a full assessment tool: motor testing of the median, ulnar, radial, anterior interosseous and posterior interosseous nerves graded intact, reduced or absent; sensory testing for each nerve; and vascular assessment of hand temperature, colour, capillary refill time and radial pulse. It is recorded before and after the procedure for comparison.",
+     "durAr": 22.0,
+     "durEn": 24.8
+    },
+    {
+     "n": 42,
+     "img": "Finals/lecture-11/slide-42.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-42.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-42-en.mp3",
+     "titleEn": "Complications",
+     "captionAr": "مضاعفات تصوير الطرف العلوي التقليدي: مضاعفات وعائية محلية زي hematoma شديد بعد radial catheterization، وتكوّن pseudoaneurysm، وجلطة شريانية، وdissection، وvasospasm، بالإضافة لمضاعفات الصبغة.",
+     "captionEn": "Complications of conventional upper limb angiography include local vascular complications such as severe haematoma after radial catheterisation, pseudoaneurysm, arterial thrombosis, dissection and vasospasm, together with contrast-related complications.",
+     "durAr": 17.0,
+     "durEn": 16.7
+    },
+    {
+     "n": 43,
+     "img": "Finals/lecture-11/slide-43.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-43.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-43-en.mp3",
+     "titleEn": "Post-procedure bruising",
+     "captionAr": "الصورة دي لساعد بعد الفحص وفيه كدمات واسعة حول مكان الدخول. الـ bruising والـ ecchymosis من المضاعفات المحلية المتوقعة، وبتتقيّم بحجمها وامتدادها وبوجود تورم نابض أو تغير في الدورة البعيدة.",
+     "captionEn": "This photograph shows a forearm after the procedure with extensive bruising around the access site. Bruising and ecchymosis are expected local complications and are assessed by size and extent, and by the presence of a pulsatile swelling or a change in distal circulation.",
+     "durAr": 14.2,
+     "durEn": 16.4
+    },
+    {
+     "n": 44,
+     "img": "Finals/lecture-11/slide-44.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-44.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-44-en.mp3",
+     "titleEn": "Pseudoaneurysm",
+     "captionAr": "الـ pseudoaneurysm: تسريب دم من عيب في جدار الشريان بيكوّن كيس متصل بالشريان. العلامات: تورم نابض وألم وأحيانًا bruit، والتشخيص بالدوبلر، والعلاج بيعتمد على الحجم والأعراض والأنانتومي، وممكن يكون ضغط موجّه بالموجات أو حقن thrombin أو تدخل.",
+     "captionEn": "Pseudoaneurysm: blood leaks through an arterial wall defect and forms a sac communicating with the artery. Signs are a pulsatile swelling, pain and sometimes a bruit; diagnosis is by Doppler ultrasound; and management depends on size, symptoms and anatomy, and may include ultrasound-guided compression, thrombin injection or intervention.",
+     "durAr": 19.4,
+     "durEn": 22.3
+    },
+    {
+     "n": 45,
+     "img": "Finals/lecture-11/slide-45.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-45.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-45-en.mp3",
+     "titleEn": "Thrombosis, dissection and vasospasm",
+     "captionAr": "الجلطة الشريانية: thrombus جوه الشريان ممكن يسد التدفق البعيد، وعلاماتها ألم ويد باردة وشحوب ونبض ضعيف أو غايب، ومحتاجة تقييم وعائي عاجل. الـ dissection: انفصال طبقات جدار الشريان بسبب الكاتيتر أو الـ guidewire، وبيبان كـ intimal flap أو double lumen أو صبغة جوه الجدار. الـ vasospasm: تضيق مؤقت بسبب انقباض العضلة الملساء، وبيبان كقطعة متضيقة ناعمة وبيروح مع الوقت أو بالعلاج.",
+     "captionEn": "Arterial thrombosis is thrombus within the artery that may obstruct distal flow, with pain, a cold hand, pallor and a weak or absent pulse, requiring urgent vascular assessment. Dissection is separation of the arterial wall layers from catheter or guidewire injury, seen as an intimal flap, double lumen or contrast tracking within the wall. Vasospasm is temporary smooth muscle contraction causing smooth narrowing that resolves with time or treatment.",
+     "durAr": 28.4,
+     "durEn": 30.5
+    },
+    {
+     "n": 46,
+     "img": "Finals/lecture-11/slide-46.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-46.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-46-en.mp3",
+     "titleEn": "Occlusion patterns and dissection",
+     "captionAr": "الشكل ده بيلخص أنماط في تصوير الساعد: انسداد مزمن في الـ radial، وانسداد مؤقت في الـ ulnar بسبب الـ sheath، وتدفق من الـ palmar arch عبر الـ anterior interosseous. وجنبه رسم للـ arterial dissection: تمزق صغير في الـ intima بيعمل flap وبيسمح بمرور الدم خلفه وتكوين false lumen.",
+     "captionEn": "This figure summarises patterns in forearm angiography: chronic radial artery occlusion, temporary occlusion of the ulnar artery by the sheath, and flow from the palmar arch through the anterior interosseous artery. Beside it is a diagram of arterial dissection, where a small intimal tear creates a flap and blood flows behind it to form a false lumen.",
+     "durAr": 19.8,
+     "durEn": 21.7
+    },
+    {
+     "n": 47,
+     "img": "Finals/lecture-11/slide-47.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-47.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-47-en.mp3",
+     "titleEn": "Contrast-related complications",
+     "captionAr": "مضاعفات الصبغة: تفاعل خفيف زي غثيان وقيء وحكة وأرتيكاريا، وتفاعل متوسط زي أرتيكاريا عامة أو تورم بالوجه أو bronchospasm، وتفاعل شديد زي انسداد مجرى الهواء أو هبوط الضغط أو anaphylaxis، بالإضافة لـ contrast-associated acute kidney injury والـ extravasation لو الحقن كان وريدي طرفي.",
+     "captionEn": "Contrast-related complications: mild reactions such as nausea, vomiting, itching or urticaria; moderate allergic-like reactions such as generalised urticaria, facial swelling or bronchospasm; and severe reactions such as airway compromise, hypotension or anaphylaxis, plus contrast-associated acute kidney injury and extravasation with peripheral intravenous injection.",
+     "durAr": 26.0,
+     "durEn": 25.7
+    },
+    {
+     "n": 48,
+     "img": "Finals/lecture-11/slide-48.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-48.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-48-en.mp3",
+     "titleEn": "Subclavian angiography",
+     "captionAr": "تصوير الـ subclavian: الـ AP projection هو الشائع، والكاتيتر بيتحط في الـ proximal subclavian، والـ DSA بتوضح subclavian وvertebral وinternal thoracic وفروع thyrocervical والانتقال للـ axillary.",
+     "captionEn": "Subclavian angiography: an AP projection is commonly used, with the catheter in the proximal subclavian artery, and DSA demonstrates the subclavian, vertebral and internal thoracic arteries, the thyrocervical branches and the transition into the axillary artery.",
+     "durAr": 14.7,
+     "durEn": 18.3
+    },
+    {
+     "n": 49,
+     "img": "Finals/lecture-11/slide-49.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-49.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-49-en.mp3",
+     "titleEn": "Axillary and brachial angiography",
+     "captionAr": "تصوير الـ axillary والـ brachial: للـ axillary الذراع في وضع neutral أو مبعّد شوية، وللـ brachial والساعد الساعد على arm board والكف لأعلى والصوابع مبعدة، وده بيمنع تراكب الأوعية. الـ projection عادة AP أو PA، وipsilateral oblique بيساعد في فصل radial وulnar وinterosseous.",
+     "captionEn": "Axillary and brachial angiography: for the axillary artery the arm is neutral or slightly abducted, and for brachial and forearm imaging the forearm rests on an arm board with the palm upward and fingers separated, which prevents vessel overlap. The projection is usually AP or PA, and an ipsilateral oblique helps separate the radial, ulnar and interosseous vessels.",
+     "durAr": 23.9,
+     "durEn": 23.3
+    },
+    {
+     "n": 50,
+     "img": "Finals/lecture-11/slide-50.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-50.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-50-en.mp3",
+     "titleEn": "Forearm angiography",
+     "captionAr": "تصوير الساعد: الـ brachial بيتقسم قريب من الكوع لـ radial وulnar، والـ common interosseous بيطلع عادة من الـ proximal ulnar وبيتقسم لـ anterior وposterior interosseous. الـ angiogram المعلَّمة بتوضح radial وulnar والفروع الـ interosseous.",
+     "captionEn": "Forearm angiography: the brachial artery divides near the elbow into the radial and ulnar arteries, and the common interosseous usually arises from the proximal ulnar artery and divides into anterior and posterior interosseous arteries. The labelled angiogram shows the radial, ulnar and interosseous branches.",
+     "durAr": 18.2,
+     "durEn": 19.9
+    },
+    {
+     "n": 51,
+     "img": "Finals/lecture-11/slide-51.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-51.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-51-en.mp3",
+     "titleEn": "Hand angiography",
+     "captionAr": "تصوير اليد: الكف لأعلى والصوابع مبعدة، والفحص لازم يشمل الـ distal phalanges لما بنقيّم تغذية الشرايين الرقمية. الـ positioning الصح هو اللي بيمنع التراكب ويخلي الأوعية الصغيرة واضحة.",
+     "captionEn": "Hand angiography: the hand is positioned palm up with the fingers separated, and the study should include the distal phalanges when digital arterial supply is assessed. Correct positioning prevents overlap and keeps the small vessels visible.",
+     "durAr": 12.3,
+     "durEn": 15.2
+    },
+    {
+     "n": 52,
+     "img": "Finals/lecture-11/slide-52.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-52.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-52-en.mp3",
+     "titleEn": "Stepped DSA technique",
+     "captionAr": "الـ stepped DSA طريقة سهلة لتذكّر الفحص على ست خطوات: subclavian وحقل الكتف، ثم axillary من الكتف للذراع القريب، ثم axillary وbrachial من منتصف الذراع للكوع، ثم distal brachial من الكوع لمنتصف الساعد، ثم brachial وforearm من منتصف الساعد للرسغ، وأخيرًا من الرسغ لأطراف الصوابع.",
+     "captionEn": "Stepped DSA is an easy way to remember the examination in six steps: subclavian with the shoulder field, axillary from shoulder to proximal arm, axillary and brachial from mid-arm to elbow, distal brachial from elbow to mid-forearm, brachial and forearm from mid-forearm to wrist, and forearm to wrist and fingertips.",
+     "durAr": 22.3,
+     "durEn": 23.3
+    },
+    {
+     "n": 53,
+     "img": "Finals/lecture-11/slide-53.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-53.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-53-en.mp3",
+     "titleEn": "Projection terms: AP and LAO",
+     "captionAr": "مصطلحات الـ projection: الـ AP يعني الـ C-arm فوق المريض مباشرة والشعاع من الأمام للخلف بدون دوران، والـ LAO يعني دوران الـ C-arm ناحية شمال المريض، عادة في حدود 30 لـ 45 درجة. السلايد دي مأخوذة من قسم الشرايين التاجية، فالأمثلة فيها coronary، لكن تعريف الزوايا هو اللي يهمنا هنا.",
+     "captionEn": "Projection terminology: AP means the C-arm is directly above the patient with the beam travelling front to back and no rotation, and LAO means the C-arm rotates toward the patient's left, commonly around 30 to 45 degrees. This slide was carried over from the coronary section, so its examples are coronary, but the angle definitions are what matter here.",
+     "durAr": 23.9,
+     "durEn": 24.1
+    },
+    {
+     "n": 54,
+     "img": "Finals/lecture-11/slide-54.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-54.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-54-en.mp3",
+     "titleEn": "RAO and cranial",
+     "captionAr": "الـ RAO: الـ C-arm بيدور ناحية يمين المريض، عادة 30 لـ 45 درجة. والـ cranial: الـ C-arm بيتمايل ناحية راس المريض وبيتستخدم غالبًا مع RAO أو LAO. تسمية الزوايا دي بتتستخدم في كل الفحوصات الوعائية لتوصيل الوضع المطلوب.",
+     "captionEn": "RAO means the C-arm rotates toward the patient's right, commonly around 30 to 45 degrees. Cranial means the C-arm is angled toward the patient's head and is often combined with RAO or LAO. This angle vocabulary is used across vascular work to communicate the requested position.",
+     "durAr": 18.0,
+     "durEn": 18.8
+    },
+    {
+     "n": 55,
+     "img": "Finals/lecture-11/slide-55.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-55.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-55-en.mp3",
+     "titleEn": "Caudal and lateral",
+     "captionAr": "الـ caudal: الـ C-arm بيتمايل ناحية رجلين المريض، وبيتستخدم مع RAO أو LAO. والـ lateral: وضع حوالي 90 درجة وبييدي رؤية جانبية. زي السلايد اللي قبلها، الأمثلة coronary لكن المصطلح نفسه هو المستخدم في غرفة القسطرة.",
+     "captionEn": "Caudal means the C-arm is angled toward the patient's feet, often combined with RAO or LAO. Lateral is approximately 90 degrees and gives a side-on view. As on the previous slides the examples are coronary, but the terminology is the same one used in the angiography room.",
+     "durAr": 18.2,
+     "durEn": 17.8
+    },
+    {
+     "n": 56,
+     "img": "Finals/lecture-11/slide-56.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-56.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-56-en.mp3",
+     "titleEn": "C-arm orientation",
+     "captionAr": "الشكل ده بيوضح الـ orientation بشكل عملي: علاقة الـ RAO والـ LAO بدوران الـ C-arm حول المريض، والفرق بين cranial وcaudal في الميل، ووضع الـ lateral عند 90 درجة. فهم الاتجاهات دي بيخلي التكنولوجيست ينفّذ الـ projection المطلوب بسرعة.",
+     "captionEn": "This diagram shows orientation in practice: how RAO and LAO relate to rotation of the C-arm around the patient, how cranial and caudal describe tilt, and lateral at 90 degrees. Understanding these directions lets the technologist deliver the requested projection quickly.",
+     "durAr": 17.6,
+     "durEn": 18.4
+    },
+    {
+     "n": 57,
+     "img": "Finals/lecture-11/slide-57.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-57.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-57-en.mp3",
+     "titleEn": "Digital arteries of the hand",
+     "captionAr": "الشكل ده بيقارن الـ DSA للشرايين الرقمية مع رسم توضيحي: proper digital وcommon digital والـ ulnar digital للصبع الصغير، والـ radial digital للصبع السبابة، والـ deep branch من ulnar والـ dorsal branch من radial. المقارنة دي بتوضح إن كل صبع ليه تغذية مزدوجة غالبًا.",
+     "captionEn": "This figure compares hand DSA with an anatomical drawing: the proper and common digital arteries, the ulnar digital artery of the little finger, the radial digital artery of the index finger, and the deep branch of the ulnar artery with the dorsal branch of the radial artery. Most digits have a dual supply.",
+     "durAr": 20.0,
+     "durEn": 19.0
+    },
+    {
+     "n": 58,
+     "img": "Finals/lecture-11/slide-58.jpg",
+     "audioAr": "Finals/lecture-11/audio/slide-58.mp3",
+     "audioEn": "Finals/lecture-11/audio/slide-58-en.mp3",
+     "titleEn": "Forearm anatomy and angiograms",
+     "captionAr": "الشكل ده بيوضح أنانتومي الساعد والعلاقة بالعضلات: brachial وradial وulnar وinterosseous والـ deep وsuperficial palmar arch، وجنبه angiograms بعلامات لأرقام على الأوعية. الهدف إنك تربط موقع الشريان بالعضلات اللي حواليه وأثره على الوضع في التصوير.",
+     "captionEn": "This figure shows forearm anatomy in relation to the muscles: the brachial, radial, ulnar and interosseous arteries and the deep and superficial palmar arches, with labelled angiograms beside it. The aim is to relate each artery to the muscles around it and to how the limb is positioned for imaging.",
+     "durAr": 18.6,
+     "durEn": 19.2
+    }
+   ],
+   "quiz": [
+    {
+     "tag": "Anatomy",
+     "q": "At which landmark does the subclavian artery become the axillary artery?",
+     "opts": [
+      "Inferior border of teres major",
+      "Lateral border of the first rib",
+      "Cubital fossa",
+      "Aortic arch"
+     ],
+     "a": 1,
+     "ex": "The subclavian artery becomes the axillary artery at the lateral border of the first rib, and the axillary becomes the brachial artery at the inferior border of teres major."
+    },
+    {
+     "tag": "Anatomy",
+     "q": "The brachial artery terminates as which two arteries?",
+     "opts": [
+      "Radial and ulnar",
+      "Anterior and posterior interosseous",
+      "Radial and interosseous",
+      "Ulnar and common interosseous"
+     ],
+     "a": 0,
+     "ex": "The brachial artery ends in the cubital fossa by dividing into the radial and ulnar arteries. The common interosseous arises from the ulnar artery."
+    },
+    {
+     "tag": "Anatomy",
+     "q": "The common interosseous artery usually arises from which vessel?",
+     "opts": [
+      "Radial artery",
+      "Proximal ulnar artery",
+      "Brachial artery",
+      "Deep palmar arch"
+     ],
+     "a": 1,
+     "ex": "The common interosseous usually arises from the proximal ulnar artery and divides into anterior and posterior interosseous arteries."
+    },
+    {
+     "tag": "Anatomy",
+     "q": "Which artery completes the superficial palmar arch in most hands?",
+     "opts": [
+      "Radial artery",
+      "Ulnar artery",
+      "Anterior interosseous",
+      "Princeps pollicis"
+     ],
+     "a": 1,
+     "ex": "The superficial palmar arch is usually completed mainly by the ulnar artery, while the deep palmar arch is completed mainly by the radial artery."
+    },
+    {
+     "tag": "Indications",
+     "q": "Which situation makes catheter angiography more valuable than CTA or MRA?",
+     "opts": [
+      "Routine screening of a young patient",
+      "Planning and performing an intervention",
+      "A patient who refuses imaging",
+      "Follow-up of a healed fracture"
+     ],
+     "a": 1,
+     "ex": "Catheter angiography remains valuable when intervention, acute ischaemia, trauma, dialysis access problems, vasculitis or detailed distal vessel assessment is required."
+    },
+    {
+     "tag": "Indications",
+     "q": "Which of these is a listed indication for upper limb angiography?",
+     "opts": [
+      "Dialysis fistula assessment",
+      "Carpal tunnel syndrome",
+      "Rotator cuff tear",
+      "Dupuytren contracture"
+     ],
+     "a": 0,
+     "ex": "Dialysis fistula assessment is a listed indication, along with occlusive disease, ischaemia, trauma, aneurysms, AVMs and thoracic outlet compression."
+    },
+    {
+     "tag": "Positioning",
+     "q": "How is the hand positioned for standard upper limb angiography?",
+     "opts": [
+      "Palm down with fingers together",
+      "Palm up with fingers gently separated",
+      "Clenched fist",
+      "Hand hanging off the table"
+     ],
+     "a": 1,
+     "ex": "The palm faces upward with the fingers gently separated, and excessive pressure over the hand is avoided so small digital vessels are not compressed."
+    },
+    {
+     "tag": "Positioning",
+     "q": "Why should the extremity be kept warm during hand angiography?",
+     "opts": [
+      "To speed contrast clearance",
+      "To avoid vasospasm and help small digital vessels fill",
+      "To reduce radiation dose",
+      "To prevent motion artefact"
+     ],
+     "a": 1,
+     "ex": "Keeping the extremity warm helps small digital vessels fill and reduces vasospasm, which can mimic or hide disease."
+    },
+    {
+     "tag": "Procedure",
+     "q": "Why is a complete diagnostic study performed from proximal to distal?",
+     "opts": [
+      "To save contrast",
+      "Because anatomical variants could otherwise be missed",
+      "To reduce the number of images",
+      "Because distal vessels fill first"
+     ],
+     "a": 1,
+     "ex": "Imaging proximal to distal matters because anatomical variants can otherwise be missed, and selective catheterisation depends on knowing the proximal anatomy."
+    },
+    {
+     "tag": "Procedure",
+     "q": "What is the candy-cane view used for?",
+     "opts": [
+      "Separating the great vessel origins at the aortic arch",
+      "Showing the digital arteries",
+      "Opening the palmar arch",
+      "Demonstrating the ulnar sheath"
+     ],
+     "a": 0,
+     "ex": "The arch study in LAO, sometimes called the candy-cane view, separates the origins of the great vessels before selective catheterisation."
+    },
+    {
+     "tag": "Technique",
+     "q": "Which projection is routinely used first for upper limb angiography?",
+     "opts": [
+      "Lateral",
+      "AP",
+      "Steep LAO",
+      "Caudal"
+     ],
+     "a": 1,
+     "ex": "AP is the routine projection, with lateral and oblique views added when needed to separate overlapping vessels or localise a lesion."
+    },
+    {
+     "tag": "Technique",
+     "q": "What is the purpose of an oblique projection in the forearm?",
+     "opts": [
+      "To increase magnification",
+      "To separate the radial, ulnar and interosseous vessels",
+      "To reduce contrast volume",
+      "To show the aortic arch"
+     ],
+     "a": 1,
+     "ex": "Oblique projections separate overlapping arteries such as the radial, ulnar and interosseous vessels. There is no single mandatory angle; it is adjusted to the vessel studied."
+    },
+    {
+     "tag": "Complications",
+     "q": "A pulsatile swelling with a bruit develops at the puncture site after the procedure. What is the likely diagnosis?",
+     "opts": [
+      "Haematoma",
+      "Pseudoaneurysm",
+      "Vasospasm",
+      "Contrast extravasation"
+     ],
+     "a": 1,
+     "ex": "A pulsatile swelling with a bruit suggests a pseudoaneurysm, a sac communicating with the artery through a wall defect, diagnosed with Doppler ultrasound."
+    },
+    {
+     "tag": "Complications",
+     "q": "Which finding indicates arterial thrombosis after upper limb angiography?",
+     "opts": [
+      "Warm pink hand with bounding pulse",
+      "Painful cold pale hand with weak or absent pulse",
+      "Localised bruising only",
+      "Delayed capillary refill with a strong pulse"
+     ],
+     "a": 1,
+     "ex": "Arterial thrombosis presents with pain, a cold hand, pallor and a weak or absent pulse, and needs urgent vascular assessment."
+    },
+    {
+     "tag": "Aftercare",
+     "q": "Which action belongs to immediate post-procedure care after catheter removal?",
+     "opts": [
+      "Discharge the patient without inspection",
+      "Compare distal circulation with the pre-procedure examination",
+      "Remove the dressing after 24 hours",
+      "Repeat the angiogram"
+     ],
+     "a": 1,
+     "ex": "After catheter removal, apply haemostasis, inspect the puncture site, compare distal circulation with the pre-procedure findings, monitor vital signs and document the procedure."
+    }
+   ],
+   "partLecture": 7,
+   "part": null,
+   "label": "7",
+   "kickerEn": "Lecture 7",
+   "kickerAr": "المحاضرة ٧"
+  },
+  {
+   "n": 12,
+   "status": "ready",
+   "titleAr": "المحاضرة ٨: تصوير الشرايين المساريقية التقليدي",
+   "titleEn": "Lecture 8 — Conventional mesenteric angiography",
+   "source": "Conventional Mesenteric Angiography.doc",
+   "rangeAr": "سلايدات ١–٢٦",
+   "rangeEn": "Slides 1–26",
+   "summaryAr": "تصوير الشرايين المساريقية: أنانتومي الأمعاء والمسارات الجانبية، الدواعي والتجهيز والأجهزة، الـ projections، خطوات الفحص، الـ DSA، المضاعفات والحماية من الإشعاع.",
+   "summaryEn": "Mesenteric angiography: bowel arterial anatomy and collaterals, indications, preparation and equipment, projections, procedure steps, DSA, complications and radiation safety.",
+   "objectivesAr": [
+    "أنانتومي celiac وSMA وIMA والمسارات الجانبية.",
+    "الدواعي وتجهيز المريض والأجهزة.",
+    "الـ projections وخطوات الفحص الخمسة.",
+    "الـ DSA والمراحل ومعدلات الحقن.",
+    "المضاعفات والحماية من الإشعاع والرعاية بعد الإجراء."
+   ],
+   "objectivesEn": [
+    "Know the celiac, SMA and IMA anatomy and collaterals.",
+    "State the indications, preparation and equipment.",
+    "Use the projections and the five procedure steps.",
+    "Handle DSA phases and injection rates.",
+    "Manage complications, radiation safety and after-care."
+   ],
+   "slides": [
+    {
+     "n": 1,
+     "img": "Finals/lecture-12/slide-01.jpg",
+     "audioAr": "Finals/lecture-12/audio/slide-01.mp3",
+     "audioEn": "Finals/lecture-12/audio/slide-01-en.mp3",
+     "titleEn": "Conventional mesenteric angiography",
+     "captionAr": "المحاضرة دي دليل عملي لتصوير الشرايين المساريقية التقليدي للتكنولوجيست. الفحص ده catheter angiography بالفلوروسكوبي لتقييم التغذية الشريانية للأمعاء وتشخيص أو علاج حالات زي نزيف الجهاز الهضمي ونقص التروية المساريقي والـ aneurysms والـ pseudoaneurysms والتشوهات الوعائية. الدليل بيغطي الأنانتومي وتجهيز المريض والأجهزة والتقنيات والـ views وجودة الصورة والمضاعفات من منظور التكنولوجيست، وأول حاجة نفهمها هي الأنظمة الشريانية المساريقية التلاتة.",
+     "captionEn": "This lecture is a practical guide to conventional mesenteric angiography for radiology and interventional radiology technologists. It is a fluoroscopy-guided catheter angiographic study of the arterial supply of the bowel, used to diagnose or treat conditions such as gastrointestinal bleeding, mesenteric ischaemia, aneurysms, pseudoaneurysms and vascular abnormalities. The guide covers anatomy, patient preparation, equipment, technique, angiographic views, image acquisition and complications from the technologist's perspective, and the first thing to understand is the three major mesenteric arterial systems.",
+     "durAr": 33.6,
+     "durEn": 39.0
+    },
+    {
+     "n": 2,
+     "img": "Finals/lecture-12/slide-02.jpg",
+     "audioAr": "Finals/lecture-12/audio/slide-02.mp3",
+     "audioEn": "Finals/lecture-12/audio/slide-02-en.mp3",
+     "titleEn": "Celiac trunk",
+     "captionAr": "الـ celiac trunk بيطلع من السطح الأمامي للأورطي البطني عند T12 لـ L1 تقريبًا، وبيغذي الـ foregut: المعدة والكبد والطحال والبنكرياس والاثني عشر القريب. فروعه الرئيسية تلاتة: left gastric وsplenic وcommon hepatic، والسلايد الجاية بتكمل فروع الـ common hepatic.",
+     "captionEn": "The celiac trunk arises from the anterior surface of the abdominal aorta at about T12 to L1 and supplies the foregut: stomach, liver, spleen, pancreas and proximal duodenum. Its main branches are the left gastric, splenic and common hepatic arteries, and the next slide continues the branches of the common hepatic artery.",
+     "durAr": 20.9,
+     "durEn": 20.4
+    },
+    {
+     "n": 3,
+     "img": "Finals/lecture-12/slide-03.jpg",
+     "audioAr": "Finals/lecture-12/audio/slide-03.mp3",
+     "audioEn": "Finals/lecture-12/audio/slide-03-en.mp3",
+     "titleEn": "Celiac branches and the SMA",
+     "captionAr": "فروع الـ celiac trunk: الـ left gastric والـ splenic والـ common hepatic، والـ common hepatic بيدي gastroduodenal artery وproper hepatic وright وleft hepatic. والـ superior mesenteric artery بيطلع من الأورطي البطني الأمامي عند L1 تحت الـ celiac بشوية، وبيغذي الـ midgut: معظم الأمعاء الدقيقة والثلثين القريبين من القولون المستعرض. وأهم فروعه: inferior pancreaticoduodenal للبنكرياس والاثني عشر، وjejunal arteries للصائم، وileal arteries للفائفي.",
+     "captionEn": "Celiac trunk branches are the left gastric, splenic and common hepatic arteries, and the common hepatic gives the gastroduodenal artery, the proper hepatic artery and the right and left hepatic arteries. The superior mesenteric artery arises from the anterior abdominal aorta at about L1, just below the celiac trunk, and supplies the midgut, including most of the small intestine and the proximal two thirds of the transverse colon. Its important branches are the inferior pancreaticoduodenal to the pancreatic head and duodenum, the jejunal arteries and the ileal arteries.",
+     "durAr": 32.5,
+     "durEn": 34.8
+    },
+    {
+     "n": 4,
+     "img": "Finals/lecture-12/slide-04.jpg",
+     "audioAr": "Finals/lecture-12/audio/slide-04.mp3",
+     "audioEn": "Finals/lecture-12/audio/slide-04-en.mp3",
+     "titleEn": "SMA branches, IMA and collaterals",
+     "captionAr": "تكملة فروع الـ SMA: middle colic للقولون المستعرض، وright colic للقولون الصاعد، وileocolic للفائفي الطرفي والأعور والزائدة. وميزة أنانتومية مهمة إن الـ SMA بيتواصل مع الـ celiac عن طريق الـ pancreaticoduodenal arcade، ومع الـ IMA عن طريق marginal artery of Drummond ومسارات جانبية تانية. والـ IMA بيطلع من الأورطي الأمامي عند L3 تقريبًا وبيغذي الـ hindgut: الثلث البعيد من القولون المستعرض والنازل والسيني والمستقيم العلوي، وفروعه left colic وsigmoid arteries وsuperior rectal. والمسارات الجانبية: pancreaticoduodenal arcade بين celiac وSMA، وmarginal artery of Drummond بين SMA وIMA.",
+     "captionEn": "The remaining SMA branches are the middle colic to the transverse colon, the right colic to the ascending colon, and the ileocolic to the terminal ileum, caecum and appendix. An important anatomical feature is that the SMA communicates with the celiac circulation through the pancreaticoduodenal arcade and with the IMA through the marginal artery of Drummond and other collaterals. The inferior mesenteric artery arises from the anterior abdominal aorta at about L3 and supplies the hindgut: the distal third of the transverse colon, descending colon, sigmoid colon and upper rectum, with branches being the left colic, sigmoid and superior rectal arteries. Collateral pathways include the pancreaticoduodenal arcade between celiac and SMA and the marginal artery of Drummond between SMA and IMA.",
+     "durAr": 43.4,
+     "durEn": 52.4
+    },
+    {
+     "n": 5,
+     "img": "Finals/lecture-12/slide-05.jpg",
+     "audioAr": "Finals/lecture-12/audio/slide-05.mp3",
+     "audioEn": "Finals/lecture-12/audio/slide-05-en.mp3",
+     "titleEn": "Indications and patient preparation",
+     "captionAr": "تكملة المسارات الجانبية: arc of Riolan بين middle colic وleft colic، وgastroduodenal pathway بين celiac وSMA. والمسارات دي مهمة جدًا في تقييم التضيق والانسداد ونقص التروية المزمن. والدواعي: نزيف الجهاز الهضمي الحاد، واشتباه نقص التروية المساريقي، وتضيق أو انسداد الشرايين المساريقية، وaneurysm وpseudoaneurysm، والـ AVM، والأورام الوعائية والتغذية غير الطبيعية، وإصابة شريانية بالـ trauma، والتخطيط الوعائي قبل الجراحة، والـ embolization العلاجي للنزيف النشط. والفرق بين التشخيصي والعلاجي: التشخيصي بيحدد مصدر وتوزيع الآفة، والعلاجي بيسمح بـ embolization انتقائي أو infusion موسّع للأوعية أو علاج داخلي وعائي. وتجهيز المريض بيبدأ بتشيك ليست: هويتين، والموافقة، والتاريخ المرضي للنزيف ونقص التروية والحساسية، ووظائف الكلى، والـ coagulation، وصورة الدم، والأدوية، والخط الوريدي.",
+     "captionEn": "Further collaterals are the arc of Riolan between the middle and left colic arteries and the gastroduodenal pathway between celiac and SMA. These pathways matter when assessing stenosis, occlusion and chronic mesenteric ischaemia. Indications include acute GI bleeding, suspected mesenteric ischaemia, mesenteric arterial stenosis or occlusion, aneurysm and pseudoaneurysm, AVMs, vascular tumours and abnormal supply, traumatic arterial injury, preoperative vascular mapping and therapeutic embolization of active bleeding. Diagnostic angiography identifies the source and distribution of the abnormality, while therapeutic angiography allows selective embolization, vasodilator infusion or other endovascular treatment. Patient preparation starts with a checklist: two identifiers, consent, history of bleeding, ischaemia and allergies, renal function, coagulation, full blood count, medications and IV access.",
+     "durAr": 58.2,
+     "durEn": 58.0
+    },
+    {
+     "n": 6,
+     "img": "Finals/lecture-12/slide-06.jpg",
+     "audioAr": "Finals/lecture-12/audio/slide-06.mp3",
+     "audioEn": "Finals/lecture-12/audio/slide-06-en.mp3",
+     "titleEn": "Preparation details and equipment",
+     "captionAr": "تكملة التشيك ليست: الصيام حسب بروتوكول المستشفى، وتقييم الحمل لما ينطبق، وتفاعلات الصبغة السابقة، والعلامات الحيوية الأساسية، وتوافر معدات الإنعاش، ونتائج الـ CT angiography أو السونار السابقة. ومهم: إدارة الـ anticoagulants واحتياطات الصبغة لازم تمشي بتعليمات الـ interventional radiologist وبروتوكولات المستشفى.",
+     "captionEn": "The checklist continues with fasting per institutional protocol, pregnancy status when applicable, previous contrast reactions, baseline vital signs, availability of resuscitation equipment, and relevant previous CT angiography or ultrasound findings. Importantly, anticoagulant management and contrast precautions must follow the interventional radiologist's instructions and institutional protocols.",
+     "durAr": 23.0,
+     "durEn": 23.6
+    },
+    {
+     "n": 7,
+     "img": "Finals/lecture-12/slide-07.jpg",
+     "audioAr": "Finals/lecture-12/audio/slide-07.mp3",
+     "audioEn": "Finals/lecture-12/audio/slide-07-en.mp3",
+     "titleEn": "Equipment list",
+     "captionAr": "الأجهزة اللي بيجهزها التكنولوجيست: وحدة DSA لتصوير الأوعية، والـ power injector للحقن المنضبط، وsheath شرياني 4F أو 5F للدخول، وpigtail catheter للـ aortography، وcobra catheter للـ selective catheterization للشرايين الحشوية.",
+     "captionEn": "Equipment the technologist prepares: the DSA angiography unit for vascular imaging, a power injector for controlled contrast injection, a 4F or 5F arterial sheath for access, a pigtail catheter for aortography, and a cobra catheter for selective visceral catheterisation.",
+     "durAr": 18.1,
+     "durEn": 18.5
+    },
+    {
+     "n": 8,
+     "img": "Finals/lecture-12/slide-08.jpg",
+     "audioAr": "Finals/lecture-12/audio/slide-08.mp3",
+     "audioEn": "Finals/lecture-12/audio/slide-08-en.mp3",
+     "titleEn": "More equipment and patient positioning",
+     "captionAr": "تكملة الأجهزة: Simmons catheter للـ selective catheterization للمناشئ الصعبة، وguidewires للتنقل، وmicrocatheter للـ superselective، والصبغة الـ nonionic iodinated، وتوصيلات الـ pressure injector، والأغطية والأرواب المعقمة، ومعدات الـ hemostasis. والـ interventional radiologist هو اللي بيختار مسار الدخول والكاتيتر والـ guidewire ومعدات التدخل حسب الأنانتومي والدواعي. والوضع: المريض supine والبطن في نص الديتكتور، والتصوير بيشمل الأورطي البطني ومناشئ الشرايين المساريقية.",
+     "captionEn": "Further equipment: a Simmons catheter for selective catheterisation of difficult vessel origins, guidewires for navigation, a microcatheter for superselective work, non-ionic iodinated contrast, pressure injector tubing, sterile drapes and gowns, and haemostasis equipment. The interventional radiologist chooses the access route, catheter, guidewire and intervention equipment according to anatomy and clinical indication. For positioning, the patient lies supine with the abdomen centred over the detector, and imaging includes the abdominal aorta and the mesenteric arterial origins.",
+     "durAr": 33.8,
+     "durEn": 35.8
+    },
+    {
+     "n": 9,
+     "img": "Finals/lecture-12/slide-09.jpg",
+     "audioAr": "Finals/lecture-12/audio/slide-09.mp3",
+     "audioEn": "Finals/lecture-12/audio/slide-09-en.mp3",
+     "titleEn": "Angiographic projections",
+     "captionAr": "تكملة الوضع: الذراعين بعيد عن مجال التصوير لما نقدر، والمريض مرتاح وقادر يفضل ثابت، مع مراقبة ECG وفسيولوجية حسب الحاجة. والـ projections المهمة: الـ AP للأنانتومي العامة والفروع البعيدة، والـ lateral لمناشئ الـ celiac والـ SMA، والـ RAO لفصل التراكبات، والـ LAO لرؤية إضافية، والـ oblique selective للتضيق والفروع والدورة الجانبية. وأهم نقطة للتكنولوجيست إن الـ lateral بيفيد بشكل خاص في إظهار مناشئ الـ celiac والـ SMA لأنها طالعة من الأورطي في اتجاه أمامي، والـ AP بيفيد في نمط التفرع والدورة البعيدة، والزاوية المثلى للـ oblique بتعتمد على أنانتومي كل مريض.",
+     "captionEn": "Positioning continues: keep the arms away from the imaging field where possible, ensure the patient is comfortable and able to stay still, and use ECG and physiological monitoring as appropriate. Important projections: AP for general arterial anatomy and distal branches, lateral for the origins of the celiac trunk and SMA, RAO to separate overlapping structures, LAO for additional visualisation, and oblique selective views for stenosis, branches and collaterals. The key point for technologists is that the lateral view is particularly useful for the celiac and SMA origins because of their anterior orientation from the aorta, while AP is useful for the branching pattern and distal circulation, and the optimal oblique angle depends on the individual anatomy.",
+     "durAr": 40.0,
+     "durEn": 47.6
+    },
+    {
+     "n": 10,
+     "img": "Finals/lecture-12/slide-10.jpg",
+     "audioAr": "Finals/lecture-12/audio/slide-10.mp3",
+     "audioEn": "Finals/lecture-12/audio/slide-10-en.mp3",
+     "titleEn": "Step 1 - preliminary aortography",
+     "captionAr": "الخطوة الأولى: aortography مبدئي لما يكون مطلوب، وتحديد مناشئ الـ celiac والـ SMA والـ IMA، وتقييم الأورطي للتضيق أو الـ aneurysm أو الأنانتومي غير الطبيعية، والـ lateral بيفيد بشكل خاص في تحديد المناشئ.",
+     "captionEn": "Step 1, preliminary aortography: obtain an abdominal aortogram when indicated, identify the origins of the celiac trunk, SMA and IMA, evaluate the aorta for stenosis, aneurysm or abnormal anatomy, and remember that lateral imaging is particularly useful for identifying the vessel origins.",
+     "durAr": 17.1,
+     "durEn": 20.5
+    },
+    {
+     "n": 11,
+     "img": "Finals/lecture-12/slide-11.jpg",
+     "audioAr": "Finals/lecture-12/audio/slide-11.mp3",
+     "audioEn": "Finals/lecture-12/audio/slide-11-en.mp3",
+     "titleEn": "Step 2 - celiac trunk angiography",
+     "captionAr": "الخطوة التانية: selective catheterization للـ celiac trunk، وصور AP وoblique لما يلزم، وتقييم left gastric وsplenic والدورة الكبدية، والبحث عن aneurysms وتضيق وأوعية غير طبيعية وextravasation نشط.",
+     "captionEn": "Step 2, celiac trunk angiography: selective catheterisation of the celiac trunk, AP and where necessary oblique views, evaluation of the left gastric, splenic and hepatic arterial circulation, and a search for aneurysms, stenosis, abnormal vessels and active extravasation.",
+     "durAr": 17.5,
+     "durEn": 19.9
+    },
+    {
+     "n": 12,
+     "img": "Finals/lecture-12/slide-12.jpg",
+     "audioAr": "Finals/lecture-12/audio/slide-12.mp3",
+     "audioEn": "Finals/lecture-12/audio/slide-12-en.mp3",
+     "titleEn": "Step 3 - SMA angiography",
+     "captionAr": "الخطوة التالتة: selective SMA angiography، وصور frontal وlateral أو oblique حسب الحاجة، وتقييم فروع jejunal وileal وcolic وileocolic، وتقييم الأوعية الجانبية وتغذية الأمعاء، والصور المتأخرة ممكن توضح النظام الوريدي البابي.",
+     "captionEn": "Step 3, SMA angiography: selective SMA angiography with frontal and lateral or oblique images as required, evaluation of the jejunal, ileal, colic and ileocolic branches, assessment of collateral vessels and intestinal perfusion, and delayed images that may demonstrate the portal venous system.",
+     "durAr": 18.4,
+     "durEn": 21.5
+    },
+    {
+     "n": 13,
+     "img": "Finals/lecture-12/slide-13.jpg",
+     "audioAr": "Finals/lecture-12/audio/slide-13.mp3",
+     "audioEn": "Finals/lecture-12/audio/slide-13-en.mp3",
+     "titleEn": "Step 4 - IMA angiography",
+     "captionAr": "الخطوة الرابعة: selective IMA لما يكون مطلوب إكلينيكيًا، وتقييم left colic وsigmoid وsuperior rectal، والبحث عن امتلاء جانبي من الـ SMA، والـ oblique ممكن يحسّن الرؤية.",
+     "captionEn": "Step 4, IMA angiography: selective IMA imaging when clinically indicated, evaluation of the left colic, sigmoid and superior rectal arteries, a check for collateral filling from the SMA, and an oblique projection where it improves visualisation.",
+     "durAr": 14.7,
+     "durEn": 17.0
+    },
+    {
+     "n": 14,
+     "img": "Finals/lecture-12/slide-14.jpg",
+     "audioAr": "Finals/lecture-12/audio/slide-14.mp3",
+     "audioEn": "Finals/lecture-12/audio/slide-14-en.mp3",
+     "titleEn": "Step 5 - selective imaging and intervention",
+     "captionAr": "الخطوة الخامسة: صور selective أو superselective إضافية لما تكون مطلوبة. في النزيف النشط بنفحص الإقليم الوعائي المشتبه فيه بعناية، وممكن نعمل embolization لو اتحدد مصدر النزيف.",
+     "captionEn": "Step 5, additional selective imaging and intervention: further selective or superselective imaging may be required. In active bleeding the suspected vascular territory is examined carefully, and embolization may be performed if an appropriate bleeding source is identified.",
+     "durAr": 12.3,
+     "durEn": 16.3
+    },
+    {
+     "n": 15,
+     "img": "Finals/lecture-12/slide-15.jpg",
+     "audioAr": "Finals/lecture-12/audio/slide-15.mp3",
+     "audioEn": "Finals/lecture-12/audio/slide-15-en.mp3",
+     "titleEn": "DSA image acquisition and contrast injection",
+     "captionAr": "تكملة الخطوة الخامسة: الـ embolization بيتم لو فيه مصدر نزيف مناسب، والـ completion angiography بتقيّم نتيجة العلاج والتروية البعيدة. وبعدها الاعتبارات التقنية في الـ DSA: نستخدم الـ DSA لشيل التراكبات وتحسين رؤية الأوعية، وناخد mask كويس قبل الحقن، ونخلي المريض ثابت أثناء الـ mask والتصوير، ونغطي الإقليم الوعائي كامل، ونستخدم field of view وماجنيفيكيشن مناسب، ونتجنب الماجنيفيكيشن غير الضروري للحفاظ على الجرعة، ونشيك على حركة الأمعاء وartifacts التنفس، ونتأكد من المرحلة الشريانية والمتأخرة لما تكون مطلوبة. وفي الحقن: الحقن لازم يناسب الوعاء المختار ووضع الكاتيتر والسؤال الإكلينيكي، والأمثلة المنشورة لمعدلات الحقن الانتقائي حوالي 5 لـ 7 مل/ثانية للـ celiac، و5 لـ 8 للـ SMA، و3 لـ 5 للـ IMA، وهي قيم تعليمية مش بروتوكولات موحدة، والـ operator بيحدد المعدل والحجم وحد الضغط حسب حجم الكاتيتر والأنانتومي والبروتوكول المحلي.",
+     "captionEn": "Completion angiography evaluates the treatment result and distal perfusion. On DSA acquisition: use DSA to remove background structures and improve vascular visualisation, obtain a good pre-contrast mask, keep the patient still during mask and contrast acquisition, include the entire vascular territory of interest, use an appropriate field of view and magnification, avoid unnecessary magnification to maintain dose efficiency, check for bowel motion and respiratory artefact, and ensure adequate arterial and delayed phases when requested. On contrast injection, the injection must suit the selected vessel, catheter position and clinical question: published examples are about 5 to 7 mL per second for the celiac trunk, 5 to 8 for the SMA and 3 to 5 for the IMA. These are educational reference values, not universal protocols, and the operator sets rate, volume and pressure limit according to catheter size, vessel anatomy and local protocol.",
+     "durAr": 60.4,
+     "durEn": 57.7
+    },
+    {
+     "n": 16,
+     "img": "Finals/lecture-12/slide-16.jpg",
+     "audioAr": "Finals/lecture-12/audio/slide-16.mp3",
+     "audioEn": "Finals/lecture-12/audio/slide-16-en.mp3",
+     "titleEn": "DSA phases",
+     "captionAr": "مراحل الـ DSA: المرحلة الشريانية والمرحلة الشعيرية والمرحلة الوريدية. كل مرحلة ليها اللي المفروض يبان فيها، والسلايد الجاية بتفصّل ده في جدول.",
+     "captionEn": "DSA phases are the arterial, capillary and venous phases. Each phase has specific structures that should be visible, and the next slide shows them in a table.",
+     "durAr": 11.1,
+     "durEn": 9.8
+    },
+    {
+     "n": 17,
+     "img": "Finals/lecture-12/slide-17.jpg",
+     "audioAr": "Finals/lecture-12/audio/slide-17.mp3",
+     "audioEn": "Finals/lecture-12/audio/slide-17-en.mp3",
+     "titleEn": "What each phase should show",
+     "captionAr": "الجدول بيوضح المتوقع في كل مرحلة: المرحلة الشريانية لازم يبان فيها الشرايين المساريقية الرئيسية والفروع، والمرحلة الشعيرية يبان فيها blush جدار الأمعاء والأعضاء، والمرحلة الوريدية تبان فيها الأوردة المساريقية والنظام البابي. وفي نزيف الجهاز الهضمي ندوّر على contrast extravasation بيستمر أو بيزيد في الصور اللي بعدها.",
+     "captionEn": "The table lists what should be visible in each phase: the arterial phase shows the main mesenteric arteries and branches, the capillary phase shows bowel wall and organ blush, and the venous phase shows the mesenteric veins and portal venous system. In GI bleeding, look for contrast extravasation that persists or increases on subsequent images.",
+     "durAr": 23.4,
+     "durEn": 21.0
+    },
+    {
+     "n": 18,
+     "img": "Finals/lecture-12/slide-18.jpg",
+     "audioAr": "Finals/lecture-12/audio/slide-18.mp3",
+     "audioEn": "Finals/lecture-12/audio/slide-18-en.mp3",
+     "titleEn": "What the technologist should look for",
+     "captionAr": "اللي التكنولوجيست لازم يلاحظه: هو مش بيعمل التشخيص النهائي، لكن لازم يتعرف على أهم النتائج الوعائية وينبه الراديولوجيست. في النزيف النشط: extravasation للصبغة خارج الوعاء، وتراكم متزايد في الصور المتأخرة، واحتمال pseudoaneurysm.",
+     "captionEn": "What the technologist should look for: you do not make the final diagnosis, but you should recognise important angiographic findings and alert the radiologist. For active bleeding that means contrast extravasation outside the vessel, increasing contrast accumulation on later images, and a possible pseudoaneurysm.",
+     "durAr": 16.7,
+     "durEn": 20.8
+    },
+    {
+     "n": 19,
+     "img": "Finals/lecture-12/slide-19.jpg",
+     "audioAr": "Finals/lecture-12/audio/slide-19.mp3",
+     "audioEn": "Finals/lecture-12/audio/slide-19-en.mp3",
+     "titleEn": "Arterial stenosis",
+     "captionAr": "التضيق الشرياني: تضيق بؤري أو على طول قطاع، وتأخر امتلاء الأوعية البعيدة، وتكوّن أوعية جانبية. ملاحظة التلاتة مع بعض بتخليك تشك في التضيق حتى قبل قياسه.",
+     "captionEn": "Arterial stenosis: focal or long-segment narrowing, delayed distal filling, and collateral vessel formation. Seeing all three together should raise suspicion even before the stenosis is measured.",
+     "durAr": 14.3,
+     "durEn": 12.7
+    },
+    {
+     "n": 20,
+     "img": "Finals/lecture-12/slide-20.jpg",
+     "audioAr": "Finals/lecture-12/audio/slide-20.mp3",
+     "audioEn": "Finals/lecture-12/audio/slide-20-en.mp3",
+     "titleEn": "Arterial occlusion",
+     "captionAr": "الانسداد الشرياني: انقطاع مفاجئ في امتلاء الوعاء بالصبغة، ونقص التغذية الشريانية البعيدة، واحتمال وجود دورة جانبية. الدورة الجانبية ممكن تخفي شدة الانسداد فمتتسرعش في الحكم من غير صور متأخرة.",
+     "captionEn": "Arterial occlusion: abrupt interruption of vessel opacification, reduced distal arterial filling, and collateral circulation that may be present. Collaterals can hide how severe the occlusion is, so do not judge too early from a single early image.",
+     "durAr": 17.4,
+     "durEn": 16.5
+    },
+    {
+     "n": 21,
+     "img": "Finals/lecture-12/slide-21.jpg",
+     "audioAr": "Finals/lecture-12/audio/slide-21.mp3",
+     "audioEn": "Finals/lecture-12/audio/slide-21-en.mp3",
+     "titleEn": "Aneurysm or pseudoaneurysm",
+     "captionAr": "الـ aneurysm أو الـ pseudoaneurysm: توسع بؤري متملي بالصبغة، وكفاف وعائي غير طبيعي، واحتمال extravasation حواليه. التفرقة بينهم بتعتمد على شكل الجدار والصور المتأخرة.",
+     "captionEn": "Aneurysm or pseudoaneurysm: focal contrast-filled dilatation, an abnormal vascular contour, and possible surrounding extravasation. Distinguishing them depends on the wall appearance and the later images.",
+     "durAr": 12.4,
+     "durEn": 13.2
+    },
+    {
+     "n": 22,
+     "img": "Finals/lecture-12/slide-22.jpg",
+     "audioAr": "Finals/lecture-12/audio/slide-22.mp3",
+     "audioEn": "Finals/lecture-12/audio/slide-22-en.mp3",
+     "titleEn": "Complications - access and catheter",
+     "captionAr": "المضاعفات بتنقسم لأربع مجموعات: مضاعفات مكان الدخول، ومضاعفات متعلقة بالكاتيتر، ومضاعفات الصبغة، ومضاعفات الـ embolization. مضاعفات الدخول: hematoma مكان الوخز، وpseudoaneurysm في الشريان الفخذي، وarteriovenous fistula، ونزيف خلف الصفاق، وجلطة شريانية، وعدوى مكان الدخول. ومضاعفات الكاتيتر بنكملها في السلايد الجاية.",
+     "captionEn": "Complications fall into four groups: access complications, catheter-related complications, contrast-related complications and embolization-related complications. Access complications are haematoma at the puncture site, femoral artery pseudoaneurysm, arteriovenous fistula, retroperitoneal haemorrhage, arterial thrombosis and access-site infection. Catheter-related complications are covered on the next slide.",
+     "durAr": 27.9,
+     "durEn": 27.9
+    },
+    {
+     "n": 23,
+     "img": "Finals/lecture-12/slide-23.jpg",
+     "audioAr": "Finals/lecture-12/audio/slide-23.mp3",
+     "audioEn": "Finals/lecture-12/audio/slide-23-en.mp3",
+     "titleEn": "Catheter, contrast and embolization complications",
+     "captionAr": "مضاعفات الكاتيتر: dissection شرياني، وperforation أو rupture للوعاء، وarterial spasm، وthromboembolism، وdistal embolization، وانسداد شرياني. ومضاعفات الصبغة: تفاعل تحسسي، وcontrast-associated acute kidney injury، وextravasation من الخط الوريدي لو استخدمنا صبغة وريدية. ومضاعفات الـ embolization: non-target embolization، ونقص تروية أو احتشاء الأمعاء، ونخر الأمعاء، ونزيف متكرر، وانسداد وعاء، وpost-embolization syndrome. والأهم إن non-target embolization لشرايين الأمعاء ممكن يعمل نقص تروية خطير، فلازم تفهمه كويس وأنت بتساعد في تدخلات النزيف المساريقي.",
+     "captionEn": "Catheter-related complications: arterial dissection, vessel perforation or rupture, arterial spasm, thromboembolism, distal embolization and arterial occlusion. Contrast-related complications are allergic-like reaction, contrast-associated acute kidney injury and extravasation from the IV line when intravenous contrast is given. Embolization-related complications are non-target embolization, bowel ischaemia or infarction, bowel necrosis, recurrent bleeding, vessel occlusion and post-embolization syndrome. Non-target embolization of intestinal arteries can cause serious bowel ischaemia, which matters when assisting with mesenteric bleeding interventions.",
+     "durAr": 45.2,
+     "durEn": 43.6
+    },
+    {
+     "n": 24,
+     "img": "Finals/lecture-12/slide-24.jpg",
+     "audioAr": "Finals/lecture-12/audio/slide-24.mp3",
+     "audioEn": "Finals/lecture-12/audio/slide-24-en.mp3",
+     "titleEn": "Radiation protection",
+     "captionAr": "الحماية من الإشعاع: الفحص المساريقي ممكن يتطلب فلوروسكوبي مطوّل وDSA متعدد، فلازم نلتزم بمبدأ ALARA. الإجراءات المهمة: فلوروسكوبي نبضي لما يناسب، وتقليل runs الـ DSA غير الضرورية، وcollimation لحصر مجال الأشعة، وتجنب الماجنيفيكيشن غير الضروري، واستخدام last-image hold، وتقريب الديتكتور من المريض، واستخدام الحاجز الرصاصي المعلّق في السقف، وستائر الرصاص الجانبية، ولبس الحماية الرصاصية المناسبة، ومتابعة مؤشرات الجرعة زي cumulative air kerma وdose-area product. ومهم إننا مانكررش runs عشان عيوب بسيطة في الوضع إلا لو المعلومة التشخيصية غير كافية.",
+     "captionEn": "Radiation protection: mesenteric angiography can involve prolonged fluoroscopy and multiple DSA acquisitions, so ALARA applies. Key measures are pulsed fluoroscopy when appropriate, minimising unnecessary DSA runs, collimation to restrict the field, avoiding unnecessary magnification, last-image hold, positioning the detector close to the patient, the ceiling-suspended lead shield, table-side lead curtains, appropriate lead protection, and monitoring dose indicators including cumulative air kerma and dose-area product. Avoid repeating DSA runs for minor positioning imperfections unless the diagnostic information is inadequate.",
+     "durAr": 42.2,
+     "durEn": 40.9
+    },
+    {
+     "n": 25,
+     "img": "Finals/lecture-12/slide-25.jpg",
+     "audioAr": "Finals/lecture-12/audio/slide-25.mp3",
+     "audioEn": "Finals/lecture-12/audio/slide-25-en.mp3",
+     "titleEn": "Post-procedure care and checklist",
+     "captionAr": "الرعاية بعد الإجراء: التكنولوجيست بيساعد في نقل المريض والتسليم. نراقب العلامات الحيوية: الضغط والنبض والتشبع، ومكان الدخول: نزيف وتورم وhematoma، والدورة البعيدة: النبض واللون والحرارة، والحالة العصبية: أي تغير في الوعي، والأعراض البطنية: ألم جديد أو بيزيد، وحجم البول لما يكون مطلوب. وكمان نتبع بروتوكول سحب الـ sheath والـ hemostasis، ونحافظ على وضع الطرف بعد الدخول الفخذي، ونراقب النزيف خلف الصفاق، ونزيف الجهاز الهضمي المتكرر، ونبلّغ فورًا عن ألم بطني شديد أو متزايد خصوصًا بعد الـ embolization، ونتبع تعليمات المستشفى في الترطيب ومراقبة وظائف الكلى.",
+     "captionEn": "Post-procedure care: the technologist assists with transfer and handover. Monitor vital signs including blood pressure, pulse and oxygen saturation; the access site for bleeding, swelling and haematoma; distal circulation by pulses, skin colour and temperature; neurological status for changes in consciousness; abdominal symptoms for new or worsening pain; and urine output when clinically indicated. Also follow the prescribed sheath removal and haemostasis protocol, maintain limb positioning after femoral access, monitor for retroperitoneal bleeding and recurrent GI bleeding, report severe or increasing abdominal pain immediately, particularly after embolization, and follow institutional instructions for hydration and renal function monitoring.",
+     "durAr": 45.8,
+     "durEn": 48.8
+    },
+    {
+     "n": 26,
+     "img": "Finals/lecture-12/slide-26.jpg",
+     "audioAr": "Finals/lecture-12/audio/slide-26.mp3",
+     "audioEn": "Finals/lecture-12/audio/slide-26-en.mp3",
+     "titleEn": "Checklist - during and after the procedure",
+     "captionAr": "التشيك ليست العملية للفحص المساريقي: تجهيز وإجراء، من التأكد من الهوية والموافقة، ومراجعة وظائف الكلى وصورة الدم والـ coagulation، والحساسية والتفاعلات السابقة، وتجهيز نظام الـ DSA والـ power injector، والتراي المعقم والأجهزة، ووضع المريض supine وسنترة البطن، وتجهيز AP وlateral. وبعدها: أخذ mask قبل الـ DSA، وتأكيد الوعاء الصحيح والتغطية مع الـ operator، والتأكد من المراحل الشريانية والشعيرية والوريدية حسب الطلب، ومتابعة العلامات الحيوية طول الإجراء، ومتابعة حجم الصبغة وجرعة الإشعاع، والمساعدة في الـ completion angiography، والتأكد من hemostasis مكان الدخول والنبض البعيد، وتوثيق تفاصيل الإجراء وتسليم المريض.",
+     "captionEn": "The practical mesenteric angiography checklist. Preparation and procedure: verify identity and consent, check renal function, full blood count and coagulation, check contrast allergy and previous reactions, prepare the DSA system and power injector, prepare the sterile table and equipment, position the patient supine and centre the abdomen, and prepare AP and lateral projections. Then: obtain mask images before DSA, confirm the correct vessel and coverage with the operator, check arterial, capillary and venous phases as requested, monitor vital signs throughout, monitor contrast volume and radiation dose, assist with completion angiography, check access-site haemostasis and distal pulses, and document the procedure and hand over the patient.",
+     "durAr": 49.6,
+     "durEn": 50.5
+    }
+   ],
+   "quiz": [
+    {
+     "tag": "Anatomy",
+     "q": "Which territory does the celiac trunk supply?",
+     "opts": [
+      "Hindgut",
+      "Foregut",
+      "Midgut",
+      "Renal parenchyma"
+     ],
+     "a": 1,
+     "ex": "The celiac trunk supplies the foregut: stomach, liver, spleen, pancreas and proximal duodenum. Its main branches are the left gastric, splenic and common hepatic arteries."
+    },
+    {
+     "tag": "Anatomy",
+     "q": "The superior mesenteric artery supplies which structures?",
+     "opts": [
+      "Most of the small bowel and the proximal two-thirds of the transverse colon",
+      "Descending colon and upper rectum",
+      "Stomach and spleen",
+      "Kidneys and adrenals"
+     ],
+     "a": 0,
+     "ex": "The SMA supplies the midgut: most of the small intestine and the proximal two thirds of the transverse colon, through the pancreaticoduodenal, jejunal, ileal, middle colic, right colic and ileocolic branches."
+    },
+    {
+     "tag": "Anatomy",
+     "q": "The inferior mesenteric artery supplies which structures?",
+     "opts": [
+      "Jejunum and ileum",
+      "Distal third of the transverse colon, descending and sigmoid colon and upper rectum",
+      "Liver and spleen",
+      "Duodenum"
+     ],
+     "a": 1,
+     "ex": "The IMA supplies the hindgut: distal third of the transverse colon, descending colon, sigmoid colon and upper rectum, through the left colic, sigmoid and superior rectal arteries."
+    },
+    {
+     "tag": "Anatomy",
+     "q": "Which collateral pathway connects the SMA with the IMA?",
+     "opts": [
+      "Pancreaticoduodenal arcade",
+      "Marginal artery of Drummond",
+      "Gastroduodenal pathway",
+      "Thyrocervical trunk"
+     ],
+     "a": 1,
+     "ex": "The marginal artery of Drummond connects the SMA and IMA, while the pancreaticoduodenal arcade connects the celiac trunk and SMA."
+    },
+    {
+     "tag": "Anatomy",
+     "q": "At which level does the inferior mesenteric artery usually arise?",
+     "opts": [
+      "T12",
+      "L1",
+      "L3",
+      "S1"
+     ],
+     "a": 2,
+     "ex": "The IMA arises from the anterior abdominal aorta at about L3. The celiac trunk is around T12 to L1 and the SMA around L1."
+    },
+    {
+     "tag": "Indications",
+     "q": "Which is a listed indication for mesenteric angiography?",
+     "opts": [
+      "Acute gastrointestinal bleeding",
+      "Carpal tunnel syndrome",
+      "Rotator cuff injury",
+      "Deep vein thrombosis of the leg"
+     ],
+     "a": 0,
+     "ex": "Indications include acute GI bleeding, suspected mesenteric ischaemia, stenosis or occlusion, aneurysm, AVM, vascular tumours, trauma, preoperative mapping and therapeutic embolization."
+    },
+    {
+     "tag": "Indications",
+     "q": "What distinguishes therapeutic from diagnostic mesenteric angiography?",
+     "opts": [
+      "Therapeutic allows selective embolization or vasodilator infusion",
+      "Diagnostic uses no contrast",
+      "Therapeutic uses no catheter",
+      "Diagnostic requires surgery"
+     ],
+     "a": 0,
+     "ex": "Diagnostic angiography identifies the source and distribution of the abnormality, while therapeutic angiography allows selective embolization, vasodilator infusion or other endovascular treatment."
+    },
+    {
+     "tag": "Positioning",
+     "q": "Which projection best demonstrates the origins of the celiac trunk and SMA?",
+     "opts": [
+      "AP",
+      "Lateral",
+      "Caudal",
+      "Townes"
+     ],
+     "a": 1,
+     "ex": "Because the celiac trunk and SMA arise from the anterior aorta, the lateral view is particularly useful for their origins, while AP shows the branching pattern and distal circulation."
+    },
+    {
+     "tag": "Technique",
+     "q": "What is the purpose of the preliminary aortogram?",
+     "opts": [
+      "To opacify the portal vein",
+      "To identify the celiac, SMA and IMA origins and assess the aorta",
+      "To measure renal function",
+      "To position the sheath"
+     ],
+     "a": 1,
+     "ex": "Step 1 is a preliminary aortogram to identify the mesenteric vessel origins and evaluate the aorta for stenosis, aneurysm or abnormal anatomy, with lateral imaging particularly useful."
+    },
+    {
+     "tag": "Technique",
+     "q": "Which published selective injection rate is given for the SMA?",
+     "opts": [
+      "1-2 mL/s",
+      "5-8 mL/s",
+      "15-20 mL/s",
+      "20-25 mL/s"
+     ],
+     "a": 1,
+     "ex": "The published examples are about 5 to 7 mL per second for the celiac trunk, 5 to 8 for the SMA and 3 to 5 for the IMA. They are reference values, not universal protocols."
+    },
+    {
+     "tag": "Technique",
+     "q": "What should the capillary phase of a mesenteric DSA show?",
+     "opts": [
+      "Main mesenteric arteries and branches",
+      "Bowel wall and organ blush",
+      "Mesenteric and portal veins",
+      "Only the catheter"
+     ],
+     "a": 1,
+     "ex": "The arterial phase shows the main arteries and branches, the capillary phase shows bowel wall and organ blush, and the venous phase shows the mesenteric veins and portal system."
+    },
+    {
+     "tag": "Findings",
+     "q": "Which finding suggests active GI bleeding on angiography?",
+     "opts": [
+      "Contrast extravasation that persists or increases on later images",
+      "A smooth narrowing of the SMA",
+      "Absent bowel blush in the capillary phase",
+      "Early venous filling only"
+     ],
+     "a": 0,
+     "ex": "Active bleeding shows contrast extravasation outside the vessel with increasing accumulation on later images, and a possible pseudoaneurysm."
+    },
+    {
+     "tag": "Findings",
+     "q": "What does delayed distal filling with focal narrowing and collaterals suggest?",
+     "opts": [
+      "Active bleeding",
+      "Arterial stenosis",
+      "Normal variant",
+      "Post-embolization syndrome"
+     ],
+     "a": 1,
+     "ex": "Focal or long-segment narrowing with delayed distal filling and collateral formation suggests arterial stenosis."
+    },
+    {
+     "tag": "Complications",
+     "q": "Which complication is specific to embolization and can cause bowel infarction?",
+     "opts": [
+      "Access-site haematoma",
+      "Non-target embolization",
+      "Contrast-associated kidney injury",
+      "Arterial spasm at the sheath"
+     ],
+     "a": 1,
+     "ex": "Non-target embolization of intestinal arteries can cause bowel ischaemia, infarction or necrosis, and is a key complication to understand when assisting with mesenteric bleeding interventions."
+    },
+    {
+     "tag": "Safety",
+     "q": "Which measure reduces radiation dose during mesenteric angiography?",
+     "opts": [
+      "Repeating runs for minor positioning imperfections",
+      "Using continuous fluoroscopy for all steps",
+      "Minimising unnecessary DSA runs and collimating to the region",
+      "Increasing magnification for every vessel"
+     ],
+     "a": 2,
+     "ex": "ALARA measures include pulsed fluoroscopy, fewer DSA runs, collimation, avoiding unnecessary magnification, last-image hold, close detector position, lead shielding and dose monitoring."
+    }
+   ],
+   "partLecture": 8,
+   "part": null,
+   "label": "8",
+   "kickerEn": "Lecture 8",
+   "kickerAr": "المحاضرة ٨"
   }
  ]
 };
