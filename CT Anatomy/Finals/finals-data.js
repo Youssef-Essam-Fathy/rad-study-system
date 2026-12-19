@@ -1,0 +1,1718 @@
+/* Finals — CT Anatomy. Built from 2.BRAIN.pdf and 4.orbit.pdf in CT Anatomy/Originals.
+   Every slide carries an Arabic (Egyptian) and an English voice explanation; questions stay English. */
+const FINALS ={
+ "subject": "ct-anatomy",
+ "version": 1,
+ "lectures": [
+  {
+   "n": 2,
+   "status": "soon",
+   "titleAr": "المحاضرة ٢ — تشريح الـ brain المقطعي",
+   "titleEn": "Lecture 2 — Cross sectional anatomy of the brain",
+   "source": "2.BRAIN.pdf · pages 1–28",
+   "rangeAr": "٢٨ سلايد",
+   "rangeEn": "28 slides",
+   "summaryAr": "المحاضرة دي بتبدأ من الـ protective layers بتاعة الـ brain: الـ skull، والـ meninges، والـ CSF. وبعدها الـ skull نفسه: 8 عظام (frontal، parietal ×2، temporal ×2، sphenoid، occipital، ethmoid) بتتعظم منفصلة وبتتحد عند الـ sutures، والـ skull فيه inner وouter tables من cortical bone وبينهم diploic space، والـ sutures الرئيسية coronal وsagittal وlambdoid وsquamosal. وبعدين الـ cranial fossae التلاتة: anterior وmiddle وposterior، وكل واحدة فيها إيه. والـ meninges: dura mater (طبقتين وبتعمل الـ dural folds)، وarachnoid mater، وpia mater، والـ falx والـ tentorium على الـ CT. والـ CSF spaces: الـ sulci والـ fissures والـ basal cisterns والـ ventricles، والـ ventricles الأربعة بالتفصيل (lateral، third، fourth) وكل واحد مكانه وبيتوصل بإيه، والـ fissures (interhemispheric وSylvian)، والـ cisterns (suprasellar، quadrigeminal، prepontine، cerebellopontine، ambient) على تلات مستويات مختلفة، ودورة الـ CSF كاملة من الـ choroid plexus لحد الـ superior sagittal sinus والـ arachnoid granulations. وآخر جزء: الـ brain بيتكوّن من cerebrum وcerebellum وbrain stem، والـ cerebrum أكبر جزء وفيه hemispheres وlobes (frontal، parietal، temporal، occipital) على الـ CT، والـ cerebellum والـ brainstem، والفرق بين الـ grey والـ white matter، وأهم الـ grey matter structures اللي بتتشاف على الـ CT: الـ cortex والـ insula، والـ basal ganglia (caudate، putamen، globus pallidus)، والـ thalamus.",
+   "summaryEn": "This lecture starts with the protective layers of the brain: the skull, the meninges and the CSF. It then covers the skull itself, formed from 8 bones (frontal, two parietal, two temporal, sphenoid, occipital and ethmoid) that ossify separately and unite at the sutures, with inner and outer tables of cortical bone and a diploic space between them, and the main sutures, coronal, sagittal, lambdoid and squamosal. Next come the three cranial fossae, anterior, middle and posterior, and what each contains; the meninges, with the dura mater in two layers forming the dural folds, the arachnoid mater and the pia mater, and the falx and tentorium as seen on CT; and the CSF spaces, the sulci, fissures, basal cisterns and ventricles. The four ventricles are taken one by one, the two lateral ventricles, the third and the fourth, with where each lies and what it communicates with, then the fissures, the interhemispheric and the Sylvian, the cisterns at three different levels, and the full circulation of CSF from the choroid plexus to the superior sagittal sinus and the arachnoid granulations. The final part covers the brain as cerebrum, cerebellum and brain stem, the cerebrum as the largest part with its hemispheres and its lobes on CT, the cerebellum and brainstem, the difference between grey and white matter, and the important grey matter structures visible on CT: the cortex and insula, the basal ganglia with caudate, putamen and globus pallidus, and the thalamus.",
+   "objectivesAr": [
+    "يعدّد الـ protective layers بتاعة الـ brain.",
+    "يسمّي عظام الـ skull والـ sutures والـ cranial fossae.",
+    "يفرّق بين طبقات الـ meninges والـ dural folds.",
+    "يوصف الـ ventricles والـ cisterns ودورة الـ CSF.",
+    "يحدد الـ lobes والـ grey والـ white matter على الـ CT."
+   ],
+   "objectivesEn": [
+    "List the protective layers of the brain.",
+    "Name the skull bones, the sutures and the cranial fossae.",
+    "Distinguish the layers of the meninges and the dural folds.",
+    "Describe the ventricles, the cisterns and the circulation of CSF.",
+    "Identify the lobes, grey matter and white matter on CT."
+   ],
+   "slides": [
+    {
+     "n": 1,
+     "img": "Assets/cta-brain/page-01.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Cross sectional anatomy of the brain",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 2,
+     "img": "Assets/cta-brain/page-02.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Brain protective layers",
+     "captionAr": "السلايد دي بتعدّ الـ Brain protective layers، يعني الطبقات اللي بتحمي المخ، وهم تلاتة: • Skull؛ • Meninges؛ • Cerebrospinsal fluid (CSF).",
+     "captionEn": "This slide lists the brain protective layers: the skull, the meninges, and the cerebrospinal fluid, CSF.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 3,
+     "img": "Assets/cta-brain/page-03.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Skull",
+     "captionAr": "السلايد دي عن الـ SKULL: بيتكوّن من 8 bones؛ frontal، parietal (2)، temporal (2)، sphenoid، occipital و ethmoid. والعظام دي بتتعظم منفصلة (ossify separately) وبتتحد تدريجياً عند الـ skull sutures. والـ skull فيه inner و outer tables من cortical bone، وبينهم central cancellous bone اسمها dipolic space.",
+     "captionEn": "This slide covers the skull: it is formed from 8 bones, the frontal, two parietal, two temporal, sphenoid, occipital and ethmoid. They ossify separately and gradually become united at the skull sutures. The skull has inner and outer tables of cortical bone with central cancellous bone called the diploic space.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 4,
+     "img": "Assets/cta-brain/page-04.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Sutures",
+     "captionAr": "السلايد دي بتعدّ الـ sutures: الـ main sutures هي coronal، sagittal، lambdoid و squamosal. والـ Coronal suture بتربط الـ frontal bone بالـ parietal bones؛ والـ Sagittal suture بتربط الـ 2 parietal bones في الـ midline؛ والـ Lambdoid suture بتربط الـ parietal bones بالـ occipital bone؛ والـ Squamosal suture بتربط الـ squamous portion من الـ temporal bone بالـ parietal bones؛ والـ Metopic suture (لو موجود) بتربط الـ 2 fontal bones.",
+     "captionEn": "This slide lists the sutures: the main sutures are the coronal, sagittal, lambdoid and squamosal. The coronal suture unites the frontal bone with the parietal bones; the sagittal suture unites the two parietal bones in the midline; the lambdoid suture unites the parietal bones with the occipital bone; the squamosal suture unites the squamous portion of the temporal bone with the parietal bones; and the metopic suture, if present, unites the two frontal bones.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 5,
+     "img": "Assets/cta-brain/page-05.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Skull bones and sutures (diagram)",
+     "captionAr": "السلايد دي رسمة للـ skull من الجانب ومن فوق. في رسمة الجانب: 1 - Frontal bone؛ 2 - Parietal bone؛ 3 - Occipital bone؛ 4 - Temporal bone؛ 5 - Sphenoid bone، والـ sutures مكتوبة عليها: Coronal، Squamosal، Lambdoid، وفيه دايرة صغيرة على Pterion. وفي رسمة من فوق: 1 - Frontal bone؛ 2 - Parietal bones؛ 3 - Occipital bone؛ 4 - Temporal bones، والـ sutures: Metopic، Coronal، Sagittal، Squamosal، Lambdoid.",
+     "captionEn": "This slide is a diagram of the skull from the side and from above. In the lateral view: 1 frontal bone, 2 parietal bone, 3 occipital bone, 4 temporal bone, 5 sphenoid bone, with the coronal, squamosal and lambdoid sutures labelled and a small circle on the pterion. In the view from above: 1 frontal bone, 2 parietal bones, 3 occipital bone, 4 temporal bones, with the metopic, coronal, sagittal, squamosal and lambdoid sutures labelled.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 6,
+     "img": "Assets/cta-brain/page-06.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Cranial fossae",
+     "captionAr": "السلايد دي بتقول إن جوه الـ skull فيه three distinct areas: anterior، middle، و posterior fossae. الـ Anterior cranial fossa بتستوعب anterior part من الـ frontal lobes؛ الـ Middle cranial fossa بتستوعب الـ temporal lobes؛ الـ Posterior cranial fossa بتستوعب الـ cerebellum والـ brain stem؛ والـ Pituitary fossa (PF) بتستوعب الـ pituitary gland.",
+     "captionEn": "This slide says that inside the skull are three distinct areas: the anterior, middle and posterior fossae. The anterior cranial fossa accommodates the anterior part of the frontal lobes; the middle cranial fossa accommodates the temporal lobes; the posterior cranial fossa accommodates the cerebellum and brain stem; and the pituitary fossa accommodates the pituitary gland.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 7,
+     "img": "Assets/cta-brain/page-07.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Meninges",
+     "captionAr": "السلايد دي عن الـ Meninges: المخ والحبل الشوكي مغطيين ومحميين بـ three layers of tissue اسمها meninges، ومن الخارج للداخل: • Outer layer: the dura mater؛ • Middle layer: arachnoid mater؛ • Inner layer: pia mater.",
+     "captionEn": "This slide covers the meninges: the brain and spinal cord are covered and protected by three layers of tissue called meninges, and from the outermost layer inward they are the dura mater as the outer layer, the arachnoid mater as the middle layer, and the pia mater as the inner layer.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 8,
+     "img": "Assets/cta-brain/page-08.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Dura mater and dural folds",
+     "captionAr": "السلايد دي بتفصّل الـ dura mater: هو strong, thick membrane بيبطّن داخل الـ skull، وطبقتيه periosteal و meningeal dura متلاحمتين وبيفترقوا بس عشان يكوّنوا venous sinuses. وفيه two special dural folds: falx cerebri و tentorium cerebelli؛ الـ falx بيفصل الـ right و left hemispheres، والـ tentorium بيفصل الـ cerebrum عن الـ cerebellum، والاتنين visible on CT imaging. وفي أي مكان تاني الطبقات السحائية مش بتظهر.",
+     "captionEn": "This slide details the dura mater: a strong, thick membrane that closely lines the inside of the skull, whose two layers, the periosteal and meningeal dura, are fused and separate only to form venous sinuses. There are two special dural folds, the falx cerebri and the tentorium cerebelli: the falx separates the right and left hemispheres and the tentorium separates the cerebrum from the cerebellum, and both are visible on CT imaging. Elsewhere the meningeal layers are not visible.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 9,
+     "img": "Assets/cta-brain/page-09.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Falx and tentorium on CT",
+     "captionAr": "السلايد دي تلات صور CT للـ brain مكتوب عليها الأسماء: في الصورة الأولى Right cerebral hemisphere و Left cerebral hemisphere، والـ Falx في النص بسهم، والـ Tentorium على الجانبين، وتحتها Cerebellum. والصورة التانية زيها بس مع Brain stem. والتالتة slice عالية، والـ Falx باين في النص على طول.",
+     "captionEn": "This slide has three CT images of the brain with labels: in the first, the right cerebral hemisphere and left cerebral hemisphere, the falx in the midline with arrowheads, the tentorium on both sides, and the cerebellum below. The second is similar and includes the brain stem. The third is a high slice with the falx running down the midline.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 10,
+     "img": "Assets/cta-brain/page-10.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Arachnoid mater and pia mater",
+     "captionAr": "السلايد دي بتكمل الـ Meninges: الـ arachnoid mater هو thin, web-like membrane بيغطي المخ كله، والمسافة بين الـ dura والـ arachnoid اسمها subdural space. والـ pia mater بيلتصق بسطح المخ وبيتبع ثنياته وأخاديده، والمسافة بين الـ arachnoid والـ pia اسمها subarachnoid space، وهي المكان اللي الـ CSF بيغسل ويحمي فيه المخ.",
+     "captionEn": "This slide continues the meninges: the arachnoid mater is a thin, web-like membrane covering the entire brain, and the space between the dura and arachnoid is the subdural space. The pia mater hugs the surface of the brain, following its folds and grooves, and the space between the arachnoid and pia is the subarachnoid space, where cerebrospinal fluid bathes and cushions the brain.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 11,
+     "img": "Assets/cta-brain/page-11.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CSF spaces",
+     "captionAr": "السلايد دي عن الـ CSF spaces: المخ محاط بـ CSF جوه الـ sulci والـ fissures والـ basal cisterns والـ ventricles، وكلهم مع بعض بيكوّنوا الـ CSF spaces، المعروفة كمان بـ extra-axial spaces. وسطح المخ بيتكوّن من ثنيات الـ cerebral cortex المسماة gyri، وبين الـ gyri فيه furrows اسمها sulci وبتحتوي على CSF.",
+     "captionEn": "This slide covers the CSF spaces: the brain is surrounded by cerebrospinal fluid within the sulci, fissures, basal cisterns and ventricles, which together form the CSF spaces, also known as the extra-axial spaces. The brain surface is formed by folds of the cerebral cortex called gyri, and between them are furrows called sulci that contain CSF.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 12,
+     "img": "Assets/cta-brain/page-12.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Ventricles",
+     "captionAr": "السلايد دي بتعدّ الـ ventricles: • Two lateral ventricles؛ • Third ventricle؛ • Fourth ventricle.",
+     "captionEn": "This slide lists the ventricles: two lateral ventricles, the third ventricle and the fourth ventricle.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 13,
+     "img": "Assets/cta-brain/page-13.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Lateral ventricles",
+     "captionAr": "السلايد دي عن الـ lateral ventricles: هما paired وموجودين على جنبي المخ، وكل ventricle فيه trigone و body و frontal و temporal و occipital horns، وبتحتوي على الـ choroid plexus اللي بيصنع الـ CSF. وملاحظة: الـ choroid plexus بيتكلس تقريباً دايماً في الكبار (almost always calcified in adults).",
+     "captionEn": "This slide covers the lateral ventricles: they are paired and located on either side of the brain, and each ventricle has a trigone, a body, and frontal, temporal and occipital horns. They contain the choroid plexus, which produces CSF, and the note is that the choroid plexus is almost always calcified in adults.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 14,
+     "img": "Assets/cta-brain/page-14.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Third ventricle",
+     "captionAr": "السلايد دي عن الـ third ventricle: موجود centrally، والـ lateral ventricles بتتواصل معاه عن طريق small holes اسمها foramina of Monro.",
+     "captionEn": "This slide covers the third ventricle: it is located centrally, and the lateral ventricles communicate with it through small holes called the foramina of Monro.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 15,
+     "img": "Assets/cta-brain/page-15.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Fourth ventricle",
+     "captionAr": "السلايد دي عن الـ fourth ventricle: موجود في الـ posterior fossa بين الـ brain stem والـ cerebellum، وبيتواصل مع الـ third ventricle فوق عن طريق قناة ضيقة جداً اسمها aqueduct of Sylvius. وبعدين الـ Basal cisterns: الـ CSF في الـ basal cisterns بيحيط بتراكيب الـ brain stem.",
+     "captionEn": "This slide covers the fourth ventricle: it lies in the posterior fossa between the brain stem and cerebellum, and it communicates with the third ventricle above through a very narrow canal called the aqueduct of Sylvius. Then the basal cisterns: CSF in the basal cisterns surrounds the brain stem structures.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 16,
+     "img": "Assets/cta-brain/page-16.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Fissures",
+     "captionAr": "السلايد دي عن الـ Fissures: الـ interhemispheric fissure بيفصل الـ cerebral hemispheres عن بعض؛ والـ Sylvian fissures بتفصل الـ frontal عن الـ temporal lobes.",
+     "captionEn": "This slide covers the fissures: the interhemispheric fissure separates the cerebral hemispheres, and the Sylvian fissures separate the frontal and temporal lobes.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 17,
+     "img": "Assets/cta-brain/page-17.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Main CSF cisterns",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 18,
+     "img": "Assets/cta-brain/page-18.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Cisterns viewed at high pontine level",
+     "captionAr": "السلايد دي صورة عنوانها 1. Cisterns Viewed at High Pontine Level. الـ legend: الأزرق = Suprasellar Cistern، الأحمر = 4th Ventricle، الأصفر/البرتقالي = Circummesencephalic Cistern. والرسمة التوضيحية على اليمين مكتوب عليها: Pons، Top of fourth ventricle، Suprasellar cistern، Circummesence[phalic] cistern.",
+     "captionEn": "This slide is an image titled cisterns viewed at high pontine level. The legend reads blue for the suprasellar cistern, red for the fourth ventricle and orange for the circummesencephalic cistern. The diagram on the right labels the pons, the top of the fourth ventricle, the suprasellar cistern and the circummesencephalic cistern.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 19,
+     "img": "Assets/cta-brain/page-19.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Cisterns viewed at level of cerebral peduncles",
+     "captionAr": "السلايد دي عنوانها 2. Cisterns Viewed at Level of Cerebral Peduncles. الـ legend: الأزرق = Suprasellar Cistern، الأحمر = Quadrigeminal Cistern، الأصفر = Sylvian Cistern. والرسمة على اليمين مكتوب عليها: Cerebral peduncles، Suprasellar cistern، Circummesencephalic cistern، Quadrigeminal cistern.",
+     "captionEn": "This slide is titled cisterns viewed at level of cerebral peduncles. The legend reads blue for the suprasellar cistern, red for the quadrigeminal cistern and orange for the Sylvian cistern. The diagram labels the cerebral peduncles, suprasellar cistern, circummesencephalic cistern and quadrigeminal cistern.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 20,
+     "img": "Assets/cta-brain/page-20.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Cisterns viewed at high mid-brain level",
+     "captionAr": "السلايد دي عنوانها 3. Cisterns Viewed at High Mid-Brain Level. الرسمة على اليمين مكتوب عليها: Sylvian cistern، Interhemispheric cistern، Quadrigeminal cistern، Temporal horn of lateral ventricle، Occipital horn of lateral ventricle. وفي صورة الـ CT على الشمال فيه دايرة صفراء حوالين الـ Sylvian cistern وقوس أصفر تحت.",
+     "captionEn": "This slide is titled cisterns viewed at high mid-brain level. The diagram on the right labels the Sylvian cistern, the interhemispheric cistern, the quadrigeminal cistern, the temporal horn of the lateral ventricle and the occipital horn of the lateral ventricle. The CT image on the left has a yellow circle around the Sylvian cistern and a yellow arc below.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 21,
+     "img": "Assets/cta-brain/page-21.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Circulation of cerebrospinal fluid (CSF)",
+     "captionAr": "السلايد دي رسمة Circulation of Cerebrospinal Fluid (CSF). الأسماء المكتوبة: Superior sagittal sinus، Choroid plexus، Interventricular foramen، Third ventricle، Cerebral aqueduct، Lateral aperture، Fourth ventricle، Median aperture، Central canal of spinal cord، Arachnoid villus، Subarachnoid space، Arachnoid mater، Meningeal dura mater، Periosteal dura mater، Right lateral ventricle (deep to cut)، Choroid plexus of fourth ventricle. والخطوات: 1 CSF is produced by the choroid plexus of each ventricle؛ 2 CSF flows through the ventricles and into the subarachnoid space via the median and lateral apertures، وبعضه بيمشي في central canal of the spinal cord؛ 3 CSF flows through the subarachnoid space؛ 4 CSF is absorbed into the dural venous sinuses via the arachnoid villi.",
+     "captionEn": "This slide is a diagram of the circulation of cerebrospinal fluid. The labels are: superior sagittal sinus, choroid plexus, interventricular foramen, third ventricle, cerebral aqueduct, lateral aperture, fourth ventricle, median aperture, central canal of spinal cord, arachnoid villus, subarachnoid space, arachnoid mater, meningeal dura mater, periosteal dura mater, right lateral ventricle deep to cut, and choroid plexus of fourth ventricle. The steps are: 1, CSF is produced by the choroid plexus of each ventricle; 2, CSF flows through the ventricles and into the subarachnoid space via the median and lateral apertures, and some flows through the central canal of the spinal cord; 3, CSF flows through the subarachnoid space; 4, CSF is absorbed into the dural venous sinuses via the arachnoid villi.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 22,
+     "img": "Assets/cta-brain/page-22.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The brain",
+     "captionAr": "السلايد دي بتقول إن الـ brain بيتكوّن من: • Cerebrum؛ • Cerebellum؛ • Brain stem.",
+     "captionEn": "This slide says the brain is composed of the cerebrum, the cerebellum and the brain stem.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 23,
+     "img": "Assets/cta-brain/page-23.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Cerebrum",
+     "captionAr": "السلايد دي عن الـ cerebrum: هو largest part of the brain وبيتكوّن من right و left hemispheres، وبيؤدي higher functions زي interpreting و touch و vision و hearing، وكمان speech و reasoning و emotions و learning و fine control of movement. والـ cerebral hemispheres فيها distinct fissures بتقسم المخ لـ lobes، وكل hemisphere فيه 4 lobes: frontal، temporal، parietal، و occipital.",
+     "captionEn": "This slide covers the cerebrum: it is the largest part of the brain, made of right and left hemispheres, and it performs higher functions such as interpreting, touch, vision and hearing, as well as speech, reasoning, emotions, learning and fine control of movement. The hemispheres have distinct fissures that divide the brain into lobes, and each hemisphere has four lobes: frontal, temporal, parietal and occipital.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 24,
+     "img": "Assets/cta-brain/page-24.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Brain lobes on CT",
+     "captionAr": "السلايد دي فيها صورتين CT: Brain lobes - CT brain (inferior slice) و Brain lobes - CT brain (superior slice). في الـ inferior slice: الـ frontal lobes في الـ anterior cranial fossae، والـ temporal lobes في الـ middle cranial fossae، والـ cerebellum والـ brain stem في الـ posterior fossa. وفي الـ superior slice: على الجانبين الـ frontal lobes منفصلين عن الـ parietal lobes بـ central sulcus. وملاحظة: الـ large frontal lobes compared to parietal and occipital lobes.",
+     "captionEn": "This slide has two CT images, brain lobes on an inferior slice and on a superior slice. On the inferior slice the frontal lobes are in the anterior cranial fossae, the temporal lobes in the middle cranial fossae, and the cerebellum and brain stem in the posterior fossa. On the superior slice the frontal lobes are separated from the parietal lobes on both sides by the central sulcus, with the note that the frontal lobes are large compared with the parietal and occipital lobes.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 25,
+     "img": "Assets/cta-brain/page-25.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Cerebellum",
+     "captionAr": "السلايد دي عن الـ cerebellum: موجود تحت الـ cerebrum، وعبارة عن two hemishperes مع midline structure اسمها vermis، ووظيفته إنه coordinate muscle movements، maintain posture، و balance. وملاحظة: الـ gyri في الـ cerebellum اسمها foli[a].",
+     "captionEn": "This slide covers the cerebellum: it is located under the cerebrum, consists of two hemispheres with a midline structure called the vermis, and its function is to coordinate muscle movements, maintain posture and balance. The note is that the gyri in the cerebellum are called folia.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 26,
+     "img": "Assets/cta-brain/page-26.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Brainstem",
+     "captionAr": "السلايد دي عن الـ brainstem: هو lower extension of the brain، موجود in front of the cerebellum ومتصل بالـ spinal cord، وبيتكوّن من three structures: the midbrain، pons، و medulla oblongata. وبيؤدي many automatic functions زي breathing، heart rate، body temperature، wake and sleep cycles، digestion، sneezing، coughing، vomiting، و swallowing. وعشرة من الاتناشر cranial nerve بتبدأ من الـ brainstem. وتدمير المناطق دي بيسبب brain death، ومن غير الوظائف دي الإنسان مش يقدر يعيش.",
+     "captionEn": "This slide covers the brainstem: it is the lower extension of the brain, located in front of the cerebellum and connected to the spinal cord, and consists of three structures, the midbrain, pons and medulla oblongata. It performs automatic functions such as breathing, heart rate, body temperature, wake and sleep cycles, digestion, sneezing, coughing, vomiting and swallowing, and ten of the twelve cranial nerves originate in the brainstem. Destruction of these regions causes brain death, and without these key functions humans cannot survive.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 27,
+     "img": "Assets/cta-brain/page-27.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Grey and white matter",
+     "captionAr": "السلايد دي عن الـ Grey / white matter: المخ بيتكوّن من grey و white matter structures، وبيتفوقوا على الـ CT باختلاف الـ density. الـ White matter فيه high content of myelinated axons، والـ Grey matter فيه relatively few axons و higher number of cell bodies. وبما إن الـ myelin مادة دهنية، فكثافته relatively low مقارنة بالـ cellular grey matter، وعشان كده الـ white matter بيبان blacker من الـ grey matter.",
+     "captionEn": "This slide covers grey and white matter: the brain consists of grey and white matter structures that are differentiated on CT by differences in density. White matter has a high content of myelinated axons, while grey matter contains relatively few axons and a higher number of cell bodies. Because myelin is a fatty substance of relatively low density compared with cellular grey matter, white matter appears blacker than grey matter.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 28,
+     "img": "Assets/cta-brain/page-28.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Grey matter structures",
+     "captionAr": "السلايد دي بتعدّ Important grey matter structures visible on CT: • Cortex، insula؛ • Basal ganglia (lentiform nucleus + caudate nucleus)؛ • Thalamus.",
+     "captionEn": "This slide lists the important grey matter structures visible on CT: the cortex and insula; the basal ganglia, made of the lentiform nucleus and the caudate nucleus; and the thalamus.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    }
+   ],
+   "quiz": [
+    {
+     "tag": "Protective layers",
+     "q": "Which of these is listed among the brain protective layers?",
+     "opts": [
+      "Meninges",
+      "Pleura",
+      "Pericardium",
+      "Peritoneum"
+     ],
+     "a": 0,
+     "ex": "Slide 2 lists the skull, the meninges and the CSF."
+    },
+    {
+     "tag": "Skull",
+     "q": "How many bones form the skull?",
+     "opts": [
+      "8",
+      "6",
+      "10",
+      "12"
+     ],
+     "a": 0,
+     "ex": "Slide 3: the skull is formed from 8 bones."
+    },
+    {
+     "tag": "Sutures",
+     "q": "Which of these is one of the main sutures?",
+     "opts": [
+      "Lambdoid",
+      "Coracoid",
+      "Deltoid",
+      "Sagittal sinus"
+     ],
+     "a": 0,
+     "ex": "Slide 4 lists coronal, sagittal, lambdoid and squamosal."
+    },
+    {
+     "tag": "Cranial fossae",
+     "q": "How many distinct areas are there inside the skull?",
+     "opts": [
+      "3",
+      "2",
+      "4",
+      "5"
+     ],
+     "a": 0,
+     "ex": "Slide 6: three distinct areas, the anterior, middle and posterior fossae."
+    },
+    {
+     "tag": "Meninges",
+     "q": "The brain and spinal cord are covered by how many layers of tissue called meninges?",
+     "opts": [
+      "3",
+      "2",
+      "4",
+      "1"
+     ],
+     "a": 0,
+     "ex": "Slide 7: three layers of tissue called meninges."
+    },
+    {
+     "tag": "Ventricles",
+     "q": "Which ventricles are paired?",
+     "opts": [
+      "Lateral ventricles",
+      "Third ventricle",
+      "Fourth ventricle",
+      "None of them"
+     ],
+     "a": 0,
+     "ex": "Slide 13: the lateral ventricles are paired."
+    },
+    {
+     "tag": "Fissures",
+     "q": "The interhemispheric fissure separates the:",
+     "opts": [
+      "cerebral hemispheres",
+      "cerebellar hemispheres",
+      "thalamus from the midbrain",
+      "lateral ventricles"
+     ],
+     "a": 0,
+     "ex": "Slide 16: the interhemispheric fissure separates the cerebral hemispheres."
+    },
+    {
+     "tag": "Grey matter",
+     "q": "Which of these is listed among the grey matter structures visible on CT?",
+     "opts": [
+      "Basal ganglia",
+      "Corpus callosum",
+      "Internal capsule",
+      "Corona radiata"
+     ],
+     "a": 0,
+     "ex": "Slide 28 lists the basal ganglia among the grey matter structures."
+    }
+   ],
+   "partLecture": 2,
+   "part": null,
+   "label": "2",
+   "kickerEn": "Lecture 2",
+   "kickerAr": "المحاضرة ٢"
+  },
+  {
+   "n": 3,
+   "status": "soon",
+   "titleAr": "المحاضرة ٣ — الـ axial sections والـ arterial supply والـ venous drainage",
+   "titleEn": "Lecture 3 — Axial sections, arterial supply and venous drainage",
+   "source": "2.BRAIN.pdf · pages 29–45",
+   "rangeAr": "١٧ سلايد",
+   "rangeEn": "17 slides",
+   "summaryAr": "المحاضرة دي بتكمّل من الـ white matter: الـ internal capsules اللي بتوصل بالـ corona radiata من فوق وبالـ brain stem من تحت، والـ corpus callosum اللي بيعمل arch فوق الـ lateral ventricles وبيوصل نصفي الـ brain. وبعدها الـ axial sections بتاعة الـ CT head مقسّمة لمجموعتين: posterior fossa cuts (above the foramen magnum، level of the fourth ventricle، above the fourth ventricular level، tentorial) وsupratentorial cuts (third ventricular level، lateral ventricular level، above the ventricular level)، وكل مستوى من دول بسلايد CT متسمّي بالحروف فيه كل الـ structures: الـ orbit والـ sphenoid sinus والـ temporal lobe والـ external auditory canal والـ mastoid air cells والـ cerebellar hemispheres، وبعدها الـ dorsum sellae والـ basilar artery والـ Sylvian fissure والـ suprasellar cistern والـ midbrain والـ fourth ventricle، والـ falx cerebri والـ third ventricle والـ quadrigeminal plate cistern، والـ caudate nucleus والـ ant وpost limb الـ internal capsule والـ globus pallidus and putamen والـ thalamus والـ pineal gland والـ choroid plexus والـ straight sinus، والـ genu والـ splenium والـ body of lateral ventricle والـ superior sagittal sinus، وأخيراً الـ sulcus والـ gyrus. وآخر جزء عن الـ arterial blood supply: الـ anterior circulation (ICAs) والـ posterior circulation (vertebro-basilar) والـ Circle of Willis، وتفاصيل الـ ICAs (من الـ CCA عند C4، الـ carotid canal، سبعة segments، والـ supraclinoid اللي بيدي ACA وMCA)، وخمس segments للـ ACA (A1–A5)، وتلات segments للـ MCA (M1–M3)، والـ vertebral arteries من الـ subclavian لحد ما تكوّن الـ basilar اللي بيتفرّع لـ PCAs.",
+   "summaryEn": "This lecture continues from the white matter: the internal capsules, which connect with the corona radiata above and the brain stem below, and the corpus callosum, which arches over the lateral ventricles and connects the two hemispheres. It then takes the axial sections of the CT head in two groups, the posterior fossa cuts (above the foramen magnum, level of the fourth ventricle, above the fourth ventricular level, tentorial) and the supratentorial cuts (third ventricular level, lateral ventricular level, above the ventricular level), with a labelled CT slide for each level: the orbit, sphenoid sinus, temporal lobe, external auditory canal, mastoid air cells and cerebellar hemispheres; then the dorsum sellae, basilar artery, Sylvian fissure, suprasellar cistern, midbrain and fourth ventricle; the falx cerebri, third ventricle and quadrigeminal plate cistern; the caudate nucleus, anterior and posterior limbs of the internal capsule, globus pallidus and putamen, thalamus, pineal gland, choroid plexus and straight sinus; the genu and splenium of the corpus callosum, body of the lateral ventricle and superior sagittal sinus; and finally the sulcus and gyrus. The last part covers the arterial blood supply: the anterior circulation of the ICAs, the posterior vertebro-basilar circulation and the Circle of Willis, with the ICAs from the bifurcation of the CCAs at C4 through the carotid canal, their seven segments and the supraclinoid segment giving the ACA and MCA, the five ACA segments A1 to A5, the three MCA segments M1 to M3, and the vertebral arteries from the subclavian until they form the basilar artery, which bifurcates into the PCAs.",
+   "objectivesAr": [
+    "يوصف الـ internal capsules والـ corpus callosum.",
+    "يعدّد الـ posterior fossa cuts والـ supratentorial cuts.",
+    "يحدد الـ structures على كل مستوى من مستويات الـ axial CT.",
+    "يشرح الـ arterial supply والـ Circle of Willis.",
+    "يسمّي segments الـ ICA والـ ACA والـ MCA."
+   ],
+   "objectivesEn": [
+    "Describe the internal capsules and the corpus callosum.",
+    "List the posterior fossa cuts and the supratentorial cuts.",
+    "Identify the structures at each axial CT level.",
+    "Explain the arterial supply and the Circle of Willis.",
+    "Name the segments of the ICA, the ACA and the MCA."
+   ],
+   "slides": [
+    {
+     "n": 29,
+     "img": "Assets/cta-brain/page-29.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "White matter structures",
+     "captionAr": "السلايد دي عن الـ white matter structures. الـ internal capsules هي white matter tracts بتوصل مع الـ corona radiata من فوق، ومع الـ brain stem من تحت. والـ corpus callosum هو white matter tract موجود في الـ midline، بيعمل arch فوق الـ lateral ventricles، وبيوصل الـ white matter بتاعة الـ left والـ right cerebral hemispheres.",
+     "captionEn": "White matter structures. The internal capsules are white matter tracts which connect with the corona radiata superiorly and with the brain stem inferiorly. The corpus callosum is a white matter tract located in the midline; it arches over the lateral ventricles and connects the white matter of the left and right cerebral hemispheres.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 30,
+     "img": "Assets/cta-brain/page-30.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Axial CT slices of the head",
+     "captionAr": "السلايد دي عبارة عن mosaic فيه عدد كبير من صور الـ axial CT للـ head جنب بعض، من غير أي labels خالص، فمفيش أسماء ولا أرقام مكتوبة عليها. اللي بيتشاف هو شكل الـ brain في الـ axial plane بتاع الـ CT، من الـ cuts اللي تحت خالص لحد الـ cuts اللي فوق، وكل صورة جنبها اللي بعدها.",
+     "captionEn": "This slide is a mosaic of axial CT images of the head placed side by side, with no labels written on them at all. What is shown is the appearance of the brain in the axial plane on CT, running through the cuts one after another.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 31,
+     "img": "Assets/cta-brain/page-31.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Axial sections of CT head",
+     "captionAr": "السلايد دي بتقسّم الـ axial sections بتاعة الـ CT head لمجموعتين. الـ POSTERIOR FOSSA CUTS فيها أربع مستويات: above the foramen magnum level، وlevel of the fourth ventricle، وabove the fourth ventricular level، وtentorial. والـ SUPRATENTORIAL CUTS فيها تلات مستويات: third ventricular level، وlateral ventricular level، وabove the ventricular level.",
+     "captionEn": "Axial sections of CT head. The posterior fossa cuts are four: above the foramen magnum level, level of the fourth ventricle, above the fourth ventricular level and tentorial. The supratentorial cuts are three: third ventricular level, lateral ventricular level and above the ventricular level.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 32,
+     "img": "Assets/cta-brain/page-32.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Normal anatomy — posterior fossa",
+     "captionAr": "السلايد دي صورة CT axial مكتوب عليها الحروف من A لـ F. A هو الـ ORBIT، وB هو الـ SPHENOID SINUS، وC هو الـ TEMPORAL LOBE، وD هو الـ EXTERNAL AUDITORY CANAL، وE هي الـ MASTOID AIR CELLS، وF هي الـ CEREBELLAR HEMISPHERES.",
+     "captionEn": "A labelled axial CT image with the letters A to F. A is the orbit, B the sphenoid sinus, C the temporal lobe, D the external auditory canal, E the mastoid air cells and F the cerebellar hemispheres.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 33,
+     "img": "Assets/cta-brain/page-33.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Normal anatomy — level of the fourth ventricle",
+     "captionAr": "السلايد دي صورة CT axial مكتوب عليها A لـ G. A هو الـ Frontal Lobe، وB هو الـ Frontal Bone (Superior Surface of Orbital Part)، وC هو الـ Dorsum Sellae، وD هو الـ Basilar Artery، وE هو الـ Temporal Lobe، وF هي الـ Mastoid Air Cells، وG هو الـ Cerebellar Hemisphere.",
+     "captionEn": "A labelled axial CT image with the letters A to G: A frontal lobe, B frontal bone (superior surface of orbital part), C dorsum sellae, D basilar artery, E temporal lobe, F mastoid air cells, G cerebellar hemisphere.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 34,
+     "img": "Assets/cta-brain/page-34.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Normal anatomy — suprasellar level",
+     "captionAr": "السلايد دي صورة CT axial بحروف من A لـ G. A هو الـ FRONTAL LOBE، وB هو الـ SYLVIAN FISSURE، وC هو الـ TEMPORAL LOBE، وD هو الـ SUPRASELLAR CISTERN، وE هو الـ MIDBRAIN، وF هو الـ FOURTH VENTRICLE، وG هو الـ CEREBELLAR HEMISPHERE.",
+     "captionEn": "A labelled axial CT image with the letters A to G: A frontal lobe, B Sylvian fissure, C temporal lobe, D suprasellar cistern, E midbrain, F fourth ventricle, G cerebellar hemisphere.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 35,
+     "img": "Assets/cta-brain/page-35.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Normal anatomy — third ventricular level",
+     "captionAr": "السلايد دي صورة CT axial بحروف من A لـ F. A هو الـ FALX CEREBRI، وB هو الـ FRONTAL LOBE، وC هو الـ ANTERIOR HORN LAT VENTRICLE، وD هو الـ THIRD VENTRICLE، وE هو الـ QUADRIGEMINAL PLATE CISTERN، وF هو الـ CEREBELLUM.",
+     "captionEn": "A labelled axial CT image with the letters A to F: A falx cerebri, B frontal lobe, C anterior horn of the lateral ventricle, D third ventricle, E quadrigeminal plate cistern, F cerebellum.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 36,
+     "img": "Assets/cta-brain/page-36.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Normal anatomy — lateral ventricular level",
+     "captionAr": "السلايد دي صورة CT axial بحروف من A لـ I. A هو الـ ANTERIOR HORN LAT VENTRICLE، وB هو الـ CAUDATE NUCLEUS، وC هو الـ ANT LIMB INT CAPSULE، وD هو الـ GLOBUS PALLIDUS AND PUTAMEN، وE هو الـ POST LIMB INT CAPSULE، وF هو الـ THIRD VENTRICLE، وG هو الـ QUADRIGEMINAL PLATE CISTERN، وH هو الـ CEREBELLAR VERMIS، وI هو الـ OCCIPITAL LOBE.",
+     "captionEn": "A labelled axial CT image with the letters A to I: A anterior horn of the lateral ventricle, B caudate nucleus, C anterior limb of the internal capsule, D globus pallidus and putamen, E posterior limb of the internal capsule, F third ventricle, G quadrigeminal plate cistern, H cerebellar vermis, I occipital lobe.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 37,
+     "img": "Assets/cta-brain/page-37.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Normal anatomy — genu of the corpus callosum",
+     "captionAr": "السلايد دي صورة CT axial بحروف من A لـ G. A هو الـ GENU OF CORPUS CALLOSUM، وB هو الـ ANT HORN OF LATERAL VENTRICLE، وC هو الـ INT CAPSULE، وD هو الـ THALAMUS، وE هي الـ PINEAL GLAND، وF هو الـ CHOROID PLEXUS، وG هو الـ STRAIGHT SINUS.",
+     "captionEn": "A labelled axial CT image with the letters A to G: A genu of the corpus callosum, B anterior horn of the lateral ventricle, C internal capsule, D thalamus, E pineal gland, F choroid plexus, G straight sinus.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 38,
+     "img": "Assets/cta-brain/page-38.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Normal anatomy — above the ventricular level",
+     "captionAr": "السلايد دي صورة CT axial بحروف من A لـ G. A هو الـ FALX CEREBRI، وB هو الـ FRONTAL LOBE، وC هو الـ BODY OF LATERAL VENTRICLE، وD هو الـ SPLENIUM OF CORPUS CALLOSUM، وE هو الـ PARIETAL LOBE، وF هو الـ OCCIPITAL LOBE، وG هو الـ SUPERIOR SAGITTAL SINUS.",
+     "captionEn": "A labelled axial CT image with the letters A to G: A falx cerebri, B frontal lobe, C body of the lateral ventricle, D splenium of the corpus callosum, E parietal lobe, F occipital lobe, G superior sagittal sinus.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 39,
+     "img": "Assets/cta-brain/page-39.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Normal anatomy — sulci and gyri",
+     "captionAr": "السلايد دي صورة CT axial بحروف من A لـ D. A هو الـ FALX CEREBRI، وB هو SULCUS، وC هو GYRUS، وD هو الـ SUPERIOR SAGGITAL SINUS. يعني السلايد دي بتوريك شكل الـ sulcus والـ gyrus على الـ CT.",
+     "captionEn": "A labelled axial CT image with the letters A to D: A falx cerebri, B sulcus, C gyrus, D superior sagittal sinus.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 40,
+     "img": "Assets/cta-brain/page-40.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Arterial blood supply of the brain",
+     "captionAr": "السلايد دي بتقول إن فيه two paired arteries مسؤولة عن الـ blood supply للـ brain: الـ Anterior circulation وهي الـ Internal carotid arteries (ICAs)، والـ Posterior circulation وهي الـ vertebro-basilar system. والـ terminal branches بتاعة الـ arteries دي بتعمل anastomotic circle اسمها الـ Circle of Willis، والفروع اللي بتطلع منها بتغذي majority الـ cerebrum.",
+     "captionEn": "Arterial blood supply of the brain. There are two paired arteries responsible for the blood supply to the brain: anterior circulation, the internal carotid arteries (ICAs), and posterior circulation, the vertebro-basilar system. The terminal branches of these arteries form an anastomotic circle called the Circle of Willis, and the branches arising from it supply the majority of the cerebrum.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 41,
+     "img": "Assets/cta-brain/page-41.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Internal carotid arteries",
+     "captionAr": "السلايد دي عن الـ ICAs. بتنشأ من bifurcation الـ CCAs على مستوى C4، وبتطلع جوه الـ carotid sheath، وبتدخل الـ brain عن طريق الـ carotid canal بتاع الـ temporal bone. ومالهاش branches للـ face ولا للـ neck. وليها seven segments: cervical، petrous، lacerum، cavernous، clinoid، ophthalmic و supraclinoid. والـ supraclinoid segment هو اللي بيدي الـ ACA والـ MCA.",
+     "captionEn": "Internal carotid arteries. The ICAs originate at the bifurcation of the CCAs at the level of C4. They ascend within the carotid sheath and enter the brain via the carotid canal of the temporal bone. There are no branches to the face or neck. They have seven segments: cervical, petrous, lacerum, cavernous, clinoid, ophthalmic and supraclinoid. The supraclinoid segment gives rise to the anterior cerebral artery (ACA) and the middle cerebral artery (MCA).",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 42,
+     "img": "Assets/cta-brain/page-42.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Internal carotid artery segments",
+     "captionAr": "السلايد دي صورة بتوريك الـ internal carotid artery segments متلوّنة ومتسمّية من C1 لـ C7 على الـ CT angiography، وجنبها catheter angiogram فيه الـ petroclinal ligament. يعني الـ segments السبعة اللي اتكلمنا عنها في السلايد اللي قبلها ظاهرة هنا بالترتيب من C1 لحد C7.",
+     "captionEn": "This slide shows the internal carotid artery segments, colour coded and labelled from C1 to C7 on CT angiography, next to a catheter angiogram showing the petroclinal ligament. The seven segments are laid out in order from C1 to C7.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 43,
+     "img": "Assets/cta-brain/page-43.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "ACA segments",
+     "captionAr": "السلايد دي بتقسّم الـ ACA لخمس segments. A1 (pre-communicating) أفقي وبيخلص عند الـ anterior communicating A. وA2 (post-communicating، infracallosal) رأسي من الـ ACOM لحد الـ callosomarginal A عند الـ genu بتاع الـ corpus callosum. وA3 (precallosal) بعد الـ callosomarginal artery وبيلف لورا فوق الـ corpus callosum. وA4 (supracallosal) فوق الـ body بتاع الـ corpus callosum. وA5 (postcallosal) فوق الـ body بتاع الـ corpus callosum بس posterior للـ plane بتاع الـ coronal suture.",
+     "captionEn": "The ACA is divided into five segments. A1 (pre-communicating) is horizontal, terminating at the anterior communicating A. A2 (post-communicating, infracallosal) is vertical from ACOM to callosomarginal A at the genu of the corpus callosum. A3 (precallosal) is distal to the callosomarginal artery and turns directly posterior above the corpus callosum. A4 (supracallosal) lies above the body of the corpus callosum. A5 (postcallosal) lies above the body of the corpus callosum posterior to the plane of the coronal suture.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 44,
+     "img": "Assets/cta-brain/page-44.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Middle cerebral artery segments",
+     "captionAr": "السلايد دي بتقسّم الـ MCA لتلات segments. الـ Horizontal M1-segment بيغذي parts من الـ basal ganglia والـ internal capsule. والـ Sylvian M2-segment بيغذي الـ temporal lobe والـ insular cortex وأجزاء من الـ parietal والـ frontal lobes. والـ Cortical M3-segment بيغذي الـ lateral cerebral cortex.",
+     "captionEn": "Middle cerebral artery segments. The horizontal M1-segment supplies parts of the basal ganglia and the internal capsule. The Sylvian M2-segment supplies the temporal lobe and insular cortex, parts of the parietal and frontal lobes. The cortical M3-segment supplies the lateral cerebral cortex.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 45,
+     "img": "Assets/cta-brain/page-45.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Vertebral arteries",
+     "captionAr": "السلايد دي عن الـ Vertebral Arteries. بتنشأ من الـ subclavian arteries، وبعدين بتطلع لفوق عن طريق الـ foramena transversarium، وبتدخل الـ cranial cavity عن طريق الـ foramen magnum. وبعد كده الـ two vertebral arteries بيتقابلوا ويكوّنوا الـ basilar artery، والـ basilar artery بتخلص بأنها بتتفرّع لـ posterior cerebral arteries (PCA).",
+     "captionEn": "Vertebral arteries. They arise from the subclavian arteries and ascend through the foramena transversarium. They enter the cranial cavity via the foramen magnum. The two vertebral arteries then converge to form the basilar artery, and the basilar artery terminates by bifurcating into the posterior cerebral arteries (PCA).",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    }
+   ],
+   "quiz": [
+    {
+     "tag": "White matter",
+     "q": "The internal capsules connect with the corona radiata:",
+     "opts": [
+      "superiorly",
+      "inferiorly",
+      "medially",
+      "posteriorly"
+     ],
+     "a": 0,
+     "ex": "Slide 29: connect with the corona radiata superiorly."
+    },
+    {
+     "tag": "Axial sections",
+     "q": "The tentorial cut belongs to the:",
+     "opts": [
+      "posterior fossa cuts",
+      "supratentorial cuts",
+      "lateral ventricular level",
+      "third ventricular level"
+     ],
+     "a": 0,
+     "ex": "Slide 31 lists the tentorial cut under the posterior fossa cuts."
+    },
+    {
+     "tag": "Arterial supply",
+     "q": "The posterior circulation of the brain is the:",
+     "opts": [
+      "vertebro-basilar system",
+      "internal carotid arteries",
+      "anterior cerebral arteries",
+      "middle cerebral arteries"
+     ],
+     "a": 0,
+     "ex": "Slide 40: posterior circulation is the vertebro-basilar system."
+    },
+    {
+     "tag": "ICA",
+     "q": "The ICAs originate at the bifurcation of the CCAs at the level of:",
+     "opts": [
+      "C4",
+      "C1",
+      "C2",
+      "C7"
+     ],
+     "a": 0,
+     "ex": "Slide 41: at the level of C4."
+    },
+    {
+     "tag": "ACA",
+     "q": "How many segments does the ACA have?",
+     "opts": [
+      "5",
+      "3",
+      "4",
+      "7"
+     ],
+     "a": 0,
+     "ex": "Slide 43: the ACA is divided into five segments."
+    },
+    {
+     "tag": "MCA",
+     "q": "The cortical M3-segment supplies the:",
+     "opts": [
+      "lateral cerebral cortex",
+      "basal ganglia",
+      "temporal lobe",
+      "insular cortex"
+     ],
+     "a": 0,
+     "ex": "Slide 44: Cortical M3-segment supply the lateral cerebral cortex."
+    },
+    {
+     "tag": "Vertebral",
+     "q": "The vertebral arteries enter the cranial cavity via the:",
+     "opts": [
+      "foramen magnum",
+      "carotid canal",
+      "optic canal",
+      "jugular foramen"
+     ],
+     "a": 0,
+     "ex": "Slide 45: enter the cranial cavity via the foramen magnum."
+    },
+    {
+     "tag": "Circle of Willis",
+     "q": "The Pcom connects the ICA to the:",
+     "opts": [
+      "PCA",
+      "ACA",
+      "MCA",
+      "basilar artery"
+     ],
+     "a": 0,
+     "ex": "Slide 47: Pcom connects the ICA to the PCA."
+    }
+   ],
+   "partLecture": 3,
+   "part": null,
+   "label": "3",
+   "kickerEn": "Lecture 3",
+   "kickerAr": "المحاضرة ٣"
+  },
+  {
+   "n": 4,
+   "status": "soon",
+   "titleAr": "المحاضرة ٤ — الـ CTA والـ CTV وتشريح الـ orbit",
+   "titleEn": "Lecture 4 — CT angiography, CT venography and cross sectional anatomy of the orbit",
+   "source": "2.BRAIN.pdf · pages 46–57 + 4.orbit.pdf · 53 pages",
+   "rangeAr": "٦٣ سلايد",
+   "rangeEn": "63 slides",
+   "summaryAr": "المحاضرة دي تكمّل الـ vascular part وتدخل في الـ orbit. تبدأ بتقسيم الـ PCA لأربع segments (P1 من نهاية الـ basilar للـ PCOM جوّه الـ interpeduncular cistern، P2 حول الـ midbrain، P3 جوّه الـ quadrigeminal cistern، P4 cortical)، والـ Circle of Willis بمكوّناته التلاتة (ACAs بالـ A1، ICAs بالـ C7، PCAs بالـ P1) والـ connecting vessels (Acom وPcom)، والـ regional blood supply (ACA للـ antero-medial، MCA للـ lateral، PCA للـ posterior cerebrum والـ midbrain، والـ cerebellum والـ brainstem من الـ vertebro-basilar). وبعدها الـ CT angiography بصور axial وsagittal وcoronal، والـ venous drainage: الـ dural venous sinuses بين طبقتين الـ dura ومالهاش valves وبتصرّف في الـ internal jugular vein، والـ straight والـ sagittal sinuses في الـ falx والـ confluence، والـ transverse وsigmoid، والـ cavernous sinus والـ ophthalmic veins والـ petrosal sinuses، والـ CT venography، والـ post contrast CT brain على تلات مستويات. الجزء التاني كله عن الـ orbit: شكلها quadrangular truncated pyramidal وحدودها الأربعة، وسبعة عظام (frontal، ethmoidal، maxillary، lacrimal، zygomatic، sphenoid، palatine)، والـ orbital pyramid والـ apex عند الـ optic foramen والـ base عند الـ orbital rim، وكل wall: الـ roof (frontal + lesser wing)، والـ floor (maxilla + palatine + zygomatic)، والـ medial wall (ethmoid + maxilla + lacrimal + sphenoid)، والـ lateral wall (zygomatic + greater wing)، والـ optic canal والـ superior والـ inferior orbital fissures، والـ intraorbital contents (eye globe بأجزائه، والـ extraocular muscles، والـ lacrimal apparatus، والـ nerves والـ vessels والـ fat)، وتشريح الـ eye نفسه (cornea، anterior chamber، lens، vitreous، retina، choroid، sclera، ciliary body، fovea، optic disc)، وبعدين سلايدات CT للـ orbit متسمّية: frontal bone وfrontal sinus وsuperior rectus وethmoid air cells، والـ cornea والـ anterior chamber والـ lens والـ vitreous والـ lateral وmedial rectus والـ lamina papyracea والـ retro-bulbar fat، والـ optic nerve head والـ optic nerve، والـ macula والـ ophthalmic artery والـ optic foramen، والـ oblique muscles والـ palpebral ligaments والـ ophthalmic veins، وسبعتاشر صورة CT (coronal وaxial) بأرقام على كل structure من الـ nasolacrimal duct والـ globe والـ sinuses لحد الـ foramen rotundum والـ carotid canal والـ sutures.",
+   "summaryEn": "This lecture completes the vascular part and moves into the orbit. It starts with the four segments of the PCA (P1 from the end of the basilar to the PCOM within the interpeduncular cistern, P2 around the midbrain, P3 within the quadrigeminal cistern, P4 cortical), the Circle of Willis with its three constituents (the ACAs by A1, the ICAs by C7 and the PCAs by P1) and its connecting vessels (Acom and Pcom), and the regional blood supply, with the ACA for the antero-medial portion, the MCA for the lateral portion, the PCA for the posterior cerebrum and midbrain, and the cerebellum and brainstem from the vertebro-basilar arteries. It then shows CT angiography in axial, sagittal and coronal planes, and the venous drainage: the dural venous sinuses lying between two layers of dura, without valves, draining into the internal jugular vein; the straight and sagittal sinuses in the falx and the confluence; the transverse and sigmoid sinuses; the cavernous sinus with the ophthalmic veins and the petrosal sinuses; then CT venography and post contrast CT brain at three levels. The second half is all orbit: the quadrangular truncated pyramidal shape and its four boundaries, the seven bones (frontal, ethmoidal, maxillary, lacrimal, zygomatic, sphenoid, palatine), the orbital pyramid with its apex at the optic foramen and its base at the orbital rim, and each wall, the roof from the frontal bone and lesser wing, the floor from maxilla, palatine and zygomatic, the medial wall from ethmoid, maxilla, lacrimal and sphenoid, and the lateral wall from zygomatic and the greater wing, with the optic canal and the superior and inferior orbital fissures. It then covers the intraorbital contents, the eye globe and its parts, the extraocular muscles, the lacrimal apparatus and the nerves, vessels and fat, the anatomy of the eye itself with cornea, anterior chamber, lens, vitreous, retina, choroid, sclera, ciliary body, fovea and optic disc, and a series of labelled orbit CT slides: frontal bone, frontal sinus, superior rectus and ethmoid air cells; cornea, anterior chamber, lens, vitreous, lateral and medial rectus, lamina papyracea and retro-bulbar fat; optic nerve head and optic nerve; macula, ophthalmic artery and optic foramen; the oblique muscles, the palpebral ligaments and the ophthalmic veins; and seventeen numbered CT images, coronal and axial, from the nasolacrimal duct, globe and sinuses to the foramen rotundum, carotid canal and sutures.",
+   "objectivesAr": [
+    "يعدّد segments الـ PCA ومكوّنات الـ Circle of Willis.",
+    "يشرح الـ venous drainage والـ dural venous sinuses.",
+    "يوصف شكل الـ orbit وحدودها وعظامها السبعة.",
+    "يحدد عظام كل wall من الـ orbital walls.",
+    "يسمّي محتويات الـ orbit والـ structures على CT."
+   ],
+   "objectivesEn": [
+    "List the PCA segments and the constituents of the Circle of Willis.",
+    "Explain the venous drainage and the dural venous sinuses.",
+    "Describe the shape, boundaries and seven bones of the orbit.",
+    "Name the bones forming each orbital wall.",
+    "Name the orbital contents and the structures seen on CT."
+   ],
+   "slides": [
+    {
+     "n": 1,
+     "img": "Assets/cta-brain/page-46.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "PCA segments",
+     "captionAr": "السلايد دي بتقسّم الـ PCA لأربع segments. P1 من أصلها عند نهاية الـ basilar artery لحد الـ posterior communicating artery (PCOM) وجوّه الـ interpeduncular cistern. P2 من الـ PCOM وحوالي الـ midbrain. P3 جوّه الـ quadrigeminal cistern. P4 هي الـ cortical segment.",
+     "captionEn": "The PCA is divided into four segments. P1 runs from its origin at the termination of the basilar artery to the posterior communicating artery (PCOM), within the interpeduncular cistern. P2 runs from the PCOM around the midbrain. P3 lies within the quadrigeminal cistern. P4 is the cortical segment.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 2,
+     "img": "Assets/cta-brain/page-47.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Arterial Circle of Willis",
+     "captionAr": "السلايد دي عن الـ Circle of Willis. الـ terminal branches بتاعة الـ vertebral والـ internal carotid arteries كلها بتعمل anastomosis وتكوّن circular blood vessel اسمها الـ Circle of Willis. وفيه تلات مكوّنات main (paired): الـ ACAs بالـ A1 segment، والـ ICAs بالـ C7 segment، والـ PCAs بالـ P1 segment. وعشان الدايرة تكمّل فيه two connecting vessels: الـ Anterior communicating artery (Acom) اللي بتوصل الـ two ACAs، والـ Posterior communicating artery (Pcom) اللي هي branch من الـ internal carotid artery وبتوصل الـ ICA بالـ PCA.",
+     "captionEn": "The arterial Circle of Willis. The terminal branches of the vertebral and internal carotid arteries all anastomose to form a circular blood vessel called the Circle of Willis. There are three main paired constituents: the ACAs (A1 segment), the ICAs (C7 segment) and the PCAs (P1 segment). To complete the circle two connecting vessels are present: the anterior communicating artery (Acom), which connects the two ACAs, and the posterior communicating artery (Pcom), a branch of the internal carotid artery that connects the ICA to the PCA.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 3,
+     "img": "Assets/cta-brain/page-48.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Regional blood supply to the brain",
+     "captionAr": "السلايد دي عن الـ Regional Blood Supply. في الـ Cerebrum: الـ ACA بتغذي الـ antero-medial portion، والـ MCA بتغذي الـ lateral portion، والـ PCA بتغذي الـ posterior cerebrum والـ mid brain. والـ Cerebellum والـ brain stem بيتغذوا من branches طالعة من الـ vertebro-basilar arteries.",
+     "captionEn": "Regional blood supply to the brain. In the cerebrum the ACA supplies the antero-medial portion, the MCA supplies the lateral portion, and the PCA supplies the posterior cerebrum and mid brain. The cerebellum and brain stem are supplied by branches arising from the vertebro-basilar arteries.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 4,
+     "img": "Assets/cta-brain/page-49.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT angiography — axial",
+     "captionAr": "السلايد دي عنوانها Ct angiography وفيها صورتين axial CT angiography للـ brain. الصورة اللي على الشمال مكتوب عليها ACA وMCA بأسهم على الأوعية، ومكتوب Basilar artery بسهم على الـ basilar artery في النص. والصورة اللي على اليمين نفس الـ axial cut بس من غير أسهم ولا أسماء.",
+     "captionEn": "This slide is titled Ct angiography and holds two axial CT angiography images of the brain. The image on the left labels ACA and MCA with arrows on the vessels, and labels the basilar artery with an arrow in the midline. The image on the right shows the same axial cut without arrows or names.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 5,
+     "img": "Assets/cta-brain/page-50.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT angiography — sagittal and coronal",
+     "captionAr": "السلايد دي كمان عنوانها Ct angiography، وفيها صورة sagittal للـ intracranial arteries وشكلها من الجنب، وجنبها صورة coronal للأوعية من قدام. الصورتين بيبينوا تفرّعات الأوعية جوه الـ skull من غير أي labels مكتوبة.",
+     "captionEn": "This slide is also titled Ct angiography. It shows a sagittal view of the intracranial arteries from the side and, beside it, a coronal view of the vessels from the front. Both show the branching of the vessels inside the skull with no labels written on them.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 6,
+     "img": "Assets/cta-brain/page-51.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Venous drainage of the central nervous system",
+     "captionAr": "السلايد دي عن الـ Venous Drainage. الـ dural venous sinuses موجودة بين الـ periosteal والـ meningeal layers بتاعة الـ dura mater، وأحسن طريقة نفهمها بيها إنها collecting pools of blood بتصرّف الـ brain. وبعكس معظم veins الجسم، الـ dural venous sinuses مالهاش valves. وكل الـ dural venous sinuses في الآخر بتصرّف في الـ internal jugular vein.",
+     "captionEn": "The venous drainage of the central nervous system. The dural venous sinuses lie between the periosteal and meningeal layers of the dura mater and are best thought of as collecting pools of blood which drain the brain. Unlike most veins of the body, the dural venous sinuses do not have valves. All the dural venous sinuses ultimately drain into the internal jugular vein.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 7,
+     "img": "Assets/cta-brain/page-52.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The venous sinuses",
+     "captionAr": "السلايد دي عن الـ Venous SINUSES. الـ straight والـ superior والـ inferior sagittal sinuses موجودين في الـ falx cerebri، وبيتقابلوا عند الـ confluence of sinuses اللي فوق الـ internal occipital protuberance. والـ straight sinus هو continuation للـ great cerebral vein وللـ inferior sagittal sinus. ومن الـ confluence، الـ transverse sinus بيكمل bilaterally ويلف ويبقى الـ sigmoid sinus لحد فتحة الـ internal jugular vein. والـ cavernous sinus بيصرّف الـ ophthalmic veins وموجود على جنبي الـ sella turcica، ومنه الدم يرجع للـ internal jugular vein عن طريق الـ superior أو الـ inferior petrosal sinuses.",
+     "captionEn": "The venous sinuses. The straight, superior and inferior sagittal sinuses are found in the falx cerebri and converge at the confluence of sinuses, overlying the internal occipital protuberance. The straight sinus is a continuation of the great cerebral vein and the inferior sagittal sinus. From the confluence the transverse sinus continues bilaterally and curves into the sigmoid sinus to meet the opening of the internal jugular vein. The cavernous sinus drains the ophthalmic veins and is found on either side of the sella turcica; from there blood returns to the internal jugular vein via the superior or inferior petrosal sinuses.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 8,
+     "img": "Assets/cta-brain/page-53.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT venography",
+     "captionAr": "السلايد دي عنوانها Ct venography وفيها أربع صور. الصورة الأولى axial مكتوب عليها Straight sinus وSuperior sagittal sinus بأسهم. والتانية sagittal بتوريك الـ veins. والتالتة axial بتوريك الـ ventricles. والرابعة axial كمان وفيها علامات على الـ sinuses.",
+     "captionEn": "This slide is titled Ct venography and holds four images. The first is axial and labels the straight sinus and the superior sagittal sinus with arrows. The second is sagittal and shows the veins. The third is axial and shows the ventricles. The fourth is axial as well, with markers on the sinuses.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 9,
+     "img": "Assets/cta-brain/page-54.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Post contrast CT brain — posterior fossa",
+     "captionAr": "السلايد دي عنوانها Post contrast Ct brain وفيها تلات صور axial CT بعد الـ contrast على مستوى الـ posterior fossa. أول صورة تحت خالص وبتوريك الـ cerebellum والـ brain stem، والتانية أعلى شوية، والتالتة أعلى وبيبان فيها الـ fourth ventricle والـ cerebellar hemispheres.",
+     "captionEn": "This slide is titled Post contrast Ct brain and holds three axial CT images after contrast at the level of the posterior fossa. The first is the lowest and shows the cerebellum and brain stem, the second is slightly higher, and the third is higher still with the fourth ventricle and the cerebellar hemispheres visible.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 10,
+     "img": "Assets/cta-brain/page-55.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Post contrast CT brain — suprasellar level",
+     "captionAr": "السلايد دي كمان Post contrast Ct brain، وتلات صور axial أعلى من اللي قبلها: المستوى ده فيه الـ suprasellar region والـ midbrain والـ temporal lobes، والصورة اللي في النص الـ suprasellar cistern باينة فيها، والصورة اللي على اليمين أعلى شوية وبيبان فيها الـ third ventricle.",
+     "captionEn": "This slide is also Post contrast Ct brain, with three axial images higher than the previous slide: the suprasellar region, the midbrain and the temporal lobes, with the suprasellar cistern visible on the middle image and the third ventricle on the right image.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 11,
+     "img": "Assets/cta-brain/page-56.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Post contrast CT brain — lateral ventricles to the vertex",
+     "captionAr": "السلايد دي آخر Post contrast Ct brain، وتلات صور axial من مستوى الـ lateral ventricles لحد فوق خالص عند الـ vertex. الصورة اللي على الشمال الـ lateral ventricles باينة، والوسطى أعلى، والصورة اللي على اليمين للـ high convexity والـ sulci والـ gyri باينين فيها.",
+     "captionEn": "The last Post contrast Ct brain slide, with three axial images from the level of the lateral ventricles up to the vertex. The left image shows the lateral ventricles, the middle image is higher, and the right image shows the high convexity with its sulci and gyri.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 12,
+     "img": "Assets/cta-orbit/page-01.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Cross sectional anatomy of the orbit",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 13,
+     "img": "Assets/cta-orbit/page-03.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Anatomy of the orbit",
+     "captionAr": "السلايد دي بتقول إن الـ Orbits شكلها quadrangular truncated pyramidal، وبتحدد حدودها: من فوق الـ Anterior cranial fossa، ومن الناحية الإنسية (medially) الـ Nasal cavity والـ Ethmoidal air sinuses، ومن تحت الـ Maxillary sinus، ومن الناحية الوحشية (laterally) الـ Middle cranial fossa والـ Temporal fossa.",
+     "captionEn": "ANATOMY: the orbits are quadrangular truncated pyramidal in shape. They are bounded superiorly by the anterior cranial fossa, medially by the nasal cavity and ethmoidal air sinuses, inferiorly by the maxillary sinus, and laterally by the middle cranial fossa and temporal fossa.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 14,
+     "img": "Assets/cta-orbit/page-04.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The seven bones of the orbit",
+     "captionAr": "السلايد دي بتقول إن كل orbit بتتكوّن من 7 bones: الـ Frontal، والـ Ethmoidal، والـ Maxillary، والـ Lacrimal، والـ Zygomatic، والـ Sphenoid، والـ Palatine.",
+     "captionEn": "Each orbit is made up of 7 bones: frontal, ethmoidal, maxillary, lacrimal, zygomatic, sphenoid and palatine.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 15,
+     "img": "Assets/cta-orbit/page-05.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The seven bones colour coded on the skull",
+     "captionAr": "السلايد دي صورة 3D للـ skull والألوان فيها بتفرّق بين عظام الـ orbit السبعة: الـ frontal، والـ maxilla، والـ zygomatic، والـ sphenoid، والـ ethmoid، والـ lacrimal، والـ palatine. كل عظمة بلون مختلف عشان تشوف مكانها على الـ skull.",
+     "captionEn": "A 3D skull image with the seven orbital bones shown in different colours: frontal, maxilla, zygomatic, sphenoid, ethmoid, lacrimal and palatine. Each bone carries its own colour so its position on the skull is clear.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 16,
+     "img": "Assets/cta-orbit/page-06.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The orbital pyramid",
+     "captionAr": "السلايد دي بتوريك شكل الـ orbit كـ pyramid على الـ skull من الجنب، والجزء المتلوّن أخضر هو الـ orbital pyramid نفسه، يعني التجويف اللي شكله هرم مقطوع.",
+     "captionEn": "This slide shows the orbit as a pyramid on the side view of the skull. The part highlighted in green is the orbital pyramid itself, the truncated pyramidal cavity.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 17,
+     "img": "Assets/cta-orbit/page-07.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The orbital apex",
+     "captionAr": "السلايد دي بتوريك الـ apex بتاع الـ orbit، وهو الطرف الضيق اللي ورا، ومكانه الـ optic foramen.",
+     "captionEn": "This slide shows the apex of the orbit, the narrow posterior end, at the site of the optic foramen.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 18,
+     "img": "Assets/cta-orbit/page-08.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The orbital base",
+     "captionAr": "السلايد دي بتوريك الـ base بتاع الـ orbit، وهو الـ orbital rim اللي قدام، ومتحدد بدايرة صفراء على الـ skull.",
+     "captionEn": "This slide shows the base of the orbit, the orbital rim in front, circled in yellow on the skull.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 19,
+     "img": "Assets/cta-orbit/page-09.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The orbital rim — first border",
+     "captionAr": "السلايد دي بترجع للـ orbital rim وتحدد جزء منه بقوس أصفر. يعني بتقسّم الـ rim لأجزاء، وكل سلايد بتحدد جزء بلون.",
+     "captionEn": "This slide returns to the orbital rim and marks one part of it with a yellow arc, taking the rim border by border, each border in its own colour.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 20,
+     "img": "Assets/cta-orbit/page-10.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The orbital rim — second border",
+     "captionAr": "السلايد دي بتضيف قوس cyan على الـ orbital rim جنب القوس اللي قبلها، فبقينا بنشوف أكتر من جزء من الـ rim متحدد.",
+     "captionEn": "This slide adds a cyan arc on the orbital rim beside the previous one, so more of the rim is now marked out.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 21,
+     "img": "Assets/cta-orbit/page-11.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The orbital rim — third border",
+     "captionAr": "السلايد دي بتضيف قوس أخضر تالت على الـ orbital rim، وده معناه إن الـ rim بيتحدد جزء ورا جزء لحد ما يكمّل.",
+     "captionEn": "This slide adds a third arc, in green, on the orbital rim, marking it out border by border.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 22,
+     "img": "Assets/cta-orbit/page-12.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The orbital rim — fourth border",
+     "captionAr": "السلايد دي بتضيف قوس magenta رابع على الـ orbital rim، وبكده الأجزاء الأربعة بتاعة الـ rim بقت متحددة بالألوان.",
+     "captionEn": "This slide adds a fourth arc, in magenta, so all four borders of the orbital rim are now marked in colour.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 23,
+     "img": "Assets/cta-orbit/page-13.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The roof of the orbit",
+     "captionAr": "السلايد دي عن الـ roof أو الـ superior wall بتاع الـ orbit، وبتقول إنه بيتكوّن من الـ frontal bone ومن الـ sphenoid بالـ lesser wing بتاعها.",
+     "captionEn": "This slide covers the roof, the superior wall of the orbit, formed by the frontal bone and by the sphenoid through its lesser wing.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 24,
+     "img": "Assets/cta-orbit/page-14.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The roof of the orbit on the skull",
+     "captionAr": "السلايد دي بتوريك الـ roof بتاع الـ orbit على الـ skull بعد ما اتشال منه جزء، عشان تشوف الـ superior wall من فوق واضحة.",
+     "captionEn": "This slide shows the roof of the orbit on the skull with part of the bone cut away, so the superior wall is seen clearly from above.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 25,
+     "img": "Assets/cta-orbit/page-15.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The lesser and greater wings and the superior orbital fissure",
+     "captionAr": "السلايد دي بتوريك الـ lesser wing والـ greater wing بتاعة الـ sphenoid، وبينهم الـ superior orbital fissure. يعني الـ fissure دي بتفصل الجناحين عن بعض.",
+     "captionEn": "This slide shows the lesser wing and the greater wing of the sphenoid with the superior orbital fissure between them.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 26,
+     "img": "Assets/cta-orbit/page-16.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The floor of the orbit",
+     "captionAr": "السلايد دي عن الـ floor أو الـ inferior wall بتاع الـ orbit، وبيتكوّن من الـ maxilla والـ palatine والـ zygomatic.",
+     "captionEn": "This slide covers the floor, the inferior wall of the orbit, formed by the maxilla, the palatine and the zygomatic.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 27,
+     "img": "Assets/cta-orbit/page-17.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The medial wall of the orbit",
+     "captionAr": "السلايد دي عن الـ medial wall بتاع الـ orbit، وبيتكوّن من الـ ethmoid والـ maxilla والـ lacrimal والـ sphenoid.",
+     "captionEn": "This slide covers the medial wall of the orbit, formed by the ethmoid, the maxilla, the lacrimal and the sphenoid.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 28,
+     "img": "Assets/cta-orbit/page-18.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The lateral wall of the orbit",
+     "captionAr": "السلايد دي عن الـ lateral wall بتاع الـ orbit، وبيتكوّن من الـ zygomatic والـ sphenoid بالـ greater wing بتاعها.",
+     "captionEn": "This slide covers the lateral wall of the orbit, formed by the zygomatic and by the sphenoid through its greater wing.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 29,
+     "img": "Assets/cta-orbit/page-19.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The optic canal",
+     "captionAr": "السلايد دي بتقول إن الـ Optic canal موجود في الـ lesser wing بتاع الـ sphenoid، وبيعدّي منه الـ optic nerve مع الـ ophthalmic artery.",
+     "captionEn": "The optic canal is present within the lesser wing of the sphenoid and transmits the optic nerve with the ophthalmic artery.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 30,
+     "img": "Assets/cta-orbit/page-20.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The superior orbital fissure",
+     "captionAr": "السلايد دي بتقول إن الـ Superior orbital fissure موجود بين الـ greater والـ lesser wings بتاعة الـ sphenoid.",
+     "captionEn": "The superior orbital fissure is present between the greater and lesser wings of the sphenoid.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 31,
+     "img": "Assets/cta-orbit/page-21.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The inferior orbital fissure",
+     "captionAr": "السلايد دي بتقول إن الـ Inferior orbital fissure موجود بين الـ lateral والـ inferior orbital walls.",
+     "captionEn": "The inferior orbital fissure lies between the lateral and inferior orbital walls.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 32,
+     "img": "Assets/cta-orbit/page-22.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Intraorbital contents",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 33,
+     "img": "Assets/cta-orbit/page-23.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Orbital contents",
+     "captionAr": "السلايد دي بتعدّد الـ Orbital contents. الـ Eye globe فيه: الـ Cornea، والـ Anterior chamber، والـ Lens، والـ Vitreous body، والـ Retina and choroid، والـ Sclera. والـ Extraoccular muscles فيها: الـ Recti (superior- inferior- medial- lateral)، والـ Obliques (superior- inferior)، والـ Superior palpebral. وبعد كده الـ Lacrimal apparatus، وأخيراً الـ Nerves والـ vessels والـ fat.",
+     "captionEn": "The orbital contents. The eye globe contains the cornea, the anterior chamber, the lens, the vitreous body, the retina and choroid, and the sclera. The extraocular muscles are the recti (superior, inferior, medial, lateral), the obliques (superior, inferior) and the superior palpebral. Then come the lacrimal apparatus, and finally the nerves, vessels and fat.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 34,
+     "img": "Assets/cta-orbit/page-24.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Lateral view of the human eye",
+     "captionAr": "السلايد دي صورة Lateral View of Human Eye ومكتوب عليها: Superior Rectus Muscles، Lacrimal Gland، Superior Oblique Muscle، Lateral Rectus Muscles، Iris، Pupil، Optic Nerve، Medial Rectus Muscles (Hidden from View)، Inferior Rectus Muscles، Inferior Oblique Muscle.",
+     "captionEn": "A lateral view of the human eye labelled: superior rectus muscles, lacrimal gland, superior oblique muscle, lateral rectus muscles, iris, pupil, optic nerve, medial rectus muscles (hidden from view), inferior rectus muscles and inferior oblique muscle.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 35,
+     "img": "Assets/cta-orbit/page-25.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Human eye anatomy",
+     "captionAr": "السلايد دي صورة Human Eye Anatomy ومكتوب عليها: Ciliary body، Sclera، Choroid، Retina، Iris، Pupil، Cornea، Lens، Suspensory ligament، Fovea centralis، Optic disc (blind spot)، Blood vessels، Optic nerve.",
+     "captionEn": "Human eye anatomy, labelled: ciliary body, sclera, choroid, retina, iris, pupil, cornea, lens, suspensory ligament, fovea centralis, optic disc (blind spot), blood vessels and optic nerve.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 36,
+     "img": "Assets/cta-orbit/page-26.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Three reformatted planes of the orbit",
+     "captionAr": "السلايد دي فيها تلات صور لنفس الـ orbit بثلاث planes مختلفة: axial وcoronal وsagittal، وكل واحدة بلون مختلف، من غير أي labels. اللي بتشوفه هو إن الـ orbit بتتقري في التلات اتجاهات.",
+     "captionEn": "This slide holds three images of the same orbit in three different planes, axial, coronal and sagittal, each in a different colour, with no labels. It shows the orbit read in all three directions.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 37,
+     "img": "Assets/cta-orbit/page-27.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT orbit anatomy",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 38,
+     "img": "Assets/cta-orbit/page-28.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT orbit — upper orbit",
+     "captionAr": "السلايد دي صورة CT للـ orbit ومكتوب عليها: Frontal bone، Frontal sinus، Superior rectus، Ethmoid air cells. يعني المستوى ده عالي وبيبان فيه الـ frontal bone والـ frontal sinus فوق، والـ superior rectus، والـ ethmoid air cells في النص.",
+     "captionEn": "This CT image of the orbit is labelled: frontal bone, frontal sinus, superior rectus and ethmoid air cells. This is a high cut showing the frontal bone and frontal sinus above, the superior rectus, and the ethmoid air cells medially.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 39,
+     "img": "Assets/cta-orbit/page-29.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT orbit — globe level",
+     "captionAr": "السلايد دي صورة CT للـ orbit ومكتوب عليها: Cornea، Anterior chamber، Vitreous، Zygoma، Lateral rectus، Lens، Medial rectus، Lamina papyracea، Retro-bulbar fat. يعني المستوى ده على مستوى الـ eye globe نفسه.",
+     "captionEn": "This CT image of the orbit is labelled: cornea, anterior chamber, vitreous, zygoma, lateral rectus, lens, medial rectus, lamina papyracea and retro-bulbar fat. This cut passes through the eye globe itself.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 40,
+     "img": "Assets/cta-orbit/page-30.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT orbit — optic nerve head",
+     "captionAr": "السلايد دي صورة CT للـ orbit ومكتوب عليها: Cornea، Vitreous، Zygoma، Lateral rectus، Lens، Medial rectus، Optic nerve head، Optic nerve. يعني هنا بقى الـ optic nerve باين خارج من الـ globe عند الـ optic nerve head.",
+     "captionEn": "This CT image of the orbit is labelled: cornea, vitreous, zygoma, lateral rectus, lens, medial rectus, optic nerve head and optic nerve, with the optic nerve seen leaving the globe at the optic nerve head.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 41,
+     "img": "Assets/cta-orbit/page-31.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT orbit — optic foramen and ophthalmic artery",
+     "captionAr": "السلايد دي صورة CT للـ orbit ومكتوب عليها: Cornea، Vitreous، Zygoma، Lateral rectus، Optic nerve، Lens، Macula، Medial rectus، Ophthalmic artery، Optic foramen. يعني هنا بيبان الـ optic nerve وهو داخل الـ optic foramen، وجنبه الـ ophthalmic artery، والـ macula على الـ globe.",
+     "captionEn": "This CT image of the orbit is labelled: cornea, vitreous, zygoma, lateral rectus, optic nerve, lens, macula, medial rectus, ophthalmic artery and optic foramen. The optic nerve is seen entering the optic foramen with the ophthalmic artery beside it, and the macula is marked on the globe.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 42,
+     "img": "Assets/cta-orbit/page-32.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Orbit CT — cornea, lens and palpebral tendon",
+     "captionAr": "السلايد دي فيها صورتين A وB للـ orbit. مكتوب عليها: Cornea and anterior chamber، Anterior chamber، Lens، Medial palpebral tendon. يعني الـ cornea والـ anterior chamber قدام، والـ lens في النص، والـ medial palpebral tendon على الناحية الإنسية.",
+     "captionEn": "Two orbit images, A and B, labelled: cornea and anterior chamber, anterior chamber, lens and medial palpebral tendon. The cornea and anterior chamber are anterior, the lens is central, and the medial palpebral tendon lies medially.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 43,
+     "img": "Assets/cta-orbit/page-33.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Orbit CT — oblique muscles and palpebral ligament",
+     "captionAr": "السلايد دي فيها صورتين C وD ومكتوب عليها: Superior oblique tendon، Lateral palpebral ligament، Inferior rectus، Superior oblique muscle، Inferior oblique muscle. يعني هنا بيبان الـ superior oblique من الـ tendon بتاعه، والـ lateral palpebral ligament، والـ inferior rectus، والـ oblique muscles.",
+     "captionEn": "Two orbit images, C and D, labelled: superior oblique tendon, lateral palpebral ligament, inferior rectus, superior oblique muscle and inferior oblique muscle.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 44,
+     "img": "Assets/cta-orbit/page-34.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Orbit CT — levator, superior rectus and ophthalmic vein",
+     "captionAr": "السلايد دي فيها صورتين E وF ومكتوب عليها: Lateral rectus muscle، Apsidal vein، Superior ophthalmic vein، Levator and superior rectus muscles، Optic nerve، Medial rectus muscle، Inferior rectus. يعني هنا الـ levator والـ superior rectus مكتوبين مع بعض، والـ superior ophthalmic vein باين، والـ optic nerve في النص.",
+     "captionEn": "Two orbit images, E and F, labelled: lateral rectus muscle, apsidal vein, superior ophthalmic vein, levator and superior rectus muscles, optic nerve, medial rectus muscle and inferior rectus.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 45,
+     "img": "Assets/cta-orbit/page-35.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Orbit CT — inferior ophthalmic vein",
+     "captionAr": "السلايد دي فيها صورتين G وH ومكتوب عليها: Lateral rectus muscle، Inferior ophthalmic vein، Inferior rectus muscle. يعني المستوى ده تحت، والـ inferior ophthalmic vein باين تحت الـ globe.",
+     "captionEn": "Two orbit images, G and H, labelled: lateral rectus muscle, inferior ophthalmic vein and inferior rectus muscle, with the inferior ophthalmic vein below the globe.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 46,
+     "img": "Assets/cta-orbit/page-36.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT orbit — Image 1, coronal reconstruction",
+     "captionAr": "السلايد دي Image 1، CT Anatomy of the orbit، Coronal reconstruction، ومكتوب عليها: 1 Nasolacrimal duct، 2 Globe، 3 Frontal sinus، 4 Frontal bone، 5 Zygomatic bone.",
+     "captionEn": "Image 1, CT anatomy of the orbit, coronal reconstruction, labelled: 1 nasolacrimal duct, 2 globe, 3 frontal sinus, 4 frontal bone, 5 zygomatic bone.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 47,
+     "img": "Assets/cta-orbit/page-37.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT orbit — Image 2, coronal reconstruction",
+     "captionAr": "السلايد دي Image 2، Coronal reconstruction، ومكتوب عليها: 1 Nasolacrimal duct، 2 Globe، 3 Frontal sinus، 4 Lamina papyracea of the ethmoid bone، 5 Infraorbital canal.",
+     "captionEn": "Image 2, coronal reconstruction, labelled: 1 nasolacrimal duct, 2 globe, 3 frontal sinus, 4 lamina papyracea of the ethmoid bone, 5 infraorbital canal.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 48,
+     "img": "Assets/cta-orbit/page-38.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT orbit — Image 3, coronal reconstruction",
+     "captionAr": "السلايد دي Image 3، Coronal reconstruction، ومكتوب عليها: 1 Maxillary sinus، 2 Lamina papyracea of the ethmoid bone، 3 Crista galli، 4 Frontal bone and sinus، 5 Zygomatic bone.",
+     "captionEn": "Image 3, coronal reconstruction, labelled: 1 maxillary sinus, 2 lamina papyracea of the ethmoid bone, 3 crista galli, 4 frontal bone and sinus, 5 zygomatic bone.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 49,
+     "img": "Assets/cta-orbit/page-39.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT orbit — Image 4, coronal reconstruction",
+     "captionAr": "السلايد دي Image 4، Coronal reconstruction، ومكتوب عليها: 1 Maxillary bone and sinus، 2 Lamina papyracea of the ethmoid bone، 3 Cribriform plate (ethmoid)، 4 Frontal bone and sinus، 5 Zygomatic bone، 6 Inferior nasal concha.",
+     "captionEn": "Image 4, coronal reconstruction, labelled: 1 maxillary bone and sinus, 2 lamina papyracea of the ethmoid bone, 3 cribriform plate (ethmoid), 4 frontal bone and sinus, 5 zygomatic bone, 6 inferior nasal concha.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 50,
+     "img": "Assets/cta-orbit/page-40.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT orbit — Image 5, coronal reconstruction",
+     "captionAr": "السلايد دي Image 5، Coronal reconstruction، ومكتوب عليها: 1 Maxillary sinus، 2 Maxillary bone، 3 Zygomatic bone، 4 Frontal bone، 5 Lamina papyracea of the ethmoid bone، 6 Zygomatic arch.",
+     "captionEn": "Image 5, coronal reconstruction, labelled: 1 maxillary sinus, 2 maxillary bone, 3 zygomatic bone, 4 frontal bone, 5 lamina papyracea of the ethmoid bone, 6 zygomatic arch.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 51,
+     "img": "Assets/cta-orbit/page-41.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT orbit — Image 6, coronal reconstruction",
+     "captionAr": "السلايد دي Image 6، Coronal reconstruction، ومكتوب عليها: 1 Zygomatic arch، 2 Zygomatic bone، 3 Frontal bone، 4 Inferior orbital fissure.",
+     "captionEn": "Image 6, coronal reconstruction, labelled: 1 zygomatic arch, 2 zygomatic bone, 3 frontal bone, 4 inferior orbital fissure.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 52,
+     "img": "Assets/cta-orbit/page-42.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT orbit — Image 7, coronal reconstruction",
+     "captionAr": "السلايد دي Image 7، Coronal reconstruction، ومكتوب عليها: 1 Maxillary sinus، 2 Zygomatic arch، 3 Inferior orbital fissure، 4 Zygomatic bone، 5 Frontal bone، 6 Lamina papyracea of the ethmoid bone، 7 Maxillary bone.",
+     "captionEn": "Image 7, coronal reconstruction, labelled: 1 maxillary sinus, 2 zygomatic arch, 3 inferior orbital fissure, 4 zygomatic bone, 5 frontal bone, 6 lamina papyracea of the ethmoid bone, 7 maxillary bone.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 53,
+     "img": "Assets/cta-orbit/page-43.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT orbit — Image 8, coronal reconstruction",
+     "captionAr": "السلايد دي Image 8، Coronal reconstruction، ومكتوب عليها: 1 Maxillary sinus، 2 Zygomatic arch، 3 Zygomatic bone، 4 Frontal bone، 5 Mandible.",
+     "captionEn": "Image 8, coronal reconstruction, labelled: 1 maxillary sinus, 2 zygomatic arch, 3 zygomatic bone, 4 frontal bone, 5 mandible.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 54,
+     "img": "Assets/cta-orbit/page-44.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT orbit — Image 9, axial reconstruction",
+     "captionAr": "السلايد دي Image 9، Axial reconstruction، ومكتوب عليها: 1 Greater wing of sphenoid، 2 Zygomatic bone، 3 Frontal bone.",
+     "captionEn": "Image 9, axial reconstruction, labelled: 1 greater wing of sphenoid, 2 zygomatic bone, 3 frontal bone.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 55,
+     "img": "Assets/cta-orbit/page-45.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT orbit — Image 10, axial reconstruction",
+     "captionAr": "السلايد دي Image 10، Axial reconstruction، ومكتوب عليها: 1 Optic canal، 2 Greater wing of sphenoid، 3 Zygomatic bone، 4 Frontal bone.",
+     "captionEn": "Image 10, axial reconstruction, labelled: 1 optic canal, 2 greater wing of sphenoid, 3 zygomatic bone, 4 frontal bone.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 56,
+     "img": "Assets/cta-orbit/page-46.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT orbit — Image 11, axial reconstruction",
+     "captionAr": "السلايد دي Image 11، Axial reconstruction، ومكتوب عليها: 1 Sella turcica، 2 Superior orbital fissure، 3 Greater wing of sphenoid، 4 Zygomatic bone، 5 Lamina papyracea of the ethmoid bone، 6 Ethmoidal cells.",
+     "captionEn": "Image 11, axial reconstruction, labelled: 1 sella turcica, 2 superior orbital fissure, 3 greater wing of sphenoid, 4 zygomatic bone, 5 lamina papyracea of the ethmoid bone, 6 ethmoidal cells.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 57,
+     "img": "Assets/cta-orbit/page-47.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT orbit — Image 12, axial reconstruction",
+     "captionAr": "السلايد دي Image 12، Axial reconstruction، ومكتوب عليها: 1 Superior orbital fissure، 2 Optic nerve، 3 Medial rectus muscle، 4 Lamina papyracea of the ethmoid bone.",
+     "captionEn": "Image 12, axial reconstruction, labelled: 1 superior orbital fissure, 2 optic nerve, 3 medial rectus muscle, 4 lamina papyracea of the ethmoid bone.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 58,
+     "img": "Assets/cta-orbit/page-48.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT orbit — Image 13, axial reconstruction",
+     "captionAr": "السلايد دي Image 13، Axial reconstruction، ومكتوب عليها: 1 Superior orbital fissure، 2 Zygomatic bone، 3 Globe، 4 Greater wing of sphenoid، 5 Dorsum sellae.",
+     "captionEn": "Image 13, axial reconstruction, labelled: 1 superior orbital fissure, 2 zygomatic bone, 3 globe, 4 greater wing of sphenoid, 5 dorsum sellae.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 59,
+     "img": "Assets/cta-orbit/page-49.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT orbit — Image 14, axial reconstruction",
+     "captionAr": "السلايد دي Image 14، Axial reconstruction، ومكتوب عليها: 1 sphenoid bone، 2 Superior orbital fissure، 3 Sphenotemporal suture، 4 Sphenozygomatic suture، 5 Lamina papyracea of the ethmoid bone، 6 Sphenoidal sinus.",
+     "captionEn": "Image 14, axial reconstruction, labelled: 1 sphenoid bone, 2 superior orbital fissure, 3 sphenotemporal suture, 4 sphenozygomatic suture, 5 lamina papyracea of the ethmoid bone, 6 sphenoidal sinus.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 60,
+     "img": "Assets/cta-orbit/page-50.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT orbit — Image 15, axial reconstruction",
+     "captionAr": "السلايد دي Image 15، Axial reconstruction، ومكتوب عليها: 1 sphenoid bone، 2 Lacrimal bone، 3 Nasal bone، 4 Superior orbital fissure.",
+     "captionEn": "Image 15, axial reconstruction, labelled: 1 sphenoid bone, 2 lacrimal bone, 3 nasal bone, 4 superior orbital fissure.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 61,
+     "img": "Assets/cta-orbit/page-51.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT orbit — Image 16, axial reconstruction",
+     "captionAr": "السلايد دي Image 16، Axial reconstruction، ومكتوب عليها: 1 Sphenoidal sinus، 2 Ethmoidal cells، 3 Carotid canal.",
+     "captionEn": "Image 16, axial reconstruction, labelled: 1 sphenoidal sinus, 2 ethmoidal cells, 3 carotid canal.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 62,
+     "img": "Assets/cta-orbit/page-52.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT orbit — Image 17 of 17, axial reconstruction",
+     "captionAr": "السلايد دي Image 17 of 17، Axial reconstruction، ومكتوب عليها: 1 Foramen rotundum، 2 Zygomatic bone، 3 Maxillary bone، 4 Nasal bone، 5 Inferior orbital fissure، 6 Sphenoidal sinus.",
+     "captionEn": "Image 17 of 17, axial reconstruction, labelled: 1 foramen rotundum, 2 zygomatic bone, 3 maxillary bone, 4 nasal bone, 5 inferior orbital fissure, 6 sphenoidal sinus.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 63,
+     "img": "Assets/cta-orbit/page-53.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Thank you",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    }
+   ],
+   "quiz": [
+    {
+     "tag": "PCA",
+     "q": "How many segments does the PCA have?",
+     "opts": [
+      "4",
+      "3",
+      "5",
+      "7"
+     ],
+     "a": 0,
+     "ex": "Slide 1: the PCA is divided into 4 segments."
+    },
+    {
+     "tag": "Circle of Willis",
+     "q": "The ACAs contribute to the Circle of Willis through the:",
+     "opts": [
+      "A1 segment",
+      "C7 segment",
+      "P1 segment",
+      "A2 segment"
+     ],
+     "a": 0,
+     "ex": "Slide 2: ACAs (A1 segment)."
+    },
+    {
+     "tag": "Venous",
+     "q": "The dural venous sinuses ultimately drain into the:",
+     "opts": [
+      "internal jugular vein",
+      "external jugular vein",
+      "superior sagittal sinus",
+      "cavernous sinus"
+     ],
+     "a": 0,
+     "ex": "Slide 6: all drain into the internal jugular vein."
+    },
+    {
+     "tag": "Venous",
+     "q": "The straight sinus is a continuation of the great cerebral vein and the:",
+     "opts": [
+      "inferior sagittal sinus",
+      "superior sagittal sinus",
+      "transverse sinus",
+      "sigmoid sinus"
+     ],
+     "a": 0,
+     "ex": "Slide 7: continuation of the great cerebral vein and the inferior sagittal sinus."
+    },
+    {
+     "tag": "Orbit shape",
+     "q": "The orbits are quadrangular truncated pyramidal in shape and bounded inferiorly by the:",
+     "opts": [
+      "maxillary sinus",
+      "anterior cranial fossa",
+      "nasal cavity",
+      "middle cranial fossa"
+     ],
+     "a": 0,
+     "ex": "Slide 13: inferiorly the maxillary sinus."
+    },
+    {
+     "tag": "Orbit bones",
+     "q": "How many bones make up each orbit?",
+     "opts": [
+      "7",
+      "5",
+      "8",
+      "6"
+     ],
+     "a": 0,
+     "ex": "Slide 14: each orbit is made up of 7 bones."
+    },
+    {
+     "tag": "Orbital roof",
+     "q": "The roof of the orbit is formed by the frontal bone and the:",
+     "opts": [
+      "lesser wing of the sphenoid",
+      "greater wing of the sphenoid",
+      "maxilla",
+      "palatine"
+     ],
+     "a": 0,
+     "ex": "Slide 23: frontal bone and sphenoid (lesser wing)."
+    },
+    {
+     "tag": "Optic canal",
+     "q": "The optic canal transmits the optic nerve with the:",
+     "opts": [
+      "ophthalmic artery",
+      "middle meningeal artery",
+      "central retinal vein",
+      "basilar artery"
+     ],
+     "a": 0,
+     "ex": "Slide 29: transmits optic nerve with ophthalmic artery."
+    },
+    {
+     "tag": "Fissures",
+     "q": "The inferior orbital fissure lies between the:",
+     "opts": [
+      "lateral and inferior orbital walls",
+      "greater and lesser wings of the sphenoid",
+      "medial and superior walls",
+      "roof and lateral wall"
+     ],
+     "a": 0,
+     "ex": "Slide 31: between the lateral and inferior orbital walls."
+    },
+    {
+     "tag": "Orbital contents",
+     "q": "Which of these is listed under the eye globe?",
+     "opts": [
+      "Anterior chamber",
+      "Superior palpebral",
+      "Lacrimal apparatus",
+      "Nerves, vessels and fat"
+     ],
+     "a": 0,
+     "ex": "Slide 33 lists the anterior chamber under the eye globe."
+    }
+   ],
+   "partLecture": 4,
+   "part": null,
+   "label": "4",
+   "kickerEn": "Lecture 4",
+   "kickerAr": "المحاضرة ٤"
+  }
+ ]
+};
