@@ -562,7 +562,8 @@ function slideQCount(L){const a=(window.SLIDE_QUESTIONS||{})[String(L)];return a
 function passedMap(L){sqStore[L]=sqStore[L]||{};if(!sqStore[L].__passed)sqStore[L].__passed={};return sqStore[L].__passed}
 function markPassed(n){passedMap(cur.lecture)[n]=true;sqSave()}
 function slideDone(s){const q=sqFor(cur.lecture,s.n);if(q&&q.mcq&&q.mcq.length)return mcqDone(s);return !!passedMap(cur.lecture)[s.n]}
-function slideProgress(){let d=0,t=0;ready.slides.forEach(s=>{t++;if(slideDone(s))d++});return {done:d,total:t}}
+function isTitleOnly(s){return !!s.titleOnly}
+function slideProgress(){let d=0,t=0;ready.slides.forEach(s=>{if(isTitleOnly(s))return;t++;if(slideDone(s))d++});return {done:d,total:t}}
 function updateHero(){const st=slideProgress();const pct=st.total?Math.round(st.done/st.total*100):0;const prior=store.done[ready.n];
   const f=$('#progressFill');if(f)f.style.width=pct+'%';
   const st2=$('#saveStatus');if(st2)st2.textContent=prior?t().lastScore(prior.got,prior.total,prior.pct):t().slidesDone(st.done,st.total)}

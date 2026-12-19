@@ -36,6 +36,37 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "3": {
+   "mcq": [
+    {
+     "q": "Under Portals of Exit, what does the diagram list?",
+     "opts": [
+      "Blood, Secretions, Excretions, Skin",
+      "People, Water, Food",
+      "Physical Contact, Droplets, Airborne",
+      "Bacteria, Fungi, Parasites, Prions"
+     ],
+     "a": 0,
+     "why": "Portals of Exit – Blood, Secretions, Excretions, Skin"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Ways in which the infectious agent enters the susceptible ______",
+     "a": [
+      "host"
+     ],
+     "sent": "Ways in which the infectious agent enters the susceptible host",
+     "why": "The caption written beside Portals of Entry in the diagram."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Which items does the diagram list under Modes of Transmission?",
+     "model": "Physical Contact, Droplets, Airborne"
+    }
+   ]
+  },
   "4": {
    "mcq": [
     {
@@ -377,6 +408,68 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "15": {
+   "mcq": [
+    {
+     "q": "What does the image on this slide say?",
+     "opts": [
+      "BREAKING THE CHAIN OF INFECTION",
+      "CHAIN OF INFECTION STEPS",
+      "STANDARD PRECAUTIONS",
+      "HAND HYGIENE MOMENTS"
+     ],
+     "a": 0,
+     "why": "The poster in the image reads BREAKING THE CHAIN OF INFECTION."
+    }
+   ],
+   "fill": [
+    {
+     "q": "BREAKING THE ______ OF INFECTION",
+     "a": [
+      "CHAIN"
+     ],
+     "sent": "BREAKING THE CHAIN OF INFECTION",
+     "why": "The title written on the image."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the picture on the slide show?",
+     "model": "BREAKING THE CHAIN OF INFECTION"
+    }
+   ]
+  },
+  "16": {
+   "mcq": [
+    {
+     "q": "Under Reservoir, what does the infographic list?",
+     "opts": [
+      "Dirty surfaces and equipment, People, Water, Animals/insects, Soil (earth)",
+      "Bacteria, Viruses, Fungi, Parasites",
+      "Broken skin/incisions, Respiratory tract, Mucous membranes, Catheters and tubes",
+      "Contact (direct or indirect), Ingestion, Inhalation"
+     ],
+     "a": 0,
+     "why": "Reservoir – Dirty surfaces and equipment, People, Water, Animals/insects, Soil (earth)"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Susceptible host – Any person, especially those receiving ______",
+     "a": [
+      "healthcare"
+     ],
+     "sent": "Susceptible host – Any person, especially those receiving healthcare.",
+     "why": "The line under Susceptible host in the infographic."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Which measures are listed in the BREAK THE CHAIN box for the infectious agent?",
+     "model": "Diagnosis and treatment; Antimicrobial stewardship; Cleaning, disinfection, sterilization; Infection prevention policies; Pest control"
+    }
+   ]
+  },
   "17": {
    "mcq": [
     {
@@ -405,6 +498,68 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Define health care-associated infections (HCAIs) as the slide states it.",
      "model": "are infections that occur while receiving health care, developed in a hospital or other health care facility that first appear 48 hours or more after hospital admission, or within 30 days after having received health care."
+    }
+   ]
+  },
+  "18": {
+   "mcq": [
+    {
+     "q": "In the room photo, which surfaces carry the germ markers?",
+     "opts": [
+      "The bed, the mattress and the pillow",
+      "Only the window and the wall",
+      "Only the floor",
+      "Nothing in the room carries a marker"
+     ],
+     "a": 0,
+     "why": "The image places the germ markers on the bed, mattress, pillow, side table, monitor, pumps and the equipment around the patient."
+    }
+   ],
+   "fill": [
+    {
+     "q": "In the photo the germ markers cover the bed, the pillow, the ______ and the equipment around the patient.",
+     "a": [
+      "mattress"
+     ],
+     "sent": "In the photo the germ markers cover the bed, the pillow, the mattress and the equipment around the patient.",
+     "why": "Taken from the objects marked in the image itself."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Which objects in the room does the image mark with a germ symbol?",
+     "model": "The bed, the mattress, the pillow, the side table, the monitor, the infusion pumps and the equipment and lines around the patient."
+    }
+   ]
+  },
+  "19": {
+   "mcq": [
+    {
+     "q": "Which microorganism has the largest share in the chart?",
+     "opts": [
+      "Escherichia coli 16%",
+      "Staphylococcus aureus 12%",
+      "Enterococcus species 10%",
+      "Candida species 6%"
+     ],
+     "a": 0,
+     "why": "The blue slice for Escherichia coli is 16%, the largest in the chart."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Staphylococcus aureus — ______%",
+     "a": [
+      "12"
+     ],
+     "sent": "Staphylococcus aureus 12%",
+     "why": "The share written for Staphylococcus aureus in the chart."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the microorganisms in the chart legend with the percentage shown for each.",
+     "model": "Escherichia coli 16%; Staphylococcus aureus 12%; Enterococcus species 10%; Pseudomonas aeruginosa 9%; Klebsiella species 9%; Negative coagulase staphylococci 7%; Candida species 6%; Clostridioides difficile 5%; Enterobacter species 4%; Proteus species 4%"
     }
    ]
   }
@@ -503,6 +658,37 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "5": {
+   "mcq": [
+    {
+     "q": "Which moment is number 1 in the diagram?",
+     "opts": [
+      "BEFORE TOUCHING A PATIENT",
+      "BEFORE CLEAN/ASEPTIC PROCEDURE",
+      "AFTER BODY FLUID EXPOSURE RISK",
+      "AFTER TOUCHING PATIENT SURROUNDINGS"
+     ],
+     "a": 0,
+     "why": "The arrow numbered 1 in the diagram reads BEFORE TOUCHING A PATIENT."
+    }
+   ],
+   "fill": [
+    {
+     "q": "3 AFTER BODY FLUID ______ RISK",
+     "a": [
+      "EXPOSURE"
+     ],
+     "sent": "3 AFTER BODY FLUID EXPOSURE RISK",
+     "why": "The text of arrow 3 in the diagram."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the five moments shown in the diagram, in order.",
+     "model": "1 BEFORE TOUCHING A PATIENT; 2 BEFORE CLEAN/ASEPTIC PROCEDURE; 3 AFTER BODY FLUID EXPOSURE RISK; 4 AFTER TOUCHING A PATIENT; 5 AFTER TOUCHING PATIENT SURROUNDINGS"
+    }
+   ]
+  },
   "6": {
    "mcq": [
     {
@@ -593,6 +779,37 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "List the three methods of hand hygiene on the slide.",
      "model": "Washing by soap and water.; Alcoholic hand rub after dirt removal.; Surgical hand scrub before surgery."
+    }
+   ]
+  },
+  "9": {
+   "mcq": [
+    {
+     "q": "What does step 2 say you can also do?",
+     "opts": [
+      "cover your nose with your bent elbow to stop the spread of the virus",
+      "cover your nose with your hand",
+      "wear a face shield",
+      "leave the room immediately"
+     ],
+     "a": 0,
+     "why": "You can also cover your nose with your bent elbow to stop the spread of the virus."
+    }
+   ],
+   "fill": [
+    {
+     "q": "After using the tissue dispose of it in the ______ bin.",
+     "a": [
+      "waste"
+     ],
+     "sent": "After using the tissue dispose of it in the waste bin.",
+     "why": "Step 3 written in the image."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the four steps shown in the image.",
+     "model": "When coughing or sneezing, cover your nose and mouth with a tissue paper or hand kerchief.; You can also cover your nose with your bent elbow to stop the spread of the virus.; After using the tissue dispose of it in the waste bin.; Decontaminate your hands using soap and water or alcohol gel."
     }
    ]
   },
@@ -937,6 +1154,37 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "21": {
+   "mcq": [
+    {
+     "q": "Which colour is used for HOUSEHOLD GARBAGE?",
+     "opts": [
+      "BLACK",
+      "RED",
+      "YELLOW",
+      "GREEN"
+     ],
+     "a": 0,
+     "why": "BLACK — HOUSEHOLD GARBAGE"
+    }
+   ],
+   "fill": [
+    {
+     "q": "RED — RADIOACTIVE, CHEMOTHERAPEUTIC MEDICAL ______",
+     "a": [
+      "WASTE"
+     ],
+     "sent": "RED — RADIOACTIVE, CHEMOTHERAPEUTIC MEDICAL WASTE",
+     "why": "The caption under the red bag."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the six bag colours with the use written under each.",
+     "model": "BLACK — HOUSEHOLD GARBAGE; RED — RADIOACTIVE, CHEMOTHERAPEUTIC MEDICAL WASTE; YELLOW — INFECTIOUS, PATHOLOGICAL WASTE; GREEN — RECYCLABLE WASTE; PURPLE — LABORATORY CYTOTOXIC WASTE; CLEAR — HIGH TEMPERATURE STERILIZATION OF LABORATORY SUPPLIES"
+    }
+   ]
+  },
   "22": {
    "mcq": [
     {
@@ -1125,6 +1373,37 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "7": {
+   "mcq": [
+    {
+     "q": "In the DON sequence, what comes first?",
+     "opts": [
+      "Clean hands",
+      "Gown",
+      "Gloves",
+      "Exit"
+     ],
+     "a": 0,
+     "why": "DON: 1 Clean hands, 2 Gown, 3 Gloves"
+    }
+   ],
+   "fill": [
+    {
+     "q": "DOFF: Gloves, Gown, Clean hands, ______",
+     "a": [
+      "Exit"
+     ],
+     "sent": "DOFF: Gloves, Gown, Clean hands, Exit",
+     "why": "The doffing sequence in the infographic."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the DON and DOFF orders shown in the infographic.",
+     "model": "DON: 1 Clean hands, 2 Gown, 3 Gloves; DOFF: 1 Gloves, 2 Gown, 3 Clean hands, Exit"
+    }
+   ]
+  },
   "8": {
    "mcq": [
     {
@@ -1280,6 +1559,37 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "13": {
+   "mcq": [
+    {
+     "q": "In the negative pressure room, what happens to the air?",
+     "opts": [
+      "Air forced suction out from the room and filter passed (antivirus)",
+      "Air is pushed out into the corridor unfiltered",
+      "Air is recirculated without any filter",
+      "Air does not move"
+     ],
+     "a": 0,
+     "why": "Air forced suction out from the room and filter passed (antivirus)"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Air enters the patient's ______",
+     "a": [
+      "room"
+     ],
+     "sent": "Air enters the patient's room",
+     "why": "The legend in both diagrams."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the difference between the positive and the negative pressure rooms as the diagram shows it.",
+     "model": "Positive Pressure Room: the air inside is push out, which is air contaminated with the virus from patient; Negative Pressure Room: Air forced suction out from the room and filter passed (antivirus)"
+    }
+   ]
+  },
   "14": {
    "mcq": [
     {
@@ -1308,6 +1618,68 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "State the PPE rule for airborne precautions, including when the respirator is removed.",
      "model": "Wear a fit-tested NIOSH-approved N95 (or higher / equivalent FFP2) respirator before entering the patient's room.; Remove the respirator after leaving the room and closing the door.; Then perform hand hygiene."
+    }
+   ]
+  },
+  "15": {
+   "mcq": [
+    {
+     "q": "After placing the respirator on your face, which step comes next?",
+     "opts": [
+      "Take the upper strap and put it behind your head towards the crown of your head",
+      "Mould the nosepiece",
+      "Perform a fit check",
+      "Wash your hands again"
+     ],
+     "a": 0,
+     "why": "Take the upper strap and put it behind your head towards the crown of your head"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Mould the nosepiece of the respirator over the bridge of your nose to obtain a tight ______",
+     "a": [
+      "seal"
+     ],
+     "sent": "Mould the nosepiece of the respirator over the bridge of your nose to obtain a tight seal",
+     "why": "The caption of that step in the poster."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the donning steps shown on the poster.",
+     "model": "Wash your hands with soap and water or use an alcohol based hand rub; Hold the respirator in the palm of your hand with the straps facing the floor; Place the N95 respirator on your face covering your nose and mouth; Take the upper strap and put it behind your head towards the crown of your head; Pull the bottom strap up and over the top of your head and put it behind your head below your ears; Mould the nosepiece of the respirator over the bridge of your nose to obtain a tight seal; Perform a fit check (by blowing up air from your mouth and feeling it all around the mask with your fingers) to ensure there is a good seal against the skin"
+    }
+   ]
+  },
+  "16": {
+   "mcq": [
+    {
+     "q": "In the DON order, which item comes right after the N95?",
+     "opts": [
+      "Eyewear",
+      "Gloves",
+      "Gown",
+      "Clean hands"
+     ],
+     "a": 0,
+     "why": "DON: 1 Clean hands, 2 Gown, 3 N95, 4 Eyewear, 5 Gloves"
+    }
+   ],
+   "fill": [
+    {
+     "q": "DOFF: Gloves, Eyewear, Gown, Close door, N95, Clean ______",
+     "a": [
+      "hands"
+     ],
+     "sent": "DOFF: Gloves, Eyewear, Gown, Close door, N95, Clean hands",
+     "why": "The doffing sequence in the infographic."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the DON and DOFF orders shown for airborne precautions.",
+     "model": "DON: 1 Clean hands, 2 Gown, 3 N95, 4 Eyewear, 5 Gloves; DOFF: 1 Gloves, 2 Eyewear, 3 Gown, Close door, 4 N95, 5 Clean hands"
     }
    ]
   },
@@ -1466,6 +1838,37 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "22": {
+   "mcq": [
+    {
+     "q": "In the DON order for droplet precautions, which item comes third?",
+     "opts": [
+      "Mask",
+      "Gown",
+      "Eyewear",
+      "Gloves"
+     ],
+     "a": 0,
+     "why": "DON: 1 Clean hands, 2 Gown, 3 Mask, 4 Eyewear, 5 Gloves"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Mask on before entering • Mask off at the ______",
+     "a": [
+      "door"
+     ],
+     "sent": "Mask on before entering • Mask off at the door",
+     "why": "The rule written under the infographic."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the DON and DOFF orders shown for droplet precautions.",
+     "model": "DON: 1 Clean hands, 2 Gown, 3 Mask, 4 Eyewear, 5 Gloves; DOFF: 1 Gloves, 2 Eyewear, 3 Gown, Exit, 4 Mask, 5 Clean hands"
+    }
+   ]
+  },
   "23": {
    "mcq": [
     {
@@ -1587,6 +1990,37 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "State the contact and droplet measures the slide gives for optometry.",
      "model": "Contact: adenoviral conjunctivitis spreads easily, so use gloves and hand hygiene, and never share eye-drop bottles.; Clean slit-lamp chin and forehead rests, handles and other touched surfaces between patients; use a breath shield.; Use single-use or disinfected tonometer tips, trial lenses and diagnostic contact lenses, per the manufacturer's instructions.; Droplet: patient with cough or fever wears a surgical mask, stays 1–2 m from others, and non-urgent exams are postponed.; See suspected infectious cases at the end of the session and clean the room afterwards."
+    }
+   ]
+  },
+  "27": {
+   "mcq": [
+    {
+     "q": "Which WHO document does the slide cite?",
+     "opts": [
+      "Global technical consultation report on proposed terminology for pathogens that transmit through the air (April 2024)",
+      "Guideline for Isolation Precautions (2007)",
+      "Transmission-Based Precautions, Infection Control guidance for healthcare providers",
+      "Hand Hygiene in Health Care"
+     ],
+     "a": 0,
+     "why": "WHO. Global technical consultation report on proposed terminology for pathogens that transmit through the air (April 2024)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "CDC. Transmission-Based Precautions, Infection Control guidance for healthcare providers (page reviewed April ______).",
+     "a": [
+      "2024"
+     ],
+     "sent": "CDC. Transmission-Based Precautions, Infection Control guidance for healthcare providers (page reviewed April 2024).",
+     "why": "The first source on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the three sources on the slide.",
+     "model": "CDC. Transmission-Based Precautions, Infection Control guidance for healthcare providers (page reviewed April 2024).; CDC/HICPAC. Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings (2007).; WHO. Global technical consultation report on proposed terminology for pathogens that transmit through the air (April 2024)."
     }
    ]
   }
