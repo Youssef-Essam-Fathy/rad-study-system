@@ -1991,17 +1991,633 @@ const FINALS ={
   {
    "n": 5,
    "status": "soon",
-   "titleAr": "المحاضرة ٥ — إصابة الإبرة وما بعد التعرض",
-   "titleEn": "Lecture 5 — Needle stick injury & post-exposure prophylaxis",
-   "source": "",
-   "rangeAr": "",
-   "rangeEn": "",
-   "summaryAr": "",
-   "summaryEn": "",
-   "objectivesAr": [],
-   "objectivesEn": [],
-   "slides": [],
-   "quiz": [],
+   "titleAr": "إصابات الإبرة والوقاية بعد التعرض",
+   "titleEn": "Needle stick injury & post exposure prophylaxis",
+   "source": "5.needle_stick_injury_post_exposure_2026_update.pdf",
+   "rangeAr": "المحاضرة 5 — 40 سلايد",
+   "rangeEn": "Lecture 5 — 40 slides",
+   "summaryAr": "المحاضرة دي بتشرح إصابة الإبرة (needle stick injury) من أول تعريفها: penetration of the skin by needle or other sharp object that has been in contact with blood, tissue or other body fluids. بعدين الـ bloodborne pathogens (HBV و HCV و HIV) والـ PEP، والـ burden الصحي والنفسي، وخمس طرق بتحصل بيها الإصابة: recapping، disposing off needles، administering injection، drawing out blood، handling trash and dirty items. وتفصّل المخاطر: الـ recapping هو most common cause و 25–30% من الـ NSI بتحصل بالـ two handed method، وممارسات تانية مؤذية زي وضع الإبرة على سطح أو نقلها، وتغطيتها باليدين. وتدّي أرقام الخطر: HBV ≈30%، HCV ≈3%، HIV ≈0.3%، و 16 billion injections عالمياً و 550 million في مصر و أكتر من 8% منها unsafe، و HCV (15–59 سنة) من ~10% لـ 0.28% في 2025. وبعدها الـ PREVENTION بتمانع خطوات: safe injection، proper training and education، proper technique (Do Not Recap و forceps)، safe disposal practices (sharps containers وعدم الـ overfilling)، safety-engineered devices (SIP و AD syringe)، PPE، work area organization، والـ immediate action after use. وجزء الـ TREATMENT: stay calm، غسل الجرح بالصابون والميه 15 دقيقة على الأقل، عدم الـ scrubbing، antiseptic اختياري، تغطية الجرح، الإبلاغ والتوثيق، والـ irrigation للعين والأنف والفم. وآخر جزء: Report, test & follow up (PEP خلال 24 ساعة والأقصى 72 ساعة، tests يوم 0، HIV final test at 12 weeks، HCV & HBV at 4–6 months)، والـ significant exposure، وجدول Hepatitis B PEP، و HCV (no PEP)، و HIV PEP (28 يوم)، والحالات اللي ما تحتاجش PEP، وبعدين سيناريوهين عمليين: Radiology case و Optometry case.",
+   "summaryEn": "This lecture covers needle stick injury from its definition, penetration of the skin by needle or other sharp object that has been in contact with blood, tissue or other body fluids, through the bloodborne pathogens HBV, HCV and HIV and post exposure prophylaxis, the health and psychological burden, and the five ways the injury occurs: recapping, disposing of needles, administering injection, drawing out blood, and handling trash and dirty items. It details the risks: recapping is the most common cause and 25 to 30 percent of needle stick injuries occur with the two handed method, alongside other harmful practices such as placing needles on a surface or carrying them, and covering them with both hands. It gives the risk numbers: HBV about 30 percent, HCV about 3 percent, HIV about 0.3 percent, 16 billion injections worldwide and 550 million in Egypt with more than 8 percent unsafe, and HCV in the 15 to 59 age group falling from about 10 percent to 0.28 percent in 2025. Prevention then runs through safe injection, proper training and education, proper technique with no recapping and forceps, safe disposal practices with sharps containers and no overfilling, safety-engineered devices such as the SIP and AD syringes, PPE, work area organization, and immediate action after use. Treatment covers staying calm, washing the wound with soap and water for at least 15 minutes, avoiding scrubbing, optional antiseptic, covering the wound, reporting and documenting, and irrigation of eye, nose or mouth. The final part covers report, test and follow up with PEP ideally within 24 hours and no later than 72 hours, day 0 tests, HIV final test at 12 weeks and HCV and HBV at 4 to 6 months, significant exposure, the hepatitis B PEP table, HCV with no PEP, HIV PEP for 28 days, exposures that do not require PEP, and two practical scenarios, a radiology case and an optometry case.",
+   "objectivesAr": [
+    "يعرّف الـ needle stick injury والـ bloodborne pathogens والـ PEP.",
+    "يعدّد الخمس طرق اللي بتحصل بيها الإصابة ويشرح خطورة الـ recapping.",
+    "يذكر أرقام الخطر لكل فيروس وأرقام الحقن عالمياً وفي مصر.",
+    "يشرح خطوات الـ prevention الثمانية بالتفصيل.",
+    "يطبّق خطوات الـ treatment الصح بعد الإصابة، والـ reporting والـ follow up.",
+    "يفرّق بين الـ PEP للـ HBV والـ HCV والـ HIV والحالات اللي ما تحتاجش PEP."
+   ],
+   "objectivesEn": [
+    "Define needle stick injury, bloodborne pathogens and post exposure prophylaxis.",
+    "List the five ways the injury occurs and explain the danger of recapping.",
+    "State the risk figures for each virus and the injection figures worldwide and in Egypt.",
+    "Explain the eight prevention steps in detail.",
+    "Apply the correct treatment steps after injury, with reporting and follow up.",
+    "Distinguish HBV, HCV and HIV PEP and the exposures that do not require PEP."
+   ],
+   "slides": [
+    {
+     "n": 1,
+     "img": "Assets/inf-needle/page-01.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Needle stick injury & post exposure prophylaxis",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 2,
+     "img": "Assets/inf-needle/page-02.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Definition",
+     "captionAr": "السلايد دي بتعرّف الـ Needle stick injury: هي penetration of the skin by needle or other sharp object that has been in contact with blood, tissue or other body fluids. يعني الشرط مش مجرد دخول الإبرة في الجلد، لكن إن الإبرة أو الجسم الحاد ده كان على تواصل مع دم أو نسيج أو سوائل جسم تانية.",
+     "captionEn": "This slide defines needle stick injury: penetration of the skin by a needle or other sharp object that has been in contact with blood, tissue or other body fluids. The condition is not simply that a needle entered the skin, but that the needle or sharp object had been in contact with blood, tissue or other body fluids.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 3,
+     "img": "Assets/inf-needle/page-03.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Bloodborne pathogens (BBPs)",
+     "captionAr": "الـ Bloodborne pathogens (BBPs) هي infectious microorganisms in human blood اللي ممكن تسبب مرض للإنسان. والسلايد بتقول إنها include, but are not limited to: hepatitis B (HBV)، hepatitis C (HCV)، و human immunodeficiency virus (HIV). وفيه أكتر من 25 blood-borne virus. وكمان: الانتقال مش بس بالـ needle stick، ممكن يحصل من contamination of the mucous membranes، زي العين، بالدم أو سوائل الجسم.",
+     "captionEn": "Bloodborne pathogens, BBPs, are infectious microorganisms in human blood that can cause disease in humans. The slide says they include, but are not limited to, hepatitis B, HBV; hepatitis C, HCV; and human immunodeficiency virus, HIV. There are more than 25 blood-borne viruses. Also, transmission is not only by needle stick: it can occur from contamination of the mucous membranes, such as those of the eyes, with blood or body fluids.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 4,
+     "img": "Assets/inf-needle/page-04.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Post exposure prophylaxis (PEP)",
+     "captionAr": "الـ Post exposure prophylaxis (PEP) هي أي preventive medical treatment بيبدأ بعد التعرض لـ pathogen بهدف منع حدوث العدوى (in order to prevent the infection from occurring). يعني هي وقاية بعد التعرض، مش علاج لعدوى موجودة.",
+     "captionEn": "Post exposure prophylaxis, PEP, is any preventive medical treatment started after exposure to a pathogen in order to prevent the infection from occurring. It is prevention after exposure, not treatment of an established infection.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 5,
+     "img": "Assets/inf-needle/page-05.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Which infections are involved",
+     "captionAr": "السلايد دي صورة بتقسم المخاطر. MAINLY: Hepatitis B، Hepatitis C، HIV. و others: Rocky mountain fever، Syphilis، Mycobacteriosis، Gonorrhea، Mycoplasmosis، toxoplasmosis، Tuberculosis، Blast mycosis، Cryptococcus's، Malaria، Herpes، Brucellosis. وجنبهم صورة مكتوب عليها RISK. يعني الـ mainly هي اللي بيتبني عليها الـ PEP والفحص، والباقي أمراض تانية ممكن تنتقل بنفس الطريقة.",
+     "captionEn": "This slide is an image dividing the risks. Mainly: hepatitis B, hepatitis C and HIV. Others: Rocky mountain fever, syphilis, mycobacteriosis, gonorrhea, mycoplasmosis, toxoplasmosis, tuberculosis, blast mycosis, cryptococcus, malaria, herpes and brucellosis. Beside them is a picture reading RISK. The mainly group is what PEP and testing are built on; the rest are other diseases that can travel the same way.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 6,
+     "img": "Assets/inf-needle/page-06.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Burden",
+     "captionAr": "السلايد دي عن الـ BURDEN، يعني الحمل اللي بيتحمله الشخص بعد الإصابة. Health effect: HBV, HCV, HIV. و Psychological effect: Health anxiety (about disclosure or transmission to a sexual partner)، و trauma-related emotions، و depression. يعني التأثير مش صحي بس، فيه جزء نفسي كبير.",
+     "captionEn": "This slide is about the burden. Health effect: HBV, HCV, HIV. Psychological effect: health anxiety about disclosure or transmission to a sexual partner, trauma-related emotions and depression. The impact is not only medical, a large part of it is psychological.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 7,
+     "img": "Assets/inf-needle/page-07.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "How does needle stick injury occur?",
+     "captionAr": "السلايد دي تجيب على سؤال How does needle stick injury occur؟ بخمس طرق: 1. Recapping needles؛ 2. Disposing off needles؛ 3. Administering injection؛ 4. Drawing out blood؛ 5. Handling trash and dirty items. لاحظ إن تلاتة من الخمسة متعلقين بالتعامل مع الإبرة بعد الاستخدام، مش بحقن المريض نفسه.",
+     "captionEn": "This slide answers how needle stick injury occurs, with five routes: 1 recapping needles; 2 disposing of needles; 3 administering injection; 4 drawing out blood; 5 handling trash and dirty items. Three of the five relate to handling the needle after use rather than to injecting the patient.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 8,
+     "img": "Assets/inf-needle/page-08.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Sharps in the operating room",
+     "captionAr": "السلايد دي بتتكلم عن الجراحة: أثناء الـ surgery، إبرة جراحية أو أي sharp instrument ممكن تتخترق الـ glove والجلد بتاع الـ operating room personnel بالغلط (inadvertently penetrate). ونقطة مهمة: scalpel injuries tend to be larger than a needle stick، يعني جروح المشرط عادة أكبر من إصابة الإبرة.",
+     "captionEn": "This slide is about the operating room: during surgery, a surgical needle or other sharp instrument may inadvertently penetrate the glove and skin of operating room personnel. One important point: scalpel injuries tend to be larger than a needle stick.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 9,
+     "img": "Assets/inf-needle/page-09.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Practices that can harm providers (HCW)",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 10,
+     "img": "Assets/inf-needle/page-10.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Recapping contaminated or used needles",
+     "captionAr": "السلايد دي صورة عنوانها Practices that can harm healthcare workers، والنقطة المكتوبة: Recapping contaminated or used needles. وجنبها بوستر مكتوب عليه Do not RE-CAP the needle! وصور للإبر. يعني إعادة تغطية الإبرة المستخدمة بيدك هي الممارسة الخطرة نفسها، مش بس إنها مش مستحبة.",
+     "captionEn": "This slide is an image titled practices that can harm healthcare workers, with the point: recapping contaminated or used needles. Beside it a poster reads do not re-cap the needle, with pictures of needles. Recapping a used needle by hand is itself the hazardous practice, not merely discouraged.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 11,
+     "img": "Assets/inf-needle/page-11.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Recapping",
+     "captionAr": "السلايد دي بتفصّل الـ Recapping: هو Most common cause، و 25–30% من الـ NSI بتحصل أثناء recapping الإبرة بالـ two handed method. وكمان Extremely dangerous to hold a needle in one hand and attempt to cover it with a small cap held in the other hand. يعني الخطر الأكبر في الطريقة باليدين، مش في التغطية نفسها.",
+     "captionEn": "This slide details recapping: it is the most common cause, and 25 to 30 percent of needle stick injuries occur while recapping the needle with the two handed method. It is also extremely dangerous to hold a needle in one hand and attempt to cover it with a small cap held in the other hand. The greatest danger is the two-handed method, not covering as such.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 12,
+     "img": "Assets/inf-needle/page-12.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Placing needles on a surface or carrying them",
+     "captionAr": "السلايد دي من سلسلة Practices that can harm healthcare workers، والنقطة هنا: Placing needles on a surface or carrying them any distance prior to disposal. يعني إنك تحط الإبرة المستخدمة على أي سطح، أو تنقلها أي مسافة قبل التخلص منها، ده في حد ذاته خطر. والصورة جنبها سرنجة مكشوفة الإبرة على سطح أزرق.",
+     "captionEn": "This slide belongs to the practices that can harm healthcare workers series, and the point here is: placing needles on a surface or carrying them any distance prior to disposal. Putting a used needle down on any surface, or moving it any distance before disposal, is itself a hazard. Beside it is a picture of a syringe with its needle exposed lying on a blue surface.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 13,
+     "img": "Assets/inf-needle/page-13.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Average risk of infection after a needle-stick",
+     "captionAr": "السلايد دي أهم سلايد في الأرقام: Average risk of infection after a needle-stick from an infected source. HBV: من 6 لـ 23%، يعني حوالي 30%؟ لأ، المكتوب 62%–23 و 30%≈، فالأرقام زي ما هي على السلايد: HBV (62%–23) 30%≈، HCV (7%–0) 3%≈، HIV (0.3% ≈ from a known mucocutaneous exposure، ومكتوب 0.09%). خد بالك إن الـ HIV أقلهم خطراً بكتير، والـ HBV أعلاها.",
+     "captionEn": "This is the numbers slide: average risk of infection after a needle-stick from an infected source. The slide prints HBV as 62 percent to 23, approximately 30 percent; HCV as 7 percent to 0, approximately 3 percent; and HIV as approximately 0.3 percent from a known mucocutaneous exposure, printed 0.09 percent. HIV is by far the lowest risk and HBV the highest.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 14,
+     "img": "Assets/inf-needle/page-14.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Injections worldwide and in Egypt",
+     "captionAr": "السلايد دي عن حجم المشكلة: 16 billion injections every year around the world. وفي مصر: 550 million injections every year، وأكتر من 8% من الإبر دي بتعتبر unsafe. وبعدين HCV في الفئة العمرية 15–59 سنة نزل من حوالي 10% لـ 0.28% في 2025. يعني فيه تحسن كبير في مصر.",
+     "captionEn": "This slide is about scale: 16 billion injections every year around the world. In Egypt, 550 million injections every year, and more than 8 percent of these injections are considered unsafe. Then HCV in the 15 to 59 age group fell from about 10 percent to 0.28 percent in 2025. That is a large improvement in Egypt.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 15,
+     "img": "Assets/inf-needle/page-15.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Prevention",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 16,
+     "img": "Assets/inf-needle/page-16.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Safe injection",
+     "captionAr": "السلايد دي أول خطوة في الـ PREVENTION، وهي 1) SAFE INJECTION. الـ safe injection أو الـ phlebotomy (drawing blood) أو الـ lancet procedure أو الـ intravenous device insertion هو process بيعمل تلات حاجات: does not harm the recipient، و does not expose the provider to any avoidable risk، و does not result in any waste that is dangerous for other people (environment). يعني الأمان للمريض وللمزوّد وللبيئة.",
+     "captionEn": "This is the first step of prevention: safe injection. A safe injection, phlebotomy, which is drawing blood, lancet procedure or intravenous device insertion is a process that does three things: it does not harm the recipient; it does not expose the provider to any avoidable risk; and it does not result in any waste that is dangerous for other people, the environment. So safety for the patient, the provider and the environment.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 17,
+     "img": "Assets/inf-needle/page-17.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Proper training and proper technique",
+     "captionAr": "السلايد دي فيها 2) PROPER TRAINING AND EDUCATION و 3) PROPER TECHNIQUE. تفاصيل الـ technique: Do Not Recap، يعني Avoid recapping needles whenever possible، ولو لازم يبقى فيه one-handed technique أو device designed for recapping. و Minimize Hand-to-Needle Contact، يعني Use tools (e.g., forceps) to handle needles when applicable.",
+     "captionEn": "This slide has proper training and education as step 2 and proper technique as step 3. The technique details: do not recap, so avoid recapping needles whenever possible; if necessary use a one-handed technique or a device designed for recapping. And minimize hand-to-needle contact, so use tools such as forceps to handle needles when applicable.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 18,
+     "img": "Assets/inf-needle/page-18.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Safe disposal practices",
+     "captionAr": "السلايد دي 4) SAFE DISPOSAL PRACTICES. فيه نقطتين: Sharps Containers، يعني Use clearly labeled, puncture-resistant sharps containers for immediate disposal of needles and other sharp objects. و Avoid Overfilling، يعني Do not overfill sharps containers، و follow facility protocols for timely disposal.",
+     "captionEn": "This slide is step 4, safe disposal practices, with two points: sharps containers, so use clearly labeled, puncture-resistant sharps containers for immediate disposal of needles and other sharp objects; and avoid overfilling, so do not overfill sharps containers and follow facility protocols for timely disposal.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 19,
+     "img": "Assets/inf-needle/page-19.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "No recapping, dispose directly",
+     "captionAr": "السلايد دي صورتين: الأولى فيها علامة منع (NO) على طريقة recapping الإبرة باليدين وهي في الـ glove، والتانية إيد بترمي السرنجة مباشرة في sharps container أصفر. يعني الرسالة: ما تعيدش تغطية الإبرة بيدك، ترميها على طول في الحاوية.",
+     "captionEn": "This slide has two pictures: the first has a no sign over recapping the needle with two gloved hands, the second shows a hand dropping the syringe directly into a yellow sharps container. The message is: do not recap the needle by hand, drop it straight into the container.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 20,
+     "img": "Assets/inf-needle/page-20.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Injection safety: sharps container",
+     "captionAr": "السلايد دي عنوانها Injection Safety، وفيها رسمة بتقارن: sharps container Too Full = UNSAFE، مقابل container فيه 2/3 full وده SAFE. يعني ما تملاش الحاوية للآخر، تسيبها على تلتين.",
+     "captionEn": "This slide is titled injection safety, and its drawing compares a sharps container that is too full, marked unsafe, with one that is 2/3 full, marked safe. Do not fill the container to the top, keep it at two thirds.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 21,
+     "img": "Assets/inf-needle/page-21.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Use safety-engineered devices",
+     "captionAr": "السلايد دي 5) USE SAFETY-ENGINEERED DEVICES. المثال هنا الـ SIP syringe، يعني Sharp injury prevention syringe، وهي as conventional syringe but it has sheath to prevent NSI. يعني سرنجة عادية بس فيها sheath بتمنع إصابة الإبرة.",
+     "captionEn": "This slide is step 5, use safety-engineered devices. The example is the SIP syringe, a sharp injury prevention syringe, which is as a conventional syringe but has a sheath to prevent needle stick injury.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 22,
+     "img": "Assets/inf-needle/page-22.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "New engineered syringes",
+     "captionAr": "السلايد دي عن NEW ENGINEERED SYRINGES: الـ AD syringe، يعني Auto-disable syringe، والمثال عليها syringes of vaccination from 2000، ومكتوب جنبها WHO. يعني السرنجة اللي بتتعطل بعد استخدام واحد، وده اللي منظمة الصحة العالمية طلبته في التطعيمات من 2000.",
+     "captionEn": "This slide covers new engineered syringes: the AD syringe, an auto-disable syringe, with the example of syringes of vaccination from 2000, attributed to WHO. The syringe disables itself after a single use, which is what WHO required for vaccinations from 2000.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 23,
+     "img": "Assets/inf-needle/page-23.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Personal protective equipment (PPE)",
+     "captionAr": "السلايد دي 6) PERSONAL PROTECTIVE EQUIPMENT (PPE): Wear Gloves، يعني Always wear appropriate gloves when handling needles and sharps. و Consider Additional PPE، يعني Use other protective equipment (e.g., gowns, face shields) as necessary for specific procedures.",
+     "captionEn": "This slide is step 6, personal protective equipment: wear gloves, so always wear appropriate gloves when handling needles and sharps; and consider additional PPE, so use other protective equipment such as gowns and face shields as necessary for specific procedures.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 24,
+     "img": "Assets/inf-needle/page-24.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Work area organization",
+     "captionAr": "السلايد دي 7) WORK AREA ORGANIZATION: keep work areas organized and free from unnecessary items to reduce the risk of accidental injury. و Designated Areas، يعني Use designated areas for the handling of sharps to minimize the chance of accidental injuries.",
+     "captionEn": "This slide is step 7, work area organization: keep work areas organized and free from unnecessary items to reduce the risk of accidental injury; and designated areas, so use designated areas for the handling of sharps to minimize the chance of accidental injuries.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 25,
+     "img": "Assets/inf-needle/page-25.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Medication preparation area",
+     "captionAr": "السلايد دي صورة بسيطة: Medication preparation area not in patient area. يعني منطقة تحضير الأدوية لازم تكون منفصلة عن منطقة المريض، مش في نفس المكان.",
+     "captionEn": "This slide is a simple image: medication preparation area not in patient area. The medication preparation area must be separate from the patient area, not the same space.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 26,
+     "img": "Assets/inf-needle/page-26.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Immediate action after use",
+     "captionAr": "السلايد دي 8) IMMEDIATE ACTION AFTER USE: dispose Immediately، يعني Dispose of needles and sharps immediately after use, without passing them to another person. و Don't Leave، يعني Never leave used needles or sharps unattended on countertops or trays.",
+     "captionEn": "This slide is step 8, immediate action after use: dispose immediately, so dispose of needles and sharps immediately after use, without passing them to another person; and do not leave, so never leave used needles or sharps unattended on countertops or trays.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 27,
+     "img": "Assets/inf-needle/page-27.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Treatment",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 28,
+     "img": "Assets/inf-needle/page-28.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Stay calm and wash the area",
+     "captionAr": "السلايد دي أول خطوات الـ treatment: Stay Calm، يعني Assess the situation and ensure safety. و Do Not Panic، يعني Remain composed to facilitate a proper response. و Wash the Area / Clean the Wound: Immediately wash the puncture site with soap and water for at least 15 minutes، و If soap is unavailable, use clean water. و Avoid Scrubbing، يعني Do not scrub the wound، لأن ده ممكن يزود tissue damage.",
+     "captionEn": "This slide has the first treatment steps: stay calm, so assess the situation and ensure safety; do not panic, so remain composed to facilitate a proper response; and wash the area, clean the wound, so immediately wash the puncture site with soap and water for at least 15 minutes, and if soap is unavailable use clean water; avoid scrubbing, do not scrub the wound, because that may worsen tissue damage.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 29,
+     "img": "Assets/inf-needle/page-29.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Antiseptic, covering, reporting, documenting",
+     "captionAr": "السلايد دي بتكمل الـ treatment: Do Not Squeeze Too Hard، يعني Avoid excessive force that could cause more tissue damage. و Antiseptic is optional (no proven extra benefit)، و never use bleach or inject antiseptic into the wound. و Cover the Wound، يعني Use a sterile bandage or dressing to cover the injury. و Report، يعني Immediately report the incident to a supervisor. و Document the Injury. وأخيراً Splash to eyes, nose or mouth: irrigate well with clean water or saline.",
+     "captionEn": "This slide continues treatment: do not squeeze too hard, so avoid excessive force that could cause more tissue damage; antiseptic is optional, with no proven extra benefit, and never use bleach or inject antiseptic into the wound; cover the wound, so use a sterile bandage or dressing to cover the injury; report, so immediately report the incident to a supervisor; and document the injury. Finally, a splash to eyes, nose or mouth should be irrigated well with clean water or saline.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 30,
+     "img": "Assets/inf-needle/page-30.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Report, test and follow up",
+     "captionAr": "السلايد دي مهمة جداً: Report at once to infection control؛ والـ PEP time-critical، ideally within 24 h و no later than 72 h. و Day 0 tests: للـ exposed HCP (HIV Ag/Ab، anti-HBs if status unknown، anti-HCV) وللـ source (HIV، HBsAg، HCV RNA)؛ و never delay PEP waiting for results. و HIV: final test at 12 weeks. و HCV & HBV: repeat at 4–6 months.",
+     "captionEn": "This slide is important: report at once to infection control, and PEP is time-critical, ideally within 24 hours and no later than 72 hours. Day 0 tests cover the exposed healthcare personnel, with HIV Ag/Ab, anti-HBs if status unknown and anti-HCV, and the source, with HIV, HBsAg and HCV RNA; never delay PEP waiting for results. HIV needs a final test at 12 weeks, and HCV and HBV are repeated at 4 to 6 months.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 31,
+     "img": "Assets/inf-needle/page-31.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "What counts as significant exposure",
+     "captionAr": "السلايد دي بتحدد الـ Significant exposure: contamination by blood or other body fluids via 1) percutaneous، زي needle stick؛ 2) per mucosal، زي splash in eye or mouth؛ 3) cutaneous exposure، زي non intact skin، أو involving large amounts of blood أو prolonged contact with blood، especially when exposed skin is chapped. يعني الجلد المتشقق مع تعرض مطوّل للدم ده exposure معتبر.",
+     "captionEn": "This slide defines significant exposure: contamination by blood or other body fluids via percutaneous, such as a needle stick; per mucosal, such as a splash in eye or mouth; and cutaneous exposure, such as non intact skin, or involving large amounts of blood or prolonged contact with blood, especially when exposed skin is chapped. Chapped skin with prolonged blood contact counts as exposure.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 32,
+     "img": "Assets/inf-needle/page-32.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Hepatitis B PEP",
+     "captionAr": "السلايد دي جدول الـ HEPATITIS B PEP، بيمشي على حسب حالة الـ exposed healthcare worker والـ source. لو Unvaccinated / incomplete / refused: مع source HBsAg+ or unknown → HBIG ×1 + start or complete HepB vaccine، ومع source HBsAg− → Start or complete HepB vaccine. لو Vaccinated, responder (anti-HBs ≥10 mIU/mL): No treatment في الحالتين. لو Vaccinated, response unknown: Test anti-HBs، لو ≥10 none، ولو <10 HBIG ×1 + vaccine dose, retest in 1–2 months، ومع source negative → No treatment. Non-responder after 1 series: HBIG ×1 + revaccinate (2nd series). Non-responder after 2 series: HBIG ×2, one month apart. وتحتها: HBIG as soon as possible, ideally within 24 h (dose 0.06 mL/kg IM)، و vaccine at a different site، و anti-HBs ≥10 at the time of exposure: no treatment whatever the source. والمصدر CDC HBV guidance.",
+     "captionEn": "This slide is the hepatitis B PEP table, driven by the state of the exposed healthcare worker and the source. Unvaccinated, incomplete or refused: with a source HBsAg positive or unknown, HBIG once plus start or complete HepB vaccine; with a source HBsAg negative, start or complete HepB vaccine. Vaccinated responder, anti-HBs at least 10 mIU/mL: no treatment for either source. Vaccinated with response unknown: test anti-HBs, at least 10 means none, below 10 means HBIG once plus a vaccine dose and retest in 1 to 2 months, and a negative source means no treatment. Non-responder after 1 series: HBIG once plus revaccinate with a second series. Non-responder after 2 series: HBIG twice, one month apart. Below the table: HBIG as soon as possible, ideally within 24 hours, dose 0.06 mL/kg IM, with vaccine at a different site; anti-HBs at least 10 at the time of exposure means no treatment whatever the source. Source is CDC HBV guidance.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 33,
+     "img": "Assets/inf-needle/page-33.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Hepatitis C: no PEP, early testing",
+     "captionAr": "السلايد دي بتقول إن الـ HCV مالوش لا vaccine ولا PEP، والهدف هو early detection and early cure. Within 48 h: test the source (HCV RNA, or anti-HCV with reflex RNA) and the exposed worker (anti-HCV with reflex RNA). ولو الـ source RNA+ أو anti-HCV+ (RNA unknown) أو untested: HCV RNA at 3–6 weeks، وبعدها anti-HCV at 4–6 months. و Symptoms of acute hepatitis at any time: test HCV RNA immediately. و If infected: refer early for direct-acting antivirals (cure rate about 99%).",
+     "captionEn": "This slide says there is no vaccine and no PEP for HCV, and the aim is early detection and early cure. Within 48 hours, test the source, with HCV RNA or anti-HCV with reflex RNA, and the exposed worker, with anti-HCV with reflex RNA. If the source is RNA positive, anti-HCV positive with RNA unknown, or untested: HCV RNA at 3 to 6 weeks, then anti-HCV at 4 to 6 months. Symptoms of acute hepatitis at any time call for HCV RNA immediately. If infected, refer early for direct-acting antivirals, with a cure rate of about 99 percent.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 34,
+     "img": "Assets/inf-needle/page-34.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "PEP of HIV",
+     "captionAr": "السلايد دي عن PEP of HIV (2025 / WHO 2024): Start ASAP، ideally within 24 h و no later than 72 h؛ و 28-day course؛ و do not wait for source results. و Stop PEP if the source is confirmed HIV-negative.",
+     "captionEn": "This slide covers PEP of HIV, 2025 and WHO 2024: start as soon as possible, ideally within 24 hours and no later than 72 hours; a 28-day course; and do not wait for source results. Stop PEP if the source is confirmed HIV negative.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 35,
+     "img": "Assets/inf-needle/page-35.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Exposures that do not require PEP",
+     "captionAr": "السلايد دي بتعدّ الحالات اللي ما تحتاجش PEP: The exposed person is already HIV-positive؛ The source is confirmed HIV-negative؛ Fluids without significant risk: tears, non-blood-stained saliva, urine, sweat؛ و Source with undetectable viral load: individual decision with an HIV expert.",
+     "captionEn": "This slide lists the exposures that do not require post-exposure prophylaxis: the exposed person is already HIV positive; the source is confirmed HIV negative; fluids without significant risk, such as tears, non-blood-stained saliva, urine and sweat; and a source with undetectable viral load, which is an individual decision with an HIV expert.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 36,
+     "img": "Assets/inf-needle/page-36.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Be prepared",
+     "captionAr": "السلايد دي عنوانها Be Prepared، وفيها Before beginning a procedure: Organize equipment؛ Ensure adequate lighting؛ Keep sharps pointed away from user؛ Locate a sharps disposal container. وجنبها صورة صينية فيها الأدوات مرتبة. يعني الترتيب والنور ومكان الحاوية كلهم جزء من الوقاية قبل ما تبدأ.",
+     "captionEn": "This slide is titled be prepared, and lists before beginning a procedure: organize equipment; ensure adequate lighting; keep sharps pointed away from user; locate a sharps disposal container. Beside it is a picture of a neatly arranged instrument tray. Order, light and knowing where the container is are all part of prevention before you start.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 37,
+     "img": "Assets/inf-needle/page-37.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Be aware",
+     "captionAr": "السلايد دي Be Aware، وفيها During a procedure: Maintain visual contact with sharps؛ Be aware of nearby personnel؛ Control the location of sharps to avoid injury؛ Do not pass needles unsheathed؛ Consider alerting others when passing sharps and consider a neutral zone for placing and retrieving sharps؛ Activate the safety feature of devices as soon as procedure is completed.",
+     "captionEn": "This slide is be aware, with during a procedure: maintain visual contact with sharps; be aware of nearby personnel; control the location of sharps to avoid injury; do not pass needles unsheathed; consider alerting others when passing sharps and consider a neutral zone for placing and retrieving sharps; activate the safety feature of devices as soon as the procedure is completed.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 38,
+     "img": "Assets/inf-needle/page-38.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Cleanup: dispose with care",
+     "captionAr": "السلايد دي Cleanup—Dispose with Care: Check procedure trays and waste materials for exposed sharps before handling؛ Look for sharps and equipment left behind inadvertently؛ Transport reusable sharps in a closed, labeled container؛ Secure the container to prevent spilling contents. والصورة جنبها صينية فيها شاش وفوم وحاجات مستخدمة وإبرة/مشرط مخفيين بينهم.",
+     "captionEn": "This slide is cleanup, dispose with care: check procedure trays and waste materials for exposed sharps before handling; look for sharps and equipment left behind inadvertently; transport reusable sharps in a closed, labeled container; secure the container to prevent spilling contents. The picture beside it shows a tray of gauze, foam and used items with a needle or blade hidden among them.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 39,
+     "img": "Assets/inf-needle/page-39.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Radiology case scenario",
+     "captionAr": "السلايد دي حالة من قسم الأشعة: بعد contrast CT، ممرضة شالت الـ cannula وسابت الإبرة والسرنجة المستخدمة ملفوفة في ملاءة الطربيزة. لما الـ radiographer فتح الملاءة عشان تجهّز الطربيزة للمريض اللي بعده، إبرة مخفية وخزت صباعها. ليه بيحصل: sharps سايبها زملاء تانيين، مخفية في الـ linen أو على الطربيزة، والسرعة في تجهيز الغرفة، والإضاءة الخافتة، ومفيش shared responsibility for disposal. Act: wash, report, test source and worker, start PEP within 72 h.",
+     "captionEn": "This slide is a radiology case: after a contrast CT, a nurse removes the cannula and leaves the used needle and syringe wrapped in the table sheet. When the radiographer strips the sheet to prepare the table for the next patient, a hidden needle pricks her finger. Why it happens: sharps left by other staff, hidden in linen or on the table, rushing to turn over the room, dim lighting, and no shared responsibility for disposal. Act: wash, report, test source and worker, start PEP within 72 h.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 40,
+     "img": "Assets/inf-needle/page-40.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Optometry case scenario",
+     "captionAr": "السلايد دي حالة تانية في عيادة عيون في مستشفى: الـ ophthalmologist عمل anaesthetic injection وساب الإبرة المستخدمة على طربيزة الـ slit-lamp. وبين المرضى، الـ optometrist مسحت الـ chin rest والطربيزة بقماشة، والإبرة المخفية وخزت صباعها. ليه: الأوضة مشتركة بين كذا حد، والأوضة مظلمة لشغل الـ slit-lamp، والإيقاع بين المرضى سريع، ومحدش مسؤول عن disposal الـ sharps. Act: wash, report, test source and worker, start PEP within 72 h if indicated.",
+     "captionEn": "This slide is another case, in a hospital eye clinic: the ophthalmologist performs an anaesthetic injection and leaves the used needle on the slit-lamp table. Between patients, the optometrist wipes the chin rest and table with a cloth, and the hidden needle pricks her finger. Why: the exam room is shared by several staff, the room is dark for slit-lamp work, the pace between patients is fast, and nobody owns disposal of sharps. Act: wash, report, test source and worker, start PEP within 72 h if indicated.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    }
+   ],
+   "quiz": [
+    {
+     "tag": "Definition",
+     "q": "A needle stick injury is defined on the slide as:",
+     "opts": [
+      "penetration of the skin by needle or other sharp object that has been in contact with blood, tissue or other body fluids",
+      "any injury that happens inside the hospital",
+      "a cut caused by a scalpel only",
+      "contact of intact skin with a patient"
+     ],
+     "a": 0,
+     "ex": "Slide 2 gives that definition."
+    },
+    {
+     "tag": "How it occurs",
+     "q": "Which of these is one of the five ways needle stick injury occurs?",
+     "opts": [
+      "Handling trash and dirty items",
+      "Wearing gloves",
+      "Using forceps",
+      "Overfilling a sharps container"
+     ],
+     "a": 0,
+     "ex": "Slide 7 lists recapping needles, disposing off needles, administering injection, drawing out blood, and handling trash and dirty items."
+    },
+    {
+     "tag": "Recapping",
+     "q": "What percentage of needle stick injuries occur while recapping the needle with the two handed method?",
+     "opts": [
+      "25–30%",
+      "2–3%",
+      "50–60%",
+      "more than 80%"
+     ],
+     "a": 0,
+     "ex": "Slide 11: 25–30% NSI occur while recapping the needle with two handed method."
+    },
+    {
+     "tag": "Risk figures",
+     "q": "The average risk of infection after a needle-stick from an infected source is printed on the slide as approximately:",
+     "opts": [
+      "HBV 30%, HCV 3%, HIV 0.3%",
+      "HBV 3%, HCV 30%, HIV 3%",
+      "HBV 0.3%, HCV 3%, HIV 30%",
+      "HBV 50%, HCV 50%, HIV 50%"
+     ],
+     "a": 0,
+     "ex": "Slide 13: HBV 30%≈, HCV 3%≈, HIV 0.3% ≈."
+    },
+    {
+     "tag": "Prevention",
+     "q": "A safe injection is a process that does not harm the recipient, does not expose the provider to any avoidable risk, and:",
+     "opts": [
+      "does not result in any waste that is dangerous for other people (environment)",
+      "must always be given by a doctor",
+      "requires recapping before disposal",
+      "uses a glass syringe"
+     ],
+     "a": 0,
+     "ex": "Slide 16 gives the three conditions of a safe injection."
+    },
+    {
+     "tag": "Devices",
+     "q": "The SIP syringe is a sharp injury prevention syringe that:",
+     "opts": [
+      "is as conventional syringe but It has sheath to prevent NSI",
+      "has no needle",
+      "is disposable only",
+      "works only with vaccines"
+     ],
+     "a": 0,
+     "ex": "Slide 21 describes the SIP syringe."
+    },
+    {
+     "tag": "Treatment",
+     "q": "After a needle stick, the puncture site should be washed with soap and water for:",
+     "opts": [
+      "at least 15 minutes",
+      "at least 1 minute",
+      "at least 2 hours",
+      "it should not be washed"
+     ],
+     "a": 0,
+     "ex": "Slide 28: Immediately wash the puncture site with soap and water for at least 15 minutes."
+    },
+    {
+     "tag": "Follow up",
+     "q": "PEP after exposure is time-critical: ideally within 24 h and no later than:",
+     "opts": [
+      "72 h",
+      "1 week",
+      "1 month",
+      "6 months"
+     ],
+     "a": 0,
+     "ex": "Slide 30: PEP is time-critical (ideally within 24 h, no later than 72 h)."
+    },
+    {
+     "tag": "HIV PEP",
+     "q": "The HIV PEP course on the slide is:",
+     "opts": [
+      "28-day course",
+      "7-day course",
+      "3-month course",
+      "a single dose"
+     ],
+     "a": 0,
+     "ex": "Slide 34: 28-day course."
+    },
+    {
+     "tag": "Case scenario",
+     "q": "In the radiology case, why did the injury happen?",
+     "opts": [
+      "sharps left by other staff, hidden in linen or on the table, rushing to turn over the room, dim lighting, and no shared responsibility for disposal",
+      "the radiographer recapped a needle with two hands",
+      "the patient moved during the scan",
+      "the sharps container was too full"
+     ],
+     "a": 0,
+     "ex": "Slide 39 lists these reasons."
+    }
+   ],
    "partLecture": 5,
    "part": null,
    "label": "5",

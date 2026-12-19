@@ -2864,6 +2864,1124 @@ window.SLIDE_QUESTIONS = {
    ]
   }
  },
+ "5": {
+  "2": {
+   "mcq": [
+    {
+     "q": "A needle stick injury is:",
+     "opts": [
+      "penetration of the skin by needle or other sharp object that has been in contact with blood, tissue or other body fluids",
+      "any cut on the hand during work",
+      "a fall in the radiology room",
+      "contact of intact skin with a patient"
+     ],
+     "a": 0,
+     "why": "penetration of the skin by needle or other sharp object that has been in contact with blood, tissue or other body fluids."
+    }
+   ],
+   "fill": [
+    {
+     "q": "penetration of the skin by needle or other sharp object that has been in contact with blood, tissue or other body ______.",
+     "a": [
+      "fluids"
+     ],
+     "sent": "penetration of the skin by needle or other sharp object that has been in contact with blood, tissue or other body fluids.",
+     "why": "The definition on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Define needle stick injury as the slide states it.",
+     "model": "penetration of the skin by needle or other sharp object that has been in contact with blood, tissue or other body fluids."
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "Which pathogens does the slide name as bloodborne pathogens?",
+     "opts": [
+      "hepatitis B (HBV), hepatitis C (HCV) and human immunodeficiency virus (HIV)",
+      "influenza, measles and chickenpox",
+      "salmonella, shigella and cholera",
+      "tuberculosis and Legionella"
+     ],
+     "a": 0,
+     "why": "These pathogens include, but are not limited to, hepatitis B (HBV), hepatitis C (HCV) and human immunodeficiency virus (HIV)"
+    }
+   ],
+   "fill": [
+    {
+     "q": "In addition to needle stick injuries, transmission of these viruses can also occur as a result of contamination of the mucous membranes, such as those of the eyes, with blood or body ______",
+     "a": [
+      "fluids"
+     ],
+     "sent": "In addition to needle stick injuries, transmission of these viruses can also occur as a result of contamination of the mucous membranes, such as those of the eyes, with blood or body fluids",
+     "why": "The last bullet on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Define bloodborne pathogens, name the three on the slide, and state the other route of transmission it mentions.",
+     "model": "are infectious microorganisms in human blood that can cause disease in humans.; hepatitis B (HBV), hepatitis C (HCV) and human immunodeficiency virus (HIV); contamination of the mucous membranes, such as those of the eyes, with blood or body fluids"
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "Post exposure prophylaxis is:",
+     "opts": [
+      "any preventive medical treatment started after exposure to a pathogen in order to prevent the infection from occurring",
+      "treatment given before any exposure",
+      "treatment of an established infection",
+      "a vaccine given in childhood"
+     ],
+     "a": 0,
+     "why": "is any preventive medical treatment started after exposure to a pathogen in order to prevent the infection from occurring."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Post exposure prophylaxis (PEP): is any preventive medical treatment started after exposure to a pathogen in order to prevent the infection from ______.",
+     "a": [
+      "occurring"
+     ],
+     "sent": "Post exposure prophylaxis (PEP): is any preventive medical treatment started after exposure to a pathogen in order to prevent the infection from occurring.",
+     "why": "The definition on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Define post exposure prophylaxis as the slide states it.",
+     "model": "is any preventive medical treatment started after exposure to a pathogen in order to prevent the infection from occurring."
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "Which three infections are listed under MAINLY in the image?",
+     "opts": [
+      "Hepatitis B, Hepatitis C, HIV",
+      "Malaria, Herpes, Syphilis",
+      "Tuberculosis, Brucellosis, Gonorrhea",
+      "Rocky mountain fever, Blast mycosis, Mycoplasmosis"
+     ],
+     "a": 0,
+     "why": "MAINLY: Hepatitis B, Hepatitis C, HIV"
+    }
+   ],
+   "fill": [
+    {
+     "q": "others: Rocky mountain fever, Syphilis, Mycobacteriosis, Gonorrhea, Mycoplasmosis, toxoplasmosis, Tuberculosis, Blast mycosis, Cryptococcus's, Malaria, Herpes, ______",
+     "a": [
+      "Brucellosis"
+     ],
+     "sent": "others: Rocky mountain fever, Syphilis, Mycobacteriosis, Gonorrhea, Mycoplasmosis, toxoplasmosis, Tuberculosis, Blast mycosis, Cryptococcus's, Malaria, Herpes, Brucellosis",
+     "why": "The last item in the others list in the image."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the infections in the MAINLY group and three from the others group.",
+     "model": "MAINLY: Hepatitis B, Hepatitis C, HIV; others: Rocky mountain fever, Syphilis, Mycobacteriosis, Gonorrhea, Mycoplasmosis, toxoplasmosis, Tuberculosis, Blast mycosis, Cryptococcus's, Malaria, Herpes, Brucellosis"
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "Which psychological effects does the slide list?",
+     "opts": [
+      "Health anxiety, trauma-related emotions and depression",
+      "Only depression",
+      "Only anxiety about radiation",
+      "No psychological effect is mentioned"
+     ],
+     "a": 0,
+     "why": "Health anxiety( about disclosure or transmission to a sexual partner) trauma-related emotions and depression"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Health effect:HBV,HCV,______",
+     "a": [
+      "HIV"
+     ],
+     "sent": "Health effect:HBV,HCV,HIV",
+     "why": "The health effect line on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What health and psychological effects of needle stick injury does the slide give?",
+     "model": "Health effect:HBV,HCV,HIV; Psychological effect Health anxiety( about disclosure or transmission to a sexual partner) trauma-related emotions and depression"
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "How many ways of needle stick injury does the slide list?",
+     "opts": [
+      "five",
+      "three",
+      "four",
+      "six"
+     ],
+     "a": 0,
+     "why": "The slide lists 1. Recapping needles 2. Disposing off needles 3. Administering injection 4. Drawing out blood 5. Handling trash and dirty items"
+    }
+   ],
+   "fill": [
+    {
+     "q": "5. Handling trash and dirty ______",
+     "a": [
+      "items"
+     ],
+     "sent": "5. Handling trash and dirty items",
+     "why": "The fifth route on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the five ways needle stick injury occurs, according to the slide.",
+     "model": "Recapping needles; Disposing off needles; Administering injection; Drawing out blood; Handling trash and dirty items"
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "Which injury tends to be larger, according to the slide?",
+     "opts": [
+      "scalpel injuries",
+      "needle stick injuries",
+      "both are the same",
+      "neither is significant"
+     ],
+     "a": 0,
+     "why": "scalpel injuries tend to be larger than a needle stick"
+    }
+   ],
+   "fill": [
+    {
+     "q": "During surgery, a surgical needle or other sharp instrument may inadvertently penetrate the ______ and skin of operating room personnel.",
+     "a": [
+      "glove"
+     ],
+     "sent": "During surgery, a surgical needle or other sharp instrument may inadvertently penetrate the glove and skin of operating room personnel.",
+     "why": "The first sentence on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "How does a sharp injury happen during surgery, and how does it compare with a needle stick?",
+     "model": "During surgery, a surgical needle or other sharp instrument may inadvertently penetrate the glove and skin of operating room personnel.; scalpel injuries tend to be larger than a needle stick"
+    }
+   ]
+  },
+  "10": {
+   "mcq": [
+    {
+     "q": "Which practice is named as harmful to healthcare workers on this slide?",
+     "opts": [
+      "Recapping contaminated or used needles",
+      "Wearing gloves",
+      "Using a sharps container",
+      "Hand hygiene"
+     ],
+     "a": 0,
+     "why": "Practices that can harm healthcare workers — Recapping contaminated or used needles"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Do not RE-CAP the ______!",
+     "a": [
+      "needle"
+     ],
+     "sent": "Do not RE-CAP the needle!",
+     "why": "The poster text in the image."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What practice does the slide warn against, and what does the poster say?",
+     "model": "Recapping contaminated or used needles; Do not RE-CAP the needle!"
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "What percentage of needle stick injuries occur while recapping with the two handed method?",
+     "opts": [
+      "25–30%",
+      "5%",
+      "50%",
+      "more than 60%"
+     ],
+     "a": 0,
+     "why": "25–30% NSI occur while recapping the needle with two handed method"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Extremely dangerous to hold a needle in one hand and attempt to cover it with a small cap held in the other ______",
+     "a": [
+      "hand"
+     ],
+     "sent": "Extremely dangerous to hold a needle in one hand and attempt to cover it with a small cap held in the other hand",
+     "why": "The last bullet on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the slide say about recapping as a cause of needle stick injury?",
+     "model": "Most common cause; 25–30% NSI occur while recapping the needle with two handed method; Extremely dangerous to hold a needle in one hand and attempt to cover it with a small cap held in the other hand"
+    }
+   ]
+  },
+  "12": {
+   "mcq": [
+    {
+     "q": "Which practice does the slide warn about?",
+     "opts": [
+      "Placing needles on a surface or carrying them any distance prior to disposal",
+      "Disposing of needles immediately in a sharps container",
+      "Using forceps to handle needles",
+      "Wearing gloves while handling sharps"
+     ],
+     "a": 0,
+     "why": "Placing needles on a surface or carrying them any distance prior to disposal"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Placing needles on a surface or carrying them any distance prior to ______",
+     "a": [
+      "disposal"
+     ],
+     "sent": "Placing needles on a surface or carrying them any distance prior to disposal",
+     "why": "The bullet on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Which practice that can harm healthcare workers does this slide describe?",
+     "model": "Placing needles on a surface or carrying them any distance prior to disposal"
+    }
+   ]
+  },
+  "13": {
+   "mcq": [
+    {
+     "q": "Which virus carries the highest average risk of infection after a needle-stick from an infected source, according to the slide?",
+     "opts": [
+      "HBV",
+      "HCV",
+      "HIV",
+      "all are equal"
+     ],
+     "a": 0,
+     "why": "HBV is printed at approximately 30%, against HCV approximately 3% and HIV approximately 0.3%"
+    }
+   ],
+   "fill": [
+    {
+     "q": "HCV: )7%–0( ______≈",
+     "a": [
+      "3%"
+     ],
+     "sent": "HCV: )7%–0( 3%≈",
+     "why": "The HCV line on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the average risk of infection after a needle-stick for HBV, HCV and HIV as the slide prints them.",
+     "model": "HBV: )62%–23( 30%≈ ; HCV: )7%–0( 3%≈ ; HIV: )0.09%≈ enarbmem suocum(0.3% ≈"
+    }
+   ]
+  },
+  "14": {
+   "mcq": [
+    {
+     "q": "How many injections are given every year around the world, according to the slide?",
+     "opts": [
+      "16 billion",
+      "550 million",
+      "16 million",
+      "8 billion"
+     ],
+     "a": 0,
+     "why": "16 billion injections/every year around the world."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Egypt: • 550 million injections every year • >______% of these injections are considered unsafe",
+     "a": [
+      "8"
+     ],
+     "sent": "Egypt: • 550 million injections every year • >8% of these injections are considered unsafe",
+     "why": "The Egypt bullet on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the slide say about injections in Egypt and about HCV in the 15–59 age group?",
+     "model": "550 million injections every year; >8% of these injections are considered unsafe; HCV (15–59 y): ~10% → 0.28% (2025)"
+    }
+   ]
+  },
+  "16": {
+   "mcq": [
+    {
+     "q": "A safe injection, phlebotomy, lancet procedure or intravenous device insertion is a process that:",
+     "opts": [
+      "does not harm the recipient, does not expose the provider to any avoidable risk, and does not result in any waste that is dangerous for other people",
+      "harms the recipient only slightly",
+      "exposes the provider to a small unavoidable risk",
+      "produces waste that is safe for the environment"
+     ],
+     "a": 0,
+     "why": "The three bullets under the definition."
+    }
+   ],
+   "fill": [
+    {
+     "q": "• does not expose the provider to any avoidable ______;",
+     "a": [
+      "risk"
+     ],
+     "sent": "• does not expose the provider to any avoidable risk;",
+     "why": "The second bullet on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Define a safe injection and list the three things such a process does.",
+     "model": "A safe injection, phlebotomy (drawing blood), lancet procedure or intravenous device insertion; does not harm the recipient; does not expose the provider to any avoidable risk; does not result in any waste that is dangerous for other people (environment)"
+    }
+   ]
+  },
+  "17": {
+   "mcq": [
+    {
+     "q": "If recapping is necessary, what does the slide say to use?",
+     "opts": [
+      "a one-handed technique or a device designed for recapping",
+      "both hands carefully",
+      "a larger cap",
+      "a faster movement"
+     ],
+     "a": 0,
+     "why": "If necessary, use a one-handed technique or a device designed for recapping."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Minimize Hand-to-Needle Contact: Use tools (e.g., ______) to handle needles when applicable.",
+     "a": [
+      "forceps"
+     ],
+     "sent": "Minimize Hand-to-Needle Contact: Use tools (e.g., forceps) to handle needles when applicable.",
+     "why": "The last line on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What are steps 2 and 3 of prevention, and what does the slide say about recapping and hand-to-needle contact?",
+     "model": "2)PROPER TRAINING AND EDUCATION 3)PROPER TECHNIQUE : Do Not Recap: Avoid recapping needles whenever possible. If necessary, use a one-handed technique or a device designed for recapping. Minimize Hand-to-Needle Contact: Use tools (e.g., forceps) to handle needles when applicable."
+    }
+   ]
+  },
+  "18": {
+   "mcq": [
+    {
+     "q": "What kind of sharps containers does the slide call for?",
+     "opts": [
+      "clearly labeled, puncture-resistant sharps containers",
+      "any plastic box",
+      "clear glass containers",
+      "containers that can be overfilled"
+     ],
+     "a": 0,
+     "why": "Use clearly labeled, puncture-resistant sharps containers for immediate disposal of needles and other sharp objects."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Avoid Overfilling: Do not overfill sharps containers; follow facility protocols for timely ______.",
+     "a": [
+      "disposal"
+     ],
+     "sent": "Avoid Overfilling: Do not overfill sharps containers; follow facility protocols for timely disposal.",
+     "why": "The last bullet on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the two safe disposal practices on the slide.",
+     "model": "Sharps Containers: Use clearly labeled, puncture-resistant sharps containers for immediate disposal of needles and other sharp objects.; Avoid Overfilling: Do not overfill sharps containers; follow facility protocols for timely disposal."
+    }
+   ]
+  },
+  "19": {
+   "mcq": [
+    {
+     "q": "What do the two pictures on the slide show?",
+     "opts": [
+      "recapping by hand crossed out, and a syringe disposed directly into a sharps container",
+      "two ways of recapping a needle",
+      "a syringe being filled",
+      "a needle being bent"
+     ],
+     "a": 0,
+     "why": "The first picture has a no sign over recapping with two gloved hands; the second shows the syringe going straight into a yellow sharps container."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The yellow container in the second picture is a ______ container.",
+     "a": [
+      "sharps"
+     ],
+     "sent": "The yellow container in the second picture is a sharps container.",
+     "why": "The yellow container shown is a sharps container."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe what the two pictures on the slide show and the rule they convey.",
+     "model": "A no sign over recapping the needle with two gloved hands; a hand dropping the syringe directly into a yellow sharps container; do not recap by hand, dispose directly."
+    }
+   ]
+  },
+  "20": {
+   "mcq": [
+    {
+     "q": "At what level does the slide mark a sharps container as SAFE?",
+     "opts": [
+      "2/3 full",
+      "completely full",
+      "1/4 full",
+      "empty"
+     ],
+     "a": 0,
+     "why": "2/3 full — SAFE"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Too Full — ______",
+     "a": [
+      "UNSAFE"
+     ],
+     "sent": "Too Full — UNSAFE",
+     "why": "The label under the overfilled container."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the slide say about how full a sharps container should be?",
+     "model": "Too Full — UNSAFE; 2/3 full — SAFE"
+    }
+   ]
+  },
+  "21": {
+   "mcq": [
+    {
+     "q": "What does the SIP syringe have that a conventional syringe does not?",
+     "opts": [
+      "a sheath to prevent NSI",
+      "a larger needle",
+      "a glass barrel",
+      "a longer plunger"
+     ],
+     "a": 0,
+     "why": "It is as conventional syringe but It has sheath to prevent NSI"
+    }
+   ],
+   "fill": [
+    {
+     "q": "SIP syringe — Sharp injury prevention syringe. It is as conventional syringe but It has ______ to prevent NSI",
+     "a": [
+      "sheath"
+     ],
+     "sent": "It is as conventional syringe but It has sheath to prevent NSI",
+     "why": "The description of the SIP syringe."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is the SIP syringe and what does it do?",
+     "model": "SIP syringe — Sharp injury prevention syringe; It is as conventional syringe but It has sheath to prevent NSI"
+    }
+   ]
+  },
+  "22": {
+   "mcq": [
+    {
+     "q": "AD syringe stands for:",
+     "opts": [
+      "Auto-disable syringe",
+      "Auto-dose syringe",
+      "Adult-dose syringe",
+      "Anti-disease syringe"
+     ],
+     "a": 0,
+     "why": "AD syringe — Auto-disable syringe"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Example : syringes of vaccination from 2000 ______",
+     "a": [
+      "WHO"
+     ],
+     "sent": "Example : syringes of vaccination from 2000 WHO",
+     "why": "The source written beside the example."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is the AD syringe and what example does the slide give?",
+     "model": "AD syringe — Auto-disable syringe; Example : syringes of vaccination from 2000 WHO"
+    }
+   ]
+  },
+  "23": {
+   "mcq": [
+    {
+     "q": "Which additional PPE does the slide name?",
+     "opts": [
+      "gowns and face shields",
+      "lead apron and thyroid shield",
+      "goggles only",
+      "surgical cap only"
+     ],
+     "a": 0,
+     "why": "Use other protective equipment (e.g., gowns, face shields) as necessary for specific procedures."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Wear Gloves: Always wear appropriate gloves when handling needles and ______.",
+     "a": [
+      "sharps"
+     ],
+     "sent": "Wear Gloves: Always wear appropriate gloves when handling needles and sharps.",
+     "why": "The first bullet on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the slide say about gloves and additional PPE?",
+     "model": "Wear Gloves: Always wear appropriate gloves when handling needles and sharps.; Consider Additional PPE: Use other protective equipment (e.g., gowns, face shields) as necessary for specific procedures."
+    }
+   ]
+  },
+  "24": {
+   "mcq": [
+    {
+     "q": "Why should work areas be kept organized and free from unnecessary items?",
+     "opts": [
+      "to reduce the risk of accidental injury",
+      "to save space",
+      "to look tidy for patients",
+      "to reduce radiation dose"
+     ],
+     "a": 0,
+     "why": "keep work areas organized and free from unnecessary items to reduce the risk of accidental injury."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Designated Areas: Use designated areas for the handling of sharps to minimize the chance of accidental ______.",
+     "a": [
+      "injuries"
+     ],
+     "sent": "Designated Areas: Use designated areas for the handling of sharps to minimize the chance of accidental injuries.",
+     "why": "The second bullet on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the two points of work area organization on the slide.",
+     "model": "keep work areas organized and free from unnecessary items to reduce the risk of accidental injury.; Designated Areas: Use designated areas for the handling of sharps to minimize the chance of accidental injuries."
+    }
+   ]
+  },
+  "25": {
+   "mcq": [
+    {
+     "q": "Where should the medication preparation area be?",
+     "opts": [
+      "not in patient area",
+      "inside the patient area",
+      "in the corridor",
+      "in the dark room"
+     ],
+     "a": 0,
+     "why": "Medication preparation area not in patient area"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Medication preparation area not in ______ area",
+     "a": [
+      "patient"
+     ],
+     "sent": "Medication preparation area not in patient area",
+     "why": "The text in the image."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the slide say about where medications are prepared?",
+     "model": "Medication preparation area not in patient area"
+    }
+   ]
+  },
+  "26": {
+   "mcq": [
+    {
+     "q": "According to the slide, used needles and sharps should be:",
+     "opts": [
+      "disposed of immediately after use, without passing them to another person",
+      "passed to a colleague for disposal",
+      "left on a tray until the end of the shift",
+      "recapped and stored"
+     ],
+     "a": 0,
+     "why": "Dispose of needles and sharps immediately after use, without passing them to another person."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Don't Leave : Never leave used needles or sharps unattended on countertops or ______.",
+     "a": [
+      "trays"
+     ],
+     "sent": "Don't Leave : Never leave used needles or sharps unattended on countertops or trays.",
+     "why": "The last line on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the two points of immediate action after use.",
+     "model": "dispose Immediately: Dispose of needles and sharps immediately after use, without passing them to another person.; Don't Leave : Never leave used needles or sharps unattended on countertops or trays."
+    }
+   ]
+  },
+  "28": {
+   "mcq": [
+    {
+     "q": "For how long should the puncture site be washed with soap and water?",
+     "opts": [
+      "at least 15 minutes",
+      "at least 1 minute",
+      "at least 5 minutes",
+      "at least 1 hour"
+     ],
+     "a": 0,
+     "why": "Immediately wash the puncture site with soap and water for at least 15 minutes."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Avoid Scrubbing: Do not scrub the wound, as this may worsen tissue ______.",
+     "a": [
+      "damage"
+     ],
+     "sent": "Avoid Scrubbing: Do not scrub the wound, as this may worsen tissue damage.",
+     "why": "The last point on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the slide say about staying calm, washing the wound and scrubbing?",
+     "model": "Stay Calm: Assess the situation and ensure safety.; Do Not Panic: Remain composed to facilitate a proper response.; Clean the Wound: Immediately wash the puncture site with soap and water for at least 15 minutes. If soap is unavailable, use clean water.; Avoid Scrubbing: Do not scrub the wound, as this may worsen tissue damage."
+    }
+   ]
+  },
+  "29": {
+   "mcq": [
+    {
+     "q": "What does the slide say about antiseptic?",
+     "opts": [
+      "it is optional (no proven extra benefit)",
+      "it is mandatory",
+      "it must be injected into the wound",
+      "bleach may be used instead"
+     ],
+     "a": 0,
+     "why": "Antiseptic is optional (no proven extra benefit); never use bleach or inject antiseptic into the wound"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Cover the Wound Use a sterile bandage or dressing to cover the ______.",
+     "a": [
+      "injury"
+     ],
+     "sent": "Cover the Wound Use a sterile bandage or dressing to cover the injury.",
+     "why": "The covering point on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the slide say about squeezing the wound, antiseptic, covering, reporting and eye splash?",
+     "model": "Do Not Squeeze Too Hard: Avoid excessive force that could cause more tissue damage.; Antiseptic is optional (no proven extra benefit); never use bleach or inject antiseptic into the wound; Cover the Wound Use a sterile bandage or dressing to cover the injury.; Report Immediately report the incident to a supervisor; Document the Injury; Splash to eyes, nose or mouth: irrigate well with clean water or saline"
+    }
+   ]
+  },
+  "30": {
+   "mcq": [
+    {
+     "q": "PEP is time-critical: ideally within how long, and no later than how long?",
+     "opts": [
+      "ideally within 24 h, no later than 72 h",
+      "ideally within 1 week, no later than 2 weeks",
+      "ideally within 1 hour, no later than 6 hours",
+      "ideally within 3 months, no later than 6 months"
+     ],
+     "a": 0,
+     "why": "PEP is time-critical (ideally within 24 h, no later than 72 h)"
+    }
+   ],
+   "fill": [
+    {
+     "q": "• HIV: final test at ______ weeks",
+     "a": [
+      "12"
+     ],
+     "sent": "• HIV: final test at 12 weeks",
+     "why": "The HIV follow-up line on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the reporting, testing and follow-up points on the slide.",
+     "model": "Report at once to infection control; PEP is time-critical (ideally within 24 h, no later than 72 h); Day 0 tests: exposed HCP (HIV Ag/Ab, anti-HBs if status unknown, anti-HCV) and source (HIV, HBsAg, HCV RNA); never delay PEP waiting for results; HIV: final test at 12 weeks; HCV & HBV repeat t 4–6 months"
+    }
+   ]
+  },
+  "31": {
+   "mcq": [
+    {
+     "q": "Which of these is a cutaneous exposure listed on the slide?",
+     "opts": [
+      "non intact skin, or involving large amounts of blood or prolonged contact with blood",
+      "a needle stick",
+      "a splash in the eye",
+      "a splash in the mouth"
+     ],
+     "a": 0,
+     "why": "3) cutaneous exposure, e.g., non intact skin, or involving large amounts of blood or prolonged contact with blood, especially when exposed skin is chapped"
+    }
+   ],
+   "fill": [
+    {
+     "q": "2) per mucosal, e.g., splash in eye or ______",
+     "a": [
+      "mouth"
+     ],
+     "sent": "2) per mucosal, e.g., splash in eye or mouth",
+     "why": "The mucosal example on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the three routes of significant exposure and give the slide's example for each.",
+     "model": "1) percutaneous, e.g., needle stick; 2) per mucosal, e.g., splash in eye or mouth; 3) cutaneous exposure, e.g., non intact skin, or involving large amounts of blood or prolonged contact with blood, especially when exposed skin is chapped"
+    }
+   ]
+  },
+  "32": {
+   "mcq": [
+    {
+     "q": "An unvaccinated exposed worker with a source that is HBsAg positive or unknown should receive:",
+     "opts": [
+      "HBIG ×1 + start or complete HepB vaccine",
+      "no treatment",
+      "HepB vaccine only",
+      "HBIG ×2, one month apart"
+     ],
+     "a": 0,
+     "why": "Unvaccinated / incomplete / refused — Source HBsAg+ or unknown: HBIG ×1 + start or complete HepB vaccine"
+    }
+   ],
+   "fill": [
+    {
+     "q": "HBIG as soon as possible, ideally within 24 h (dose 0.06 mL/kg IM); vaccine at a different ______.",
+     "a": [
+      "site"
+     ],
+     "sent": "HBIG as soon as possible, ideally within 24 h (dose 0.06 mL/kg IM); vaccine at a different site.",
+     "why": "The footnote under the table."
+    }
+   ],
+   "essay": [
+    {
+     "q": "A vaccinated worker with unknown response is exposed to an HBsAg positive source. What does the table say?",
+     "model": "Test anti-HBs: ≥10 none; <10 HBIG ×1 + vaccine dose, retest in 1–2 months"
+    }
+   ]
+  },
+  "33": {
+   "mcq": [
+    {
+     "q": "What is the aim of management after HCV exposure, according to the slide?",
+     "opts": [
+      "early detection and early cure, since no vaccine and no PEP exists for HCV",
+      "immediate vaccination",
+      "a 28-day course of antivirals",
+      "no testing is needed"
+     ],
+     "a": 0,
+     "why": "No vaccine and no PEP exists for HCV; the aim is early detection and early cure"
+    }
+   ],
+   "fill": [
+    {
+     "q": "If infected: refer early for direct-acting antivirals (cure rate about ______%)",
+     "a": [
+      "99"
+     ],
+     "sent": "If infected: refer early for direct-acting antivirals (cure rate about 99%)",
+     "why": "The last bullet on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is the testing plan after HCV exposure on the slide?",
+     "model": "No vaccine and no PEP exists for HCV; the aim is early detection and early cure; Within 48 h: test the source (HCV RNA, or anti-HCV with reflex RNA) and the exposed worker (anti-HCV with reflex RNA); Source RNA+, anti-HCV+ (RNA unknown) or untested: HCV RNA at 3–6 weeks, then anti-HCV at 4–6 months; Symptoms of acute hepatitis at any time: test HCV RNA immediately"
+    }
+   ]
+  },
+  "34": {
+   "mcq": [
+    {
+     "q": "How long is the HIV PEP course?",
+     "opts": [
+      "28-day course",
+      "7-day course",
+      "3-month course",
+      "6-month course"
+     ],
+     "a": 0,
+     "why": "28-day course"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Stop PEP if the source is confirmed HIV-______",
+     "a": [
+      "negative"
+     ],
+     "sent": "Stop PEP if the source is confirmed HIV-negative",
+     "why": "The second bullet on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the HIV PEP rules on the slide.",
+     "model": "Start ASAP: ideally within 24 h, no later than 72 h; 28-day course; do not wait for source results; Stop PEP if the source is confirmed HIV-negative"
+    }
+   ]
+  },
+  "35": {
+   "mcq": [
+    {
+     "q": "Which fluids does the slide list as without significant risk?",
+     "opts": [
+      "tears, non-blood-stained saliva, urine, sweat",
+      "blood, semen, vaginal fluid",
+      "amniotic fluid, cerebrospinal fluid",
+      "any body fluid"
+     ],
+     "a": 0,
+     "why": "Fluids without significant risk: tears, non-blood-stained saliva, urine, sweat"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Source with undetectable viral load: individual decision with an HIV ______",
+     "a": [
+      "expert"
+     ],
+     "sent": "Source with undetectable viral load: individual decision with an HIV expert",
+     "why": "The last bullet on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the exposures that do not require post-exposure prophylaxis.",
+     "model": "The exposed person is already HIV-positive; The source is confirmed HIV-negative; Fluids without significant risk: tears, non-blood-stained saliva, urine, sweat; Source with undetectable viral load: individual decision with an HIV expert"
+    }
+   ]
+  },
+  "36": {
+   "mcq": [
+    {
+     "q": "Which of these is listed under Before beginning a procedure?",
+     "opts": [
+      "Ensure adequate lighting",
+      "Recap all needles",
+      "Work in dim light to reduce glare",
+      "Keep sharps pointed toward the user"
+     ],
+     "a": 0,
+     "why": "Before beginning a procedure: Organize equipment. Ensure adequate lighting. Keep sharps pointed away from user. Locate a sharps disposal container."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Keep sharps pointed away from ______.",
+     "a": [
+      "user"
+     ],
+     "sent": "Keep sharps pointed away from user.",
+     "why": "The third point on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the four preparation points under Before beginning a procedure.",
+     "model": "Organize equipment. Ensure adequate lighting. Keep sharps pointed away from user. Locate a sharps disposal container."
+    }
+   ]
+  },
+  "37": {
+   "mcq": [
+    {
+     "q": "According to the slide, when should the safety feature of devices be activated?",
+     "opts": [
+      "as soon as procedure is completed",
+      "at the end of the shift",
+      "before the procedure starts",
+      "only if the patient asks"
+     ],
+     "a": 0,
+     "why": "Activate the safety feature of devices as soon as procedure is completed."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Do not pass needles ______.",
+     "a": [
+      "unsheathed"
+     ],
+     "sent": "Do not pass needles unsheathed.",
+     "why": "The fourth point on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the points under During a procedure.",
+     "model": "Maintain visual contact with sharps. Be aware of nearby personnel. Control the location of sharps to avoid injury. Do not pass needles unsheathed. Consider alerting others when passing sharps and consider a neutral zone for placing and retrieving sharps. Activate the safety feature of devices as soon as procedure is completed."
+    }
+   ]
+  },
+  "38": {
+   "mcq": [
+    {
+     "q": "How should reusable sharps be transported?",
+     "opts": [
+      "in a closed, labeled container",
+      "in an open tray",
+      "in a pocket",
+      "wrapped in a cloth"
+     ],
+     "a": 0,
+     "why": "Transport reusable sharps in a closed, labeled container."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Check procedure trays and waste materials for exposed sharps before ______.",
+     "a": [
+      "handling"
+     ],
+     "sent": "Check procedure trays and waste materials for exposed sharps before handling.",
+     "why": "The first point on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the cleanup points on the slide.",
+     "model": "Check procedure trays and waste materials for exposed sharps before handling. Look for sharps and equipment left behind inadvertently. Transport reusable sharps in a closed, labeled container. Secure the container to prevent spilling contents."
+    }
+   ]
+  },
+  "39": {
+   "mcq": [
+    {
+     "q": "How did the injury happen in the scenario?",
+     "opts": [
+      "a hidden needle in the table sheet pricked her finger while she stripped the sheet",
+      "she recapped a needle with two hands",
+      "a patient bit her",
+      "she dropped a sharps container on her foot"
+     ],
+     "a": 0,
+     "why": "When the radiographer strips the sheet to prepare the table for the next patient, a hidden needle pricks her finger."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Act: wash, report, test source and worker, start PEP within ______ h.",
+     "a": [
+      "72"
+     ],
+     "sent": "Act: wash, report, test source and worker, start PEP within 72 h.",
+     "why": "The act line on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Give the reasons the slide lists for why this injury happens, and the action to take.",
+     "model": "sharps left by other staff, hidden in linen or on the table, rushing to turn over the room, dim lighting, and no shared responsibility for disposal.; wash, report, test source and worker, start PEP within 72 h."
+    }
+   ]
+  },
+  "40": {
+   "mcq": [
+    {
+     "q": "Where was the used needle left in the optometry scenario?",
+     "opts": [
+      "on the slit-lamp table",
+      "in the sharps container",
+      "in the patient's file",
+      "in the sink"
+     ],
+     "a": 0,
+     "why": "the ophthalmologist performs an anaesthetic injection and leaves the used needle on the slit-lamp table."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Act: wash, report, test source and worker, start PEP within 72 h if ______.",
+     "a": [
+      "indicated"
+     ],
+     "sent": "Act: wash, report, test source and worker, start PEP within 72 h if indicated.",
+     "why": "The act line on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Give the reasons the slide lists for why this injury happens, and the action to take.",
+     "model": "the exam room is shared by several staff, the room is dark for slit-lamp work, the pace between patients is fast, and nobody owns disposal of sharps.; wash, report, test source and worker, start PEP within 72 h if indicated."
+    }
+   ]
+  }
+ },
  "6": {
   "2": {
    "mcq": [
