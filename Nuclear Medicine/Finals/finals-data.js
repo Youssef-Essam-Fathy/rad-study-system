@@ -1,0 +1,1837 @@
+/* Finals — Nuclear Medicine. Built from the four lecture PDFs in Nuclear Medicine/Originals.
+   Multiple choice, fill in the blank and short answer on every slide; the lecture quiz unlocks after every MCQ slide is answered. */
+const FINALS ={
+ "subject": "nuclear-medicine",
+ "version": 1,
+ "essayOnly": false,
+ "lectures": [
+  {
+   "n": 1,
+   "status": "soon",
+   "titleAr": "سينتيجرافي العظم — الجزء الأول",
+   "titleEn": "Bone scintigraphy — part 1",
+   "source": "1.Bone scitigraphy.pdf",
+   "rangeAr": "٢٣ سلايد",
+   "rangeEn": "23 slides",
+   "summaryAr": "أساسيات فحص العظم: تعريف الـbone scintigraphy، ومبدأ الـbone remodelling وخلاياه ومراحل الدورة، والـradiopharmaceuticals والـ99mTc-MDP، وميكانيزم الـuptake، وإنتاج الـ99mTc من الـgenerator، والـthree phases (flow وblood pool وdelayed).",
+   "summaryEn": "Bone scan basics: the definition of bone scintigraphy, the principle of bone remodelling with its cells and cycle, the radiopharmaceuticals and 99mTc-MDP, the mechanism of uptake, 99mTc production from the generator, and the three phases (flow, blood pool, delayed).",
+   "objectivesAr": [
+    "يعرّف الـbone scintigraphy ويشرح مبدأ الـbone remodelling.",
+    "يعدّد الـradiopharmaceuticals ويشرح الـ99mTc-MDP.",
+    "يفسّر ميكانيزم uptake الـtracer في العظم.",
+    "يشرح إنتاج الـ99mTc من الـgenerator.",
+    "يفرّق بين الـthree phases وهدف كل واحدة."
+   ],
+   "objectivesEn": [
+    "Define bone scintigraphy and explain the principle of bone remodelling.",
+    "List the radiopharmaceuticals and explain 99mTc-MDP.",
+    "Explain the mechanism of tracer uptake in bone.",
+    "Explain 99mTc production from the generator.",
+    "Differentiate the three phases and the purpose of each."
+   ],
+   "slides": [
+    {
+     "n": 1,
+     "img": "Assets/nm-L1/page-01.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Bone scintigraphy — lecture 1",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 2,
+     "img": "Assets/nm-L1/page-02.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Learning objectives",
+     "captionAr": "أهداف المحاضرة: إن الفني يقدر يشرح مبدأ الـbone scintigraphy، ويوصف الـradiopharmaceuticals المستخدمة في تصوير العظم، ويجهّز ويحقن الـradiopharmaceutical بأمان، ويعمل التلات phases بتاعة الفحص، ويفهم تحضير المريض وبروتوكولات التصوير، ويتعرّف على التوزيع الطبيعي في الهيكل العظمي.",
+     "captionEn": "The learning objectives: by the end of the lecture the technologist should be able to explain the principle of bone scintigraphy, describe the radiopharmaceuticals used for bone imaging, prepare and administer the radiopharmaceutical safely, perform the three phases of bone scintigraphy, understand patient preparation and imaging protocols, and recognise the normal skeletal distribution.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 3,
+     "img": "Assets/nm-L1/page-03.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Definition of bone scintigraphy",
+     "captionAr": "الـbone scintigraphy تقنية تصوير في الطب النووي بتستخدم لتقييم الـosteoblastic activity والـregional bone turnover، يعني بتصوّر نشاط تكوين العظم مش الشكل التشريحي بس.",
+     "captionEn": "Bone scintigraphy is a nuclear medicine imaging technique used to evaluate osteoblastic activity and regional bone turnover; it images the activity of bone formation rather than anatomy alone.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 4,
+     "img": "Assets/nm-L1/page-04.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Principle — bone remodelling",
+     "captionAr": "مبدأ الفحص إن العظم مش نسيج ساكن: العظم بيتغير طول العمر، والعملية دي اسمها bone remodelling، وهي بتحمي السلامة التركيبية للهيكل العظمي وبتساهم في توازن الكالسيوم والفوسفور في الجسم. والـremodelling بيشمل resorption للعظم القديم أو التالف.",
+     "captionEn": "The principle is that bones are not inert: they continue to change throughout life, a process called bone remodelling, which both protects the structural integrity of the skeleton and contributes metabolically to the body's balance of calcium and phosphorus. Remodelling entails the resorption of old or damaged bone.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 5,
+     "img": "Assets/nm-L1/page-05.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Cells of bone remodelling",
+     "captionAr": "فيه نوعين أساسيين من الخلايا مسئولين عن الـresorption والـdeposition في الـbone remodelling: الـosteoclasts والـosteoblasts، والـosteocytes ليهم دور كمان. ونشاط الخلايا دي، وخصوصًا الـosteoclasts، بيتأثر مباشرة أو غير مباشرة بالإشارات الهرمونية، والتفاعل بين خلايا الـremodelling والهرمونات هو اللي بيدي فرصة لأمراض كتير تظهر على الفحص.",
+     "captionEn": "Two primary cells are responsible for the resorption and deposition phases of bone remodelling, the osteoclasts and the osteoblasts, and osteocytes also have a role. The activity of these cells, particularly the osteoclasts, is influenced directly or indirectly by hormonal signals, and this interaction between the remodelling cells and hormones creates the opportunity for many diseases to become visible.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 6,
+     "img": "Assets/nm-L1/page-06.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Phases of the remodelling cycle",
+     "captionAr": "دورة الـremodelling: في حالة الـresting يكون سطح الـbone matrix مغطى بـbone lining cells، ولما تبدأ مرحلة الـresorption بيتجنّد الـosteoclasts لامتصاص نسيج العظم، وبين الـresorption والـformation بتحصل مرحلة اسمها reserval phase بتهاجر فيها خلايا mononuclear للمكان، وبعدها بتتجند osteoblast progenitor cells وبتتحول لـosteoblasts تبني عظم جديد.",
+     "captionEn": "In the remodelling cycle: during the resting state the bone matrix surface is covered by bone lining cells; when resorption starts, osteoclasts are recruited to resorb bone tissue; between resorption and formation the reversal phase takes place, in which mononuclear cells migrate to the resorbed site; then osteoblast progenitor cells are recruited to the resorbed bone and differentiate into osteoblasts that lay down new bone.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 7,
+     "img": "Assets/nm-L1/page-07.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Radiopharmaceuticals",
+     "captionAr": "أشهر radiopharmaceutical هو 99mTc-labeled diphosphonate، وبالأخص 99mTc-MDP (methylene diphosphonate) و99mTc-HDP (hydroxymethylene diphosphonate). والـradiopharmaceutical بيتجمّع بشكل تفضيلي في المناطق اللي فيها bone remodelling زايد.",
+     "captionEn": "The most commonly used radiopharmaceutical is a 99mTc-labelled diphosphonate, particularly 99mTc-MDP, methylene diphosphonate, and 99mTc-HDP, hydroxymethylene diphosphonate. The radiopharmaceutical accumulates preferentially in areas of increased bone remodelling.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 8,
+     "img": "Assets/nm-L1/page-08.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "99mTc-MDP — physical properties",
+     "captionAr": "الـradionuclide هو Technetium-99m، والـphysical half-life حوالي ٦ ساعات، وأهم gamma energy ١٤٠ كيلو إلكترون فولت، والتصوير بيتعمل بـgamma camera. الرقمين دول (٦ ساعات و١٤٠ keV) هما اللي بيتسألوا.",
+     "captionEn": "The radionuclide is technetium-99m, the physical half-life is approximately 6 hours, the principal gamma energy is 140 keV, and imaging is done with a gamma camera. Those two numbers, 6 hours and 140 keV, are the ones asked.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 9,
+     "img": "Assets/nm-L1/page-09.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Mechanism of uptake",
+     "captionAr": "بعد الحقن الوريدي: 99mTc-diphosphonate بيروح للدورة الدموية وبعدها للعظم وبيتعمل له adsorption على crystals الـhydroxyapatite. وكمية الـtracer اللي بتتاخد بتعتمد أساسًا على: blood flow، والـbone blood pool، والـosteoblastic activity، ومساحة سطح الـhydroxyapatite المكشوفة. وعشان كده الـbone scan هو دراسة لـbone turnover مش دراسة تشريحية للعظم.",
+     "captionEn": "After intravenous injection, 99mTc-diphosphonate passes into the circulation and then to bone, where it is adsorbed onto hydroxyapatite crystals. The amount of tracer uptake depends mainly on blood flow, the bone blood pool, osteoblastic activity, and the surface area of exposed hydroxyapatite. Therefore a bone scan is primarily a study of bone turnover rather than simply an anatomical study of bone.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 10,
+     "img": "Assets/nm-L1/page-10.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Bone cells and remodelling diagram",
+     "captionAr": "الشكل بيوضح الخلايا الأربعة: الـosteocyte (الـosteoblast المدفون بعد تكوين العظم، بيعمل شبكة تحسّ بالحمل الميكانيكي ويربط نشاط الـosteoblasts والـosteoclasts)، والـosteoclast (خلية بلعمية متعددة الأنوية وظيفتها resorption)، والـosteoblast (خلية تكوين العظم)، والدورة بين activation وbone resorption وbone formation وequilibrium.",
+     "captionEn": "The figure shows the bone cells: the osteocyte, a buried osteoblast that networks to detect mechanical load and links osteoblast and osteoclast activity; the osteoclast, a phagocytic multinucleated cell whose function is resorption; and the osteoblast, the cell of bone formation, with the cycle between activation, bone resorption, bone formation and equilibrium.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 11,
+     "img": "Assets/nm-L1/page-11.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "What the scan detects",
+     "captionAr": "التصوير بـ99mTc-labelled phosphonates بيكشف الـactive bone formation في الهيكل العظمي كله، وتكوين العظم النشط بيتغير بسبب أمراض حميدة وخبيثة كتير، وأكترها زيادة تكوين العظم مكان الالتهاب، وفي الـosteoblastic metastasis، وتكوين عظم جديد مكان التروما. والـuptake بيعكس مزيج من العوامل دي.",
+     "captionEn": "Imaging with 99mTc-labelled phosphonates detects active bone formation throughout the skeleton. Active bone formation is altered by many benign and malignant conditions, most frequently by increased bone formation at the site of infection, in osteoblastic metastases, and new bone formation at sites of trauma. Bone uptake reflects a combination of these factors.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 12,
+     "img": "Assets/nm-L1/page-12.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Technetium-99m as a radionuclide",
+     "captionAr": "الـ99mTc هو radionuclide مناسب جدًا للتصوير الطبي، والـradiopharmaceuticals المبنية عليه بتستخدم في العالم كله وبتشكل حوالي ٨٥٪ من تشخيصات الطب النووي. والأقسام بتستخدمه من مولد 99Mo/99mTc، والـ99Mo اللي half-life بتاعه 2.77 يوم بيعمل precursor للـ99mTc.",
+     "captionEn": "Technetium-99m is a well-suited radionuclide for medical imaging; radiopharmaceuticals based on it are used worldwide and account for about 85 percent of all nuclear medicine diagnostics. Departments use 99mTc extracted from a 99Mo/99mTc generator, where 99Mo with a half-life of 2.77 days acts as the precursor of 99mTc.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 13,
+     "img": "Assets/nm-L1/page-13.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Production of molybdenum-99",
+     "captionAr": "فيه عمليتين أساسيتين لإنتاج الـMo99: الأول fission لليورانيوم-235، والتاني neutron capture للموليبدينوم-98. والاختيار بينهم بيتحدد على حسب توفر المفاعل والتكنولوجيا.",
+     "captionEn": "There are two primary processes for producing molybdenum-99: fission of uranium-235, and neutron capture of molybdenum-98. The choice depends on reactor availability and technology.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 14,
+     "img": "Assets/nm-L1/page-14.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Generator decay scheme",
+     "captionAr": "الشكل بيوضح سلسلة الاضمحلال في المولد: الـ99Mo بيتحول بـβ decay (half-life ٦٥.٩٤ ساعة) للـ99mTc، والـ99mTc بيعمل γ transition (half-life ٦.٠١ ساعة) للـ99Tc، والـ99Tc بيتحول بـβ decay (half-life 2.1×10⁵ سنة) للـ99Ru. الفرق بين الـ65.94 ساعة والـ6.01 ساعة هو اللي بيسمح بإنتاج الـ99mTc في المولد.",
+     "captionEn": "The figure shows the generator decay chain: 99Mo decays by beta emission with a half-life of 65.94 hours to 99mTc; 99mTc undergoes gamma transition with a half-life of 6.01 hours to 99Tc; and 99Tc decays by beta emission with a half-life of 2.1 x 10 to the fifth years to 99Ru. The difference between 65.94 hours and 6.01 hours is what allows 99mTc to be produced in the generator.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 15,
+     "img": "Assets/nm-L1/page-15.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Imaging protocol — three phases",
+     "captionAr": "الـbone scan التقليدي ممكن يشمل three-phase bone scan: الـflow phase، والـblood-pool phase، والـdelayed skeletal phase. التلاتة مع بعض بيدّوا صورة عن الـperfusion والـsoft tissue والعظم.",
+     "captionEn": "A conventional bone scan can include a three-phase study: the flow phase, the blood-pool phase, and the delayed skeletal phase. Together they give information about perfusion, soft tissue and bone.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 16,
+     "img": "Assets/nm-L1/page-16.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Purpose of the three phases",
+     "captionAr": "الـthree-phase scintigraphy مصممة تفصل بين الـvascular perfusion والـsoft-tissue blood-pool activity والـdelayed skeletal uptake. وبالنسبة للفني، دقة التوقيت وثبات هندسة التصوير (acquisition geometry) مهمين جدًا لأن التفسير بيعتمد على مقارنة التلات phases ببعض.",
+     "captionEn": "Three-phase bone scintigraphy is designed to separate vascular perfusion, soft-tissue blood-pool activity and delayed skeletal uptake. For the technologist, accurate timing and consistent acquisition geometry are critical because interpretation depends on comparing the three phases.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 17,
+     "img": "Assets/nm-L1/page-17.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Phase I — flow / perfusion",
+     "captionAr": "الـflow phase بتقيّم الـarterial blood flow والـregional vascularity لحظة الحقن، وبتفيد بالأخص في: osteomyelitis، cellulitis، acute inflammation، fracture، complex regional pain syndrome، الأورام الـhypervascular، ومضاعفات الـprosthetic joint. والمريض بيتحط بحيث الجزء المطلوب يبقى في مجال الكاميرا وقت الحقن.",
+     "captionEn": "The flow phase evaluates arterial blood flow and regional vascularity at the moment of tracer injection. It is particularly important in osteomyelitis, cellulitis, acute inflammation, fracture, complex regional pain syndrome, hypervascular tumours and prosthetic-joint complications. The patient is positioned so that the region of interest is in the camera field at the time of injection.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 18,
+     "img": "Assets/nm-L1/page-18.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Flow phase — projections",
+     "captionAr": "اختيار الـprojection في الـflow phase بيعتمد على المنطقة: القدم والكاحل posterior أو plantar/dorsal حسب الـindication، والركبة anterior، والورك anterior، واليد والرسغ anterior/posterior أو palmar/dorsal. القاعدة إنك تختار الـview اللي بيبيّن المنطقة اللي بندور عليها وهي أقرب للكاميرا.",
+     "captionEn": "The projection in the flow phase depends on the region: foot and ankle posterior or plantar/dorsal depending on the indication, knee anterior, hip anterior, and hand and wrist an appropriate anterior or posterior, palmar or dorsal view. The rule is to choose the view that shows the region of interest closest to the camera.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 19,
+     "img": "Assets/nm-L1/page-19.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Phase II — blood pool",
+     "captionAr": "الـblood-pool phase بتتعمل بعد الـflow acquisition على طول، وعادة في خلال دقايق قليلة من الحقن، وبتمثل الـtracer الموجود في الأوعية والـcapillary/interstitial space والأنسجة الـhyperemic، فبتدي معلومة عن الـsoft-tissue vascularity والـhyperemia، وبتتصور static planar images.",
+     "captionEn": "The blood-pool phase is obtained immediately after the flow acquisition, generally within several minutes of injection. It represents tracer within blood vessels, the capillary and interstitial space and hyperaemic soft tissues, so it gives information about soft-tissue vascularity and hyperaemia, and it is acquired as static planar images.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 20,
+     "img": "Assets/nm-L1/page-20.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Projections and comparable positioning",
+     "captionAr": "الـprojections الشائعة: anterior وposterior وlateral وoblique، والـviews بالظبط بتعتمد على المنطقة التشريحية. وأهم سبب لاستخدام نفس الوضع في التلات phases إن الصور تبقى spatially comparable، فتعرف تحدد إذا كان الشاذ vascular ثم soft tissue ثم bone، بدل ما يبان في مكان مختلف بسبب إعادة تنويم المريض.",
+     "captionEn": "Common projections are anterior, posterior, lateral and oblique, and the exact views depend on the anatomical region. The main reason for using the same positioning is that the flow, blood-pool and delayed images should be spatially comparable, so you can tell whether an abnormality is vascular, then soft tissue, then bone, rather than appearing in a different place because the patient was repositioned.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 21,
+     "img": "Assets/nm-L1/page-21.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Flow and blood-pool images",
+     "captionAr": "السلايد دي صور للـflow phase والـblood-pool phase جنب بعض، وبتوضح إزاي الـhyperaemia في الأنسجة الطرية بتبان في الصورتين الأولانيين وبعدين الـbone uptake بيبان في الصورة المتأخرة. المقارنة دي هي أساس التفسير.",
+     "captionEn": "This slide shows the flow and blood-pool images side by side, illustrating how soft-tissue hyperaemia appears in the first two phases and the bone uptake appears in the delayed image. That comparison is the basis of interpretation.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 22,
+     "img": "Assets/nm-L1/page-22.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Phase III — delayed skeletal phase",
+     "captionAr": "الـdelayed phase بتقيّم bone tracer uptake، وبتتعمل عادة بعد حوالي ٢–٤ ساعات من الحقن. والتوقيت بالظبط بيعتمد على الـradiopharmaceutical والـclinical indication وبروتوكول القسم وclearance المريض والحاجة لـSPECT/SPECT-CT.",
+     "captionEn": "The delayed phase evaluates bone tracer uptake and is usually performed about 2 to 4 hours after injection. The exact timing depends on the radiopharmaceutical, the clinical indication, the departmental protocol, patient clearance, and the need for SPECT or SPECT-CT.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 23,
+     "img": "Assets/nm-L1/page-23.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Thank you",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which of the following is one of the stated learning objectives of this lecture?",
+     "opts": [
+      "Perform the three phases of bone scintigraphy",
+      "Interpret every bone scan independently",
+      "Report CT images",
+      "Prescribe chemotherapy"
+     ],
+     "a": 0,
+     "ex": "The objectives list performing the three phases of bone scintigraphy.",
+     "tag": "Bone scintigraphy"
+    },
+    {
+     "q": "The process of skeletal change throughout life is known as:",
+     "opts": [
+      "Bone remodelling",
+      "Ossification",
+      "Calcification",
+      "Sclerosis"
+     ],
+     "a": 0,
+     "ex": "The slide names it bone remodelling.",
+     "tag": "Bone scintigraphy"
+    },
+    {
+     "q": "Which phase lies between bone resorption and bone formation?",
+     "opts": [
+      "The reversal phase",
+      "The resting phase",
+      "The flow phase",
+      "The delayed phase"
+     ],
+     "a": 0,
+     "ex": "The slide describes the reversal (reserval) phase between resorption and formation.",
+     "tag": "Bone scintigraphy"
+    },
+    {
+     "q": "The principal gamma energy of technetium-99m is:",
+     "opts": [
+      "140 keV",
+      "511 keV",
+      "364 keV",
+      "245 keV"
+     ],
+     "a": 0,
+     "ex": "The slide states 140 keV for 99mTc.",
+     "tag": "Bone scintigraphy"
+    },
+    {
+     "q": "Which bone cell is a phagocytic multinucleated cell responsible for bone resorption?",
+     "opts": [
+      "Osteoclast",
+      "Osteoblast",
+      "Osteocyte",
+      "Bone lining cell"
+     ],
+     "a": 0,
+     "ex": "The figure labels the osteoclast as a phagocytic multinucleated cell with the function of bone resorption.",
+     "tag": "Bone scintigraphy"
+    },
+    {
+     "q": "Radiopharmaceuticals based on 99mTc account for about what percentage of nuclear medicine diagnostics?",
+     "opts": [
+      "85%",
+      "50%",
+      "25%",
+      "10%"
+     ],
+     "a": 0,
+     "ex": "The slide states about 85% of all nuclear medicine diagnostics.",
+     "tag": "Bone scintigraphy"
+    },
+    {
+     "q": "The half-life of 99Mo in the generator is:",
+     "opts": [
+      "65.94 hours",
+      "6.01 hours",
+      "2.77 days",
+      "2.1 x 10^5 years"
+     ],
+     "a": 0,
+     "ex": "The figure gives 65.94 hours for 99Mo and 6.01 hours for 99mTc.",
+     "tag": "Bone scintigraphy"
+    },
+    {
+     "q": "Why are accurate timing and consistent acquisition geometry critical in a three-phase bone scan?",
+     "opts": [
+      "Because interpretation depends on comparing the three phases",
+      "Because the camera is slow",
+      "Because the tracer decays quickly",
+      "Because the patient must fast"
+     ],
+     "a": 0,
+     "ex": "The slide states that interpretation depends on comparing the three phases.",
+     "tag": "Bone scintigraphy"
+    },
+    {
+     "q": "Which projection is used for the knee in the flow phase?",
+     "opts": [
+      "Anterior",
+      "Posterior",
+      "Lateral",
+      "Oblique"
+     ],
+     "a": 0,
+     "ex": "The slide lists knee as anterior.",
+     "tag": "Bone scintigraphy"
+    },
+    {
+     "q": "Why should the same positioning be used for all three phases?",
+     "opts": [
+      "So the images are spatially comparable",
+      "To reduce radiation dose",
+      "To shorten the injection",
+      "To avoid fasting"
+     ],
+     "a": 0,
+     "ex": "The slide states the images should be spatially comparable.",
+     "tag": "Bone scintigraphy"
+    }
+   ],
+   "partLecture": 1,
+   "part": null,
+   "label": "01",
+   "kickerEn": "Lecture 1",
+   "kickerAr": "المحاضرة 1"
+  },
+  {
+   "n": 2,
+   "status": "soon",
+   "titleAr": "سينتيجرافي العظم — الجزء الثاني",
+   "titleEn": "Bone scintigraphy — part 2",
+   "source": "2.Bone scitigraphy part 2.pdf",
+   "rangeAr": "٢٤ سلايد",
+   "rangeEn": "24 slides",
+   "summaryAr": "الجزء العملي: تحضير المريض، والـspot views، والـSPECT والـSPECT/CT ومزاياه، والشكل الطبيعي في كل منطقة من الرأس لل limbs والـpaediatric epiphyses، والـindications الأونكولوجية وغير الأونكولوجية، والفرق بين الـosteoblastic والـosteolytic metastases.",
+   "summaryEn": "The practical part: patient preparation, spot views, SPECT and SPECT/CT and their advantages, normal appearances region by region from the head to the limbs and paediatric epiphyses, oncologic and non-oncologic indications, and the difference between osteoblastic and osteolytic metastases.",
+   "objectivesAr": [
+    "يشرح تحضير المريض قبل التصوير المتأخر.",
+    "يفرّق بين الـspot views والـSPECT والـSPECT/CT.",
+    "يوصف الشكل الطبيعي في كل منطقة.",
+    "يعدّد الـindications الأونكولوجية وغير الأونكولوجية.",
+    "يفرّق بين الـosteoblastic والـosteolytic metastases."
+   ],
+   "objectivesEn": [
+    "Explain patient preparation before delayed imaging.",
+    "Differentiate spot views, SPECT and SPECT/CT.",
+    "Describe the normal appearance in each region.",
+    "List oncologic and non-oncologic indications.",
+    "Differentiate osteoblastic and osteolytic metastases."
+   ],
+   "slides": [
+    {
+     "n": 1,
+     "img": "Assets/nm-L2/page-01.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Bone scintigraphy — lecture 2",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 2,
+     "img": "Assets/nm-L2/page-02.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Learning objectives",
+     "captionAr": "نفس أهداف المحاضرة الأولى: مبدأ الـbone scintigraphy، والـradiopharmaceuticals، والتحضير والحقن الآمن، والتلات phases، وتحضير المريض وبروتوكولات التصوير، والتوزيع الطبيعي في الهيكل العظمي. والمحاضرة دي بتركّز على التحضير والـprotocol والشكل الطبيعي والـindications.",
+     "captionEn": "The same objectives as the first lecture: the principle of bone scintigraphy, the radiopharmaceuticals, safe preparation and administration, the three phases, patient preparation and imaging protocols, and normal skeletal distribution. This lecture concentrates on preparation, protocol, normal appearances and indications.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 3,
+     "img": "Assets/nm-L2/page-03.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Patient preparation before delayed imaging",
+     "captionAr": "خلال فترة الـuptake (بين الحقن والتصوير): نشجّع الـhydration والمريض يشرب سوائل إلا لو فيه مانع طبي، ونشجّعه على الـfrequent voiding ويتبوّل قبل التصوير على طول. ده بيقلل جرعة الإشعاع على المثانة، وبيقلل الـbackground activity، وبيحسّن جودة صور الحوض. والتصوير المتأخر بيبقى whole-body acquisition.",
+     "captionEn": "During the uptake period the patient is encouraged to keep hydrated and drink fluids unless medically contraindicated, and to void frequently, emptying the bladder immediately before imaging. This reduces the radiation dose to the urinary bladder, reduces background activity, and improves pelvic image quality. Delayed imaging is a whole-body acquisition.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 4,
+     "img": "Assets/nm-L2/page-04.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Spot views",
+     "captionAr": "بنضيف صور static إضافية لما الشاذ يكون: poorly characterized في الـwhole-body، أو صغير جدًا، أو في منطقة تشريحية معقدة ومشكوك في كسر أو التهاب فيها. والـviews الممكنة: anterior وposterior وlateral وoblique. مثال: ليزيون مشكوك فيها في ضلع في الـwhole-body ممكن تحتاج views مخصوصة.",
+     "captionEn": "Additional static images are obtained when an abnormality is poorly characterised on whole-body imaging, very small, or located in a complex anatomical region suspected of fracture or infection. Possible views include anterior, posterior, lateral and oblique. For example, a suspicious rib lesion on whole-body imaging may need dedicated views.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 5,
+     "img": "Assets/nm-L2/page-05.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "SPECT and SPECT-CT",
+     "captionAr": "الـSPECT أو SPECT/CT ممكن يتعملوا في الـdelayed phase، وده مهم جدًا لما الـplanar imaging يبان فيه ليزيون equivocal. مزايا الـSPECT: tomographic localization، وcontrast أحسن، وlesion conspicuity أفضل، وفصل التركيبات المتراكبة عن بعضها.",
+     "captionEn": "SPECT or SPECT/CT can be performed during the delayed phase, and this is particularly valuable when planar imaging demonstrates an equivocal lesion. The advantages of SPECT are tomographic localisation, improved contrast, better lesion conspicuity, and separation of overlapping structures.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 6,
+     "img": "Assets/nm-L2/page-06.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Case — planar, SPECT and SPECT/CT",
+     "captionAr": "الحالة على السلايد: صور planar whole-body (A وB) بتبيّن bone metastasis في الـsternum وL2 وL3 والـilium الشمال، والـSPECT/CT (C وD) حدد مكان الـmetastasis بدقة، ولقى كمان liver metastasis غير متوقعة (E) من lung cancer متزامن مش معروف قبل كده. ده يوضح قيمة الـSPECT/CT في اكتشاف حاجات مش باينة على الـplanar.",
+     "captionEn": "The case on this slide: planar whole-body images (A and B) show bone metastases in the sternum, L2, L3 and the left ilium; SPECT/CT (C and D) localises the bone metastasis, and finds an unsuspected liver metastasis (E) from a previously unknown synchronous lung cancer. This shows the value of SPECT/CT for findings invisible on planar images.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 7,
+     "img": "Assets/nm-L2/page-07.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "SPECT/CT advantages",
+     "captionAr": "الـSPECT/CT بيجمع المعلومة الوظيفية من الـSPECT مع المعلومة التشريحية من الـCT، وده مفيد بالأخص في: العمود الفقري، والحوض، والـsternum، والأضلاع، والـsacroiliac joints، والمفاصل المعقدة، والأناتومي بعد العمليات، والمفاصل الصناعية.",
+     "captionEn": "SPECT/CT combines the functional information from SPECT with the anatomical information from CT. This is especially useful in the spine, pelvis, sternum, ribs, sacroiliac joints, complex joints, postoperative anatomy and prosthetic joints.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 8,
+     "img": "Assets/nm-L2/page-08.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The three-phase examination in practice",
+     "captionAr": "الـthree-phase examination بيدي معلومة إضافية مهمة: dynamic flow study للمنطقة بصور متتالية سريعة كل ٢–٣ ثواني لمدة ٣٠ ثانية، وبعدها blood pool image عند دقيقة واحدة لما الـradiopharmaceutical يبقى أساسًا في الـvascular compartment، وبعدها delayed static images بعد ٢–٤ ساعات (ونادرًا ٢٤ ساعة).",
+     "captionEn": "A three-phase examination provides valuable additional information: a dynamic flow study of the area with rapid sequential images every 2 to 3 seconds for 30 seconds, followed by a blood-pool image at 1 minute while the radiopharmaceutical is still predominantly within the vascular compartment, and then delayed static images at 2 to 4 hours, and rarely at 24 hours.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 9,
+     "img": "Assets/nm-L2/page-09.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Normal appearances",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 10,
+     "img": "Assets/nm-L2/page-10.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Normal appearances — symmetry",
+     "captionAr": "أهم ميزة واحدة في الـscintigram الطبيعي هي الـsymmetry حول الـmidline في المستوى الـsagittal، يعني النصين يمين وشمال صور متطابقة تقريبًا. والـcount rate بيكون أعلى في الأجزاء اللي بتتعرض لأكبر stress وبالتالي أسرع turnover، زي الـsacroiliac joints.",
+     "captionEn": "The most important single feature in a normal skeletal scintigram is symmetry about the midline in the sagittal plane: the left and right halves are virtually mirror images. The count rate is greatest in the parts of the skeleton subjected to the greatest stress and therefore the fastest turnover, for example the sacroiliac joints.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 11,
+     "img": "Assets/nm-L2/page-11.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Normal appearances — head",
+     "captionAr": "الـcount rate من الجمجمة منخفض نسبيًا، وممكن يبان اختلاف في الـuptake جوه الجمجمة خصوصًا عند خطوط الـsutures. وفي الـanterior projection بيبان الـorbits وعظام الوش بوضوح، والـcount rate أعلى من عظام الوش خصوصًا الـmaxilla والـethmoids، لأن مضغ الأكل بيعمل stress في المناطق دي.",
+     "captionEn": "The count rate detected from the skull is comparatively low, and variations in uptake within the skull may be seen, especially in relation to suture lines. In the anterior projection the orbits and facial bones are clearly visualised, with a higher count rate from the facial bones, especially the maxilla and ethmoids, where the stresses of mastication are transmitted.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 12,
+     "img": "Assets/nm-L2/page-12.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Normal appearances — the paediatric skull suture",
+     "captionAr": "في الأطفال الكبار والمراهقين ممكن يحصل لبس لو مش عارفين إن فيه suture مهم ونشط جدًا بين الـsphenoid والـbasiocciput. وده طبيعي وماينفعش يتفسّر غلط على إنه sphenoidal sinusitis أو باثولوجي في منطقة الـclivus. والصورة lateral لجمجمة طفل ٧ سنين بتبيّن الـuptake العالي في المنطقة دي.",
+     "captionEn": "In older children and adolescents difficulty may arise if it is not appreciated that there is an important and very active suture between the sphenoid and the basiocciput. This is a normal feature and must not be confused with sphenoidal sinusitis or pathology in the region of the clivus. The lateral projection of a 7-year-old skull shows the high uptake in this region.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 13,
+     "img": "Assets/nm-L2/page-13.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Normal appearances — dentition",
+     "captionAr": "أثناء eruption الأسنان ممكن الـuptake في الـmaxilla والـmandible يبقى غير متساوي (uneven)، وده طبيعي في الأطفال. والصورة lateral لجمجمة طفل ١٠ سنين بتبيّن السوتشر بين الـsphenoid والـbasiocciput نشطة أكتر، وعدم تماثل أكبر في الـmaxilla بسبب eruption الأسنان.",
+     "captionEn": "During the eruption of dentition, uptake in the maxilla and mandible may be uneven, which is normal in children. The lateral skull of a 10-year-old shows the suture between the sphenoid and basiocciput much more active, and much more asymmetry in the maxilla because of the eruption of various teeth.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 14,
+     "img": "Assets/nm-L2/page-14.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Normal appearances — neck",
+     "captionAr": "الـspinous process بتاع الـvertebra prominens (C-7) عادة بيبان ومتميز وممكن يكون الـcount rate بتاعه أعلى من العظام اللي جنبه. والـuptake في الرقبة في غياب الـfree pertechnetate عادة بيكون في الـthyroid cartilage (اللي مش لازم تكون متكلسة على الأشعة) أو الـhyoid، مش في الغدة الدرقية.",
+     "captionEn": "The spinous process of the vertebra prominens, C7, is usually visible and distinct and may have a higher count rate than adjacent bones. Uptake in the neck in the absence of free pertechnetate is usually in the thyroid cartilage, which is not necessarily calcified radiologically, or the hyoid, rather than in the thyroid gland.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 15,
+     "img": "Assets/nm-L2/page-15.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Normal appearances — thorax, sternum",
+     "captionAr": "في الـanterior projection للصدر الـsternum بيبان بوضوح وخصوصًا في كبار السن، والـthyroid cartilage ممكن تبان فوقه. والـsternomanubrial joint غالبًا نشط نسبيًا خصوصًا في كبار السن، وفي بعض الأفراد بيبان uptake عالي في الـsternoclavicular joints.",
+     "captionEn": "In the anterior projection of the thorax the sternum is clearly seen, particularly in older subjects, and the thyroid cartilage may be identified above it. The sternomanubrial joint is often relatively active, particularly in older subjects, and in occasional individuals there is high tracer uptake at the sternoclavicular joints.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 16,
+     "img": "Assets/nm-L2/page-16.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Normal appearances — thorax, ribs and scapulae",
+     "captionAr": "الـclavicles مش بتبان كويس، لكن الـacromioclavicular joints غالبًا بتبيّن uptake عالي نسبيًا ومتماثل. والـcalcified costal cartilages بتبان كتير في كبار السن، وكل الأضلاع لازم تبان في الـposterior projection، والـscapulae بتبان كويس والـuptake فيها مركز أساسًا عند الـangles حيث stress العضلات.",
+     "captionEn": "The clavicles are not well seen, but the acromioclavicular joints often show relatively high, usually symmetrical uptake. Calcified costal cartilages are often visualised in older subjects, all the ribs should be visible in the posterior projection, and the scapulae are well seen with uptake concentrated at the angles where muscle stress is greatest.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 17,
+     "img": "Assets/nm-L2/page-17.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Normal appearances — spine",
+     "captionAr": "الفقرات الصدرية العليا مش بتتميز كل واحدة لوحدها، لكن المفروض مفيش صعوبة في رؤية الـdisc spaces بين الفقرات السفلية. وفي الشخص الطبيعي الـpedicles والـspinous processes في الفقرات الصدرية السفلية والقطنية بتبان بوضوح، والـlumbar lordosis الطبيعية بتخلي الفقرات القطنية السفلية باينة أكتر في الـanterior views.",
+     "captionEn": "The upper thoracic vertebrae cannot be individually identified, but there should be no difficulty in visualising the disc spaces between the lower ones. In the normal subject the lower thoracic and lumbar pedicles and spinous processes are readily identified, and the normal lumbar lordosis often makes the lower lumbar vertebrae appear prominent on anterior views.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 18,
+     "img": "Assets/nm-L2/page-18.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Normal appearances — pelvis",
+     "captionAr": "غالبًا فيه activity متبقية في المثانة، ومكانها وشكلها الظاهر بيختلف بين الـanterior والـposterior projections، وممكن يتغير بين الاستلقاء على الظهر أو البطن أو الوقوف. وعشان كده الـsymphysis والمناطق المجاورة من الـpubis والـischium غالبًا بتبقى محجوبة.",
+     "captionEn": "There is often some residual activity in the bladder, whose apparent position and shape differ in the anterior and posterior projections and may also change between supine, prone and erect. The symphysis and the adjacent parts of the pubis and ischium are consequently often obscured.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 19,
+     "img": "Assets/nm-L2/page-19.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Normal appearances — limbs",
+     "captionAr": "الـfemoral heads الطبيعية بتبان بشكل خافت في الكبار، لكن منطقة الـgreater trochanter والـintertrochanteric ridge عادة بتتميز، وفي الأطفال الـepiphysis بتاعة الـgreater trochanter وبتاعة راس الفخذ بتبان بوضوح. أما shafts العظام الطويلة فتقريبًا مش بتبان عند intensity settings المناسبة للـdiagnosis.",
+     "captionEn": "Normal femoral heads are seen only faintly in the adult, although the region of the greater trochanter and the intertrochanteric ridge can usually be identified; in children the epiphysis for the greater trochanter and for the head of the femur are readily visible. The shafts of the long bones are virtually invisible at intensity settings suitable for diagnosis.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 20,
+     "img": "Assets/nm-L2/page-20.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Normal appearances — paediatric epiphyses",
+     "captionAr": "في الطفولة النمو بيحصل أساسًا في الـepiphyses اللي جنب الركبة وبعيد عن الكوع. ونشاط الـepiphyses بيتغير كتير مع العمر، والعمر اللي بتلتحم فيه الـepiphyses على الأشعة موثّق، ومعظم الـepiphyses بتبان نشطة أكتر شوية قبل الالتحام.",
+     "captionEn": "In childhood growth occurs principally in the epiphyses adjacent to the knee and away from the elbows. The activity of the epiphyses varies considerably with age; the age at which epiphyses fuse radiographically is well documented, and most epiphyses appear to become more active shortly before fusion.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 21,
+     "img": "Assets/nm-L2/page-21.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Indications — oncology",
+     "captionAr": "الـindications الأونكولوجية: اكتشاف skeletal metastases، وتقييم شك في إصابة العظم، وتقييم response للعلاج في حالات مختارة. والأورام الأولية الشائعة اللي بتعمل bone metastases: breast وprostate وlung وrenal وthyroid.",
+     "captionEn": "The oncological indications: detection of skeletal metastases, assessment of suspected bone involvement, and evaluation of treatment response in selected circumstances. Common primary tumours associated with bone metastases are breast, prostate, lung, renal and thyroid cancer.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 22,
+     "img": "Assets/nm-L2/page-22.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Non-oncologic indications",
+     "captionAr": "الـindications غير الأونكولوجية: occult fractures، وstress fractures، وosteomyelitis، ومضاعفات المفاصل الصناعية، والـavascular necrosis، والـPaget disease، والـarthropathies، وإصابات الرياضة، وألم العظم غير المفسّر. وعلى السلايد صورة bone scan بتوضح uptake في الجمجمة والفقرات والحوض suggestive لـPaget disease، وعلامة الـMickey Mouse sign في الـPaget.",
+     "captionEn": "The non-oncologic indications: occult fractures, stress fractures, osteomyelitis, prosthetic joint complications, avascular necrosis, Paget disease, arthropathies, sports injuries and unexplained bone pain. The slide shows a baseline bone scan with uptake in the skull, vertebrae and pelvis suggestive of Paget disease, and the Mickey Mouse sign of Paget disease.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 23,
+     "img": "Assets/nm-L2/page-23.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Osteoblastic and osteolytic metastases",
+     "captionAr": "الـosteoblastic metastases عادة بتعمل زيادة في الـuptake (hot lesion)، وبتتربط كلاسيكيًا بـprostate carcinoma وبعض حالات breast cancer والأورام الـneuroendocrine. أما الـosteolytic lesions فممكن تبان بـnormal uptake أو reduced uptake أو mild uptake، أو increased لو فيه مكوّن osteoblastic تفاعلي. وعشان كده: الـbone scan السلبي ما يستبعدش كل الـbone metastases.",
+     "captionEn": "Osteoblastic metastases usually produce increased tracer uptake, a hot lesion, and are classically associated with prostate carcinoma, some breast cancers and neuroendocrine tumours. Osteolytic lesions may show normal uptake, reduced uptake or mild uptake, or increased uptake if there is a reactive osteoblastic component. Therefore a negative bone scan does not exclude all bone metastases.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 24,
+     "img": "Assets/nm-L2/page-24.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Thank you",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which item is listed among the learning objectives of this lecture?",
+     "opts": [
+      "Recognise normal skeletal distribution",
+      "Interpret MRI",
+      "Perform CT angiography",
+      "Read plain radiographs"
+     ],
+     "a": 0,
+     "ex": "The objectives include recognising the normal skeletal distribution.",
+     "tag": "Bone scintigraphy"
+    },
+    {
+     "q": "Spot views are added when an abnormality is:",
+     "opts": [
+      "Very small or in a complex anatomical region",
+      "Always in the skull",
+      "Only in the pelvis",
+      "Symptomatic and large"
+     ],
+     "a": 0,
+     "ex": "The slide lists poorly characterised, very small, or in a complex region suspected of fracture or infection.",
+     "tag": "Bone scintigraphy"
+    },
+    {
+     "q": "In this case, what did SPECT/CT show that planar imaging did not?",
+     "opts": [
+      "An unsuspected liver metastasis",
+      "A fractured rib",
+      "A prosthetic joint",
+      "Renal obstruction"
+     ],
+     "a": 0,
+     "ex": "The slide states SPECT/CT found unsuspected liver metastasis from an unknown lung cancer.",
+     "tag": "Bone scintigraphy"
+    },
+    {
+     "q": "In a three-phase study, the flow images are acquired every:",
+     "opts": [
+      "2-3 seconds for 30 seconds",
+      "1 minute for 5 minutes",
+      "10 seconds for 2 minutes",
+      "5 minutes for 30 minutes"
+     ],
+     "a": 0,
+     "ex": "The slide states rapid sequential images every 2-3 s for 30 s.",
+     "tag": "Bone scintigraphy"
+    },
+    {
+     "q": "Which facial bones show a higher count rate on the anterior projection?",
+     "opts": [
+      "Maxilla and ethmoids",
+      "Mandible only",
+      "Nasal bone only",
+      "Zygoma only"
+     ],
+     "a": 0,
+     "ex": "The slide states the maxilla and ethmoids, where stresses from mastication are transmitted.",
+     "tag": "Bone scintigraphy"
+    },
+    {
+     "q": "Uneven uptake in the maxilla and mandible in a child is usually due to:",
+     "opts": [
+      "Eruption of dentition",
+      "Osteomyelitis",
+      "Metastasis",
+      "Paget disease"
+     ],
+     "a": 0,
+     "ex": "The slide attributes uneven maxillary and mandibular uptake to the eruption of dentition.",
+     "tag": "Bone scintigraphy"
+    },
+    {
+     "q": "Which joint is often relatively active on the anterior thoracic projection, especially in older subjects?",
+     "opts": [
+      "The sternomanubrial joint",
+      "The hip joint",
+      "The ankle joint",
+      "The elbow joint"
+     ],
+     "a": 0,
+     "ex": "The slide states the sternomanubrial joint is often relatively active in older subjects.",
+     "tag": "Bone scintigraphy"
+    },
+    {
+     "q": "Which vertebrae cannot be individually identified on a normal bone scan?",
+     "opts": [
+      "The upper thoracic vertebrae",
+      "The lumbar vertebrae",
+      "The lower thoracic vertebrae",
+      "The sacrum"
+     ],
+     "a": 0,
+     "ex": "The slide states the upper thoracic vertebrae cannot be individually identified.",
+     "tag": "Bone scintigraphy"
+    },
+    {
+     "q": "In the adult, the normal femoral heads are seen:",
+     "opts": [
+      "Only faintly",
+      "Very intensely",
+      "Not at all",
+      "Only on SPECT"
+     ],
+     "a": 0,
+     "ex": "The slide states they are seen only faintly in the adult.",
+     "tag": "Bone scintigraphy"
+    },
+    {
+     "q": "Which primary tumour is classically associated with bone metastases and listed on this slide?",
+     "opts": [
+      "Prostate cancer",
+      "Colon cancer",
+      "Pancreatic cancer",
+      "Ovarian cancer"
+     ],
+     "a": 0,
+     "ex": "The slide lists breast, prostate, lung, renal and thyroid cancer.",
+     "tag": "Bone scintigraphy"
+    }
+   ],
+   "partLecture": 2,
+   "part": null,
+   "label": "02",
+   "kickerEn": "Lecture 2",
+   "kickerAr": "المحاضرة 2"
+  },
+  {
+   "n": 3,
+   "status": "soon",
+   "titleAr": "سينتيجرافي الغدة الدرقية — الجزء الأول",
+   "titleEn": "Thyroid scintigraphy — part 1",
+   "source": "3. Thyroid scan part 1.pdf",
+   "rangeAr": "٢٣ سلايد",
+   "rangeEn": "23 slides",
+   "summaryAr": "الغدة الدرقية ووظيفتها، والـiodide uptake عن طريق الـNIS، والـthyroid function tests والـT4 كـpro-hormone، وخطوات تصنيع الهرمون، وإيه اللي بيبينه الـthyroid scintigraphy، والـradiopharmaceuticals: الـ99mTc-pertechnetate والـI-123 والـI-131 ومقارنتهم.",
+   "summaryEn": "The thyroid gland and its function, iodide uptake through NIS, thyroid function tests and T4 as a pro-hormone, the steps of hormone synthesis, what thyroid scintigraphy shows, and the radiopharmaceuticals 99mTc-pertechnetate, I-123 and I-131 with their comparison.",
+   "objectivesAr": [
+    "يشرح وظيفة الغدة الدرقية والـiodide uptake.",
+    "يذكر الـthyroid function tests والـT4.",
+    "يوصف خطوات تصنيع الهرمون.",
+    "يشرح إيه اللي بيبينه الـscintigraphy.",
+    "يقارن الـpertechnetate والـI-123 والـI-131."
+   ],
+   "objectivesEn": [
+    "Explain thyroid function and iodide uptake.",
+    "State the thyroid function tests and T4.",
+    "Describe the steps of hormone synthesis.",
+    "Explain what scintigraphy shows.",
+    "Compare pertechnetate, I-123 and I-131."
+   ],
+   "slides": [
+    {
+     "n": 1,
+     "img": "Assets/nm-L3/page-01.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Thyroid scintigraphy — lecture 3",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 2,
+     "img": "Assets/nm-L3/page-02.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Learning objectives",
+     "captionAr": "أهداف المحاضرة: شرح الأساس الفسيولوجي لالتقاط الـradionuclide في الغدة الدرقية، ووصف الخواص الفيزيائية والبيولوجية لـ99mTc-pertechnetate و123I-sodium iodide و131I-sodium iodide، والتفريق بين الـthyroid trapping والـiodine organification، وتحديد الـindications الإكلينيكية المناسبة.",
+     "captionEn": "The objectives: explain the physiological basis of thyroid radionuclide uptake, describe the physical and biological properties of 99mTc-pertechnetate, 123I-sodium iodide and 131I-sodium iodide, explain the difference between thyroid trapping and iodine organification, and identify appropriate clinical indications.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 3,
+     "img": "Assets/nm-L3/page-03.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The thyroid gland",
+     "captionAr": "الغدة الدرقية موجودة قدام الرقبة تحت الـthyroid cartilage، ووزنها في الكبار الأصحاء من ١٥ لـ٣٠ جرام، وبتتكوّن من فصين متوصلين بـisthmus في النص، والـpyramidal lobe اللي بيطلع من الـisthmus أو من الجزء المجاور من أي فص لحد الـhyoid bone بيبان في ٢٠٪ من الحالات.",
+     "captionEn": "The thyroid gland lies in front of the neck below the thyroid cartilage; its average weight in healthy adults is 15 to 30 g. It consists of two lobes connected by an isthmus in the middle, and the pyramidal lobe, which ascends from the isthmus or the adjacent part of either lobe up to the hyoid bone, can be seen in 20 percent of people.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 4,
+     "img": "Assets/nm-L3/page-04.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Function of the thyroid",
+     "captionAr": "الغدة الدرقية مسئولة عن إنتاج وإفراز الهرمونات الدرقية والحفاظ على توازن اليود في الجسم. وبتنتج أساسًا الهرمون غير النشط thyroxine (T4) والهرمون النشط triiodothyronine (T3) اللي بينظموا الـmetabolism. واضطراب الغدة بيحصل لما تفرز زيادة أو نقص.",
+     "captionEn": "The thyroid is responsible for the production and secretion of thyroid hormones and for maintaining iodine homeostasis in the body. It produces mainly the inactive hormone thyroxine (T4) and the active hormone triiodothyronine (T3), which regulate metabolism. A thyroid disorder occurs when the gland hypersecretes or hyposecretes.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 5,
+     "img": "Assets/nm-L3/page-05.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Physiology — iodide uptake through NIS",
+     "captionAr": "اليوديد في الدم بيتنقل لجوه خلايا الـfollicular عن طريق الـSodium-Iodide Symporter (NIS) اللي موجود على الـbasolateral membrane. وبعد كده الـiodide بيدخل الخلية، ويتنقل ناحية الـcolloid، ويتأكسد، ويعمل organification، ويرتبط بالـthyroglobulin، ويتكوّن منه T3 وT4. السلسلة دي هي أساس أي تصوير باليود المشع.",
+     "captionEn": "Iodide in the blood is transported into the thyroid follicular cells through the sodium-iodide symporter, NIS, which is located on the basolateral membrane. Iodide then enters the follicular cell, is transported toward the colloid, is oxidised, undergoes organification, binds to thyroglobulin, and T3 and T4 are synthesised. This chain is the basis of any radioiodine imaging.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 6,
+     "img": "Assets/nm-L3/page-06.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Dietary iodine",
+     "captionAr": "الصورة بتبيّن الأكلات الغنية باليود: الأسماك والمأكولات البحرية والأعشاب البحرية والبيض واللبن والبطاطس والفراولة والبقوليات والملح المعالج باليود. الـdietary iodine بيتّمتص أساسًا في صورة iodide (I⁻) للدورة الدموية، والغدة بتركّزه من الدم لأن تصنيع الهرمون محتاج يود.",
+     "captionEn": "The picture shows iodine-rich foods: fish and seafood, seaweed, eggs, milk, potatoes, strawberries, pulses and iodised salt. Dietary iodine is absorbed mainly as iodide into the circulation, and the thyroid actively concentrates iodide from the blood because hormone synthesis requires iodine.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 7,
+     "img": "Assets/nm-L3/page-07.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Thyroid function tests",
+     "captionAr": "الجدول بيلخّص نتائج تحاليل الغدة: الطبيعي TSH من 0.45 لـ4.5 mIU/L والـfree T4 من 12 لـ30 pmol/L والـfree T3 2.7 pmol/L وأكتر. في الـhyperthyroidism الـTSH low والـT4 high والـT3 high، وفي الـsubclinical hyperthyroidism الـTSH low والباقي normal، وفي الـprimary hypothyroidism الـTSH high والـT4 low، وفي الـsecondary/tertiary الـTSH low أو normal والـT4 low، وفي الـsubclinical hypothyroidism الـTSH high والـT4 normal.",
+     "captionEn": "The table summarises thyroid function results: normal TSH 0.45 to 4.5 mIU/L, free T4 12 to 30 pmol/L and free T3 2.7 pmol/L or more. In hyperthyroidism TSH is low with high T4 and T3; in subclinical hyperthyroidism TSH is low with normal T4 and T3; in primary hypothyroidism TSH is high with low T4; in secondary or tertiary hypothyroidism TSH is low or normal with low T4; and in subclinical hypothyroidism TSH is high with normal T4.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 8,
+     "img": "Assets/nm-L3/page-08.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "T4 — the pro-hormone",
+     "captionAr": "الـT4 هو الـpro-hormone اللي بتنتجه الغدة، والغدة بتفرز منه ٨٠–١٠٠ ميكروجرام يوميًا، والـhalf-life في الدم من ٦ لـ٧ أيام، وعشان كده لو المريض فوّت جرعة الصبح يوم العملية الأثر بسيط. والـT4 بيتحول للـT3 النشط أو للـreverse T3 غير النشط، والـT3 بيتكوّن في الأنسجة خارج الغدة.",
+     "captionEn": "T4 is the pro-hormone product of the gland; the thyroid secretes 80 to 100 micrograms of T4 daily and its half-life in the circulation is 6 to 7 days, so missing a morning dose of replacement T4 on the morning of surgery has minimal impact. T4 is metabolised to biologically active T3 or inactive reverse T3, and T3 is formed by extrathyroidal conversion in the tissues.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 9,
+     "img": "Assets/nm-L3/page-09.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Thyroid hormone synthesis",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 10,
+     "img": "Assets/nm-L3/page-10.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Synthesis — trapping and organification",
+     "captionAr": "الخطوة الأولى iodine trapping: اليود في الأكل بيتّمتص كـiodide في الدم، والغدة بتركّزه بنشاط من الدم لأن تصنيع الهرمون محتاج يود. والخطوة التانية organification: دي الخطوة البيوكيميائية الحرجة اللي فيها الـinorganic iodide بيتربط تساهميًا بالـtyrosine residues في الـthyroglobulin، والعملية دي بتحتاج الـTPO.",
+     "captionEn": "Step one is iodine trapping: dietary iodine is absorbed mainly as iodide into the circulation and the thyroid actively concentrates iodide from the blood because hormone synthesis requires iodine. Step two is organification, the critical biochemical step in which inorganic iodide becomes covalently attached to tyrosine residues within thyroglobulin, a reaction that requires thyroid peroxidase.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 11,
+     "img": "Assets/nm-L3/page-11.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Synthesis — coupling and release",
+     "captionAr": "الخطوة التالتة coupling: ارتباط الـiodinated tyrosine residues، وفيه تفاعلين أساسيين: DIT + DIT بيعمل T4 (thyroxine / tetraiodothyronine)، وMIT + DIT بيعمل T3 (triiodothyronine). والخطوة الرابعة hormone release: الـT3 والـT4 بيتخزنوا في الـcolloid مرتبطين بالـthyroglobulin لحد ما الجسم يحتاجهم، والـTSH بيحفّز الـendocytosis وتكسير الـthyroglobulin وإطلاق الهرمون.",
+     "captionEn": "Step three is coupling of iodinated tyrosine residues, with two major reactions: DIT plus DIT gives T4, thyroxine or tetraiodothyronine, and MIT plus DIT gives T3, triiodothyronine. Step four is hormone release: T3 and T4 are stored in the colloid bound to thyroglobulin until needed, and TSH stimulates endocytosis, thyroglobulin breakdown and hormone release.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 12,
+     "img": "Assets/nm-L3/page-12.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Synthesis diagram",
+     "captionAr": "الشكل بيلخّص الأربع خطوات: iodine trapping من الدم عن طريق NIS، وبعدها organification للـthyroglobulin بواسطة الـTPO، وبعدها coupling لتكوين T4 وT3 على الـTg المعالج باليود، وأخيرًا hormone release بالـendocytosis وتكسير الـlysosome وإطلاق T4 وT3 للدورة الدموية. السلسلة دي بتشرح ليه اليود المشع بيروح للغدة وليه الـ99mTc ما بيكملش لنهاية السلسلة.",
+     "captionEn": "The diagram summarises the four steps: iodine trapping from the blood through NIS, organification of thyroglobulin by peroxidase, coupling to form T4 and T3 on iodinated thyroglobulin, and finally hormone release by endocytosis and lysosomal degradation into the circulation. This chain explains why radioiodine goes to the thyroid and why 99mTc-pertechnetate does not complete the pathway.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 13,
+     "img": "Assets/nm-L3/page-13.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "What thyroid scintigraphy shows",
+     "captionAr": "الـthyroid scintigraphy فحص تصوير وظيفي في الطب النووي بيوضح توزيع الـradionuclide جوه نسيج الغدة. وبييدي معلومات عن: مكان الغدة، وحجمها، وشكلها، والتوزيع الوظيفي، والـfocal abnormalities، والـdiffuse abnormalities، والـectopic thyroid tissue، والـautonomous functioning.",
+     "captionEn": "Thyroid scintigraphy is a functional nuclear medicine imaging study that demonstrates the distribution of radionuclide within thyroid tissue. It provides information about thyroid location, size, shape, functional distribution, focal abnormalities, diffuse abnormalities, ectopic thyroid tissue, and autonomous functioning.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 14,
+     "img": "Assets/nm-L3/page-14.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Why the thyroid can be imaged",
+     "captionAr": "الغدة الدرقية ليها قدرة فريدة على تركيز اليوديد، واليود المشع بيتصرف فسيولوجيًا زي اليود المستقر، والـgamma camera بتكتشف الـphotons اللي بتطلع من الـradionuclide وتعمل خريطة وظيفية لنسيج الغدة. يعني الصورة انعكاس لتوزيع الوظيفة مش الشكل بس.",
+     "captionEn": "The thyroid has a unique ability to concentrate iodide, so radioactive iodine behaves physiologically like stable iodide; the gamma camera detects the photons emitted from the radionuclide and creates a functional map of thyroid tissue. The image therefore reflects distribution of function, not just shape.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 15,
+     "img": "Assets/nm-L3/page-15.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Main radiopharmaceuticals",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 16,
+     "img": "Assets/nm-L3/page-16.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Example scans",
+     "captionAr": "السلايد دي أمثلة: صور RAI-123 anterior وposterior بتبيّن uptake في الغدة وفي masses في البطن، وصور 131I whole body scan (A–C) وبدون star artifact (D) بعد أول جرعة من العلاج باليود المشع. الأمثلة دي بتوضح إن الفحص ممكن يكون تشخيصي (بالـ123I) أو علاجي/متابعة (بالـ131I).",
+     "captionEn": "This slide gives examples: anterior and posterior RAI-123 images showing uptake by the thyroid and by abdominal masses, and 131I whole body scan images with and without star artifact after the first dose of radioactive iodine treatment. The examples show that imaging can be diagnostic, with I-123, or therapeutic and follow-up, with I-131.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 17,
+     "img": "Assets/nm-L3/page-17.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "99mTc-pertechnetate — mechanism",
+     "captionAr": "الـ99mTc-pertechnetate بيتحجز (trapped) لكن ما بيعملش organification. أما الـradioiodine فبيتحجز ويتنقل ويتعمل له organification ويتخزن. والفرق ده هو اللي بيفسّر بعض حالات الـdiscordant thyroid scans. والـ99mTcO₄⁻ بيتصرف كـanalogue لليوديد على مستوى الـNIS وبيتحجز بنشاط في خلايا الغدة.",
+     "captionEn": "99mTc-pertechnetate is trapped but not organified, whereas radioiodine is trapped, transported, organified and retained. This difference explains some discordant thyroid scans. 99mTcO4- behaves as an iodide analogue at the level of the sodium-iodide symporter and is actively trapped by thyroid follicular cells.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 18,
+     "img": "Assets/nm-L3/page-18.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "99mTc-pertechnetate — advantages",
+     "captionAr": "مزايا الـ99mTc-pertechnetate: متوفر على نطاق واسع، ورخيص نسبيًا، وphysical half-life قصير، وخصائص ممتازة للـgamma camera لأن فوتون 140 keV مناسب جدًا للأجهزة التقليدية، وعبء إشعاعي أقل مقارنة بدراسات اليود التشخيصية، والفحص سريع.",
+     "captionEn": "The advantages of 99mTc-pertechnetate: widely available, relatively inexpensive, short physical half-life, excellent gamma-camera characteristics because the 140 keV photon suits conventional cameras, lower radiation burden than diagnostic radioiodine studies, and a rapid examination.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 19,
+     "img": "Assets/nm-L3/page-19.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "I-123 sodium iodide",
+     "captionAr": "الـI-123 sodium iodide هو الـradioiodine المفضّل للتصوير لما يكون متاح: gamma energy ممتازة 159 keV، وتصرف فسيولوجي طبيعي لليود، وبيسمح بتقييم الـtrapping والـorganification مع بعض، وجودة تصوير كويسة، وعبء إشعاعي أقل من الـI-131 في التصوير التشخيصي.",
+     "captionEn": "I-123 sodium iodide is generally the preferred radioiodine imaging agent when available: excellent gamma energy of 159 keV, physiological iodine handling, assessment of both trapping and organification, good quality thyroid imaging, and a lower radiation burden than I-131 for diagnostic imaging.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 20,
+     "img": "Assets/nm-L3/page-20.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "I-131",
+     "captionAr": "الـI-131 بيطلع beta particles وgamma photons، والـgamma photon حوالي ٣٦٤ keV. وبسبب جرعته الإشعاعية العالية نسبيًا وخصائص تصويره الأقل ملاءمة، هو مش الـradionuclide المفضّل للتصوير التشخيصي الروتيني لما يكون الـI-123 أو الـ99mTc متاحين. وأهميته الكبرى في الـradioiodine therapy.",
+     "captionEn": "I-131 emits beta particles and gamma photons, the gamma photon being approximately 364 keV. Because of its relatively high radiation dose and less favourable imaging characteristics, it is generally not the preferred radionuclide for routine diagnostic thyroid scintigraphy when I-123 or 99mTc is available. Its major importance is in radioiodine therapy.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 21,
+     "img": "Assets/nm-L3/page-21.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "99mTc-pertechnetate vs I-123",
+     "captionAr": "الجدول بيقارن الاتنين: half-life حوالي ٦ ساعات للـ99mTc و١٣ ساعة للـ123I، والطاقة 140 keV مقابل 159 keV، والـNIS trapping في الاتنين، والـorganification لا في الـ99mTc ونعم في الـ123I، والتوفر ممتاز مقابل أكثر تحديدًا، والتكلفة أقل مقابل أعلى، والـradiation dose منخفض في الاتنين، والفحص الروتيني بيستخدم الـ99mTc بشكل شائع جدًا، والـ123I بديل ممتاز ومفضّل لما يكون متاح، والـorganification defects ما ينفعش تتقيّم بالـ99mTc لكن ينفع بالـ123I.",
+     "captionEn": "The table compares the two: half-life about 6 hours for 99mTc and 13 hours for I-123; energy 140 keV versus 159 keV; NIS trapping in both; organification no with 99mTc and yes with I-123; availability excellent versus more limited; cost lower versus higher; radiation dose low for both; the routine scan very commonly uses 99mTc while I-123 is an excellent alternative preferred when available; and organification defects cannot be evaluated with 99mTc but can be assessed with I-123.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 22,
+     "img": "Assets/nm-L3/page-22.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Advantages and disadvantages",
+     "captionAr": "جدول المزايا والعيوب: الـTc-99m pertechnetate أقل تكلفة وأكثر توفرًا وأسرع في الفحص، لكن عيوبه إنه trapped ومش organified، وإن النشاط في الـesophagus أو الأوعية ممكن يضلّل، وإن جودة الصورة ضعيفة لما الـuptake قليل. والـI-123 iodide ميزته إنه أفضل في تصوير النسيج الدرقي الـretrosternal وبيدي صور أحسن لما الـuptake قليل، لكن عيوبه التكلفة الأعلى، وإنه ممكن يكون أقل راحة للمريض لأن التصوير المتأخر بيتم بعد ٢٤ ساعة غالبًا، وأقل توفرًا، ووقت تصوير أطول.",
+     "captionEn": "The advantages and disadvantages table: Tc-99m pertechnetate is less expensive, more readily available and allows a more rapid examination, but it is trapped and not organified, activity in the oesophagus or vascular structures can be misleading, and image quality is poor when uptake is low. I-123 iodide gives better visualisation of retrosternal thyroid tissue and better images when uptake is low, but it is more expensive, may be less convenient because delayed imaging at 24 hours is often used, is less readily available and imaging times are generally longer.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 23,
+     "img": "Assets/nm-L3/page-23.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Thank you",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which radionuclides are described in the objectives of this lecture?",
+     "opts": [
+      "99mTc-pertechnetate, 123I and 131I",
+      "18F-FDG and 67Ga",
+      "201Tl and 99mTc-MDP",
+      "111In and 131I"
+     ],
+     "a": 0,
+     "ex": "The objectives name 99mTc-pertechnetate, 123I-sodium iodide and 131I-sodium iodide.",
+     "tag": "Thyroid scintigraphy"
+    },
+    {
+     "q": "The average weight of the thyroid gland in healthy adults is:",
+     "opts": [
+      "15 to 30 g",
+      "5 to 10 g",
+      "50 to 70 g",
+      "80 to 100 g"
+     ],
+     "a": 0,
+     "ex": "The slide gives 15 to 30 g.",
+     "tag": "Thyroid scintigraphy"
+    },
+    {
+     "q": "Which thyroid hormone is the active one?",
+     "opts": [
+      "Triiodothyronine (T3)",
+      "Thyroxine (T4)",
+      "Reverse T3",
+      "Thyroglobulin"
+     ],
+     "a": 0,
+     "ex": "The slide describes T3 as the active thyroid hormone and T4 as the inactive one.",
+     "tag": "Thyroid scintigraphy"
+    },
+    {
+     "q": "Iodide is transported into thyroid follicular cells by:",
+     "opts": [
+      "The sodium-iodide symporter (NIS)",
+      "The sodium-potassium pump",
+      "Aquaporins",
+      "Glucose transporters"
+     ],
+     "a": 0,
+     "ex": "The slide names the sodium-iodide symporter.",
+     "tag": "Thyroid scintigraphy"
+    },
+    {
+     "q": "Dietary iodine is absorbed mainly as:",
+     "opts": [
+      "Iodide (I-)",
+      "Molecular iodine (I2)",
+      "Thyroxine",
+      "Thyroglobulin"
+     ],
+     "a": 0,
+     "ex": "The slide states dietary iodine is absorbed mainly as iodide.",
+     "tag": "Thyroid scintigraphy"
+    },
+    {
+     "q": "In primary hypothyroidism the expected results are:",
+     "opts": [
+      "High TSH and low free T4",
+      "Low TSH and high free T4",
+      "Low TSH and low free T4",
+      "Normal TSH and normal free T4"
+     ],
+     "a": 0,
+     "ex": "The table shows primary hypothyroidism as high TSH with low free T4.",
+     "tag": "Thyroid scintigraphy"
+    },
+    {
+     "q": "The half-life of T4 in the circulation is:",
+     "opts": [
+      "6 to 7 days",
+      "6 to 7 hours",
+      "80 to 100 days",
+      "2.7 days"
+     ],
+     "a": 0,
+     "ex": "The slide states a half-life of 6 to 7 days.",
+     "tag": "Thyroid scintigraphy"
+    },
+    {
+     "q": "The critical step in which inorganic iodide becomes covalently attached to tyrosine residues is called:",
+     "opts": [
+      "Organification",
+      "Trapping",
+      "Coupling",
+      "Release"
+     ],
+     "a": 0,
+     "ex": "The slide names organification as that step.",
+     "tag": "Thyroid scintigraphy"
+    },
+    {
+     "q": "DIT + DIT gives:",
+     "opts": [
+      "T4",
+      "T3",
+      "Reverse T3",
+      "MIT"
+     ],
+     "a": 0,
+     "ex": "The slide states DIT + DIT gives T4.",
+     "tag": "Thyroid scintigraphy"
+    },
+    {
+     "q": "Which enzyme is responsible for organification of thyroglobulin in this diagram?",
+     "opts": [
+      "Thyroid peroxidase (TPO)",
+      "NIS",
+      "TSH",
+      "Deiodinase"
+     ],
+     "a": 0,
+     "ex": "The diagram labels TPO for organification.",
+     "tag": "Thyroid scintigraphy"
+    }
+   ],
+   "partLecture": 3,
+   "part": null,
+   "label": "03",
+   "kickerEn": "Lecture 3",
+   "kickerAr": "المحاضرة 3"
+  },
+  {
+   "n": 4,
+   "status": "soon",
+   "titleAr": "سينتيجرافي الغدة الدرقية — الجزء الثاني",
+   "titleEn": "Thyroid scintigraphy — part 2",
+   "source": "4. Thyroid scan part 2.pdf",
+   "rangeAr": "٣١ سلايد",
+   "rangeEn": "31 slides",
+   "summaryAr": "الشكل الطبيعي والـlandmarks، والـindications: الـthyrotoxicosis بأنواعها، والـnodule مع TSH مكبوت والـhot والـcold، والـectopic thyroid وأماكنه وتطوره وتشخيصه، والـthyroiditis، والأطفال والعيوب الخلقية، ومتابعة ما بعد العلاج بالـI-131، والحماية من الإشعاع.",
+   "summaryEn": "Normal appearance and landmarks, indications: the causes of thyrotoxicosis, the nodule with suppressed TSH, hot and cold nodules, ectopic thyroid with its sites, embryology and diagnosis, thyroiditis, paediatric and congenital conditions, follow-up after I-131 therapy, and radiation protection.",
+   "objectivesAr": [
+    "يوصف الشكل الطبيعي والـlandmarks.",
+    "يفرّق بين أنماط الـthyrotoxicosis على الفحص.",
+    "يفسّر الـhot والـcold nodule.",
+    "يشرح الـectopic thyroid وتشخيصه.",
+    "يشرح استخدام الـI-131 والمتابعة والحماية من الإشعاع."
+   ],
+   "objectivesEn": [
+    "Describe the normal appearance and landmarks.",
+    "Differentiate the patterns of thyrotoxicosis.",
+    "Explain hot and cold nodules.",
+    "Explain ectopic thyroid and its diagnosis.",
+    "Explain I-131 use, follow-up and radiation protection."
+   ],
+   "slides": [
+    {
+     "n": 1,
+     "img": "Assets/nm-L4/page-01.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Thyroid scintigraphy — lecture 4",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 2,
+     "img": "Assets/nm-L4/page-02.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Normal thyroid scintigraphy",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 3,
+     "img": "Assets/nm-L4/page-03.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Normal appearance",
+     "captionAr": "الشكل الطبيعي: غدة على شكل فراشة، فصين يمين وشمال متوصلين بـisthmus، وتوزيع الـtracer متجانس نسبيًا، والـpyramidal lobe ممكن تبان أحيانًا. والسلايد بتحط جنب بعض صورة بالـI-123 وصورة بالـTc99m.",
+     "captionEn": "The typical appearance: a butterfly-shaped gland with right and left lobes connected by an isthmus, a relatively homogeneous tracer distribution, and occasionally a visible pyramidal lobe. The slide places an iodine-123 scan beside a Tc-99m scan.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 4,
+     "img": "Assets/nm-L4/page-04.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Normal anatomical landmarks",
+     "captionAr": "الـlandmarks المفيدة: الـthyroid cartilage، والـcricoid cartilage، والـsternal notch، والـsalivary glands، وممكن نستخدم marker مشع أو علامة تشريحية خارجية عشان نربط أي palpable abnormality بالنتيجة على الـscintigraphy.",
+     "captionEn": "Useful landmarks are the thyroid cartilage, the cricoid cartilage, the sternal notch and the salivary glands, and a radioactive or external anatomical marker can help correlate a palpable abnormality with the scintigraphic findings.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 5,
+     "img": "Assets/nm-L4/page-05.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Indications for thyroid scintigraphy",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 6,
+     "img": "Assets/nm-L4/page-06.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Indications — overview",
+     "captionAr": "الـindications: أولاً الـthyrotoxicosis (Graves disease، toxic adenoma، toxic multinodular goiter، thyroiditis، exogenous thyroid hormone، iodine-induced thyrotoxicosis)، وتانيًا الـthyroid nodule مع TSH مكبوت (hyperfunctioning أو isofunctioning أو hypofunctioning)، وتالتًا اكتشاف الـectopic thyroid tissue.",
+     "captionEn": "The indications: first, thyrotoxicosis, including Graves disease, toxic adenoma, toxic multinodular goitre, thyroiditis, exogenous thyroid hormone and iodine-induced thyrotoxicosis; second, a thyroid nodule with suppressed TSH, whether hyperfunctioning, isofunctioning or hypofunctioning; third, detection of ectopic thyroid tissue.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 7,
+     "img": "Assets/nm-L4/page-07.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Thyrotoxicosis",
+     "captionAr": "أهم indication هو الـthyrotoxicosis خصوصًا لما نحتاج نحدد السبب، والأمثلة: Graves disease، toxic adenoma، toxic multinodular goiter، thyroiditis، exogenous thyroid hormone، iodine-induced thyrotoxicosis. والـhyperthyroidism معناه إن الغدة بتصنع وتفرز هرمون أكتر من اللازم.",
+     "captionEn": "The major indication is thyrotoxicosis, particularly when the cause needs to be determined; examples are Graves disease, toxic adenoma, toxic multinodular goitre, thyroiditis, exogenous thyroid hormone and iodine-induced thyrotoxicosis. Hyperthyroidism means the gland makes and releases too much hormone.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 8,
+     "img": "Assets/nm-L4/page-08.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Graves disease",
+     "captionAr": "نمط الـGraves على الفحص: uptake منتشر وزايد، وغدة متضخمة، وتوزيع متجانس، ونشاط زايد، وغالبًا بيبان الفصين والـisthmus، والنمط ده اسمه diffuse toxic goiter. والـmechanism: تحفيز مستقبلات الـTSH، فزيادة نشاط الـNIS، وزيادة الـiodine trapping وتصنيع الهرمون.",
+     "captionEn": "The Graves pattern is diffuse increased uptake, an enlarged gland, homogeneous distribution and increased activity, often with visualisation of both lobes and the isthmus; the pattern is called diffuse toxic goitre. The mechanism is TSH-receptor stimulation, leading to increased NIS activity, increased iodine trapping and increased hormone synthesis.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 9,
+     "img": "Assets/nm-L4/page-09.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Toxic adenoma",
+     "captionAr": "الـtoxic adenoma: nodule واحد focal hot مع كبت (suppression) لباقي نسيج الغدة. والنمط إن الـnodule شغال باستقلال عن تنظيم الـTSH الطبيعي، فباقي الغدة بيبقى شبه مش باين.",
+     "captionEn": "Toxic adenoma: a single focal hot nodule with suppression of the remaining thyroid tissue. The autonomous nodule functions independently of normal TSH regulation, so the rest of the gland is suppressed.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 10,
+     "img": "Assets/nm-L4/page-10.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Toxic multinodular goiter",
+     "captionAr": "الـtoxic multinodular goiter: مناطق متعددة فيها uptake زايد ومناطق متعددة فيها uptake قليل، وتوزيع heterogeneous، وكبت لجزء من النسيج الطبيعي، والشكل اسمه patchy أو heterogeneous uptake.",
+     "captionEn": "Toxic multinodular goitre: multiple areas of increased uptake and multiple areas of reduced uptake, a heterogeneous distribution, suppression of some normal thyroid tissue, and an appearance described as patchy or heterogeneous uptake.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 11,
+     "img": "Assets/nm-L4/page-11.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Thyroiditis",
+     "captionAr": "أمثلة الـthyroiditis: subacute thyroiditis، painless thyroiditis، postpartum thyroiditis. والنمط في المرحلة الـthyrotoxic: uptake منخفض جدًا في الغدة، لأن زيادة الهرمون سببها إطلاق هرمون متكوّن بالفعل مش زيادة تصنيع. والفرق ده مهم جدًا عن Graves.",
+     "captionEn": "Examples of thyroiditis are subacute thyroiditis, painless thyroiditis and postpartum thyroiditis. The typical pattern during the thyrotoxic phase is very low thyroid uptake, because the hormone excess is due predominantly to release of preformed hormone rather than increased synthesis. This is an important distinction from Graves disease.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 12,
+     "img": "Assets/nm-L4/page-12.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Thyrotoxic phase images",
+     "captionAr": "السلايد دي صور توضيحية للـthyroiditis في المرحلة الـthyrotoxic: الغدة بتبان ضعيفة أو مش باينة تقريبًا، بينما الـsalivary glands باينة أكتر منها. النمط ده هو اللي بيفرّق الالتهاب عن فرط النشاط الحقيقي.",
+     "captionEn": "This slide shows illustrative images of thyroiditis in the thyrotoxic phase: the gland is faint or almost invisible while the salivary glands are more prominent. This pattern is what separates thyroiditis from true hyperfunction.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 13,
+     "img": "Assets/nm-L4/page-13.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Thyroid nodule with suppressed TSH",
+     "captionAr": "ده indication مهم: لو الـTSH مكبوت يبقى لازم نفكر في نسيج درقي شغال باستقلال (autonomous)، والـscintigraphy بتحدد إذا كان الـnodule hyperfunctioning أو isofunctioning أو hypofunctioning.",
+     "captionEn": "This is an important indication: if TSH is suppressed, autonomous thyroid tissue should be considered, and scintigraphy can determine whether the nodule is hyperfunctioning, isofunctioning or hypofunctioning.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 14,
+     "img": "Assets/nm-L4/page-14.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Hot nodule",
+     "captionAr": "الـhot nodule: uptake زايد، وعادة بيمثل نسيج درقي شغال باستقلال. والـhyperfunctioning nodule احتمال كونه خبيث أقل من الـnonfunctioning nodule، لكن الـscintigraphy لوحدها ما بتستبعدش الخباثة.",
+     "captionEn": "A hot nodule shows increased tracer uptake and usually represents autonomously functioning thyroid tissue. A hyperfunctioning nodule is generally less likely to be malignant than a non-functioning nodule, although scintigraphy does not by itself exclude malignancy.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 15,
+     "img": "Assets/nm-L4/page-15.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Cold nodule",
+     "captionAr": "الـcold nodule: uptake قليل أو غايب. ومهم جدًا: cold ≠ cancer — معظم الـcold nodules حميدة، لكن ممكن تحتاج تقييم على حسب الـultrasound risk stratification والسياق الإكلينيكي، والـultrasound هو الفحص التشريحي الأساسي لتقييم الـstructural thyroid nodules.",
+     "captionEn": "A cold nodule shows reduced or absent tracer uptake. Importantly, cold does not mean cancer: most cold nodules are benign, but they may require evaluation according to ultrasound risk stratification and clinical context, and ultrasound remains the principal anatomical examination for structural thyroid nodule assessment.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 16,
+     "img": "Assets/nm-L4/page-16.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Ectopic thyroid tissue",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 17,
+     "img": "Assets/nm-L4/page-17.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Definition and sites of ectopic thyroid",
+     "captionAr": "الـectopic thyroid gland هي غدة موجودة في مكان غير مكانها الطبيعي قدام الـlaryngeal cartilages. والأماكن: lingual عند قاعدة اللسان (٩٠٪)، وsublingual تحت اللسان، وprelaryngeal، وأماكن تانية زي الـmediastinum (أقل من ١٪) وداخل القصبة الهوائية.",
+     "captionEn": "An ectopic thyroid gland is one located somewhere other than its normal position anterior to the laryngeal cartilages. The sites are lingual at the base of the tongue, 90 percent, sublingual below the tongue, prelaryngeal, and other sites such as the mediastinum, less than 1 percent, and intratracheal.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 18,
+     "img": "Assets/nm-L4/page-18.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Embryology of ectopic thyroid",
+     "captionAr": "أثناء التطور الجنيني الغدة بتهاجر من الـforamen cecum في الجزء الخلفي من اللسان لمكانها الدائم في الـinfrahyoid neck، والهجرة الطبيعية دي ممكن تتوقف في أي نقطة، أو تروح لمكان غلط فيستقر نسيج الغدة في مكان غير معتاد.",
+     "captionEn": "During embryological development the thyroid migrates down from the foramen cecum at the posterior aspect of the tongue to its permanent location in the infrahyoid neck. This normal migration can be halted at any point, or can go off-target so that thyroid tissue comes to rest in an unusual site.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 19,
+     "img": "Assets/nm-L4/page-19.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Diagnosis of ectopic thyroid",
+     "captionAr": "الـectopic thyroid حالة نادرة ناتجة عن تطور جنيني شاذ، وأغلبها في المنطقة الـlingual. والـdiagnostic methods: ultrasound وCT وMRI، والـthyroid scintigraphy بتعتبر الـgold standard. والصورة (A) anterior و(B) lateral لطفل عنده ectopic thyroid.",
+     "captionEn": "Ectopic thyroid is a rare condition resulting from aberrant embryological development, mostly involving abnormal migration, with the lingual region the commonest site. Diagnostic methods include ultrasound, CT and MRI, and thyroid scintigraphy is considered the gold standard. The figure shows anterior and lateral images of a child with ectopic thyroid.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 20,
+     "img": "Assets/nm-L4/page-20.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Ectopic thyroid — Tc-99m case",
+     "captionAr": "حالة: Tc-99m thyroid scan بيّن uptake في تلات مستويات مختلفة غير مكان الغدة الطبيعي. ده بيوضح إن الـscintigraphy بتشوف النسيج الوظيفي في أي مكان، وهي اللي بتحدد عدد البؤر ومكانها.",
+     "captionEn": "A case: a Tc-99m thyroid scan revealed tracer uptake at three different levels other than the normal thyroid region. This shows that scintigraphy detects functioning tissue wherever it lies and defines the number and site of foci.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 21,
+     "img": "Assets/nm-L4/page-21.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Lingual thyroid — case description",
+     "captionAr": "حالة: Tc-99m pertechnetate اتحقن وريدياً واتاخدت صور planar anterior وleft anterior oblique وright anterior oblique بعد ٢٠ دقيقة من الحقن، وبان area well-circumscribed من تركيز الـradiotracer في أرضية الفم الخلفية تمثل lingual thyroid، ومفيش uptake في مكان الغدة الطبيعي.",
+     "captionEn": "A case: Tc-99m pertechnetate was given intravenously and planar images in anterior, left anterior oblique and right anterior oblique projections were acquired 20 minutes after injection. A well-circumscribed area of radiotracer concentration in the posterior floor of the mouth represented a lingual thyroid, with no uptake in the normal thyroid position.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 22,
+     "img": "Assets/nm-L4/page-22.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Thyroiditis",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 23,
+     "img": "Assets/nm-L4/page-23.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Thyroiditis — scan findings",
+     "captionAr": "في الـthyroiditis: uptake غايب في المكان المتوقع للغدة، وuptake في الـsalivary glands بيبان نسبيًا أبرز. والسهم في الصورة بيشاور على نقص uptake الـtechnetium جوه الغدة، وده suggestive لـthyroiditis.",
+     "captionEn": "In thyroiditis there is absent uptake in the expected position of the gland with relatively prominent uptake in the salivary glands. The arrow on the image shows decreased uptake of technetium within the gland, suggestive of thyroiditis.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 24,
+     "img": "Assets/nm-L4/page-24.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Paediatric and congenital conditions",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 25,
+     "img": "Assets/nm-L4/page-25.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Congenital hypothyroidism",
+     "captionAr": "في حالة نقص هرمون الغدة اللي بيظهر عند الولادة: الهرمونات الدرقية أساسية لتطور المخ والوظيفة الإدراكية الطبيعية. وأعراض الـcongenital hypothyroidism الشائعة: الإمساك، وقلة النشاط، وزيادة النوم، وصعوبة الرضاعة. والعلامات الشائعة: جلد جاف، وملامح مميزة.",
+     "captionEn": "In thyroid hormone deficiency presenting at birth, thyroid hormones are essential for brain development and normal cognitive function. Common symptoms of congenital hypothyroidism include constipation, decreased activity, increased sleep and feeding difficulty; common signs include dry skin and characteristic facial features.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 26,
+     "img": "Assets/nm-L4/page-26.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Thyroid agenesis on Tc-99m",
+     "captionAr": "حالة: Tc-99m pertechnetate اتحقن وريدياً مع sternal notch marker، ومفيش uptake في منطقة الرقبة ولا قاعدة اللسان، والصور بالشكل ده بترجّح thyroid gland agenesis. الـmarker هنا مهم عشان يحدد المستوى التشريحي.",
+     "captionEn": "A case: Tc-99m pertechnetate was administered intravenously with a sternal notch marker; there was no isotope uptake in the cervical region or tongue base, and the appearances most likely represent thyroid gland agenesis. The marker is important to define the anatomical level.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 27,
+     "img": "Assets/nm-L4/page-27.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Post-treatment and surgical monitoring",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 28,
+     "img": "Assets/nm-L4/page-28.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "I-131 in differentiated thyroid cancer",
+     "captionAr": "الـI-131 داخل في إدارة الـdifferentiated thyroid cancer (DTC) من سنين. وبعد الـtotal thyroidectomy كان الـI-131 جزء مهم من خطة العلاج الأولية، ومع الوقت دور الـpostoperative I-131 ablation اتغير. والـpostoperative scan بيفيد في اكتشاف بقايا النسيج الدرقي أو مرض متبقي.",
+     "captionEn": "I-131 has been incorporated into the management of differentiated thyroid cancer for many years. Following total thyroidectomy it has traditionally been an important part of the initial treatment algorithm, and over time the role of postoperative I-131 ablation has changed. The postoperative scan helps detect remnant thyroid tissue or residual disease.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 29,
+     "img": "Assets/nm-L4/page-29.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Post-thyroidectomy whole body scan",
+     "captionAr": "حالة DTC بعد total thyroidectomy: (a) صور planar I-131 whole-body anterior وposterior قبل العلاج بالـI-131، و(b) صور post-treatment whole-body بعد الجرعة، وبيبان uptake عالي في ٣ بؤر في الـthyroid bed وقلّ بشكل واضح بعد العلاج. ده اللي بنقيس بيه نجاح الـablation.",
+     "captionEn": "A DTC case after total thyroidectomy: (a) planar I-131 whole-body anterior and posterior images before I-131 therapy, and (b) post-treatment whole-body images showing high radioiodine uptake in three foci in the thyroid bed, which is significantly reduced after treatment. This is how ablation success is judged.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 30,
+     "img": "Assets/nm-L4/page-30.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Radiation protection",
+     "captionAr": "الحماية من الإشعاع: مبدأ ALARA يعني As Low As Reasonably Achievable، والمبادئ التلاتة: الوقت (قلّل وقت التعرض غير الضروري)، والمسافة (كبّر المسافة من المصادر المشعة)، والـshielding (استخدم حواجز واقية مناسبة). وكمان مكافحة الـcontamination: منع تلوث أسطح العمل والأدوات والملابس.",
+     "captionEn": "Radiation protection: the ALARA principle means As Low As Reasonably Achievable, and the three principles are time, minimising unnecessary exposure time; distance, maximising distance from radioactive sources; and shielding, using appropriate shielding and barriers. Contamination control means preventing contamination of work surfaces, equipment and clothing.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 31,
+     "img": "Assets/nm-L4/page-31.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Thank you",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The typical shape of a normal thyroid on scintigraphy is:",
+     "opts": [
+      "Butterfly-shaped",
+      "Spherical",
+      "Crescentic",
+      "Triangular"
+     ],
+     "a": 0,
+     "ex": "The slide describes a butterfly-shaped gland.",
+     "tag": "Thyroid scintigraphy"
+    },
+    {
+     "q": "Which of the following is listed as a cause of thyrotoxicosis?",
+     "opts": [
+      "Toxic multinodular goiter",
+      "Cold nodule",
+      "Thyroid agenesis",
+      "Papillary carcinoma"
+     ],
+     "a": 0,
+     "ex": "The slide lists toxic multinodular goiter among the causes of thyrotoxicosis.",
+     "tag": "Thyroid scintigraphy"
+    },
+    {
+     "q": "The typical scintigraphic pattern of Graves disease is:",
+     "opts": [
+      "Diffuse increased uptake in an enlarged gland",
+      "A single hot nodule with suppressed tissue",
+      "Patchy heterogeneous uptake",
+      "Absent uptake"
+     ],
+     "a": 0,
+     "ex": "The slide describes diffuse increased uptake with an enlarged gland and homogeneous distribution.",
+     "tag": "Thyroid scintigraphy"
+    },
+    {
+     "q": "Toxic multinodular goiter characteristically shows:",
+     "opts": [
+      "Patchy heterogeneous uptake",
+      "Uniform diffuse uptake",
+      "A single hot nodule",
+      "No uptake at all"
+     ],
+     "a": 0,
+     "ex": "The slide describes patchy or heterogeneous uptake.",
+     "tag": "Thyroid scintigraphy"
+    },
+    {
+     "q": "In thyroiditis, which structures may appear relatively more prominent than the thyroid?",
+     "opts": [
+      "The salivary glands",
+      "The sternum",
+      "The liver",
+      "The kidneys"
+     ],
+     "a": 0,
+     "ex": "The slide notes relatively prominent uptake in salivary glands in thyroiditis.",
+     "tag": "Thyroid scintigraphy"
+    },
+    {
+     "q": "A hot nodule usually represents:",
+     "opts": [
+      "Autonomously functioning thyroid tissue",
+      "Fibrosis",
+      "A cyst",
+      "Thyroid agenesis"
+     ],
+     "a": 0,
+     "ex": "The slide states a hot nodule usually represents autonomously functioning tissue.",
+     "tag": "Thyroid scintigraphy"
+    },
+    {
+     "q": "The commonest site of ectopic thyroid tissue is:",
+     "opts": [
+      "Lingual, at the base of the tongue",
+      "Sublingual",
+      "Prelaryngeal",
+      "Mediastinal"
+     ],
+     "a": 0,
+     "ex": "The slide gives lingual at the base of the tongue as 90%.",
+     "tag": "Thyroid scintigraphy"
+    },
+    {
+     "q": "Which investigation is considered the gold standard for ectopic thyroid?",
+     "opts": [
+      "Thyroid scintigraphy",
+      "Ultrasound alone",
+      "Plain radiography",
+      "Fine needle aspiration"
+     ],
+     "a": 0,
+     "ex": "The slide states thyroid scintigraphy is considered the gold standard.",
+     "tag": "Thyroid scintigraphy"
+    },
+    {
+     "q": "In this case the planar images were acquired how long after injection?",
+     "opts": [
+      "20 minutes",
+      "2 hours",
+      "4 hours",
+      "24 hours"
+     ],
+     "a": 0,
+     "ex": "The slide states images were acquired 20 minutes post injection.",
+     "tag": "Thyroid scintigraphy"
+    },
+    {
+     "q": "Thyroid hormones are essential for:",
+     "opts": [
+      "Brain development and normal cognitive function",
+      "Bone length only",
+      "Muscle bulk only",
+      "Renal filtration only"
+     ],
+     "a": 0,
+     "ex": "The slide states thyroid hormones are essential for brain development and normal cognitive function.",
+     "tag": "Thyroid scintigraphy"
+    }
+   ],
+   "partLecture": 4,
+   "part": null,
+   "label": "04",
+   "kickerEn": "Lecture 4",
+   "kickerAr": "المحاضرة 4"
+  }
+ ]
+};

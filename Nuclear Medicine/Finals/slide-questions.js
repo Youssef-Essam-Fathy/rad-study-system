@@ -1,0 +1,2615 @@
+/* Per-slide questions for the finals page. Every question and answer is quoted from that slide. */
+window.SLIDE_QUESTIONS = {
+ "1": {
+  "2": {
+   "mcq": [
+    {
+     "q": "Which of the following is one of the stated learning objectives of this lecture?",
+     "opts": [
+      "Perform the three phases of bone scintigraphy",
+      "Interpret every bone scan independently",
+      "Report CT images",
+      "Prescribe chemotherapy"
+     ],
+     "a": 0,
+     "why": "The objectives list performing the three phases of bone scintigraphy."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Radiopharmaceuticals used for bone imaging.",
+     "a": [
+      "Radiopharmaceuticals"
+     ],
+     "sent": "Describe ______ used for bone imaging.",
+     "why": "Objective: describe radiopharmaceuticals used for bone imaging."
+    }
+   ],
+   "short": [
+    {
+     "q": "List the learning objectives of this lecture.",
+     "model": "Explain the principle of bone scintigraphy; describe radiopharmaceuticals used for bone imaging; prepare and administer the radiopharmaceutical safely; perform the three phases of bone scintigraphy; understand patient preparation and imaging protocols; recognise normal skeletal distribution."
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "Bone scintigraphy is used to evaluate:",
+     "opts": [
+      "Osteoblastic activity and regional bone turnover",
+      "Only cortical bone thickness",
+      "Joint space width",
+      "Muscle perfusion at rest"
+     ],
+     "a": 0,
+     "why": "The slide defines bone scintigraphy as evaluating osteoblastic activity and regional bone turnover."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Bone scintigraphy is a nuclear medicine imaging technique used to evaluate ______ activity and regional bone turnover.",
+     "a": [
+      "osteoblastic"
+     ],
+     "sent": "Bone scintigraphy is a nuclear medicine imaging technique used to evaluate ______ activity and regional bone turnover.",
+     "why": "The slide states osteoblastic activity."
+    }
+   ],
+   "short": [
+    {
+     "q": "Define bone scintigraphy.",
+     "model": "A nuclear medicine imaging technique used to evaluate osteoblastic activity and regional bone turnover."
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "The process of skeletal change throughout life is known as:",
+     "opts": [
+      "Bone remodelling",
+      "Ossification",
+      "Calcification",
+      "Sclerosis"
+     ],
+     "a": 0,
+     "why": "The slide names it bone remodelling."
+    }
+   ],
+   "fill": [
+    {
+     "q": "This process of skeletal change is known as bone ______.",
+     "a": [
+      "remodelling"
+     ],
+     "sent": "This process of skeletal change is known as bone ______.",
+     "why": "Bone remodelling."
+    }
+   ],
+   "short": [
+    {
+     "q": "Explain why bone scintigraphy can image bone turnover.",
+     "model": "Because bones are not inert: they change throughout life by bone remodelling, which resorbs old or damaged bone and forms new bone, and this turnover is what the tracer reflects."
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "Which cells are responsible for the resorption phase of bone remodelling?",
+     "opts": [
+      "Osteoclasts",
+      "Osteoblasts",
+      "Osteocytes",
+      "Chondrocytes"
+     ],
+     "a": 0,
+     "why": "The slide states that osteoclasts resorb bone tissue."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Two primary cells are responsible for both the resorption and deposition phases of bone remodelling: osteoclasts and ______.",
+     "a": [
+      "osteoblasts"
+     ],
+     "sent": "Two primary cells are responsible for both the resorption and deposition phases of bone remodelling: osteoclasts and ______.",
+     "why": "Osteoclasts and osteoblasts."
+    }
+   ],
+   "short": [
+    {
+     "q": "Name the cells involved in bone remodelling and their roles.",
+     "model": "Osteoclasts resorb bone tissue, osteoblasts form new bone, and osteocytes also have a role; their activity, particularly that of osteoclasts, is influenced by hormonal signals."
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "Which phase lies between bone resorption and bone formation?",
+     "opts": [
+      "The reversal phase",
+      "The resting phase",
+      "The flow phase",
+      "The delayed phase"
+     ],
+     "a": 0,
+     "why": "The slide describes the reversal (reserval) phase between resorption and formation."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Between bone resorption and formation, the ______ phase takes place, in which mononuclear cells migrate to the resorbed site.",
+     "a": [
+      "reserval"
+     ],
+     "sent": "Between bone resorption and formation, the ______ phase takes place, in which mononuclear cells migrate to the resorbed site.",
+     "why": "The reserval (reversal) phase."
+    }
+   ],
+   "short": [
+    {
+     "q": "Describe the phases of the bone remodelling cycle.",
+     "model": "Resting state with the matrix covered by lining cells; resorption by recruited osteoclasts; the reserval phase with mononuclear cells migrating to the site; then osteoblast progenitors differentiate into osteoblasts and form new bone."
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "Which radiopharmaceutical is most commonly used for bone scintigraphy?",
+     "opts": [
+      "99mTc-MDP",
+      "131I-sodium iodide",
+      "99mTc-pertechnetate",
+      "18F-FDG"
+     ],
+     "a": 0,
+     "why": "The slide names 99mTc-labelled diphosphonates, particularly 99mTc-MDP and 99mTc-HDP."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The radiopharmaceutical accumulates preferentially in areas of increased bone ______.",
+     "a": [
+      "remodelling"
+     ],
+     "sent": "The radiopharmaceutical accumulates preferentially in areas of increased bone ______.",
+     "why": "Increased bone remodelling."
+    }
+   ],
+   "short": [
+    {
+     "q": "Name the radiopharmaceuticals used for bone imaging and where they accumulate.",
+     "model": "99mTc-labelled diphosphonates, particularly 99mTc-MDP (methylene diphosphonate) and 99mTc-HDP (hydroxymethylene diphosphonate); they accumulate preferentially in areas of increased bone remodelling."
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "The principal gamma energy of technetium-99m is:",
+     "opts": [
+      "140 keV",
+      "511 keV",
+      "364 keV",
+      "245 keV"
+     ],
+     "a": 0,
+     "why": "The slide states 140 keV for 99mTc."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Physical half-life of technetium-99m is approximately ______ hours.",
+     "a": [
+      "6"
+     ],
+     "sent": "Physical half-life: approximately ______ hours.",
+     "why": "About 6 hours."
+    }
+   ],
+   "short": [
+    {
+     "q": "State the physical properties of 99mTc-MDP relevant to imaging.",
+     "model": "Radionuclide technetium-99m; physical half-life about 6 hours; principal gamma energy 140 keV; imaged with a gamma camera."
+    }
+   ]
+  },
+  "9": {
+   "mcq": [
+    {
+     "q": "Uptake of 99mTc-diphosphonate depends mainly on all of the following EXCEPT:",
+     "opts": [
+      "Serum calcium level",
+      "Blood flow",
+      "Osteoblastic activity",
+      "Surface area of exposed hydroxyapatite"
+     ],
+     "a": 0,
+     "why": "The listed determinants are blood flow, bone blood pool, osteoblastic activity and exposed hydroxyapatite surface area, not serum calcium."
+    }
+   ],
+   "fill": [
+    {
+     "q": "99mTc-diphosphonate is adsorbed onto ______ crystals in bone.",
+     "a": [
+      "hydroxyapatite"
+     ],
+     "sent": "99mTc-diphosphonate → blood circulation → bone → adsorption onto ______ crystals.",
+     "why": "Adsorption onto hydroxyapatite crystals."
+    }
+   ],
+   "short": [
+    {
+     "q": "List the factors that determine tracer uptake in a bone scan.",
+     "model": "Blood flow, bone blood pool, osteoblastic activity, and the surface area of exposed hydroxyapatite crystals; uptake is adsorbed onto hydroxyapatite, so the scan reflects bone turnover."
+    }
+   ]
+  },
+  "10": {
+   "mcq": [
+    {
+     "q": "Which bone cell is a phagocytic multinucleated cell responsible for bone resorption?",
+     "opts": [
+      "Osteoclast",
+      "Osteoblast",
+      "Osteocyte",
+      "Bone lining cell"
+     ],
+     "a": 0,
+     "why": "The figure labels the osteoclast as a phagocytic multinucleated cell with the function of bone resorption."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The ______ is the cell for bone formation.",
+     "a": [
+      "osteoblast"
+     ],
+     "sent": "______ The cell for bone formation.",
+     "why": "The osteoblast is the cell for bone formation."
+    }
+   ],
+   "short": [
+    {
+     "q": "Describe the role of the osteocyte in bone remodelling.",
+     "model": "The osteocyte is a buried osteoblast; it networks among the cells to detect mechanical load and links the activity of osteoblasts and osteoclasts."
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "Bone scan uptake is most frequently increased at the site of:",
+     "opts": [
+      "Infection, osteoblastic metastasis and trauma",
+      "Muscle strain only",
+      "Joint effusion only",
+      "Skin lesions"
+     ],
+     "a": 0,
+     "why": "The slide lists infection, osteoblastic metastasis and new bone formation at sites of trauma."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Scintigraphic imaging with 99mTc-labelled phosphonates detects active bone ______ throughout the skeleton.",
+     "a": [
+      "formation"
+     ],
+     "sent": "Scintigraphic imaging with 99mTc-labelled phosphonates detect active bone ______ throughout the skeleton.",
+     "why": "Active bone formation."
+    }
+   ],
+   "short": [
+    {
+     "q": "Give the commonest conditions that increase bone formation on a bone scan.",
+     "model": "Infection at the site, osteoblastic metastases, and new bone formation at sites of trauma; uptake reflects a combination of local factors."
+    }
+   ]
+  },
+  "12": {
+   "mcq": [
+    {
+     "q": "Radiopharmaceuticals based on 99mTc account for about what percentage of nuclear medicine diagnostics?",
+     "opts": [
+      "85%",
+      "50%",
+      "25%",
+      "10%"
+     ],
+     "a": 0,
+     "why": "The slide states about 85% of all nuclear medicine diagnostics."
+    }
+   ],
+   "fill": [
+    {
+     "q": "99mTc is extracted from a 99Mo/99mTc ______.",
+     "a": [
+      "generator"
+     ],
+     "sent": "Nuclear medicine departments usually use 99mTc as extracted from a 99Mo/99mTc ______.",
+     "why": "Generator."
+    }
+   ],
+   "short": [
+    {
+     "q": "Why is 99mTc suitable for medical imaging, and where does it come from?",
+     "model": "It is well suited and accounts for about 85% of nuclear medicine diagnostics; it is eluted from a 99Mo/99mTc generator, 99Mo (half-life 2.77 days) being the precursor."
+    }
+   ]
+  },
+  "13": {
+   "mcq": [
+    {
+     "q": "Molybdenum-99 can be produced by fission of:",
+     "opts": [
+      "Uranium-235",
+      "Molybdenum-98",
+      "Technetium-99",
+      "Iodine-131"
+     ],
+     "a": 0,
+     "why": "The slide lists fission of U-235 and neutron capture of Mo-98."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The two primary processes for producing Mo-99 are fission of U-235 and neutron capture of ______.",
+     "a": [
+      "molybdenum-98"
+     ],
+     "sent": "I. Fission of uranium-235 (U235). II. Neutron capture of Molybdenum-98 (Mo98).",
+     "why": "Neutron capture of Mo-98."
+    }
+   ],
+   "short": [
+    {
+     "q": "State the two methods of producing Mo-99.",
+     "model": "Fission of uranium-235, and neutron capture of molybdenum-98."
+    }
+   ]
+  },
+  "14": {
+   "mcq": [
+    {
+     "q": "The half-life of 99Mo in the generator is:",
+     "opts": [
+      "65.94 hours",
+      "6.01 hours",
+      "2.77 days",
+      "2.1 x 10^5 years"
+     ],
+     "a": 0,
+     "why": "The figure gives 65.94 hours for 99Mo and 6.01 hours for 99mTc."
+    }
+   ],
+   "fill": [
+    {
+     "q": "99mTc undergoes gamma transition with a half-life of ______ hours.",
+     "a": [
+      "6.01"
+     ],
+     "sent": "γ transition T1/2 = ______ hr",
+     "why": "6.01 hours."
+    }
+   ],
+   "short": [
+    {
+     "q": "Describe the 99Mo/99mTc generator decay scheme with half-lives.",
+     "model": "99Mo beta decays with T1/2 65.94 h to 99mTc; 99mTc undergoes gamma transition with T1/2 6.01 h to 99Tc; 99Tc beta decays with T1/2 2.1x10^5 years to 99Ru."
+    }
+   ]
+  },
+  "15": {
+   "mcq": [
+    {
+     "q": "The three phases of a three-phase bone scan are:",
+     "opts": [
+      "Flow, blood-pool and delayed skeletal",
+      "Arterial, venous and excretory",
+      "Early, mid and late",
+      "Plain, SPECT and PET"
+     ],
+     "a": 0,
+     "why": "The slide lists flow, blood-pool and delayed skeletal phases."
+    }
+   ],
+   "fill": [
+    {
+     "q": "A conventional bone scan can include a three-phase bone scan: I. Flow phase II. Blood-pool phase III. ______ skeletal phase.",
+     "a": [
+      "Delayed"
+     ],
+     "sent": "I. Flow phase II. Blood-pool phase III. ______ skeletal phase.",
+     "why": "Delayed skeletal phase."
+    }
+   ],
+   "short": [
+    {
+     "q": "Name the three phases of a three-phase bone scan.",
+     "model": "Flow (perfusion) phase, blood-pool (soft-tissue) phase, and delayed skeletal phase."
+    }
+   ]
+  },
+  "16": {
+   "mcq": [
+    {
+     "q": "Why are accurate timing and consistent acquisition geometry critical in a three-phase bone scan?",
+     "opts": [
+      "Because interpretation depends on comparing the three phases",
+      "Because the camera is slow",
+      "Because the tracer decays quickly",
+      "Because the patient must fast"
+     ],
+     "a": 0,
+     "why": "The slide states that interpretation depends on comparing the three phases."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Three-phase bone scintigraphy is designed to separate vascular perfusion, soft-tissue blood-pool activity, and delayed ______ uptake.",
+     "a": [
+      "skeletal"
+     ],
+     "sent": "Three-phase bone scintigraphy is designed to separate vascular perfusion, soft-tissue blood-pool activity, and delayed ______ uptake.",
+     "why": "Delayed skeletal uptake."
+    }
+   ],
+   "short": [
+    {
+     "q": "What does three-phase bone scintigraphy separate, and why does technique matter?",
+     "model": "It separates vascular perfusion, soft-tissue blood-pool activity and delayed skeletal uptake; accurate timing and consistent geometry matter because interpretation depends on comparing the three phases."
+    }
+   ]
+  },
+  "17": {
+   "mcq": [
+    {
+     "q": "The flow phase is particularly important when evaluating:",
+     "opts": [
+      "Osteomyelitis and cellulitis",
+      "Osteoporosis screening",
+      "Bone age",
+      "Renal function"
+     ],
+     "a": 0,
+     "why": "The slide lists osteomyelitis, cellulitis, acute inflammation, fracture, CRPS, hypervascular tumours and prosthetic joint complications."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The flow phase evaluates arterial blood flow and regional ______ at the moment of tracer injection.",
+     "a": [
+      "vascularity"
+     ],
+     "sent": "The flow phase evaluates arterial blood flow and regional ______ at the moment of tracer injection.",
+     "why": "Regional vascularity."
+    }
+   ],
+   "short": [
+    {
+     "q": "State the purpose of the flow phase and give four indications.",
+     "model": "It evaluates arterial blood flow and regional vascularity at the moment of injection; indications include osteomyelitis, cellulitis, acute inflammation, fracture, complex regional pain syndrome, hypervascular tumours and prosthetic joint complications."
+    }
+   ]
+  },
+  "18": {
+   "mcq": [
+    {
+     "q": "Which projection is used for the knee in the flow phase?",
+     "opts": [
+      "Anterior",
+      "Posterior",
+      "Lateral",
+      "Oblique"
+     ],
+     "a": 0,
+     "why": "The slide lists knee as anterior."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Hip → ______ projection in the flow phase.",
+     "a": [
+      "anterior"
+     ],
+     "sent": "Hip → ______",
+     "why": "Anterior."
+    }
+   ],
+   "short": [
+    {
+     "q": "Give the flow phase projection used for the foot and ankle, knee, hip and hand.",
+     "model": "Foot and ankle: posterior or plantar/dorsal depending on the indication; knee: anterior; hip: anterior; hand and wrist: an appropriate anterior/posterior or palmar/dorsal view."
+    }
+   ]
+  },
+  "19": {
+   "mcq": [
+    {
+     "q": "The blood-pool phase is acquired:",
+     "opts": [
+      "Immediately after the flow acquisition, within several minutes of injection",
+      "2-4 hours after injection",
+      "24 hours after injection",
+      "Before injection"
+     ],
+     "a": 0,
+     "why": "The slide states it is obtained immediately after the flow acquisition."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The blood-pool phase reflects tracer within blood vessels, capillary/interstitial space and ______ soft tissues.",
+     "a": [
+      "hyperemic"
+     ],
+     "sent": "It reflects tracer within: blood vessels, capillary/interstitial space, ______ soft tissues.",
+     "why": "Hyperemic soft tissues."
+    }
+   ],
+   "short": [
+    {
+     "q": "What does the blood-pool phase represent and when is it acquired?",
+     "model": "It is acquired immediately after the flow acquisition, within several minutes of injection, and reflects tracer in blood vessels, the capillary/interstitial space and hyperaemic soft tissues, giving information on soft-tissue vascularity and hyperaemia."
+    }
+   ]
+  },
+  "20": {
+   "mcq": [
+    {
+     "q": "Why should the same positioning be used for all three phases?",
+     "opts": [
+      "So the images are spatially comparable",
+      "To reduce radiation dose",
+      "To shorten the injection",
+      "To avoid fasting"
+     ],
+     "a": 0,
+     "why": "The slide states the images should be spatially comparable."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The flow, blood-pool and delayed images should be spatially ______.",
+     "a": [
+      "comparable"
+     ],
+     "sent": "The flow, blood-pool and delayed images should be spatially ______.",
+     "why": "Comparable."
+    }
+   ],
+   "short": [
+    {
+     "q": "Why is identical positioning used across the three phases?",
+     "model": "So the three images are spatially comparable and you can decide whether an abnormality is vascular, soft tissue or bone, instead of it appearing in a different place because of repositioning."
+    }
+   ]
+  },
+  "21": {
+   "mcq": [
+    {
+     "q": "Which phase shows bone uptake rather than soft-tissue hyperaemia?",
+     "opts": [
+      "The delayed skeletal phase",
+      "The flow phase",
+      "The blood-pool phase",
+      "All three equally"
+     ],
+     "a": 0,
+     "why": "Bone uptake is evaluated in the delayed phase."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Soft-tissue hyperaemia is seen on the flow and ______ phases.",
+     "a": [
+      "blood-pool"
+     ],
+     "sent": "Flow / Perfusion Phase and Blood-Pool / Soft-Tissue Phase",
+     "why": "Blood-pool phase."
+    }
+   ],
+   "short": [
+    {
+     "q": "How do the flow, blood-pool and delayed images differ?",
+     "model": "Flow shows arterial perfusion at injection, blood-pool shows soft-tissue hyperaemia within minutes, and the delayed image shows skeletal uptake hours later."
+    }
+   ]
+  },
+  "22": {
+   "mcq": [
+    {
+     "q": "The delayed skeletal phase is usually performed:",
+     "opts": [
+      "2-4 hours after injection",
+      "10 minutes after injection",
+      "30 minutes after injection",
+      "24 hours after injection"
+     ],
+     "a": 0,
+     "why": "The slide states 2-4 hours after injection."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The delayed phase is usually performed approximately ______ hours after injection.",
+     "a": [
+      "2–4"
+     ],
+     "sent": "Usually performed approximately: ______ hours after injection.",
+     "why": "2-4 hours."
+    }
+   ],
+   "short": [
+    {
+     "q": "State the timing of the delayed phase and the factors that modify it.",
+     "model": "Usually about 2-4 hours after injection, depending on the radiopharmaceutical, the clinical indication, departmental protocol, patient clearance, and the need for SPECT/SPECT-CT."
+    }
+   ]
+  }
+ },
+ "2": {
+  "2": {
+   "mcq": [
+    {
+     "q": "Which item is listed among the learning objectives of this lecture?",
+     "opts": [
+      "Recognise normal skeletal distribution",
+      "Interpret MRI",
+      "Perform CT angiography",
+      "Read plain radiographs"
+     ],
+     "a": 0,
+     "why": "The objectives include recognising the normal skeletal distribution."
+    }
+   ],
+   "fill": [
+    {
+     "q": "By the end of this lecture, the technologist should be able to recognize normal skeletal ______.",
+     "a": [
+      "distribution"
+     ],
+     "sent": "Recognize normal skeletal ______.",
+     "why": "Normal skeletal distribution."
+    }
+   ],
+   "short": [
+    {
+     "q": "List the learning objectives of this lecture.",
+     "model": "Explain the principle of bone scintigraphy; describe the radiopharmaceuticals; prepare and administer the radiopharmaceutical safely; perform the three phases; understand patient preparation and imaging protocols; recognise normal skeletal distribution."
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "Encouraging frequent voiding before delayed bone imaging mainly:",
+     "opts": [
+      "Reduces bladder dose and background activity",
+      "Increases bone uptake",
+      "Shortens the half-life",
+      "Improves tracer adsorption"
+     ],
+     "a": 0,
+     "why": "The slide lists reduced bladder radiation dose, reduced background and better pelvic image quality."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The patient should drink fluids unless medically ______.",
+     "a": [
+      "contraindicated"
+     ],
+     "sent": "Encourage hydration: the patient should drink fluids unless medically ______.",
+     "why": "Contraindicated."
+    }
+   ],
+   "short": [
+    {
+     "q": "What instructions are given during the uptake period, and why?",
+     "model": "Encourage hydration and drinking fluids unless medically contraindicated, and frequent voiding with emptying of the bladder immediately before imaging, to reduce the bladder radiation dose, reduce background activity and improve pelvic image quality."
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "Spot views are added when an abnormality is:",
+     "opts": [
+      "Very small or in a complex anatomical region",
+      "Always in the skull",
+      "Only in the pelvis",
+      "Symptomatic and large"
+     ],
+     "a": 0,
+     "why": "The slide lists poorly characterised, very small, or in a complex region suspected of fracture or infection."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Additional static images should be obtained when an abnormality is poorly characterized on ______ imaging.",
+     "a": [
+      "whole-body"
+     ],
+     "sent": "Additional static images should be obtained when an abnormality is poorly characterized on ______ imaging.",
+     "why": "Whole-body imaging."
+    }
+   ],
+   "short": [
+    {
+     "q": "When are spot views indicated and which projections can be used?",
+     "model": "When a lesion is poorly characterised on whole-body imaging, very small, or in a complex anatomical region suspected of fracture or infection; anterior, posterior, lateral and oblique views can be used."
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "Which of the following is an advantage of SPECT over planar imaging?",
+     "opts": [
+      "Separation of overlapping structures",
+      "Shorter acquisition",
+      "Lower tracer dose",
+      "No need for a gamma camera"
+     ],
+     "a": 0,
+     "why": "The slide lists tomographic localisation, improved contrast, better conspicuity and separation of overlapping structures."
+    }
+   ],
+   "fill": [
+    {
+     "q": "SPECT or SPECT/CT can be performed during the ______ phase.",
+     "a": [
+      "delayed"
+     ],
+     "sent": "SPECT or SPECT/CT can be performed during the ______ phase.",
+     "why": "The delayed phase."
+    }
+   ],
+   "short": [
+    {
+     "q": "State the advantages of SPECT in bone imaging.",
+     "model": "Tomographic localisation, improved contrast, better lesion conspicuity, and separation of overlapping structures; it is used in the delayed phase when a planar lesion is equivocal."
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "In this case, what did SPECT/CT show that planar imaging did not?",
+     "opts": [
+      "An unsuspected liver metastasis",
+      "A fractured rib",
+      "A prosthetic joint",
+      "Renal obstruction"
+     ],
+     "a": 0,
+     "why": "The slide states SPECT/CT found unsuspected liver metastasis from an unknown lung cancer."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Planar images showed bone metastasis in the sternum, L2, L3 and the left ______.",
+     "a": [
+      "ilium"
+     ],
+     "sent": "Planar whole body bone scan images show bone metastasis in the sternum, L2, L3, left ______.",
+     "why": "Left ilium."
+    }
+   ],
+   "short": [
+    {
+     "q": "Describe the findings in this case and what they demonstrate about SPECT/CT.",
+     "model": "Planar images showed bone metastases in the sternum, L2, L3 and the left ilium; SPECT/CT localised them and revealed an unsuspected liver metastasis from a previously unknown lung cancer, showing the added value of SPECT/CT."
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "SPECT/CT combines functional information from SPECT with:",
+     "opts": [
+      "Anatomical information from CT",
+      "Laboratory results",
+      "Ultrasound images",
+      "MRI spectroscopy"
+     ],
+     "a": 0,
+     "why": "The slide states it combines functional SPECT with anatomical CT information."
+    }
+   ],
+   "fill": [
+    {
+     "q": "SPECT/CT combines functional information from SPECT + anatomical information from ______.",
+     "a": [
+      "CT"
+     ],
+     "sent": "Combines: Functional information from SPECT + anatomical information from ______.",
+     "why": "CT."
+    }
+   ],
+   "short": [
+    {
+     "q": "In which regions is SPECT/CT especially useful?",
+     "model": "Spine, pelvis, sternum, ribs, sacroiliac joints, complex joints, postoperative anatomy and prosthetic joints."
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "In a three-phase study, the flow images are acquired every:",
+     "opts": [
+      "2-3 seconds for 30 seconds",
+      "1 minute for 5 minutes",
+      "10 seconds for 2 minutes",
+      "5 minutes for 30 minutes"
+     ],
+     "a": 0,
+     "why": "The slide states rapid sequential images every 2-3 s for 30 s."
+    }
+   ],
+   "fill": [
+    {
+     "q": "A blood pool image is taken at ______ minute(s), when the radiopharmaceutical is still predominantly within the vascular compartment.",
+     "a": [
+      "1"
+     ],
+     "sent": "This is followed by a blood pool image at ______, when the radiopharmaceutical is still predominantly within the vascular compartment.",
+     "why": "1 minute."
+    }
+   ],
+   "short": [
+    {
+     "q": "Write the timing of a three-phase bone scan.",
+     "model": "Dynamic flow with rapid sequential images every 2-3 seconds for 30 seconds; blood-pool image at 1 minute; delayed static images at 2-4 hours, rarely at 24 hours."
+    }
+   ]
+  },
+  "10": {
+   "mcq": [
+    {
+     "q": "The most important single feature of a normal skeletal scintigram is:",
+     "opts": [
+      "Symmetry about the midline",
+      "Uniform uptake everywhere",
+      "Absent uptake in the skull",
+      "High uptake in long bone shafts"
+     ],
+     "a": 0,
+     "why": "The slide states symmetry about the midline in the sagittal plane."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The count rate is greatest in those parts of the skeleton subjected to the greatest ______.",
+     "a": [
+      "stress"
+     ],
+     "sent": "The count rate is greatest in those parts of the skeleton subjected to the greatest ______.",
+     "why": "Greatest stress."
+    }
+   ],
+   "short": [
+    {
+     "q": "State the most important feature of a normal bone scan and where count rate is highest.",
+     "model": "Symmetry about the midline in the sagittal plane, the two halves being mirror images; the count rate is greatest where stress and turnover are greatest, such as the sacroiliac joints."
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "Which facial bones show a higher count rate on the anterior projection?",
+     "opts": [
+      "Maxilla and ethmoids",
+      "Mandible only",
+      "Nasal bone only",
+      "Zygoma only"
+     ],
+     "a": 0,
+     "why": "The slide states the maxilla and ethmoids, where stresses from mastication are transmitted."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The count rate detected from the skull is comparatively ______.",
+     "a": [
+      "low"
+     ],
+     "sent": "The count rate detected from the skull is comparatively ______.",
+     "why": "Low."
+    }
+   ],
+   "short": [
+    {
+     "q": "Describe the normal head appearances on a bone scan.",
+     "model": "Skull count rate is relatively low; variations occur especially at suture lines; on the anterior projection the orbits and facial bones are seen, with higher uptake in the maxilla and ethmoids due to masticatory stress."
+    }
+   ]
+  },
+  "12": {
+   "mcq": [
+    {
+     "q": "High uptake at the suture between the sphenoid and basiocciput in a child is:",
+     "opts": [
+      "A normal feature",
+      "Sphenoidal sinusitis",
+      "Clivus pathology",
+      "A metastasis"
+     ],
+     "a": 0,
+     "why": "The slide states it is a normal feature and should not be confused with pathology."
+    }
+   ],
+   "fill": [
+    {
+     "q": "A very active normal suture lies between the sphenoid and the ______.",
+     "a": [
+      "basiocciput"
+     ],
+     "sent": "There is an important suture, which can be very active, between the sphenoid and the ______.",
+     "why": "Basiocciput."
+    }
+   ],
+   "short": [
+    {
+     "q": "What normal paediatric finding can mimic sphenoidal sinusitis on a bone scan?",
+     "model": "The very active normal suture between the sphenoid and the basiocciput in older children and adolescents."
+    }
+   ]
+  },
+  "13": {
+   "mcq": [
+    {
+     "q": "Uneven uptake in the maxilla and mandible in a child is usually due to:",
+     "opts": [
+      "Eruption of dentition",
+      "Osteomyelitis",
+      "Metastasis",
+      "Paget disease"
+     ],
+     "a": 0,
+     "why": "The slide attributes uneven maxillary and mandibular uptake to the eruption of dentition."
+    }
+   ],
+   "fill": [
+    {
+     "q": "During the eruption of dentition uptake in the maxilla and mandible may be ______.",
+     "a": [
+      "uneven"
+     ],
+     "sent": "During the eruption of dentition uptake in the maxilla and mandible may be ______.",
+     "why": "Uneven."
+    }
+   ],
+   "short": [
+    {
+     "q": "Why may a child's maxilla show asymmetrical uptake?",
+     "model": "Because of the eruption of various teeth, which makes maxillary and mandibular uptake uneven."
+    }
+   ]
+  },
+  "14": {
+   "mcq": [
+    {
+     "q": "Neck uptake on a bone scan, in the absence of free pertechnetate, is usually in:",
+     "opts": [
+      "Thyroid cartilage or hyoid",
+      "The thyroid gland",
+      "The parotid gland",
+      "The oesophagus"
+     ],
+     "a": 0,
+     "why": "The slide states thyroid cartilage or hyoid rather than thyroid gland."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The spinous process of the vertebra prominens (______) is usually visible and may have a higher count rate than adjacent bones.",
+     "a": [
+      "C-7"
+     ],
+     "sent": "The spinous process of the vertebra prominens (______) is usually visible.",
+     "why": "C-7."
+    }
+   ],
+   "short": [
+    {
+     "q": "Explain the normal neck uptake on a bone scan.",
+     "model": "The C7 spinous process is visible and may be hotter than adjacent bone; in the absence of free pertechnetate, neck uptake is usually thyroid cartilage or hyoid, not the thyroid gland."
+    }
+   ]
+  },
+  "15": {
+   "mcq": [
+    {
+     "q": "Which joint is often relatively active on the anterior thoracic projection, especially in older subjects?",
+     "opts": [
+      "The sternomanubrial joint",
+      "The hip joint",
+      "The ankle joint",
+      "The elbow joint"
+     ],
+     "a": 0,
+     "why": "The slide states the sternomanubrial joint is often relatively active in older subjects."
+    }
+   ],
+   "fill": [
+    {
+     "q": "In the anterior projection of the thorax the ______ is clearly seen, particularly in older subjects.",
+     "a": [
+      "sternum"
+     ],
+     "sent": "In the anterior projection of the thorax the ______ is clearly seen.",
+     "why": "Sternum."
+    }
+   ],
+   "short": [
+    {
+     "q": "Describe the normal thoracic appearances on the anterior projection.",
+     "model": "The sternum is clearly seen, especially in older subjects, with the thyroid cartilage possibly above it; the sternomanubrial joint is often relatively active and occasionally the sternoclavicular joints show high uptake."
+    }
+   ]
+  },
+  "16": {
+   "mcq": [
+    {
+     "q": "On the posterior thoracic projection, all of the following are normally seen EXCEPT:",
+     "opts": [
+      "The clavicles clearly",
+      "The ribs",
+      "The scapulae",
+      "The acromioclavicular joints"
+     ],
+     "a": 0,
+     "why": "The slide states the clavicles are not well seen."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The scapulae are well seen, uptake being mainly concentrated at the ______, where muscle stress is greatest.",
+     "a": [
+      "angles"
+     ],
+     "sent": "The scapulae are well seen, uptake being mainly concentrated at the ______.",
+     "why": "The angles."
+    }
+   ],
+   "short": [
+    {
+     "q": "Describe the normal appearances of the ribs, scapulae and clavicles.",
+     "model": "All ribs are visible on the posterior projection; scapular uptake concentrates at the angles; the clavicles are not well seen, while the acromioclavicular joints often show relatively high symmetrical uptake."
+    }
+   ]
+  },
+  "17": {
+   "mcq": [
+    {
+     "q": "Which vertebrae cannot be individually identified on a normal bone scan?",
+     "opts": [
+      "The upper thoracic vertebrae",
+      "The lumbar vertebrae",
+      "The lower thoracic vertebrae",
+      "The sacrum"
+     ],
+     "a": 0,
+     "why": "The slide states the upper thoracic vertebrae cannot be individually identified."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The normal lumbar ______ often makes the lower lumbar vertebrae appear prominent on anterior views.",
+     "a": [
+      "lordosis"
+     ],
+     "sent": "The normal lumbar ______ often makes the lower lumbar vertebrae appear prominent on anterior views.",
+     "why": "Lordosis."
+    }
+   ],
+   "short": [
+    {
+     "q": "Describe the normal spinal appearances on a bone scan.",
+     "model": "Upper thoracic vertebrae cannot be individually identified but lower disc spaces are seen; lower thoracic and lumbar pedicles and spinous processes are identified; lumbar lordosis makes lower lumbar vertebrae prominent anteriorly."
+    }
+   ]
+  },
+  "18": {
+   "mcq": [
+    {
+     "q": "The symphysis pubis is often obscured on a bone scan because of:",
+     "opts": [
+      "Residual bladder activity",
+      "Tracer decay",
+      "Poor positioning only",
+      "Low blood flow"
+     ],
+     "a": 0,
+     "why": "The slide states that bladder activity obscures the symphysis and adjacent pubis and ischium."
+    }
+   ],
+   "fill": [
+    {
+     "q": "There is often some residual activity in the ______, whose apparent position and shape differs between projections.",
+     "a": [
+      "bladder"
+     ],
+     "sent": "There is often some residual activity in the ______.",
+     "why": "The bladder."
+    }
+   ],
+   "short": [
+    {
+     "q": "Why is the symphysis pubis often obscured, and how does bladder activity behave?",
+     "model": "Because of residual activity in the bladder, whose apparent position and shape differ between anterior and posterior projections and change with supine, prone or erect posture, obscuring the symphysis and adjacent pubis and ischium."
+    }
+   ]
+  },
+  "19": {
+   "mcq": [
+    {
+     "q": "In the adult, the normal femoral heads are seen:",
+     "opts": [
+      "Only faintly",
+      "Very intensely",
+      "Not at all",
+      "Only on SPECT"
+     ],
+     "a": 0,
+     "why": "The slide states they are seen only faintly in the adult."
+    }
+   ],
+   "fill": [
+    {
+     "q": "In children the epiphysis for the greater trochanter as well as that for the head of the femur are readily ______.",
+     "a": [
+      "visible"
+     ],
+     "sent": "In children the epiphysis for the greater trochanter as well as that for the head of the femur are readily ______.",
+     "why": "Visible."
+    }
+   ],
+   "short": [
+    {
+     "q": "Compare adult and paediatric limb appearances on a bone scan.",
+     "model": "In the adult femoral heads are only faintly seen although the greater trochanter and intertrochanteric ridge are identified; in children the epiphyses of the greater trochanter and femoral head are readily visible; long bone shafts are virtually invisible."
+    }
+   ]
+  },
+  "20": {
+   "mcq": [
+    {
+     "q": "In childhood, growth occurs principally in the epiphyses adjacent to the:",
+     "opts": [
+      "Knee",
+      "Elbow",
+      "Wrist",
+      "Shoulder"
+     ],
+     "a": 0,
+     "why": "The slide states growth occurs principally in the epiphyses adjacent to the knee and away from the elbows."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Most epiphyses appear to become more ______ shortly before fusion.",
+     "a": [
+      "active"
+     ],
+     "sent": "Most epiphyses appear to become more ______ shortly before fusion.",
+     "why": "More active."
+    }
+   ],
+   "short": [
+    {
+     "q": "How does epiphyseal activity change with age?",
+     "model": "It varies considerably with age; most epiphyses become more active shortly before fusion, and growth occurs mainly in the epiphyses adjacent to the knee."
+    }
+   ]
+  },
+  "21": {
+   "mcq": [
+    {
+     "q": "Which primary tumour is classically associated with bone metastases and listed on this slide?",
+     "opts": [
+      "Prostate cancer",
+      "Colon cancer",
+      "Pancreatic cancer",
+      "Ovarian cancer"
+     ],
+     "a": 0,
+     "why": "The slide lists breast, prostate, lung, renal and thyroid cancer."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Detection of skeletal ______ is the first oncological indication.",
+     "a": [
+      "metastases"
+     ],
+     "sent": "1. Detection of skeletal ______.",
+     "why": "Metastases."
+    }
+   ],
+   "short": [
+    {
+     "q": "List the oncological indications for bone scintigraphy and the common primary tumours.",
+     "model": "Detection of skeletal metastases; assessment of suspected bone involvement; evaluation of treatment response in selected circumstances. Primary tumours: breast, prostate, lung, renal and thyroid cancer."
+    }
+   ]
+  },
+  "22": {
+   "mcq": [
+    {
+     "q": "Which of the following is a non-oncologic indication for bone scintigraphy?",
+     "opts": [
+      "Avascular necrosis",
+      "Tumour staging",
+      "Treatment response in cancer",
+      "Detection of skeletal metastases"
+     ],
+     "a": 0,
+     "why": "Avascular necrosis is listed among the non-oncologic indications."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The 'Mickey Mouse' sign on a bone scan is seen in ______ disease.",
+     "a": [
+      "Paget"
+     ],
+     "sent": "'Mickey Mouse' sign of ______.",
+     "why": "Paget disease."
+    }
+   ],
+   "short": [
+    {
+     "q": "List the non-oncologic indications for bone scintigraphy.",
+     "model": "Occult fractures, stress fractures, osteomyelitis, prosthetic joint complications, avascular necrosis, Paget disease, arthropathies, sports injuries and unexplained bone pain."
+    }
+   ]
+  },
+  "23": {
+   "mcq": [
+    {
+     "q": "A negative bone scan:",
+     "opts": [
+      "Does not exclude all bone metastases",
+      "Excludes all bone metastases",
+      "Excludes osteolytic lesions only",
+      "Is diagnostic of normal bone"
+     ],
+     "a": 0,
+     "why": "The slide states a negative bone scan does not exclude all bone metastases."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Osteolytic lesions may show normal uptake, reduced uptake, mild uptake, or increased uptake if there is a reactive ______ component.",
+     "a": [
+      "osteoblastic"
+     ],
+     "sent": "Increased uptake if there is a reactive ______ component.",
+     "why": "Osteoblastic."
+    }
+   ],
+   "short": [
+    {
+     "q": "Explain why a negative bone scan does not exclude bone metastases.",
+     "model": "Because osteoblastic metastases give hot lesions but osteolytic lesions may show normal, reduced or mild uptake, and only show increased uptake when there is a reactive osteoblastic component."
+    }
+   ]
+  }
+ },
+ "3": {
+  "2": {
+   "mcq": [
+    {
+     "q": "Which radionuclides are described in the objectives of this lecture?",
+     "opts": [
+      "99mTc-pertechnetate, 123I and 131I",
+      "18F-FDG and 67Ga",
+      "201Tl and 99mTc-MDP",
+      "111In and 131I"
+     ],
+     "a": 0,
+     "why": "The objectives name 99mTc-pertechnetate, 123I-sodium iodide and 131I-sodium iodide."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Explain the difference between thyroid trapping and iodine ______.",
+     "a": [
+      "organification"
+     ],
+     "sent": "Explain the difference between thyroid trapping and iodine ______.",
+     "why": "Organification."
+    }
+   ],
+   "short": [
+    {
+     "q": "State the learning objectives of this lecture.",
+     "model": "Explain the physiological basis of thyroid radionuclide uptake; describe the physical and biological properties of 99mTc-pertechnetate, 123I and 131I; explain the difference between trapping and organification; identify appropriate clinical indications."
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "The average weight of the thyroid gland in healthy adults is:",
+     "opts": [
+      "15 to 30 g",
+      "5 to 10 g",
+      "50 to 70 g",
+      "80 to 100 g"
+     ],
+     "a": 0,
+     "why": "The slide gives 15 to 30 g."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The pyramidal lobe can be seen in ______ percent of people.",
+     "a": [
+      "20"
+     ],
+     "sent": "Can be seen in ______ %",
+     "why": "20%."
+    }
+   ],
+   "short": [
+    {
+     "q": "Describe the anatomy of the thyroid gland.",
+     "model": "It lies in front of the neck below the thyroid cartilage, weighs 15-30 g in healthy adults, has two lobes connected by a central isthmus, and a pyramidal lobe ascending to the hyoid bone in about 20% of people."
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "Which thyroid hormone is the active one?",
+     "opts": [
+      "Triiodothyronine (T3)",
+      "Thyroxine (T4)",
+      "Reverse T3",
+      "Thyroglobulin"
+     ],
+     "a": 0,
+     "why": "The slide describes T3 as the active thyroid hormone and T4 as the inactive one."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The thyroid produces mainly the inactive thyroid hormone, or thyroxine (______).",
+     "a": [
+      "T4"
+     ],
+     "sent": "The thyroid produces mainly the inactive thyroid hormone, or thyroxine (______).",
+     "why": "T4."
+    }
+   ],
+   "short": [
+    {
+     "q": "State the functions of the thyroid gland.",
+     "model": "Production and secretion of thyroid hormones and maintenance of iodine homeostasis; it produces mainly the inactive T4 and the active T3, which regulate metabolism."
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "Iodide is transported into thyroid follicular cells by:",
+     "opts": [
+      "The sodium-iodide symporter (NIS)",
+      "The sodium-potassium pump",
+      "Aquaporins",
+      "Glucose transporters"
+     ],
+     "a": 0,
+     "why": "The slide names the sodium-iodide symporter."
+    }
+   ],
+   "fill": [
+    {
+     "q": "NIS is located on the ______ membrane of the thyroid follicular cell.",
+     "a": [
+      "basolateral"
+     ],
+     "sent": "NIS is located on the ______ membrane.",
+     "why": "Basolateral membrane."
+    }
+   ],
+   "short": [
+    {
+     "q": "Describe the pathway of iodide in the thyroid follicular cell.",
+     "model": "Iodide is transported in by NIS on the basolateral membrane, moves toward the colloid, is oxidised and organified, binds thyroglobulin, and T3 and T4 are synthesised."
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "Dietary iodine is absorbed mainly as:",
+     "opts": [
+      "Iodide (I-)",
+      "Molecular iodine (I2)",
+      "Thyroxine",
+      "Thyroglobulin"
+     ],
+     "a": 0,
+     "why": "The slide states dietary iodine is absorbed mainly as iodide."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Dietary iodine is absorbed mainly as ______ (I⁻) into the circulation.",
+     "a": [
+      "iodide"
+     ],
+     "sent": "Dietary iodine is absorbed mainly as ______ (I⁻).",
+     "why": "Iodide."
+    }
+   ],
+   "short": [
+    {
+     "q": "Name food sources of iodine and the form in which it is absorbed.",
+     "model": "Fish, seafood, seaweed, eggs, milk, potatoes, pulses and iodised salt; it is absorbed mainly as iodide."
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "In primary hypothyroidism the expected results are:",
+     "opts": [
+      "High TSH and low free T4",
+      "Low TSH and high free T4",
+      "Low TSH and low free T4",
+      "Normal TSH and normal free T4"
+     ],
+     "a": 0,
+     "why": "The table shows primary hypothyroidism as high TSH with low free T4."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Normal range of TSH is 0.45 to ______ mIU/L.",
+     "a": [
+      "4.5"
+     ],
+     "sent": "Normal range is 0.45-______ mIU/L",
+     "why": "4.5."
+    }
+   ],
+   "short": [
+    {
+     "q": "Give the expected TSH and free T4 results in hyperthyroidism, primary hypothyroidism and subclinical hypothyroidism.",
+     "model": "Hyperthyroidism: low TSH, high free T4 and T3. Primary hypothyroidism: high TSH, low free T4. Subclinical hypothyroidism: high TSH, normal free T4."
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "The half-life of T4 in the circulation is:",
+     "opts": [
+      "6 to 7 days",
+      "6 to 7 hours",
+      "80 to 100 days",
+      "2.7 days"
+     ],
+     "a": 0,
+     "why": "The slide states a half-life of 6 to 7 days."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The thyroid secretes ______ to 100 µg of T4 daily.",
+     "a": [
+      "80"
+     ],
+     "sent": "The thyroid secretes 80 to 100 µg of T4 daily.",
+     "why": "80 µg."
+    }
+   ],
+   "short": [
+    {
+     "q": "State the daily secretion and half-life of T4 and its fate.",
+     "model": "80-100 micrograms daily with a half-life of 6-7 days; it is metabolised to active T3 or inactive reverse T3, with T3 formed by extrathyroidal conversion."
+    }
+   ]
+  },
+  "10": {
+   "mcq": [
+    {
+     "q": "The critical step in which inorganic iodide becomes covalently attached to tyrosine residues is called:",
+     "opts": [
+      "Organification",
+      "Trapping",
+      "Coupling",
+      "Release"
+     ],
+     "a": 0,
+     "why": "The slide names organification as that step."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Iodine trapping is the uptake of ______ from the blood.",
+     "a": [
+      "iodide"
+     ],
+     "sent": "1) Iodine trapping — uptake of ______",
+     "why": "Iodide."
+    }
+   ],
+   "short": [
+    {
+     "q": "Explain iodine trapping and organification.",
+     "model": "Trapping is the active uptake of iodide from the blood into the thyroid; organification is the critical step in which inorganic iodide becomes covalently attached to tyrosine residues in thyroglobulin, requiring peroxidase."
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "DIT + DIT gives:",
+     "opts": [
+      "T4",
+      "T3",
+      "Reverse T3",
+      "MIT"
+     ],
+     "a": 0,
+     "why": "The slide states DIT + DIT gives T4."
+    }
+   ],
+   "fill": [
+    {
+     "q": "MIT + DIT → ______ = triiodothyronine.",
+     "a": [
+      "T3"
+     ],
+     "sent": "MIT + DIT → ______ = triiodothyronine.",
+     "why": "T3."
+    }
+   ],
+   "short": [
+    {
+     "q": "Describe coupling and hormone release in thyroid hormone synthesis.",
+     "model": "Coupling joins iodinated tyrosines: DIT + DIT gives T4 and MIT + DIT gives T3. T3 and T4 are stored in the colloid bound to thyroglobulin, and TSH stimulates endocytosis, thyroglobulin breakdown and release."
+    }
+   ]
+  },
+  "12": {
+   "mcq": [
+    {
+     "q": "Which enzyme is responsible for organification of thyroglobulin in this diagram?",
+     "opts": [
+      "Thyroid peroxidase (TPO)",
+      "NIS",
+      "TSH",
+      "Deiodinase"
+     ],
+     "a": 0,
+     "why": "The diagram labels TPO for organification."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Hormone release occurs by endocytosis and ______ degradation of thyroglobulin.",
+     "a": [
+      "lysosomal"
+     ],
+     "sent": "Hormone Release: Endocytosis of iodinated Tg, ______ degradation and release of T3 and T4.",
+     "why": "Lysosomal."
+    }
+   ],
+   "short": [
+    {
+     "q": "Summarise the four steps of thyroid hormone synthesis.",
+     "model": "Iodine trapping through NIS, organification of thyroglobulin by TPO, coupling to form T4 and T3, then hormone release by endocytosis and lysosomal degradation."
+    }
+   ]
+  },
+  "13": {
+   "mcq": [
+    {
+     "q": "Thyroid scintigraphy provides information about all of the following EXCEPT:",
+     "opts": [
+      "Serum TSH concentration",
+      "Thyroid location and size",
+      "Focal abnormalities",
+      "Ectopic thyroid tissue"
+     ],
+     "a": 0,
+     "why": "The slide lists location, size, shape, functional distribution, focal and diffuse abnormalities, ectopic tissue and autonomous function, not the serum TSH."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Thyroid scintigraphy demonstrates the distribution of ______ within thyroid tissue.",
+     "a": [
+      "radionuclide"
+     ],
+     "sent": "Thyroid scintigraphy is a functional nuclear medicine imaging study that demonstrates the distribution of ______ within thyroid tissue.",
+     "why": "Radionuclide."
+    }
+   ],
+   "short": [
+    {
+     "q": "List the information provided by thyroid scintigraphy.",
+     "model": "Thyroid location, size, shape, functional distribution, focal abnormalities, diffuse abnormalities, ectopic thyroid tissue and autonomous functioning."
+    }
+   ]
+  },
+  "14": {
+   "mcq": [
+    {
+     "q": "The gamma camera in thyroid scintigraphy detects:",
+     "opts": [
+      "Photons emitted from the radionuclide",
+      "X-rays transmitted through the neck",
+      "Ultrasound echoes",
+      "Magnetic resonance signal"
+     ],
+     "a": 0,
+     "why": "The slide states the camera detects photons emitted from the radionuclide."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Radioactive iodine behaves physiologically like ______ iodide.",
+     "a": [
+      "stable"
+     ],
+     "sent": "Radioactive iodine therefore behaves physiologically like ______ iodide.",
+     "why": "Stable iodide."
+    }
+   ],
+   "short": [
+    {
+     "q": "Explain the physical basis of thyroid scintigraphy.",
+     "model": "The thyroid concentrates iodide, so radioactive iodine behaves like stable iodide; the gamma camera detects the emitted photons and produces a functional map of thyroid tissue."
+    }
+   ]
+  },
+  "16": {
+   "mcq": [
+    {
+     "q": "The whole body scan images after radioactive iodine treatment were obtained with:",
+     "opts": [
+      "131I",
+      "123I",
+      "99mTc-pertechnetate",
+      "18F-FDG"
+     ],
+     "a": 0,
+     "why": "The slide labels them as 131I whole body scans after the first dose of radioactive iodine treatment."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Anterior and posterior imaging with ______ displays uptake by thyroid and abdominal masses.",
+     "a": [
+      "RAI-123"
+     ],
+     "sent": "The patient's (A) anterior and (B) posterior ______ imaging displays uptake by thyroid and abdominal masses.",
+     "why": "RAI-123."
+    }
+   ],
+   "short": [
+    {
+     "q": "What do the example images on this slide show?",
+     "model": "RAI-123 anterior and posterior images with thyroid and abdominal mass uptake, and 131I whole body scans with and without star artifact after the first treatment dose."
+    }
+   ]
+  },
+  "17": {
+   "mcq": [
+    {
+     "q": "Which radiopharmaceutical is trapped but NOT organified by the thyroid?",
+     "opts": [
+      "99mTc-pertechnetate",
+      "I-123",
+      "I-131",
+      "99mTc-MDP"
+     ],
+     "a": 0,
+     "why": "The slide states 99mTc-pertechnetate is trapped but not organified."
+    }
+   ],
+   "fill": [
+    {
+     "q": "99mTcO₄⁻ behaves as an iodide analogue at the level of the ______.",
+     "a": [
+      "Sodium-Iodide Symporter"
+     ],
+     "sent": "99mTcO₄⁻ behaves as an iodide analogue at the level of the ______ (NIS).",
+     "why": "Sodium-iodide symporter (NIS)."
+    }
+   ],
+   "short": [
+    {
+     "q": "Explain the difference between 99mTc-pertechnetate and radioiodine handling by the thyroid.",
+     "model": "Pertechnetate is trapped by NIS but not organified; radioiodine is trapped, transported, organified and retained, which explains some discordant scans."
+    }
+   ]
+  },
+  "18": {
+   "mcq": [
+    {
+     "q": "Which property makes 99mTc-pertechnetate well suited to conventional gamma cameras?",
+     "opts": [
+      "Its 140 keV photon",
+      "Its 364 keV photon",
+      "Its beta emission",
+      "Its long half-life"
+     ],
+     "a": 0,
+     "why": "The slide states the 140 keV photon is well suited to conventional gamma cameras."
+    }
+   ],
+   "fill": [
+    {
+     "q": "99mTc-pertechnetate has a ______ physical half-life.",
+     "a": [
+      "short"
+     ],
+     "sent": "99mTc-pertechnetate: Short physical ______.",
+     "why": "Short physical half-life."
+    }
+   ],
+   "short": [
+    {
+     "q": "List the advantages of 99mTc-pertechnetate.",
+     "model": "Widely available, relatively inexpensive, short half-life, excellent gamma-camera characteristics (140 keV), low radiation burden compared with diagnostic radioiodine, and a rapid examination."
+    }
+   ]
+  },
+  "19": {
+   "mcq": [
+    {
+     "q": "The gamma energy of I-123 is:",
+     "opts": [
+      "159 keV",
+      "140 keV",
+      "364 keV",
+      "511 keV"
+     ],
+     "a": 0,
+     "why": "The slide gives 159 keV for I-123."
+    }
+   ],
+   "fill": [
+    {
+     "q": "I-123 allows assessment of iodine trapping and ______.",
+     "a": [
+      "organification"
+     ],
+     "sent": "Allows assessment of iodine trapping and ______.",
+     "why": "Organification."
+    }
+   ],
+   "short": [
+    {
+     "q": "Give the advantages of I-123 sodium iodide.",
+     "model": "Excellent gamma energy of 159 keV, physiological iodine handling, assessment of both trapping and organification, good image quality, and a lower radiation burden than I-131."
+    }
+   ]
+  },
+  "20": {
+   "mcq": [
+    {
+     "q": "The gamma photon of I-131 is approximately:",
+     "opts": [
+      "364 keV",
+      "159 keV",
+      "140 keV",
+      "511 keV"
+     ],
+     "a": 0,
+     "why": "The slide states approximately 364 keV."
+    }
+   ],
+   "fill": [
+    {
+     "q": "I-131 emits beta particles and ______ photons.",
+     "a": [
+      "gamma"
+     ],
+     "sent": "I-131 emits: 1) Beta particles 2) ______ photons.",
+     "why": "Gamma photons."
+    }
+   ],
+   "short": [
+    {
+     "q": "Why is I-131 not preferred for routine diagnostic imaging, and what is its main use?",
+     "model": "Because of its relatively high radiation dose and less favourable imaging characteristics compared with I-123 or 99mTc; its major importance is in radioiodine therapy."
+    }
+   ]
+  },
+  "21": {
+   "mcq": [
+    {
+     "q": "Which agent can help evaluate organification defects?",
+     "opts": [
+      "I-123",
+      "99mTc-pertechnetate",
+      "Both equally",
+      "Neither"
+     ],
+     "a": 0,
+     "why": "The table states organification defects cannot be evaluated with 99mTc but I-123 can help evaluate them."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Half-life of 99mTc-pertechnetate is about ______ h, and of I-123 about 13 h.",
+     "a": [
+      "6"
+     ],
+     "sent": "Half-life: 99mTc-pertechnetate ~______ h; I-123 ~13 h.",
+     "why": "About 6 h."
+    }
+   ],
+   "short": [
+    {
+     "q": "Compare 99mTc-pertechnetate and I-123 regarding organification and availability.",
+     "model": "99mTc-pertechnetate is trapped but not organified and is widely available; I-123 is organified and its availability is more limited, so it can help evaluate organification defects."
+    }
+   ]
+  },
+  "22": {
+   "mcq": [
+    {
+     "q": "Which is a disadvantage of Tc-99m pertechnetate?",
+     "opts": [
+      "It is trapped but not organified",
+      "It is expensive",
+      "It requires 24-hour delayed imaging",
+      "It gives no image at all"
+     ],
+     "a": 0,
+     "why": "The table lists trapped but not organified as a disadvantage."
+    }
+   ],
+   "fill": [
+    {
+     "q": "I-123 iodide gives better visualisation of ______ thyroid tissue.",
+     "a": [
+      "retrosternal"
+     ],
+     "sent": "Better for visualization of ______ thyroid tissue",
+     "why": "Retrosternal."
+    }
+   ],
+   "short": [
+    {
+     "q": "Give one advantage and one disadvantage of each agent from this table.",
+     "model": "Tc-99m pertechnetate: less expensive, more available and faster, but trapped and not organified, oesophageal or vascular activity may mislead and image quality is poor when uptake is low. I-123: better for retrosternal tissue and low uptake, but costlier, less available, longer imaging and often 24-hour delayed imaging."
+    }
+   ]
+  }
+ },
+ "4": {
+  "3": {
+   "mcq": [
+    {
+     "q": "The typical shape of a normal thyroid on scintigraphy is:",
+     "opts": [
+      "Butterfly-shaped",
+      "Spherical",
+      "Crescentic",
+      "Triangular"
+     ],
+     "a": 0,
+     "why": "The slide describes a butterfly-shaped gland."
+    }
+   ],
+   "fill": [
+    {
+     "q": "A normal thyroid scan shows relatively ______ tracer distribution.",
+     "a": [
+      "homogeneous"
+     ],
+     "sent": "Relatively ______ tracer distribution.",
+     "why": "Homogeneous."
+    }
+   ],
+   "short": [
+    {
+     "q": "Describe the normal appearance of thyroid scintigraphy.",
+     "model": "A butterfly-shaped gland with right and left lobes joined by an isthmus, relatively homogeneous tracer distribution, and sometimes a visible pyramidal lobe."
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "Which of the following is used as an anatomical landmark on a thyroid scan?",
+     "opts": [
+      "The sternal notch",
+      "The xiphisternum",
+      "The iliac crest",
+      "The acromion"
+     ],
+     "a": 0,
+     "why": "The slide lists thyroid cartilage, cricoid cartilage, sternal notch and salivary glands."
+    }
+   ],
+   "fill": [
+    {
+     "q": "A radioactive or external anatomical ______ can help correlate a palpable abnormality with scintigraphic findings.",
+     "a": [
+      "marker"
+     ],
+     "sent": "A radioactive marker or external anatomical ______ can help correlate a palpable abnormality.",
+     "why": "Marker."
+    }
+   ],
+   "short": [
+    {
+     "q": "Name the useful anatomical landmarks for thyroid scintigraphy.",
+     "model": "Thyroid cartilage, cricoid cartilage, sternal notch, salivary glands, and an external or radioactive marker to correlate a palpable abnormality."
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "Which of the following is listed as a cause of thyrotoxicosis?",
+     "opts": [
+      "Toxic multinodular goiter",
+      "Cold nodule",
+      "Thyroid agenesis",
+      "Papillary carcinoma"
+     ],
+     "a": 0,
+     "why": "The slide lists toxic multinodular goiter among the causes of thyrotoxicosis."
+    }
+   ],
+   "fill": [
+    {
+     "q": "A thyroid nodule with ______ TSH is an indication for scintigraphy.",
+     "a": [
+      "suppressed"
+     ],
+     "sent": "2. Thyroid nodule with ______ TSH",
+     "why": "Suppressed."
+    }
+   ],
+   "short": [
+    {
+     "q": "List the main indications for thyroid scintigraphy.",
+     "model": "Thyrotoxicosis (Graves disease, toxic adenoma, toxic multinodular goiter, thyroiditis, exogenous thyroid hormone, iodine-induced thyrotoxicosis); a thyroid nodule with suppressed TSH; detection of ectopic thyroid tissue; thyroiditis; paediatric and congenital conditions; post-treatment monitoring."
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "Thyroid scintigraphy in thyrotoxicosis is most useful to:",
+     "opts": [
+      "Determine the cause",
+      "Measure the gland weight",
+      "Assess the trachea",
+      "Measure antibody titres"
+     ],
+     "a": 0,
+     "why": "The slide states it is indicated particularly when the cause needs to be determined."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Hyperthyroidism means the thyroid gland makes and releases too ______ hormone.",
+     "a": [
+      "much"
+     ],
+     "sent": "Hyperthyroidism: The thyroid gland makes and releases too ______ hormone.",
+     "why": "Too much hormone."
+    }
+   ],
+   "short": [
+    {
+     "q": "Why is scintigraphy performed in thyrotoxicosis, and what are the causes listed?",
+     "model": "To determine the cause; causes include Graves disease, toxic adenoma, toxic multinodular goitre, thyroiditis, exogenous thyroid hormone and iodine-induced thyrotoxicosis."
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "The typical scintigraphic pattern of Graves disease is:",
+     "opts": [
+      "Diffuse increased uptake in an enlarged gland",
+      "A single hot nodule with suppressed tissue",
+      "Patchy heterogeneous uptake",
+      "Absent uptake"
+     ],
+     "a": 0,
+     "why": "The slide describes diffuse increased uptake with an enlarged gland and homogeneous distribution."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Graves disease is also called diffuse ______ goiter.",
+     "a": [
+      "toxic"
+     ],
+     "sent": "Typical pattern: 'Diffuse ______ goiter'",
+     "why": "Diffuse toxic goitre."
+    }
+   ],
+   "short": [
+    {
+     "q": "Describe the scintigraphic pattern and mechanism of Graves disease.",
+     "model": "Diffuse increased uptake with an enlarged gland and homogeneous distribution, often showing both lobes and the isthmus, called diffuse toxic goitre; the mechanism is TSH-receptor stimulation with increased NIS activity, iodine trapping and hormone synthesis."
+    }
+   ]
+  },
+  "9": {
+   "mcq": [
+    {
+     "q": "The appearance of a toxic adenoma is:",
+     "opts": [
+      "A single focal hot nodule with suppression of the rest of the gland",
+      "Diffuse increased uptake",
+      "Multiple hot and cold areas",
+      "Absent uptake"
+     ],
+     "a": 0,
+     "why": "The slide describes a single focal hot nodule with suppression of remaining tissue."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The autonomous nodule in toxic adenoma functions independently of normal ______ regulation.",
+     "a": [
+      "TSH"
+     ],
+     "sent": "The autonomous nodule functions independently of normal ______ regulation.",
+     "why": "TSH."
+    }
+   ],
+   "short": [
+    {
+     "q": "Describe the scintigraphic appearance of a toxic adenoma.",
+     "model": "A single focal hot nodule with suppression of the remaining thyroid tissue, because the nodule functions independently of normal TSH regulation."
+    }
+   ]
+  },
+  "10": {
+   "mcq": [
+    {
+     "q": "Toxic multinodular goiter characteristically shows:",
+     "opts": [
+      "Patchy heterogeneous uptake",
+      "Uniform diffuse uptake",
+      "A single hot nodule",
+      "No uptake at all"
+     ],
+     "a": 0,
+     "why": "The slide describes patchy or heterogeneous uptake."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Toxic multinodular goiter shows multiple areas of increased uptake and multiple areas of ______ uptake.",
+     "a": [
+      "reduced"
+     ],
+     "sent": "Multiple areas of increased uptake and multiple areas of ______ uptake.",
+     "why": "Reduced uptake."
+    }
+   ],
+   "short": [
+    {
+     "q": "Describe the pattern of toxic multinodular goitre.",
+     "model": "Multiple areas of increased and reduced uptake with heterogeneous distribution and suppression of some normal tissue, described as patchy or heterogeneous uptake."
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "During the thyrotoxic phase of thyroiditis the thyroid uptake is:",
+     "opts": [
+      "Very low",
+      "Diffusely increased",
+      "Focally increased",
+      "Normal"
+     ],
+     "a": 0,
+     "why": "The slide states very low thyroid uptake in the thyrotoxic phase of thyroiditis."
+    }
+   ],
+   "fill": [
+    {
+     "q": "In thyroiditis the hormone excess is due predominantly to release of ______ hormone.",
+     "a": [
+      "preformed"
+     ],
+     "sent": "Hormone excess is due predominantly to release of ______ hormone.",
+     "why": "Preformed hormone."
+    }
+   ],
+   "short": [
+    {
+     "q": "How does the scan in thyroiditis differ from Graves disease?",
+     "model": "In the thyrotoxic phase of thyroiditis uptake is very low, because the hormone excess comes from release of preformed hormone, whereas Graves shows diffusely increased uptake from increased synthesis."
+    }
+   ]
+  },
+  "12": {
+   "mcq": [
+    {
+     "q": "In thyroiditis, which structures may appear relatively more prominent than the thyroid?",
+     "opts": [
+      "The salivary glands",
+      "The sternum",
+      "The liver",
+      "The kidneys"
+     ],
+     "a": 0,
+     "why": "The slide notes relatively prominent uptake in salivary glands in thyroiditis."
+    }
+   ],
+   "fill": [
+    {
+     "q": "In thyroiditis the gland may show ______ uptake compared with the salivary glands.",
+     "a": [
+      "decreased"
+     ],
+     "sent": "The arrow shows ______ uptake of the radio indicator within the thyroid gland.",
+     "why": "Decreased uptake."
+    }
+   ],
+   "short": [
+    {
+     "q": "Describe the appearance of thyroiditis on a scan.",
+     "model": "There is absent or markedly decreased uptake in the expected position of the gland, with relatively prominent uptake in the salivary glands."
+    }
+   ]
+  },
+  "13": {
+   "mcq": [
+    {
+     "q": "A suppressed TSH with a thyroid nodule suggests:",
+     "opts": [
+      "Autonomous thyroid tissue",
+      "Thyroid agenesis",
+      "Iodine deficiency",
+      "Thyroglobulin deficiency"
+     ],
+     "a": 0,
+     "why": "The slide states autonomous thyroid tissue should be considered when TSH is low."
+    }
+   ],
+   "fill": [
+    {
+     "q": "If TSH is low, autonomous thyroid tissue should be considered, and scintigraphy can determine whether the nodule is hyperfunctioning, isofunctioning or ______.",
+     "a": [
+      "hypofunctioning"
+     ],
+     "sent": "Scintigraphy can determine whether the nodule is: 1) Hyperfunctioning 2) Isofunctioning 3) ______",
+     "why": "Hypofunctioning."
+    }
+   ],
+   "short": [
+    {
+     "q": "Why is scintigraphy indicated in a nodule with suppressed TSH?",
+     "model": "Because suppressed TSH suggests autonomous thyroid tissue, and scintigraphy determines whether the nodule is hyperfunctioning, isofunctioning or hypofunctioning."
+    }
+   ]
+  },
+  "14": {
+   "mcq": [
+    {
+     "q": "A hot nodule usually represents:",
+     "opts": [
+      "Autonomously functioning thyroid tissue",
+      "Fibrosis",
+      "A cyst",
+      "Thyroid agenesis"
+     ],
+     "a": 0,
+     "why": "The slide states a hot nodule usually represents autonomously functioning tissue."
+    }
+   ],
+   "fill": [
+    {
+     "q": "A hyperfunctioning nodule is generally less likely to be ______ than a non-functioning nodule.",
+     "a": [
+      "malignant"
+     ],
+     "sent": "A hyperfunctioning nodule is generally less likely to be ______ than a non-functioning nodule.",
+     "why": "Malignant."
+    }
+   ],
+   "short": [
+    {
+     "q": "What does a hot nodule usually represent, and does scintigraphy exclude malignancy?",
+     "model": "Autonomously functioning thyroid tissue; a hyperfunctioning nodule is less likely to be malignant than a non-functioning one, but scintigraphy does not by itself exclude malignancy."
+    }
+   ]
+  },
+  "15": {
+   "mcq": [
+    {
+     "q": "Which statement about cold nodules is correct?",
+     "opts": [
+      "Most cold nodules are benign",
+      "All cold nodules are malignant",
+      "Cold nodules never need evaluation",
+      "Cold nodules are always autonomous"
+     ],
+     "a": 0,
+     "why": "The slide states cold does not equal cancer and most cold nodules are benign."
+    }
+   ],
+   "fill": [
+    {
+     "q": "______ remains the principal anatomical examination for structural thyroid-nodule assessment.",
+     "a": [
+      "Ultrasound"
+     ],
+     "sent": "______ remains the principal anatomical examination for structural thyroid-nodule assessment.",
+     "why": "Ultrasound."
+    }
+   ],
+   "short": [
+    {
+     "q": "What does a cold nodule mean and what is the next step?",
+     "model": "Reduced or absent uptake; cold does not mean cancer because most are benign, but evaluation according to ultrasound risk stratification and clinical context is needed, ultrasound being the principal anatomical examination."
+    }
+   ]
+  },
+  "17": {
+   "mcq": [
+    {
+     "q": "The commonest site of ectopic thyroid tissue is:",
+     "opts": [
+      "Lingual, at the base of the tongue",
+      "Sublingual",
+      "Prelaryngeal",
+      "Mediastinal"
+     ],
+     "a": 0,
+     "why": "The slide gives lingual at the base of the tongue as 90%."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Lingual thyroid at the base of the tongue accounts for about ______ % of ectopic thyroid.",
+     "a": [
+      "90"
+     ],
+     "sent": "1. lingual: base of tongue (______%)",
+     "why": "90%."
+    }
+   ],
+   "short": [
+    {
+     "q": "Define ectopic thyroid and list its sites with frequencies.",
+     "model": "Thyroid tissue located other than anterior to the laryngeal cartilages: lingual at the base of the tongue (90%), sublingual, prelaryngeal, and other sites such as mediastinum (<1%) or intratracheal."
+    }
+   ]
+  },
+  "18": {
+   "mcq": [
+    {
+     "q": "Ectopic thyroid results from abnormal:",
+     "opts": [
+      "Embryological migration",
+      "Iodine deficiency",
+      "Autoimmunity",
+      "Radiation exposure"
+     ],
+     "a": 0,
+     "why": "The slide states ectopic thyroid results from aberrant embryological development with abnormal migration."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The thyroid migrates down from the ______ at the posterior aspect of the tongue.",
+     "a": [
+      "foramen cecum"
+     ],
+     "sent": "The thyroid gland migrates down from the ______ at the posterior aspect of the tongue.",
+     "why": "Foramen cecum."
+    }
+   ],
+   "short": [
+    {
+     "q": "Explain the embryological basis of ectopic thyroid.",
+     "model": "The gland migrates from the foramen cecum at the posterior tongue to the infrahyoid neck; migration may halt at any point or go off target, leaving thyroid tissue in an unusual site."
+    }
+   ]
+  },
+  "19": {
+   "mcq": [
+    {
+     "q": "Which investigation is considered the gold standard for ectopic thyroid?",
+     "opts": [
+      "Thyroid scintigraphy",
+      "Ultrasound alone",
+      "Plain radiography",
+      "Fine needle aspiration"
+     ],
+     "a": 0,
+     "why": "The slide states thyroid scintigraphy is considered the gold standard."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Ectopic thyroid is a ______ condition resulting from aberrant embryological development.",
+     "a": [
+      "rare"
+     ],
+     "sent": "Ectopic thyroid is a ______ condition.",
+     "why": "Rare."
+    }
+   ],
+   "short": [
+    {
+     "q": "How is ectopic thyroid diagnosed?",
+     "model": "Imaging includes ultrasound, CT and MRI, but thyroid scintigraphy is considered the gold standard because it shows functional thyroid tissue."
+    }
+   ]
+  },
+  "20": {
+   "mcq": [
+    {
+     "q": "The Tc-99m scan in this case showed uptake at:",
+     "opts": [
+      "Three different levels outside the normal thyroid region",
+      "One level only",
+      "No uptake",
+      "The normal thyroid bed only"
+     ],
+     "a": 0,
+     "why": "The slide states tracer uptake at three different levels other than the normal thyroid region."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Technetium 99m thyroid scan revealed tracer uptake at ______ different levels other than the normal thyroid gland region.",
+     "a": [
+      "three"
+     ],
+     "sent": "Tracer uptake at ______ different levels.",
+     "why": "Three."
+    }
+   ],
+   "short": [
+    {
+     "q": "What did the Tc-99m scan show in this case?",
+     "model": "Tracer uptake at three different levels other than the normal thyroid gland region, demonstrating functioning ectopic thyroid tissue."
+    }
+   ]
+  },
+  "21": {
+   "mcq": [
+    {
+     "q": "In this case the planar images were acquired how long after injection?",
+     "opts": [
+      "20 minutes",
+      "2 hours",
+      "4 hours",
+      "24 hours"
+     ],
+     "a": 0,
+     "why": "The slide states images were acquired 20 minutes post injection."
+    }
+   ],
+   "fill": [
+    {
+     "q": "A well-circumscribed area of radiotracer concentration in the posterior floor of the mouth represents ______ thyroid.",
+     "a": [
+      "lingual"
+     ],
+     "sent": "Representing ______ thyroid.",
+     "why": "Lingual thyroid."
+    }
+   ],
+   "short": [
+    {
+     "q": "Describe the imaging performed and the finding in this lingual thyroid case.",
+     "model": "Tc-99m pertechnetate was injected intravenously and planar anterior, left anterior oblique and right anterior oblique images were acquired 20 minutes later, showing a well-circumscribed concentration in the posterior floor of the mouth, a lingual thyroid, with no uptake in the normal position."
+    }
+   ]
+  },
+  "23": {
+   "mcq": [
+    {
+     "q": "The scan in thyroiditis shows:",
+     "opts": [
+      "Absent thyroid uptake with prominent salivary gland uptake",
+      "Diffuse increased thyroid uptake",
+      "A single hot nodule",
+      "Multiple hot areas"
+     ],
+     "a": 0,
+     "why": "The slide describes absent uptake in the thyroid with relatively prominent salivary gland uptake."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The arrow shows ______ uptake of the radio indicator within the thyroid gland.",
+     "a": [
+      "decreased"
+     ],
+     "sent": "The arrow shows ______ uptake of the radio indicator within the thyroid gland.",
+     "why": "Decreased uptake."
+    }
+   ],
+   "short": [
+    {
+     "q": "Describe the scintigraphic findings of thyroiditis.",
+     "model": "Absent uptake in the expected position of the thyroid with relatively prominent salivary gland uptake, the decreased gland uptake being suggestive of thyroiditis."
+    }
+   ]
+  },
+  "25": {
+   "mcq": [
+    {
+     "q": "Thyroid hormones are essential for:",
+     "opts": [
+      "Brain development and normal cognitive function",
+      "Bone length only",
+      "Muscle bulk only",
+      "Renal filtration only"
+     ],
+     "a": 0,
+     "why": "The slide states thyroid hormones are essential for brain development and normal cognitive function."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Common symptoms of congenital hypothyroidism include constipation, decreased activity, increased sleep and ______ difficulty.",
+     "a": [
+      "feeding"
+     ],
+     "sent": "Common symptoms include constipation, decreased activity, increased sleep and ______ difficulty.",
+     "why": "Feeding difficulty."
+    }
+   ],
+   "short": [
+    {
+     "q": "Why is early diagnosis of congenital hypothyroidism important, and what are its features?",
+     "model": "Because thyroid hormones are essential for brain development and cognitive function; features include constipation, decreased activity, increased sleep, feeding difficulty, dry skin and characteristic facies."
+    }
+   ]
+  },
+  "26": {
+   "mcq": [
+    {
+     "q": "Absent uptake in the cervical region and tongue base on a Tc-99m scan most likely represents:",
+     "opts": [
+      "Thyroid gland agenesis",
+      "Graves disease",
+      "Toxic adenoma",
+      "Thyroiditis"
+     ],
+     "a": 0,
+     "why": "The slide states the appearances most likely represent thyroid gland agenesis."
+    }
+   ],
+   "fill": [
+    {
+     "q": "A ______ marker was noted on the scan.",
+     "a": [
+      "sternal notch"
+     ],
+     "sent": "______ marker noted.",
+     "why": "Sternal notch marker."
+    }
+   ],
+   "short": [
+    {
+     "q": "Describe the findings that suggest thyroid agenesis.",
+     "model": "With a sternal notch marker in place, no isotope uptake is seen in the cervical region or tongue base, which most likely represents thyroid gland agenesis."
+    }
+   ]
+  },
+  "28": {
+   "mcq": [
+    {
+     "q": "I-131 is used in the management of:",
+     "opts": [
+      "Differentiated thyroid cancer",
+      "Medullary thyroid cancer only",
+      "Thyroid adenoma only",
+      "Thyroiditis only"
+     ],
+     "a": 0,
+     "why": "The slide states I-131 has been incorporated into the management of differentiated thyroid cancer."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Following total thyroidectomy, postoperative I-131 ______ has been part of the initial treatment algorithm.",
+     "a": [
+      "ablation"
+     ],
+     "sent": "The role of postoperative I-131 ______ has changed over time.",
+     "why": "Ablation."
+    }
+   ],
+   "short": [
+    {
+     "q": "Describe the role of I-131 after total thyroidectomy.",
+     "model": "It has traditionally been an important part of the initial treatment algorithm for differentiated thyroid cancer as postoperative ablation, its role has changed over time, and the postoperative scan detects remnant tissue or residual disease."
+    }
+   ]
+  },
+  "29": {
+   "mcq": [
+    {
+     "q": "In this case, high radioiodine uptake after treatment was seen in:",
+     "opts": [
+      "Three foci in the thyroid bed",
+      "The liver",
+      "The lungs only",
+      "The salivary glands only"
+     ],
+     "a": 0,
+     "why": "The slide states high uptake in three foci in the thyroid bed, significantly reduced after treatment."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Whole-body images were acquired in the anterior and ______ plane.",
+     "a": [
+      "posterior"
+     ],
+     "sent": "(a) planar I-131, whole-body images, anterior and ______ plane",
+     "why": "Posterior."
+    }
+   ],
+   "short": [
+    {
+     "q": "What do pre- and post-treatment whole body scans show in this case?",
+     "model": "Before therapy, planar anterior and posterior I-131 whole body images; after treatment, high uptake in three foci in the thyroid bed which is significantly reduced, demonstrating the effect of ablation."
+    }
+   ]
+  },
+  "30": {
+   "mcq": [
+    {
+     "q": "ALARA stands for:",
+     "opts": [
+      "As Low As Reasonably Achievable",
+      "As Long As Radiation Allows",
+      "Always Limit All Radiation Activity",
+      "Acceptable Level of Activity for Radiology Applications"
+     ],
+     "a": 0,
+     "why": "The slide defines ALARA as As Low As Reasonably Achievable."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The three radiation protection principles are time, distance and ______.",
+     "a": [
+      "shielding"
+     ],
+     "sent": "Principles: Time, Distance, ______",
+     "why": "Shielding."
+    }
+   ],
+   "short": [
+    {
+     "q": "State the ALARA principle and the three protection principles.",
+     "model": "ALARA means As Low As Reasonably Achievable; the principles are time (minimise unnecessary exposure), distance (maximise distance from sources) and shielding (use appropriate barriers), with contamination control of surfaces and equipment."
+    }
+   ]
+  }
+ }
+};
