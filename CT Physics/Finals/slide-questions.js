@@ -656,5 +656,383 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   }
+ },
+ "6": {
+  "2": {
+   "mcq": [
+    {
+     "q": "The dark and light areas on a radiograph image represent:",
+     "opts": [
+      "the intensity of X-Rays that reach the detector plate",
+      "the temperature of the tissue",
+      "the thickness of the detector",
+      "the tube voltage only"
+     ],
+     "a": 0,
+     "why": "The dark and light areas on a radiograph image represent the intensity of X-Rays that reach the detector plate."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Because different tissues attenuate X-rays by different amounts, this is what produces image ______, which enables us to distinguish structures inside the body.",
+     "a": [
+      "contrast"
+     ],
+     "sent": "Because different tissues attenuate X-rays by different amounts, this is what produces image contrast, which enables us to distinguish structures inside the body.",
+     "why": "The last sentence on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Why is X-ray absorption important, according to the slide?",
+     "model": "X-ray absorption (or attenuation) allows us to use X-Rays to produce images. The dark and light areas on a radiograph image represent the intensity of X-Rays that reach the detector plate. They indicate the level of attenuation caused by the tissues between the source and detector. Because different tissues attenuate X-rays by different amounts, this is what produces image contrast, which enables us to distinguish structures inside the body."
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "Simple (Rayleigh) scattering affects photons in the range of:",
+     "opts": [
+      "one to 20 keV",
+      "30 keV to 5 MeV",
+      "less than 100 keV",
+      "over 1.022 MeV"
+     ],
+     "a": 0,
+     "why": "Simple scattering affects low-energy photons in the range of one to 20 kiloelectronvolts (keV)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The four types consist of two scattering and two ______ X-ray absorptions.",
+     "a": [
+      "absorbing"
+     ],
+     "sent": "The four types consist of two scattering and two absorbing X-ray absorptions.",
+     "why": "The second sentence on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe simple (Rayleigh) scattering as the slide presents it.",
+     "model": "Simple scattering affects low-energy photons in the range of one to 20 keV. These photons do not have sufficient energy to displace an electron when colliding with atoms. The oscillating electric field of an X-ray photon interacts with an atom in the tissue, which induces a force between them. This force alters the trajectory of the photon and causes scattering. it is deflected from its path and scattered with no change in momentum; minor contribution to the attenuation coefficient"
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "Compton scattering occurs with photons of energy between:",
+     "opts": [
+      "30 keV and five MeV",
+      "1 and 20 keV",
+      "less than 100 keV",
+      "over 1.022 MeV"
+     ],
+     "a": 0,
+     "why": "Compton scattering occurs when an X-ray photon with energy between 30 keV and five MeV (megaelectronvolts) collides with an electron of a tissue atom."
+    }
+   ],
+   "fill": [
+    {
+     "q": "This mechanism produces both a free electron and a scattered, lower-energy X-ray ______.",
+     "a": [
+      "photon"
+     ],
+     "sent": "This mechanism produces both a free electron and a scattered, lower-energy X-ray photon.",
+     "why": "The last sentence on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does Compton scattering produce, and over what energy range?",
+     "model": "30 keV and five MeV; produces both a free electron and a scattered, lower-energy X-ray photon"
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "The photoelectric effect affects photons with energies:",
+     "opts": [
+      "less than 100 keV",
+      "between 1 and 20 keV",
+      "over 1.022 MeV",
+      "between 30 keV and 5 MeV"
+     ],
+     "a": 0,
+     "why": "The photoelectric effect affects photons with energies less than 100 keV."
+    }
+   ],
+   "fill": [
+    {
+     "q": "This creates an ionized atom in a higher energy state, which returns to its ground state by emitting X-ray(s) with a wavelength characteristic of the atom ______.",
+     "a": [
+      "type"
+     ],
+     "sent": "This creates an ionized atom in a higher energy state, which returns to its ground state by emitting X-ray(s) with a wavelength characteristic of the atom type.",
+     "why": "The sentence about the ionized atom on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the photoelectric effect absorption as the slide explains it.",
+     "model": "The photoelectric effect allows an atom to absorb an incident photon to eject an electron and emit a new X-ray photon. The photoelectric effect affects photons with energies less than 100 keV. energy is transferred to an electron that is ejected from the atom. This creates an ionized atom in a higher energy state, which returns to its ground state by emitting X-ray(s) with a wavelength characteristic of the atom type."
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "Pair production produces two photons of:",
+     "opts": [
+      "511 keV",
+      "59.3 keV",
+      "1.022 MeV each",
+      "100 keV"
+     ],
+     "a": 0,
+     "why": "emit two 511keV photons"
+    }
+   ],
+   "fill": [
+    {
+     "q": "This mechanism affects very high-energy photons over ______.",
+     "a": [
+      "1.022MeV",
+      "1.022 MeV"
+     ],
+     "sent": "This mechanism affects very high-energy photons over 1.022MeV.",
+     "why": "The energy threshold on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Explain pair production and why it is the dominant mechanism at high energies.",
+     "model": "Pair production absorbs a high-energy photon to produce an electron-positron pair and subsequently emit two 511keV photons; affects very high-energy photons over 1.022MeV; The effect of pair production absorption grows as the photon energy increases, meaning it is the dominant mechanism at high energies."
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "For which mechanism does mu vary as Z cubed?",
+     "opts": [
+      "Photoelectric effect",
+      "Simple scatter",
+      "Compton scattering",
+      "Pair production"
+     ],
+     "a": 0,
+     "why": "The table gives Photoelectric effect ∝ Z3."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Compton scattering 0.5-5.0MeV — Slowly falls as E increases — ______",
+     "a": [
+      "Independent"
+     ],
+     "sent": "Compton scattering 0.5-5.0MeV Slowly falls as E increases Independent",
+     "why": "The last column of the Compton row on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Give the photon energy range for each of the four attenuation mechanisms, from the table.",
+     "model": "Simple scatter 1-20keV; Photoelectric effect < 100keV; Compton scattering 0.5-5.0MeV; Pair production > 1.022MeV"
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "In the formula I = I0 e^(−μx), μ is:",
+     "opts": [
+      "the linear attenuation coefficient for the photon energy",
+      "the tissue thickness",
+      "the initial intensity of the photons",
+      "the transmitted intensity"
+     ],
+     "a": 0,
+     "why": "μ is the linear attenuation coefficient for the photon energy."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The SI unit of attenuation coefficients is ______.",
+     "a": [
+      "m-1",
+      "m⁻¹"
+     ],
+     "sent": "The SI unit of attenuation coefficients is m-1.",
+     "why": "The unit given on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Write the formula on the slide and define each term.",
+     "model": "I = I0 e−μx; I0 is the initial intensity of the photons, x is the tissue thickness (distance travelled), and μ is the linear attenuation coefficient for the photon energy."
+    }
+   ]
+  }
+ },
+ "7": {
+  "2": {
+   "mcq": [
+    {
+     "q": "How long did the first generation method take to scan a slice?",
+     "opts": [
+      "5 minutes per slice",
+      "5-90 seconds per slice",
+      "0.3 seconds per slice",
+      "50-250 milliseconds"
+     ],
+     "a": 0,
+     "why": "This method took 5 minutes per slice to scan"
+    }
+   ],
+   "fill": [
+    {
+     "q": "First generation — Translate-Rotate — 1.The x-ray beam is picked-up by a single ______.",
+     "a": [
+      "detector"
+     ],
+     "sent": "1.The x-ray beam is picked-up by a single detector.",
+     "why": "Step 1 of the first generation on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the five steps of the first generation scanner and its scan time.",
+     "model": "1.The x-ray beam is picked-up by a single detector. 2.The x-ray source and detector then move together (translate) 3.The two then rotate together to image a different angle 4.This is repeated until a single slice is scanned 5.The two then move down the patient to start imaging a different slice; 5 minutes per slice"
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "How many detectors does the second generation use in a row?",
+     "opts": [
+      "up to 30 detectors",
+      "a single detector",
+      "a complete fixed ring",
+      "two detectors"
+     ],
+     "a": 0,
+     "why": "1.The x-ray beam is picked-up by a row of up to 30 detectors."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Second generation — This method took 5-90 seconds per ______",
+     "a": [
+      "slice"
+     ],
+     "sent": "This method took 5-90 seconds per slice",
+     "why": "The scan time line for the second generation."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is the difference between the first and second generation on these two slides?",
+     "model": "First generation: a single detector and 5 minutes per slice; Second generation: a row of up to 30 detectors and 5-90 seconds per slice"
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "How long does the third generation take to image a single slice?",
+     "opts": [
+      "about 0.3 seconds",
+      "5 minutes",
+      "5-90 seconds",
+      "50-250 milliseconds"
+     ],
+     "a": 0,
+     "why": "This is the most commonly used method today and takes about 0.3 seconds to image a single slice"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Alternatively, the detector array is continually moved down the patient as it rotates (______ scanning)",
+     "a": [
+      "spiral"
+     ],
+     "sent": "Alternatively, the detector array is continually moved down the patient as it rotates (spiral scanning)",
+     "why": "The alternative scanning mode on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the third generation and the two scanning modes it names.",
+     "model": "Rotate-Rotate: 1. The x-ray beam hits a row of detectors wide enough to image the whole slice 2. The two then rotate together to image a different angle 3. This is repeated until a single slice is scanned then the array is moved to a different slice (axial scanning). Alternatively, the detector array is continually moved down the patient as it rotates (spiral scanning)"
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "In the fourth generation, the detectors are:",
+     "opts": [
+      "a fixed complete ring",
+      "a single detector",
+      "a row of up to 30 detectors",
+      "underneath the patient only"
+     ],
+     "a": 0,
+     "why": "1.There is a fixed complete ring of detectors"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Fourth generation — Rotate-fixed — This is not commonly used ______.",
+     "a": [
+      "today"
+     ],
+     "sent": "This is not commonly used today.",
+     "why": "The note about the fourth generation on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the fourth generation and whether it is used today.",
+     "model": "Rotate-fixed: 1.There is a fixed complete ring of detectors 2.The x-ray source rotates around to capture a slice 3.Both then move down the patient to begin imaging a different slice; This is not commonly used today."
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "What is the scanning speed of the fifth generation?",
+     "opts": [
+      "50-250 milliseconds",
+      "0.3 seconds",
+      "5-90 seconds",
+      "5 minutes"
+     ],
+     "a": 0,
+     "why": "Fast scanning of 50-250 milliseconds."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Mainly used for certain ______ imaging.",
+     "a": [
+      "cardiac"
+     ],
+     "sent": "Mainly used for certain cardiac imaging.",
+     "why": "The last bullet on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the fifth generation scanner and what it is mainly used for.",
+     "model": "An electron beam is deflected by an electromagnetic field onto a fixed array of tungsten anode target underneath the patient.; The electromagnetic field sweeps the electron beam across the target creating hundreds of x-ray beams firing through the patient to the detector above the patient.; Fast scanning of 50-250 milliseconds.; Mainly used for certain cardiac imaging."
+    }
+   ]
+  }
  }
 };

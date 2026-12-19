@@ -31,7 +31,7 @@ const FINALS ={
    "slides": [
     {
      "n": 1,
-     "img": "Assets/inf-chain/page-1.png",
+     "img": "Assets/inf-chain/page-1.jpg",
      "audioAr": "",
      "audioEn": "",
      "titleEn": "The Chain of infection",
@@ -43,7 +43,7 @@ const FINALS ={
     },
     {
      "n": 2,
-     "img": "Assets/inf-chain/page-2.png",
+     "img": "Assets/inf-chain/page-2.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-02.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-02-en.mp3",
      "titleEn": "What the chain of infection means",
@@ -55,7 +55,7 @@ const FINALS ={
     },
     {
      "n": 3,
-     "img": "Assets/inf-chain/page-3.png",
+     "img": "Assets/inf-chain/page-3.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-03.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-03-en.mp3",
      "titleEn": "The six links in one diagram",
@@ -67,7 +67,7 @@ const FINALS ={
     },
     {
      "n": 4,
-     "img": "Assets/inf-chain/page-4.png",
+     "img": "Assets/inf-chain/page-4.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-04.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-04-en.mp3",
      "titleEn": "The pathogen (infectious agent)",
@@ -79,7 +79,7 @@ const FINALS ={
     },
     {
      "n": 5,
-     "img": "Assets/inf-chain/page-5.png",
+     "img": "Assets/inf-chain/page-5.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-05.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-05-en.mp3",
      "titleEn": "The reservoir",
@@ -91,7 +91,7 @@ const FINALS ={
     },
     {
      "n": 6,
-     "img": "Assets/inf-chain/page-6.png",
+     "img": "Assets/inf-chain/page-6.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-06.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-06-en.mp3",
      "titleEn": "Human reservoirs",
@@ -103,7 +103,7 @@ const FINALS ={
     },
     {
      "n": 7,
-     "img": "Assets/inf-chain/page-7.png",
+     "img": "Assets/inf-chain/page-7.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-07.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-07-en.mp3",
      "titleEn": "Types of carrier",
@@ -115,7 +115,7 @@ const FINALS ={
     },
     {
      "n": 8,
-     "img": "Assets/inf-chain/page-8.png",
+     "img": "Assets/inf-chain/page-8.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-08.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-08-en.mp3",
      "titleEn": "Animal & insect reservoirs",
@@ -127,7 +127,7 @@ const FINALS ={
     },
     {
      "n": 9,
-     "img": "Assets/inf-chain/page-9.png",
+     "img": "Assets/inf-chain/page-9.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-09.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-09-en.mp3",
      "titleEn": "Environmental reservoirs",
@@ -139,7 +139,7 @@ const FINALS ={
     },
     {
      "n": 10,
-     "img": "Assets/inf-chain/page-10.png",
+     "img": "Assets/inf-chain/page-10.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-10.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-10-en.mp3",
      "titleEn": "The portal of exit",
@@ -151,7 +151,7 @@ const FINALS ={
     },
     {
      "n": 11,
-     "img": "Assets/inf-chain/page-11.png",
+     "img": "Assets/inf-chain/page-11.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-11.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-11-en.mp3",
      "titleEn": "The mode of transmission — A) direct transmission",
@@ -163,7 +163,7 @@ const FINALS ={
     },
     {
      "n": 12,
-     "img": "Assets/inf-chain/page-12.png",
+     "img": "Assets/inf-chain/page-12.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-12.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-12-en.mp3",
      "titleEn": "b) Indirect transmission — the 5Fs plus airborne",
@@ -175,7 +175,7 @@ const FINALS ={
     },
     {
      "n": 13,
-     "img": "Assets/inf-chain/page-13.png",
+     "img": "Assets/inf-chain/page-13.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-13.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-13-en.mp3",
      "titleEn": "The portal of entry",
@@ -187,7 +187,7 @@ const FINALS ={
     },
     {
      "n": 14,
-     "img": "Assets/inf-chain/page-14.png",
+     "img": "Assets/inf-chain/page-14.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-14.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-14-en.mp3",
      "titleEn": "The susceptible host",
@@ -199,7 +199,7 @@ const FINALS ={
     },
     {
      "n": 15,
-     "img": "Assets/inf-chain/page-15.png",
+     "img": "Assets/inf-chain/page-15.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-15.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-15-en.mp3",
      "titleEn": "Breaking the chain of infection",
@@ -211,7 +211,7 @@ const FINALS ={
     },
     {
      "n": 16,
-     "img": "Assets/inf-chain/page-16.png",
+     "img": "Assets/inf-chain/page-16.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-16.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-16-en.mp3",
      "titleEn": "Break the chain — measures for every link",
@@ -223,7 +223,7 @@ const FINALS ={
     },
     {
      "n": 17,
-     "img": "Assets/inf-chain/page-17.png",
+     "img": "Assets/inf-chain/page-17.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-17.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-17-en.mp3",
      "titleEn": "Health care-associated infections (HCAIs)",
@@ -235,7 +235,7 @@ const FINALS ={
     },
     {
      "n": 18,
-     "img": "Assets/inf-chain/page-18.png",
+     "img": "Assets/inf-chain/page-18.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-18.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-18-en.mp3",
      "titleEn": "Where the organisms sit in a patient room",
@@ -247,7 +247,7 @@ const FINALS ={
     },
     {
      "n": 19,
-     "img": "Assets/inf-chain/page-19.png",
+     "img": "Assets/inf-chain/page-19.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-19.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-19-en.mp3",
      "titleEn": "The most common isolated microorganisms responsible of HAIs",
@@ -437,7 +437,7 @@ const FINALS ={
    "slides": [
     {
      "n": 1,
-     "img": "Assets/inf-standard/page-1.png",
+     "img": "Assets/inf-standard/page-1.jpg",
      "audioAr": "",
      "audioEn": "",
      "titleEn": "Standard Precaution",
@@ -449,7 +449,7 @@ const FINALS ={
     },
     {
      "n": 2,
-     "img": "Assets/inf-standard/page-2.png",
+     "img": "Assets/inf-standard/page-2.jpg",
      "audioAr": "Finals/lecture-02/audio/slide-02.mp3",
      "audioEn": "Finals/lecture-02/audio/slide-02-en.mp3",
      "titleEn": "What standard precautions are",
@@ -461,7 +461,7 @@ const FINALS ={
     },
     {
      "n": 3,
-     "img": "Assets/inf-standard/page-3.png",
+     "img": "Assets/inf-standard/page-3.jpg",
      "audioAr": "Finals/lecture-02/audio/slide-03.mp3",
      "audioEn": "Finals/lecture-02/audio/slide-03-en.mp3",
      "titleEn": "Components of standard precautions",
@@ -473,7 +473,7 @@ const FINALS ={
     },
     {
      "n": 4,
-     "img": "Assets/inf-standard/page-4.png",
+     "img": "Assets/inf-standard/page-4.jpg",
      "audioAr": "Finals/lecture-02/audio/slide-04.mp3",
      "audioEn": "Finals/lecture-02/audio/slide-04-en.mp3",
      "titleEn": "Hand hygiene",
@@ -485,7 +485,7 @@ const FINALS ={
     },
     {
      "n": 5,
-     "img": "Assets/inf-standard/page-5.png",
+     "img": "Assets/inf-standard/page-5.jpg",
      "audioAr": "Finals/lecture-02/audio/slide-05.mp3",
      "audioEn": "Finals/lecture-02/audio/slide-05-en.mp3",
      "titleEn": "When — the five moments of hand hygiene",
@@ -497,7 +497,7 @@ const FINALS ={
     },
     {
      "n": 6,
-     "img": "Assets/inf-standard/page-6.png",
+     "img": "Assets/inf-standard/page-6.jpg",
      "audioAr": "Finals/lecture-02/audio/slide-06.mp3",
      "audioEn": "Finals/lecture-02/audio/slide-06-en.mp3",
      "titleEn": "Hand hygiene before contact and before aseptic procedures",
@@ -509,7 +509,7 @@ const FINALS ={
     },
     {
      "n": 7,
-     "img": "Assets/inf-standard/page-7.png",
+     "img": "Assets/inf-standard/page-7.jpg",
      "audioAr": "Finals/lecture-02/audio/slide-07.mp3",
      "audioEn": "Finals/lecture-02/audio/slide-07-en.mp3",
      "titleEn": "Hand hygiene after exposure and after contact",
@@ -521,7 +521,7 @@ const FINALS ={
     },
     {
      "n": 8,
-     "img": "Assets/inf-standard/page-8.png",
+     "img": "Assets/inf-standard/page-8.jpg",
      "audioAr": "Finals/lecture-02/audio/slide-08.mp3",
      "audioEn": "Finals/lecture-02/audio/slide-08-en.mp3",
      "titleEn": "Methods of hand hygiene",
@@ -533,7 +533,7 @@ const FINALS ={
     },
     {
      "n": 9,
-     "img": "Assets/inf-standard/page-9.png",
+     "img": "Assets/inf-standard/page-9.jpg",
      "audioAr": "Finals/lecture-02/audio/slide-09.mp3",
      "audioEn": "Finals/lecture-02/audio/slide-09-en.mp3",
      "titleEn": "Respiratory hygiene in pictures",
@@ -545,7 +545,7 @@ const FINALS ={
     },
     {
      "n": 10,
-     "img": "Assets/inf-standard/page-10.png",
+     "img": "Assets/inf-standard/page-10.jpg",
      "audioAr": "Finals/lecture-02/audio/slide-10.mp3",
      "audioEn": "Finals/lecture-02/audio/slide-10-en.mp3",
      "titleEn": "Respiratory hygiene",
@@ -557,7 +557,7 @@ const FINALS ={
     },
     {
      "n": 11,
-     "img": "Assets/inf-standard/page-11.png",
+     "img": "Assets/inf-standard/page-11.jpg",
      "audioAr": "Finals/lecture-02/audio/slide-11.mp3",
      "audioEn": "Finals/lecture-02/audio/slide-11-en.mp3",
      "titleEn": "Patient placement — single patient rooms",
@@ -569,7 +569,7 @@ const FINALS ={
     },
     {
      "n": 12,
-     "img": "Assets/inf-standard/page-12.png",
+     "img": "Assets/inf-standard/page-12.jpg",
      "audioAr": "Finals/lecture-02/audio/slide-12.mp3",
      "audioEn": "Finals/lecture-02/audio/slide-12-en.mp3",
      "titleEn": "Patient placement — cohorting",
@@ -581,7 +581,7 @@ const FINALS ={
     },
     {
      "n": 13,
-     "img": "Assets/inf-standard/page-13.png",
+     "img": "Assets/inf-standard/page-13.jpg",
      "audioAr": "Finals/lecture-02/audio/slide-13.mp3",
      "audioEn": "Finals/lecture-02/audio/slide-13-en.mp3",
      "titleEn": "Personal protective equipment",
@@ -593,7 +593,7 @@ const FINALS ={
     },
     {
      "n": 14,
-     "img": "Assets/inf-standard/page-14.png",
+     "img": "Assets/inf-standard/page-14.jpg",
      "audioAr": "Finals/lecture-02/audio/slide-14.mp3",
      "audioEn": "Finals/lecture-02/audio/slide-14-en.mp3",
      "titleEn": "Aseptic technique",
@@ -605,7 +605,7 @@ const FINALS ={
     },
     {
      "n": 15,
-     "img": "Assets/inf-standard/page-15.png",
+     "img": "Assets/inf-standard/page-15.jpg",
      "audioAr": "Finals/lecture-02/audio/slide-15.mp3",
      "audioEn": "Finals/lecture-02/audio/slide-15-en.mp3",
      "titleEn": "Safe injection practice",
@@ -617,7 +617,7 @@ const FINALS ={
     },
     {
      "n": 16,
-     "img": "Assets/inf-standard/page-16.png",
+     "img": "Assets/inf-standard/page-16.jpg",
      "audioAr": "Finals/lecture-02/audio/slide-16.mp3",
      "audioEn": "Finals/lecture-02/audio/slide-16-en.mp3",
      "titleEn": "Safe injection practice — continued",
@@ -629,7 +629,7 @@ const FINALS ={
     },
     {
      "n": 17,
-     "img": "Assets/inf-standard/page-17.png",
+     "img": "Assets/inf-standard/page-17.jpg",
      "audioAr": "Finals/lecture-02/audio/slide-17.mp3",
      "audioEn": "Finals/lecture-02/audio/slide-17-en.mp3",
      "titleEn": "Needle stick and sharps injury prevention",
@@ -641,7 +641,7 @@ const FINALS ={
     },
     {
      "n": 18,
-     "img": "Assets/inf-standard/page-18.png",
+     "img": "Assets/inf-standard/page-18.jpg",
      "audioAr": "Finals/lecture-02/audio/slide-18.mp3",
      "audioEn": "Finals/lecture-02/audio/slide-18-en.mp3",
      "titleEn": "Environmental cleaning",
@@ -653,7 +653,7 @@ const FINALS ={
     },
     {
      "n": 19,
-     "img": "Assets/inf-standard/page-19.png",
+     "img": "Assets/inf-standard/page-19.jpg",
      "audioAr": "Finals/lecture-02/audio/slide-19.mp3",
      "audioEn": "Finals/lecture-02/audio/slide-19-en.mp3",
      "titleEn": "Handling of laundry and linen",
@@ -665,7 +665,7 @@ const FINALS ={
     },
     {
      "n": 20,
-     "img": "Assets/inf-standard/page-20.png",
+     "img": "Assets/inf-standard/page-20.jpg",
      "audioAr": "Finals/lecture-02/audio/slide-20.mp3",
      "audioEn": "Finals/lecture-02/audio/slide-20-en.mp3",
      "titleEn": "Waste disposal",
@@ -677,7 +677,7 @@ const FINALS ={
     },
     {
      "n": 21,
-     "img": "Assets/inf-standard/page-21.png",
+     "img": "Assets/inf-standard/page-21.jpg",
      "audioAr": "Finals/lecture-02/audio/slide-21.mp3",
      "audioEn": "Finals/lecture-02/audio/slide-21-en.mp3",
      "titleEn": "Application — bag colours and their use",
@@ -689,7 +689,7 @@ const FINALS ={
     },
     {
      "n": 22,
-     "img": "Assets/inf-standard/page-22.png",
+     "img": "Assets/inf-standard/page-22.jpg",
      "audioAr": "Finals/lecture-02/audio/slide-22.mp3",
      "audioEn": "Finals/lecture-02/audio/slide-22-en.mp3",
      "titleEn": "Decontamination and reprocessing of reusable items",
@@ -891,7 +891,7 @@ const FINALS ={
    "slides": [
     {
      "n": 1,
-     "img": "Assets/inf-transmission/page-1.png",
+     "img": "Assets/inf-transmission/page-1.jpg",
      "audioAr": "",
      "audioEn": "",
      "titleEn": "Transmission-based precautions",
@@ -903,7 +903,7 @@ const FINALS ={
     },
     {
      "n": 2,
-     "img": "Assets/inf-transmission/page-2.png",
+     "img": "Assets/inf-transmission/page-2.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-02.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-02-en.mp3",
      "titleEn": "Definition",
@@ -915,7 +915,7 @@ const FINALS ={
     },
     {
      "n": 3,
-     "img": "Assets/inf-transmission/page-3.png",
+     "img": "Assets/inf-transmission/page-3.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-03.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-03-en.mp3",
      "titleEn": "The three types",
@@ -927,7 +927,7 @@ const FINALS ={
     },
     {
      "n": 4,
-     "img": "Assets/inf-transmission/page-4.png",
+     "img": "Assets/inf-transmission/page-4.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-04.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-04-en.mp3",
      "titleEn": "Contact precautions",
@@ -939,7 +939,7 @@ const FINALS ={
     },
     {
      "n": 5,
-     "img": "Assets/inf-transmission/page-5.png",
+     "img": "Assets/inf-transmission/page-5.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-05.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-05-en.mp3",
      "titleEn": "Contact precautions — patient placement",
@@ -951,7 +951,7 @@ const FINALS ={
     },
     {
      "n": 6,
-     "img": "Assets/inf-transmission/page-6.png",
+     "img": "Assets/inf-transmission/page-6.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-06.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-06-en.mp3",
      "titleEn": "Contact precautions — PPE",
@@ -963,7 +963,7 @@ const FINALS ={
     },
     {
      "n": 7,
-     "img": "Assets/inf-transmission/page-7.png",
+     "img": "Assets/inf-transmission/page-7.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-07.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-07-en.mp3",
      "titleEn": "Contact precautions — donning and doffing in pictures",
@@ -975,7 +975,7 @@ const FINALS ={
     },
     {
      "n": 8,
-     "img": "Assets/inf-transmission/page-8.png",
+     "img": "Assets/inf-transmission/page-8.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-08.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-08-en.mp3",
      "titleEn": "Contact precautions — patient-care equipment",
@@ -987,7 +987,7 @@ const FINALS ={
     },
     {
      "n": 9,
-     "img": "Assets/inf-transmission/page-9.png",
+     "img": "Assets/inf-transmission/page-9.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-09.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-09-en.mp3",
      "titleEn": "Contact precautions — transport and movement",
@@ -999,7 +999,7 @@ const FINALS ={
     },
     {
      "n": 10,
-     "img": "Assets/inf-transmission/page-10.png",
+     "img": "Assets/inf-transmission/page-10.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-10.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-10-en.mp3",
      "titleEn": "Contact precautions — cleaning and disinfection of the room",
@@ -1011,7 +1011,7 @@ const FINALS ={
     },
     {
      "n": 11,
-     "img": "Assets/inf-transmission/page-11.png",
+     "img": "Assets/inf-transmission/page-11.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-11.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-11-en.mp3",
      "titleEn": "Airborne precautions",
@@ -1023,7 +1023,7 @@ const FINALS ={
     },
     {
      "n": 12,
-     "img": "Assets/inf-transmission/page-12.png",
+     "img": "Assets/inf-transmission/page-12.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-12.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-12-en.mp3",
      "titleEn": "Airborne precautions — patient placement",
@@ -1035,7 +1035,7 @@ const FINALS ={
     },
     {
      "n": 13,
-     "img": "Assets/inf-transmission/page-13.png",
+     "img": "Assets/inf-transmission/page-13.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-13.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-13-en.mp3",
      "titleEn": "Airborne infection isolation rooms — positive vs negative pressure",
@@ -1047,7 +1047,7 @@ const FINALS ={
     },
     {
      "n": 14,
-     "img": "Assets/inf-transmission/page-14.png",
+     "img": "Assets/inf-transmission/page-14.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-14.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-14-en.mp3",
      "titleEn": "Airborne precautions — PPE",
@@ -1059,7 +1059,7 @@ const FINALS ={
     },
     {
      "n": 15,
-     "img": "Assets/inf-transmission/page-15.png",
+     "img": "Assets/inf-transmission/page-15.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-15.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-15-en.mp3",
      "titleEn": "How to properly wear an N95 respirator",
@@ -1071,7 +1071,7 @@ const FINALS ={
     },
     {
      "n": 16,
-     "img": "Assets/inf-transmission/page-16.png",
+     "img": "Assets/inf-transmission/page-16.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-16.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-16-en.mp3",
      "titleEn": "Airborne precautions — donning and doffing in pictures",
@@ -1083,7 +1083,7 @@ const FINALS ={
     },
     {
      "n": 17,
-     "img": "Assets/inf-transmission/page-17.png",
+     "img": "Assets/inf-transmission/page-17.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-17.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-17-en.mp3",
      "titleEn": "Airborne precautions — transport and movement",
@@ -1095,7 +1095,7 @@ const FINALS ={
     },
     {
      "n": 18,
-     "img": "Assets/inf-transmission/page-18.png",
+     "img": "Assets/inf-transmission/page-18.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-18.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-18-en.mp3",
      "titleEn": "Airborne precautions — cleaning and disinfection of the room",
@@ -1107,7 +1107,7 @@ const FINALS ={
     },
     {
      "n": 19,
-     "img": "Assets/inf-transmission/page-19.png",
+     "img": "Assets/inf-transmission/page-19.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-19.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-19-en.mp3",
      "titleEn": "Droplet precautions",
@@ -1119,7 +1119,7 @@ const FINALS ={
     },
     {
      "n": 20,
-     "img": "Assets/inf-transmission/page-20.png",
+     "img": "Assets/inf-transmission/page-20.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-20.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-20-en.mp3",
      "titleEn": "Droplet precautions — patient placement",
@@ -1131,7 +1131,7 @@ const FINALS ={
     },
     {
      "n": 21,
-     "img": "Assets/inf-transmission/page-21.png",
+     "img": "Assets/inf-transmission/page-21.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-21.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-21-en.mp3",
      "titleEn": "Droplet precautions — PPE",
@@ -1143,7 +1143,7 @@ const FINALS ={
     },
     {
      "n": 22,
-     "img": "Assets/inf-transmission/page-22.png",
+     "img": "Assets/inf-transmission/page-22.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-22.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-22-en.mp3",
      "titleEn": "Droplet precautions — donning and doffing in pictures",
@@ -1155,7 +1155,7 @@ const FINALS ={
     },
     {
      "n": 23,
-     "img": "Assets/inf-transmission/page-23.png",
+     "img": "Assets/inf-transmission/page-23.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-23.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-23-en.mp3",
      "titleEn": "Droplet precautions — transport and movement",
@@ -1167,7 +1167,7 @@ const FINALS ={
     },
     {
      "n": 24,
-     "img": "Assets/inf-transmission/page-24.png",
+     "img": "Assets/inf-transmission/page-24.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-24.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-24-en.mp3",
      "titleEn": "Droplet precautions — cleaning and disinfection of the room",
@@ -1179,7 +1179,7 @@ const FINALS ={
     },
     {
      "n": 25,
-     "img": "Assets/inf-transmission/page-25.png",
+     "img": "Assets/inf-transmission/page-25.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-25.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-25-en.mp3",
      "titleEn": "Radiology — imaging a patient on transmission-based precautions",
@@ -1191,7 +1191,7 @@ const FINALS ={
     },
     {
      "n": 26,
-     "img": "Assets/inf-transmission/page-26.png",
+     "img": "Assets/inf-transmission/page-26.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-26.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-26-en.mp3",
      "titleEn": "Optometry",
@@ -1203,7 +1203,7 @@ const FINALS ={
     },
     {
      "n": 27,
-     "img": "Assets/inf-transmission/page-27.png",
+     "img": "Assets/inf-transmission/page-27.jpg",
      "audioAr": "Finals/lecture-03/audio/slide-27.mp3",
      "audioEn": "Finals/lecture-03/audio/slide-27-en.mp3",
      "titleEn": "Sources",
@@ -1215,7 +1215,7 @@ const FINALS ={
     },
     {
      "n": 28,
-     "img": "Assets/inf-transmission/page-28.png",
+     "img": "Assets/inf-transmission/page-28.jpg",
      "audioAr": "",
      "audioEn": "",
      "titleEn": "Any questions?",
@@ -1429,7 +1429,7 @@ const FINALS ={
    "slides": [
     {
      "n": 1,
-     "img": "Assets/inf-waste/page-1.png",
+     "img": "Assets/inf-waste/page-1.jpg",
      "audioAr": "",
      "audioEn": "",
      "titleEn": "Medical waste management",
@@ -1441,7 +1441,7 @@ const FINALS ={
     },
     {
      "n": 2,
-     "img": "Assets/inf-waste/page-2.png",
+     "img": "Assets/inf-waste/page-2.jpg",
      "audioAr": "Finals/lecture-04/audio/slide-02.mp3",
      "audioEn": "Finals/lecture-04/audio/slide-02-en.mp3",
      "titleEn": "Types of medical waste",
@@ -1453,7 +1453,7 @@ const FINALS ={
     },
     {
      "n": 3,
-     "img": "Assets/inf-waste/page-3.png",
+     "img": "Assets/inf-waste/page-3.jpg",
      "audioAr": "Finals/lecture-04/audio/slide-03.mp3",
      "audioEn": "Finals/lecture-04/audio/slide-03-en.mp3",
      "titleEn": "Associated diseases",
@@ -1465,7 +1465,7 @@ const FINALS ={
     },
     {
      "n": 4,
-     "img": "Assets/inf-waste/page-4.png",
+     "img": "Assets/inf-waste/page-4.jpg",
      "audioAr": "Finals/lecture-04/audio/slide-04.mp3",
      "audioEn": "Finals/lecture-04/audio/slide-04-en.mp3",
      "titleEn": "Radioactive wastes",
@@ -1477,7 +1477,7 @@ const FINALS ={
     },
     {
      "n": 5,
-     "img": "Assets/inf-waste/page-5.png",
+     "img": "Assets/inf-waste/page-5.jpg",
      "audioAr": "Finals/lecture-04/audio/slide-05.mp3",
      "audioEn": "Finals/lecture-04/audio/slide-05-en.mp3",
      "titleEn": "Health risks of radioactive waste",
@@ -1489,7 +1489,7 @@ const FINALS ={
     },
     {
      "n": 6,
-     "img": "Assets/inf-waste/page-6.png",
+     "img": "Assets/inf-waste/page-6.jpg",
      "audioAr": "",
      "audioEn": "",
      "titleEn": "Medical waste management plan",
@@ -1501,7 +1501,7 @@ const FINALS ={
     },
     {
      "n": 7,
-     "img": "Assets/inf-waste/page-7.png",
+     "img": "Assets/inf-waste/page-7.jpg",
      "audioAr": "Finals/lecture-04/audio/slide-07.mp3",
      "audioEn": "Finals/lecture-04/audio/slide-07-en.mp3",
      "titleEn": "Separation / sorting",
@@ -1513,7 +1513,7 @@ const FINALS ={
     },
     {
      "n": 8,
-     "img": "Assets/inf-waste/page-8.png",
+     "img": "Assets/inf-waste/page-8.jpg",
      "audioAr": "Finals/lecture-04/audio/slide-08.mp3",
      "audioEn": "Finals/lecture-04/audio/slide-08-en.mp3",
      "titleEn": "Waste segregation in practice",
@@ -1525,7 +1525,7 @@ const FINALS ={
     },
     {
      "n": 9,
-     "img": "Assets/inf-waste/page-9.png",
+     "img": "Assets/inf-waste/page-9.jpg",
      "audioAr": "Finals/lecture-04/audio/slide-09.mp3",
      "audioEn": "Finals/lecture-04/audio/slide-09-en.mp3",
      "titleEn": "Separation of radioactive waste",
@@ -1537,7 +1537,7 @@ const FINALS ={
     },
     {
      "n": 10,
-     "img": "Assets/inf-waste/page-10.png",
+     "img": "Assets/inf-waste/page-10.jpg",
      "audioAr": "Finals/lecture-04/audio/slide-10.mp3",
      "audioEn": "Finals/lecture-04/audio/slide-10-en.mp3",
      "titleEn": "Containers and labelling",
@@ -1549,7 +1549,7 @@ const FINALS ={
     },
     {
      "n": 11,
-     "img": "Assets/inf-waste/page-11.png",
+     "img": "Assets/inf-waste/page-11.jpg",
      "audioAr": "Finals/lecture-04/audio/slide-11.mp3",
      "audioEn": "Finals/lecture-04/audio/slide-11-en.mp3",
      "titleEn": "Handling",
@@ -1561,7 +1561,7 @@ const FINALS ={
     },
     {
      "n": 12,
-     "img": "Assets/inf-waste/page-12.png",
+     "img": "Assets/inf-waste/page-12.jpg",
      "audioAr": "Finals/lecture-04/audio/slide-12.mp3",
      "audioEn": "Finals/lecture-04/audio/slide-12-en.mp3",
      "titleEn": "Transport of medical waste",
@@ -1573,7 +1573,7 @@ const FINALS ={
     },
     {
      "n": 13,
-     "img": "Assets/inf-waste/page-13.png",
+     "img": "Assets/inf-waste/page-13.jpg",
      "audioAr": "Finals/lecture-04/audio/slide-13.mp3",
      "audioEn": "Finals/lecture-04/audio/slide-13-en.mp3",
      "titleEn": "Interim storage",
@@ -1585,7 +1585,7 @@ const FINALS ={
     },
     {
      "n": 14,
-     "img": "Assets/inf-waste/page-14.png",
+     "img": "Assets/inf-waste/page-14.jpg",
      "audioAr": "Finals/lecture-04/audio/slide-14.mp3",
      "audioEn": "Finals/lecture-04/audio/slide-14-en.mp3",
      "titleEn": "The waste storage room",
@@ -1597,7 +1597,7 @@ const FINALS ={
     },
     {
      "n": 15,
-     "img": "Assets/inf-waste/page-15.png",
+     "img": "Assets/inf-waste/page-15.jpg",
      "audioAr": "Finals/lecture-04/audio/slide-15.mp3",
      "audioEn": "Finals/lecture-04/audio/slide-15-en.mp3",
      "titleEn": "Treatment and disposal",
@@ -1609,7 +1609,7 @@ const FINALS ={
     },
     {
      "n": 16,
-     "img": "Assets/inf-waste/page-16.png",
+     "img": "Assets/inf-waste/page-16.jpg",
      "audioAr": "Finals/lecture-04/audio/slide-16.mp3",
      "audioEn": "Finals/lecture-04/audio/slide-16-en.mp3",
      "titleEn": "Incineration",
@@ -1621,7 +1621,7 @@ const FINALS ={
     },
     {
      "n": 17,
-     "img": "Assets/inf-waste/page-17.png",
+     "img": "Assets/inf-waste/page-17.jpg",
      "audioAr": "Finals/lecture-04/audio/slide-17.mp3",
      "audioEn": "Finals/lecture-04/audio/slide-17-en.mp3",
      "titleEn": "Chemical disinfection",
@@ -1633,7 +1633,7 @@ const FINALS ={
     },
     {
      "n": 18,
-     "img": "Assets/inf-waste/page-18.png",
+     "img": "Assets/inf-waste/page-18.jpg",
      "audioAr": "Finals/lecture-04/audio/slide-18.mp3",
      "audioEn": "Finals/lecture-04/audio/slide-18-en.mp3",
      "titleEn": "Thermal treatment — autoclave",
@@ -1645,7 +1645,7 @@ const FINALS ={
     },
     {
      "n": 19,
-     "img": "Assets/inf-waste/page-19.png",
+     "img": "Assets/inf-waste/page-19.jpg",
      "audioAr": "Finals/lecture-04/audio/slide-19.mp3",
      "audioEn": "Finals/lecture-04/audio/slide-19-en.mp3",
      "titleEn": "Land disposal",
@@ -1657,7 +1657,7 @@ const FINALS ={
     },
     {
      "n": 20,
-     "img": "Assets/inf-waste/page-20.png",
+     "img": "Assets/inf-waste/page-20.jpg",
      "audioAr": "Finals/lecture-04/audio/slide-20.mp3",
      "audioEn": "Finals/lecture-04/audio/slide-20-en.mp3",
      "titleEn": "Decay in storage",
@@ -1669,7 +1669,7 @@ const FINALS ={
     },
     {
      "n": 21,
-     "img": "Assets/inf-waste/page-21.png",
+     "img": "Assets/inf-waste/page-21.jpg",
      "audioAr": "",
      "audioEn": "",
      "titleEn": "Steralization & disinfection",
@@ -1681,7 +1681,7 @@ const FINALS ={
     },
     {
      "n": 22,
-     "img": "Assets/inf-waste/page-22.png",
+     "img": "Assets/inf-waste/page-22.jpg",
      "audioAr": "Finals/lecture-04/audio/slide-22.mp3",
      "audioEn": "Finals/lecture-04/audio/slide-22-en.mp3",
      "titleEn": "Definitions",
@@ -1693,7 +1693,7 @@ const FINALS ={
     },
     {
      "n": 23,
-     "img": "Assets/inf-waste/page-23.png",
+     "img": "Assets/inf-waste/page-23.jpg",
      "audioAr": "",
      "audioEn": "",
      "titleEn": "Levels of disinfection",
@@ -1705,7 +1705,7 @@ const FINALS ={
     },
     {
      "n": 24,
-     "img": "Assets/inf-waste/page-24.png",
+     "img": "Assets/inf-waste/page-24.jpg",
      "audioAr": "Finals/lecture-04/audio/slide-24.mp3",
      "audioEn": "Finals/lecture-04/audio/slide-24-en.mp3",
      "titleEn": "High-level disinfection",
@@ -1717,7 +1717,7 @@ const FINALS ={
     },
     {
      "n": 25,
-     "img": "Assets/inf-waste/page-25.png",
+     "img": "Assets/inf-waste/page-25.jpg",
      "audioAr": "Finals/lecture-04/audio/slide-25.mp3",
      "audioEn": "Finals/lecture-04/audio/slide-25-en.mp3",
      "titleEn": "Intermediate disinfection",
@@ -1729,7 +1729,7 @@ const FINALS ={
     },
     {
      "n": 26,
-     "img": "Assets/inf-waste/page-26.png",
+     "img": "Assets/inf-waste/page-26.jpg",
      "audioAr": "Finals/lecture-04/audio/slide-26.mp3",
      "audioEn": "Finals/lecture-04/audio/slide-26-en.mp3",
      "titleEn": "Low disinfection",
@@ -1741,7 +1741,7 @@ const FINALS ={
     },
     {
      "n": 27,
-     "img": "Assets/inf-waste/page-27.png",
+     "img": "Assets/inf-waste/page-27.jpg",
      "audioAr": "Finals/lecture-04/audio/slide-27.mp3",
      "audioEn": "Finals/lecture-04/audio/slide-27-en.mp3",
      "titleEn": "What each level of disinfection eliminates",
@@ -1753,7 +1753,7 @@ const FINALS ={
     },
     {
      "n": 28,
-     "img": "Assets/inf-waste/page-28.png",
+     "img": "Assets/inf-waste/page-28.jpg",
      "audioAr": "",
      "audioEn": "",
      "titleEn": "Spaudling classification",
@@ -1765,7 +1765,7 @@ const FINALS ={
     },
     {
      "n": 29,
-     "img": "Assets/inf-waste/page-29.png",
+     "img": "Assets/inf-waste/page-29.jpg",
      "audioAr": "Finals/lecture-04/audio/slide-29.mp3",
      "audioEn": "Finals/lecture-04/audio/slide-29-en.mp3",
      "titleEn": "The Spaulding classification",
@@ -1777,7 +1777,7 @@ const FINALS ={
     },
     {
      "n": 30,
-     "img": "Assets/inf-waste/page-30.png",
+     "img": "Assets/inf-waste/page-30.jpg",
      "audioAr": "Finals/lecture-04/audio/slide-30.mp3",
      "audioEn": "Finals/lecture-04/audio/slide-30-en.mp3",
      "titleEn": "Critical items — radiology examples",
@@ -1789,7 +1789,7 @@ const FINALS ={
     },
     {
      "n": 31,
-     "img": "Assets/inf-waste/page-31.png",
+     "img": "Assets/inf-waste/page-31.jpg",
      "audioAr": "Finals/lecture-04/audio/slide-31.mp3",
      "audioEn": "Finals/lecture-04/audio/slide-31-en.mp3",
      "titleEn": "Semi-critical items — radiology examples",
@@ -1801,7 +1801,7 @@ const FINALS ={
     },
     {
      "n": 32,
-     "img": "Assets/inf-waste/page-32.png",
+     "img": "Assets/inf-waste/page-32.jpg",
      "audioAr": "Finals/lecture-04/audio/slide-32.mp3",
      "audioEn": "Finals/lecture-04/audio/slide-32-en.mp3",
      "titleEn": "Non-critical items — radiology examples",
@@ -2651,7 +2651,7 @@ const FINALS ={
    "slides": [
     {
      "n": 1,
-     "img": "Assets/inf-technologist/page-01.png",
+     "img": "Assets/inf-technologist/page-01.jpg",
      "audioAr": "",
      "audioEn": "",
      "titleEn": "Role of Radiologic Technologist in Infection Control",
@@ -2663,7 +2663,7 @@ const FINALS ={
     },
     {
      "n": 2,
-     "img": "Assets/inf-technologist/page-02.png",
+     "img": "Assets/inf-technologist/page-02.jpg",
      "audioAr": "Finals/lecture-06/audio/slide-02.mp3",
      "audioEn": "Finals/lecture-06/audio/slide-02-en.mp3",
      "titleEn": "Introduction",
@@ -2675,7 +2675,7 @@ const FINALS ={
     },
     {
      "n": 3,
-     "img": "Assets/inf-technologist/page-03.png",
+     "img": "Assets/inf-technologist/page-03.jpg",
      "audioAr": "Finals/lecture-06/audio/slide-03.mp3",
      "audioEn": "Finals/lecture-06/audio/slide-03-en.mp3",
      "titleEn": "Patient assessment and screening",
@@ -2687,7 +2687,7 @@ const FINALS ={
     },
     {
      "n": 4,
-     "img": "Assets/inf-technologist/page-04.png",
+     "img": "Assets/inf-technologist/page-04.jpg",
      "audioAr": "Finals/lecture-06/audio/slide-04.mp3",
      "audioEn": "Finals/lecture-06/audio/slide-04-en.mp3",
      "titleEn": "Adhering to infection control protocols",
@@ -2699,7 +2699,7 @@ const FINALS ={
     },
     {
      "n": 5,
-     "img": "Assets/inf-technologist/page-05.png",
+     "img": "Assets/inf-technologist/page-05.jpg",
      "audioAr": "Finals/lecture-06/audio/slide-05.mp3",
      "audioEn": "Finals/lecture-06/audio/slide-05-en.mp3",
      "titleEn": "CT scan — precautions and key practices",
@@ -2711,7 +2711,7 @@ const FINALS ={
     },
     {
      "n": 6,
-     "img": "Assets/inf-technologist/page-06.png",
+     "img": "Assets/inf-technologist/page-06.jpg",
      "audioAr": "Finals/lecture-06/audio/slide-06.mp3",
      "audioEn": "Finals/lecture-06/audio/slide-06-en.mp3",
      "titleEn": "MRI — precautions and practices",
@@ -2723,7 +2723,7 @@ const FINALS ={
     },
     {
      "n": 7,
-     "img": "Assets/inf-technologist/page-07.png",
+     "img": "Assets/inf-technologist/page-07.jpg",
      "audioAr": "Finals/lecture-06/audio/slide-07.mp3",
      "audioEn": "Finals/lecture-06/audio/slide-07-en.mp3",
      "titleEn": "Portable X-ray — precautions and practices",
@@ -2735,7 +2735,7 @@ const FINALS ={
     },
     {
      "n": 8,
-     "img": "Assets/inf-technologist/page-08.png",
+     "img": "Assets/inf-technologist/page-08.jpg",
      "audioAr": "Finals/lecture-06/audio/slide-08.mp3",
      "audioEn": "Finals/lecture-06/audio/slide-08-en.mp3",
      "titleEn": "Equipment and environmental hygiene",
@@ -2747,7 +2747,7 @@ const FINALS ={
     },
     {
      "n": 9,
-     "img": "Assets/inf-technologist/page-09.png",
+     "img": "Assets/inf-technologist/page-09.jpg",
      "audioAr": "Finals/lecture-06/audio/slide-09.mp3",
      "audioEn": "Finals/lecture-06/audio/slide-09-en.mp3",
      "titleEn": "Use of personal protective equipment (PPE)",
@@ -2759,7 +2759,7 @@ const FINALS ={
     },
     {
      "n": 10,
-     "img": "Assets/inf-technologist/page-10.png",
+     "img": "Assets/inf-technologist/page-10.jpg",
      "audioAr": "Finals/lecture-06/audio/slide-10.mp3",
      "audioEn": "Finals/lecture-06/audio/slide-10-en.mp3",
      "titleEn": "Education and training",
@@ -2771,7 +2771,7 @@ const FINALS ={
     },
     {
      "n": 11,
-     "img": "Assets/inf-technologist/page-11.png",
+     "img": "Assets/inf-technologist/page-11.jpg",
      "audioAr": "Finals/lecture-06/audio/slide-11.mp3",
      "audioEn": "Finals/lecture-06/audio/slide-11-en.mp3",
      "titleEn": "Monitoring and reporting",
@@ -2783,7 +2783,7 @@ const FINALS ={
     },
     {
      "n": 12,
-     "img": "Assets/inf-technologist/page-12.png",
+     "img": "Assets/inf-technologist/page-12.jpg",
      "audioAr": "Finals/lecture-06/audio/slide-12.mp3",
      "audioEn": "Finals/lecture-06/audio/slide-12-en.mp3",
      "titleEn": "Safe practices in interventional procedures",
@@ -2795,7 +2795,7 @@ const FINALS ={
     },
     {
      "n": 13,
-     "img": "Assets/inf-technologist/page-13.png",
+     "img": "Assets/inf-technologist/page-13.jpg",
      "audioAr": "Finals/lecture-06/audio/slide-13.mp3",
      "audioEn": "Finals/lecture-06/audio/slide-13-en.mp3",
      "titleEn": "Conclusion",

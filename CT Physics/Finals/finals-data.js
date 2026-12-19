@@ -33,7 +33,7 @@ const FINALS ={
    "slides": [
     {
      "n": 1,
-     "img": "Assets/ct-physics/page-01.png",
+     "img": "Assets/ct-physics/page-01.jpg",
      "audioAr": "",
      "audioEn": "",
      "titleEn": "Basic Principles of Computed Tomography Physics",
@@ -45,7 +45,7 @@ const FINALS ={
     },
     {
      "n": 2,
-     "img": "Assets/ct-physics/page-02.png",
+     "img": "Assets/ct-physics/page-02.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-02.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-02-en.mp3",
      "titleEn": "Conventional radiography and CT",
@@ -57,7 +57,7 @@ const FINALS ={
     },
     {
      "n": 3,
-     "img": "Assets/ct-physics/page-03.png",
+     "img": "Assets/ct-physics/page-03.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-03.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-03-en.mp3",
      "titleEn": "Introduction: what CT stands for",
@@ -69,7 +69,7 @@ const FINALS ={
     },
     {
      "n": 4,
-     "img": "Assets/ct-physics/page-04.png",
+     "img": "Assets/ct-physics/page-04.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-04.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-04-en.mp3",
      "titleEn": "CT acquisition system components",
@@ -81,7 +81,7 @@ const FINALS ={
     },
     {
      "n": 5,
-     "img": "Assets/ct-physics/page-05.png",
+     "img": "Assets/ct-physics/page-05.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-05.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-05-en.mp3",
      "titleEn": "CT gantry internal view",
@@ -93,7 +93,7 @@ const FINALS ={
     },
     {
      "n": 6,
-     "img": "Assets/ct-physics/page-06.png",
+     "img": "Assets/ct-physics/page-06.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-06.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-06-en.mp3",
      "titleEn": "Principle of work",
@@ -105,7 +105,7 @@ const FINALS ={
     },
     {
      "n": 7,
-     "img": "Assets/ct-physics/page-07.png",
+     "img": "Assets/ct-physics/page-07.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-07.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-07-en.mp3",
      "titleEn": "Generation of X-rays",
@@ -117,7 +117,7 @@ const FINALS ={
     },
     {
      "n": 8,
-     "img": "Assets/ct-physics/page-08.png",
+     "img": "Assets/ct-physics/page-08.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-08.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-08-en.mp3",
      "titleEn": "Why beryllium windows",
@@ -129,7 +129,7 @@ const FINALS ={
     },
     {
      "n": 9,
-     "img": "Assets/ct-physics/page-09.png",
+     "img": "Assets/ct-physics/page-09.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-09.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-09-en.mp3",
      "titleEn": "Cathode filament and anode",
@@ -141,7 +141,7 @@ const FINALS ={
     },
     {
      "n": 10,
-     "img": "Assets/ct-physics/page-10.png",
+     "img": "Assets/ct-physics/page-10.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-10.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-10-en.mp3",
      "titleEn": "X-ray generator (X-ray production)",
@@ -153,7 +153,7 @@ const FINALS ={
     },
     {
      "n": 11,
-     "img": "Assets/ct-physics/page-11.png",
+     "img": "Assets/ct-physics/page-11.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-11.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-11-en.mp3",
      "titleEn": "Tube elements and x-ray production at the anode",
@@ -165,7 +165,7 @@ const FINALS ={
     },
     {
      "n": 12,
-     "img": "Assets/ct-physics/page-12.png",
+     "img": "Assets/ct-physics/page-12.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-12.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-12-en.mp3",
      "titleEn": "Interactions at the anode and characteristic radiation",
@@ -177,7 +177,7 @@ const FINALS ={
     },
     {
      "n": 13,
-     "img": "Assets/ct-physics/page-13.png",
+     "img": "Assets/ct-physics/page-13.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-13.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-13-en.mp3",
      "titleEn": "Bremsstrahlung and the cathode assembly",
@@ -189,7 +189,7 @@ const FINALS ={
     },
     {
      "n": 14,
-     "img": "Assets/ct-physics/page-14.png",
+     "img": "Assets/ct-physics/page-14.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-14.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-14-en.mp3",
      "titleEn": "Cathode assembly and anode assembly",
@@ -201,7 +201,7 @@ const FINALS ={
     },
     {
      "n": 15,
-     "img": "Assets/ct-physics/page-15.png",
+     "img": "Assets/ct-physics/page-15.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-15.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-15-en.mp3",
      "titleEn": "Properties and characteristics of X-rays",
@@ -213,7 +213,7 @@ const FINALS ={
     },
     {
      "n": 16,
-     "img": "Assets/ct-physics/page-16.png",
+     "img": "Assets/ct-physics/page-16.jpg",
      "audioAr": "",
      "audioEn": "",
      "titleEn": "Basic Principles of Computed Tomography Physics",
@@ -225,7 +225,7 @@ const FINALS ={
     },
     {
      "n": 17,
-     "img": "Assets/ct-physics/page-17.png",
+     "img": "Assets/ct-physics/page-17.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-17.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-17-en.mp3",
      "titleEn": "Detection of X-rays",
@@ -237,7 +237,7 @@ const FINALS ={
     },
     {
      "n": 18,
-     "img": "Assets/ct-physics/page-18.png",
+     "img": "Assets/ct-physics/page-18.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-18.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-18-en.mp3",
      "titleEn": "Why X- and gamma radiations are useful for medical imaging",
@@ -249,7 +249,7 @@ const FINALS ={
     },
     {
      "n": 19,
-     "img": "Assets/ct-physics/page-19.png",
+     "img": "Assets/ct-physics/page-19.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-19.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-19-en.mp3",
      "titleEn": "Factors that affect the penetration of radiation",
@@ -261,7 +261,7 @@ const FINALS ={
     },
     {
      "n": 20,
-     "img": "Assets/ct-physics/page-20.png",
+     "img": "Assets/ct-physics/page-20.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-20.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-20-en.mp3",
      "titleEn": "Important notes on photon energy",
@@ -273,7 +273,7 @@ const FINALS ={
     },
     {
      "n": 21,
-     "img": "Assets/ct-physics/page-21.png",
+     "img": "Assets/ct-physics/page-21.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-21.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-21-en.mp3",
      "titleEn": "Photon range",
@@ -285,7 +285,7 @@ const FINALS ={
     },
     {
      "n": 22,
-     "img": "Assets/ct-physics/page-22.png",
+     "img": "Assets/ct-physics/page-22.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-22.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-22-en.mp3",
      "titleEn": "Penetration is exponential",
@@ -297,7 +297,7 @@ const FINALS ={
     },
     {
      "n": 23,
-     "img": "Assets/ct-physics/page-23.png",
+     "img": "Assets/ct-physics/page-23.jpg",
      "audioAr": "Finals/lecture-01/audio/slide-23.mp3",
      "audioEn": "Finals/lecture-01/audio/slide-23-en.mp3",
      "titleEn": "Average range and attenuation coefficient",
@@ -435,6 +435,382 @@ const FINALS ={
    "label": "1",
    "kickerEn": "Lecture 1",
    "kickerAr": "المحاضرة ١"
+  },
+  {
+   "n": 6,
+   "status": "soon",
+   "titleAr": "المحاضرة ٦ — امتصاص الأشعة السينية",
+   "titleEn": "Lecture 6 — Absorption of X-rays",
+   "source": "Lect_6_19.11.2025.pptx",
+   "rangeAr": "٨ سلايدات",
+   "rangeEn": "8 slides",
+   "summaryAr": "المحاضرة دي عن امتصاص الأشعة: إن الأنسجة مش شفافة تماماً للأشعة، وإن الامتصاص (attenuation) بمعدلات مختلفة هو اللي بيعمل الصورة والـ contrast. وفيه أربع ميكانيزمات للـ attenuation: اتنين scattering واتنين absorption. الـ Simple (Rayleigh) scattering بيأثر على فوتونات 1-20 keV وبينحرف بدون تغير في الـ momentum وبيدّي مساهمة صغيرة. الـ Compton scattering بين 30 keV و 5 MeV وبيطرد إلكترون وينتج فوتون أقل طاقة وإلكترون حر. الـ Photoelectric effect أقل من 100 keV وبيمتص الفوتون ويطرد إلكترون ويطلع أشعة characteristic. والـ Pair production فوق 1.022 MeV وبينتج electron-positron pair و two 511 keV photons. وفي الآخر جدول بيقارن المدى وعلاقة µ بالطاقة وبالـ Z، وقانون I = I₀ e^(−µx) ووحدة µ هي m⁻¹.",
+   "summaryEn": "This lecture covers absorption of x-rays: tissues are not completely transparent, and absorption at different rates is what produces the image and its contrast. There are four mechanisms of attenuation, two scattering and two absorbing. Simple (Rayleigh) scattering affects photons of 1 to 20 keV, deflects them with no change in momentum and makes only a minor contribution. Compton scattering runs between 30 keV and 5 MeV, ejects an electron and produces a lower-energy photon and a free electron. The photoelectric effect is under 100 keV, absorbs the photon, ejects an electron and emits characteristic x-rays. Pair production is above 1.022 MeV and produces an electron-positron pair and two 511 keV photons. The lecture ends with a table comparing energy range and how mu varies with E and Z, and the formula I equals I zero e to the minus mu x, with mu in m to the minus one.",
+   "objectivesAr": [
+    "يشرح ليه الامتصاص مهم في تكوين الصورة والـ contrast.",
+    "يعدّد الأربع ميكانيزمات ومدى الطاقة لكل واحدة.",
+    "يفرّق بين الـ scattering والـ absorption في كل ميكانيزم.",
+    "يستخدم قانون I = I₀ e^(−µx) ويعرف معنى µ ووحدتها."
+   ],
+   "objectivesEn": [
+    "Explain why absorption matters for image formation and contrast.",
+    "List the four mechanisms and the energy range of each.",
+    "Distinguish scattering from absorption in each mechanism.",
+    "Use I = I0 e−μx and know what μ is and its unit."
+   ],
+   "slides": [
+    {
+     "n": 1,
+     "img": "Assets/ct-absorption/page-1.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Basic Principles of Computed Tomography Physics",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 2,
+     "img": "Assets/ct-absorption/page-2.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Absorption of X-rays",
+     "captionAr": "السلايد دي بتشرح إن الـ X-rays رغم إنها بتعدي في أنسجة كتير، إلا إن الأغلبية مش شفافة تماماً ليها. Most tissues are translucent to these wavelengths، وكل نسيج له different degrees of opacity. وزي ما Wilhelm Conrad Röntgen ورّى، الخاصية الأساسية للـ X-rays إنها بتتمتص (أو بتت attenuate) بمعدلات مختلفة وهي بتعدي في مواد مختلفة. وأهمية الامتصاص: هو اللي بيسمح لنا نستخدم الأشعة ونعمل صور، لأن المناطق الغامقة والفاتحة في الـ radiograph بتمثل شدة الأشعة اللي وصلت للـ detector plate، وبتبيّن مستوى الـ attenuation اللي سببته الأنسجة بين المصدر والـ detector. وعشان الأنسجة المختلفة بتمتص بكميات مختلفة، ده اللي بيعمل image contrast ويسمح لنا نفرّق بين التراكيب جوه الجسم.",
+     "captionEn": "This slide explains that while x-rays pass through many body tissues, the majority are not completely transparent to them: most tissues are translucent to these wavelengths, with different tissues having different degrees of opacity. As Wilhelm Conrad Röntgen showed, a fundamental property of x-rays is that they are absorbed, or attenuated, at different rates as they pass through different materials. The importance: absorption allows x-rays to produce images, because the dark and light areas on a radiograph represent the intensity of x-rays reaching the detector plate and indicate the level of attenuation caused by the tissues between source and detector. Because different tissues attenuate x-rays by different amounts, this produces image contrast, which lets us distinguish structures inside the body.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 3,
+     "img": "Assets/ct-absorption/page-3.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Different types of X-ray absorptions: simple (Rayleigh) scattering",
+     "captionAr": "السلايد دي بتقول إن فيه four main mechanisms of X-ray attenuation، وبتعتمد على طاقة الـ incident photon، والأنواع الأربعة عبارة عن two scattering و two absorbing. وأول واحد: 1- Simple (Rayleigh) scattering، بيأثر على low-energy photons في مدى one to 20 kiloelectronvolts (keV). الفوتونات دي مش عندها طاقة كافية إنها تزيح إلكترون لما تصطدم بالذرات، فالـ oscillating electric field بتاع الفوتون بيتفاعل مع الذرة في النسيج ويعمل force بينهم، والـ force دي بتغيّر مسار الفوتون وتسبب scattering. وعشان كتلة الفوتون أصغر بكتير من الذرة، بينحرف عن مساره ويتشتت with no change in momentum، وغالباً بيكمل في scattered forward direction، لكن فيه احتمال ضعيف إنه يرتد لورا بعد head-on collision مع nucleus. والنوع ده بيدّي minor contribution to the attenuation coefficient لأن الأشعة المستخدمة في التصوير طاقتها عادة أعلى من 20 keV.",
+     "captionEn": "This slide states there are four main mechanisms of x-ray attenuation, depending on the energy of the incident photon, made up of two scattering and two absorbing types. The first is simple, or Rayleigh, scattering: it affects low-energy photons in the range of one to 20 keV. These photons do not have enough energy to displace an electron when colliding with atoms; the oscillating electric field of the photon interacts with an atom in the tissue and induces a force between them, and that force alters the photon's trajectory and causes scattering. Because the photon mass is much smaller than the atom, it is deflected and scattered with no change in momentum, typically continuing in a scattered forward direction, with a low chance of being deflected backwards after a head-on collision with a nucleus. This type makes only a minor contribution to the attenuation coefficient, because x-rays used in imaging typically have energy higher than 20 keV.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 4,
+     "img": "Assets/ct-absorption/page-4.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Compton scattering",
+     "captionAr": "السلايد دي عن 2- Compton scattering: بيحصل لما X-ray photon طاقته بين 30 keV و five MeV يصطدم بإلكترون في ذرة في النسيج. الفوتونات دي عندها طاقة كافية إنها تطرد الإلكترون من مداره لأنها بتتعدى الـ binding energy بتاعه، وكمان بتنقل جزء من طاقتها للإلكترون في العملية. والفوتون الجديد الأقل طاقة بيتشتت بالتفاعل، فالنتيجة نوع scattering بيدي free electron + scattered lower-energy X-ray photon.",
+     "captionEn": "This slide covers Compton scattering: it occurs when an x-ray photon with energy between 30 keV and five MeV collides with an electron of a tissue atom. These photons have enough energy to eject the electron from its atomic orbit by exceeding its binding energy, and they also transfer some of their energy to the electron. The new lower-energy photon is scattered by the interaction, so this type of scattering produces both a free electron and a scattered, lower-energy x-ray photon.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 5,
+     "img": "Assets/ct-absorption/page-5.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Photoelectric effect absorption",
+     "captionAr": "السلايد دي عن Absorption mechanisms، وأولها 1- Photoelectric effect absorption: بيسمح للذرة إنها تمتص incident photon وتطرد إلكترون وتطلع X-ray photon جديد. الـ photoelectric effect بيأثر على فوتونات طاقتها أقل من 100 keV، وفي المدى ده طاقة الفوتون ممكن تساوي الـ shell binding energy للذرات في النسيج، فالذرة تمتص الفوتون وطاقته وتنقلها لإلكترون بيتطرد، وده بيعمل ionized atom في higher energy state، وبعدين يرجع لـ ground state بإطلاق X-ray(s) بطول موجي characteristic للذرة. والأشعة اللي بتطلع دي بطاقة مختلفة عن الـ incident photon ومش هتتحرك coherently مع أشعة المصدر.",
+     "captionEn": "This slide covers absorption mechanisms, starting with the photoelectric effect: it allows an atom to absorb an incident photon, eject an electron and emit a new x-ray photon. It affects photons with energies less than 100 keV; in that range a photon can have energy equal to the shell binding energy of atoms in the tissue, so the atom absorbs the photon and its energy, which is transferred to an ejected electron. This creates an ionized atom in a higher energy state that returns to its ground state by emitting x-rays with a wavelength characteristic of the atom type. These emitted x-rays are at a different energy from the incident photon and will not travel coherently with x-rays from the source.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 6,
+     "img": "Assets/ct-absorption/page-6.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Pair production absorption",
+     "captionAr": "السلايد دي عن 2- Pair production absorption: بيمتص high-energy photon عشان ينتج electron-positron pair وبعدين يطلع two 511keV photons. الميكانيزم ده بيأثر على فوتونات طاقتها عالية جداً over 1.022MeV؛ عند الطاقات دي الفوتون بيتفاعل مع nucleus الذرة وينقل كل طاقته لإنتاج electron و positron. والجزيئات دي ممكن تمشي مسافة قصيرة قبل ما تتفاعل مع بعض (أو مع إلكترونات/بوزيترونات قريبة) وتتلاشى (annihilated) وتتحول لـ pair of 511keV photons، والاتنين بيمشوا من نقطة الـ annihilation في اتجاهين متعاكسين تماماً عشان الـ momentum يتحفظ. وتأثير الـ pair production بيكبر مع زيادة طاقة الفوتون، يعني هو الـ dominant mechanism عند الطاقات العالية.",
+     "captionEn": "This slide covers pair production absorption: it absorbs a high-energy photon to produce an electron-positron pair and then emit two 511 keV photons. The mechanism affects very high-energy photons over 1.022 MeV; at these levels a photon interacts with an atom's nucleus and transfers all its energy to produce an electron and a positron. These particles may travel a short distance before interacting with each other or nearby electrons and positrons, where they are annihilated and transformed into a pair of 511 keV photons that travel in diametrically opposite directions so momentum is conserved. The effect grows as photon energy increases, making it the dominant mechanism at high energies.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 7,
+     "img": "Assets/ct-absorption/page-7.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Important notes: the four mechanisms compared",
+     "captionAr": "السلايد دي Important Notes وفيها جدول بيقارن الأربع ميكانيزمات. فيه four main mechanisms of X-ray attenuation: اتنين بي scatter الفوتونات واتنين بي absorb، ومساهمة كل واحد بتعتمد على photon energy E وعلى المادة (atomic number Z). والجدول: Simple scatter مداها 1-20keV، والـ µ ∝1/E و ∝Z²؛ Photoelectric effect أقل من 100keV، والـ µ ∝(1/E)³ و ∝ Z³؛ Compton scattering من 0.5-5.0MeV، والـ µ slowly falls as E increases و independent عن الـ Z؛ Pair production أكبر من 1.022MeV، والـ µ rises as E increases و ∝ Z².",
+     "captionEn": "This slide gives important notes with a table comparing the four mechanisms. There are four main mechanisms of x-ray attenuation: two that scatter photons and two that absorb them, and each one's contribution depends on photon energy E and the material's atomic number Z. In the table, simple scatter covers 1 to 20 keV with mu proportional to 1 over E and to Z squared; the photoelectric effect covers under 100 keV with mu proportional to 1 over E cubed and to Z cubed; Compton scattering covers 0.5 to 5.0 MeV with mu slowly falling as E increases and independent of Z; and pair production covers above 1.022 MeV with mu rising as E increases and proportional to Z squared.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 8,
+     "img": "Assets/ct-absorption/page-8.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Absorption of X-rays formula: attenuation coefficient",
+     "captionAr": "السلايد دي بتجمع القانون: الأربع ميكانيزمات بتوضح إنه لطاقة معينة، المادة (اللي بتأثر على Z) و tissue thickness هما اللي بيتحكموا في كمية الـ attenuation. وشدة الأشعة اللي بتعدي في مادة بالنسبة للشدة الابتدائية بتديها المعادلة: I = I₀ e^(−µx). و I₀ هي الشدة الابتدائية للفوتونات، و x هي tissue thickness (المسافة المقطوعة)، و µ هي الـ linear attenuation coefficient لطاقة الفوتون دي. والقيم الكبيرة من µ معناها attenuation أكبر، يعني العظام عندها coefficient أكبر من الأنسجة الرخوة. والـ SI unit للـ attenuation coefficients هو m⁻¹.",
+     "captionEn": "This slide brings the formula together: the four mechanisms show that for photons of a given energy, the material, through Z, and tissue thickness control how much attenuation the beam undergoes. The intensity transmitted through a substance relative to the initial intensity is given by I equals I zero times e to the minus mu x. I zero is the initial intensity of the photons, x is the tissue thickness, the distance travelled, and mu is the linear attenuation coefficient for that photon energy. Larger values of mu mean greater attenuation, so bone has a larger coefficient than soft tissues, and the SI unit of attenuation coefficients is m to the minus one.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    }
+   ],
+   "quiz": [
+    {
+     "tag": "Importance",
+     "q": "The dark and light areas on a radiograph image represent:",
+     "opts": [
+      "the intensity of X-Rays that reach the detector plate",
+      "the temperature of the tissue",
+      "the tube voltage",
+      "the detector thickness"
+     ],
+     "a": 0,
+     "ex": "Slide 2."
+    },
+    {
+     "tag": "Mechanisms",
+     "q": "The four types consist of:",
+     "opts": [
+      "two scattering and two absorbing X-ray absorptions",
+      "three scattering and one absorbing",
+      "one scattering and three absorbing",
+      "four absorbing only"
+     ],
+     "a": 0,
+     "ex": "Slide 3."
+    },
+    {
+     "tag": "Rayleigh",
+     "q": "Simple (Rayleigh) scattering affects photons of:",
+     "opts": [
+      "1-20 keV",
+      "30 keV to 5 MeV",
+      "< 100 keV",
+      "> 1.022 MeV"
+     ],
+     "a": 0,
+     "ex": "Slide 3."
+    },
+    {
+     "tag": "Compton",
+     "q": "Compton scattering produces:",
+     "opts": [
+      "a free electron and a scattered, lower-energy X-ray photon",
+      "two 511keV photons",
+      "characteristic radiation only",
+      "no change in momentum"
+     ],
+     "a": 0,
+     "ex": "Slide 4."
+    },
+    {
+     "tag": "Photoelectric",
+     "q": "The photoelectric effect affects photons with energies:",
+     "opts": [
+      "less than 100 keV",
+      "1-20 keV",
+      "0.5-5.0 MeV",
+      "> 1.022 MeV"
+     ],
+     "a": 0,
+     "ex": "Slide 5."
+    },
+    {
+     "tag": "Pair production",
+     "q": "Pair production emits two photons of:",
+     "opts": [
+      "511keV",
+      "59.3 keV",
+      "67.6 keV",
+      "1.022 MeV each"
+     ],
+     "a": 0,
+     "ex": "Slide 6."
+    },
+    {
+     "tag": "Formula",
+     "q": "In I = I0 e−μx, the SI unit of attenuation coefficients is:",
+     "opts": [
+      "m-1",
+      "keV",
+      "cm",
+      "mA"
+     ],
+     "a": 0,
+     "ex": "Slide 8."
+    }
+   ],
+   "partLecture": 6,
+   "part": null,
+   "label": "6",
+   "kickerEn": "Lecture 6",
+   "kickerAr": "المحاضرة ٦"
+  },
+  {
+   "n": 7,
+   "status": "soon",
+   "titleAr": "المحاضرة ٧ — أجيال جهاز الـ CT",
+   "titleEn": "Lecture 7 — Generations of CT scanner",
+   "source": "Lect_7_03_12.2025.pptx",
+   "rangeAr": "٦ سلايدات",
+   "rangeEn": "6 slides",
+   "summaryAr": "المحاضرة دي بتعدّ أجيال الـ CT: الجيل الأول translate-rotate بـ single detector و 5 minutes per slice؛ الجيل التاني translate-rotate بـ row of up to 30 detectors و 5-90 seconds per slice؛ الجيل التالت rotate-rotate بـ row of detectors wide enough للـ whole slice، وهو most commonly used today و 0.3 seconds per slice، وفيه axial scanning و spiral scanning؛ الجيل الرابع rotate-fixed بـ fixed complete ring of detectors ومش مستخدم كتير اليوم؛ والجيل الخامس بالـ electron beam اللي بيتحرف بـ electromagnetic field على tungsten anode target، و 50-250 milliseconds، ومستخدم أساساً في cardiac imaging.",
+   "summaryEn": "This lecture lists the CT generations: the first, translate-rotate with a single detector and 5 minutes per slice; the second, translate-rotate with a row of up to 30 detectors and 5 to 90 seconds per slice; the third, rotate-rotate with a row of detectors wide enough for the whole slice, the most commonly used today at 0.3 seconds per slice, with axial and spiral scanning; the fourth, rotate-fixed with a fixed complete ring of detectors, not commonly used today; and the fifth, using an electron beam deflected by an electromagnetic field onto a tungsten anode target, 50 to 250 milliseconds, mainly used for certain cardiac imaging.",
+   "objectivesAr": [
+    "يفرّق بين الأجيال الخمسة بترتيبها.",
+    "يذكر نوع الحركة وعدد الـ detectors لكل جيل.",
+    "يقارن زمن المسح لكل جيل.",
+    "يعرف الجيل المستخدم اليوم والجيل المستخدم في القلب."
+   ],
+   "objectivesEn": [
+    "Distinguish the five generations in order.",
+    "State the motion type and detector arrangement for each.",
+    "Compare scan time per generation.",
+    "Know which generation is used today and which is used for cardiac imaging."
+   ],
+   "slides": [
+    {
+     "n": 1,
+     "img": "Assets/ct-generations/page-1.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Basic Principles of Computed Tomography Physics",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 2,
+     "img": "Assets/ct-generations/page-2.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "First generation: translate-rotate",
+     "captionAr": "السلايد دي عن First generation والطريقة translate-rotate: 1. The x-ray beam is picked-up by a single detector؛ 2. The x-ray source and detector then move together (translate)؛ 3. The two then rotate together to image a different angle؛ 4. This is repeated until a single slice is scanned؛ 5. The two then move down the patient to start imaging a different slice. والطريقة دي كانت بتاخد 5 minutes per slice. والصورة جنبها بتوضح شكل الـ 1st generation of CT machine.",
+     "captionEn": "This slide covers the first generation and its translate-rotate method: the x-ray beam is picked up by a single detector; the x-ray source and detector then move together, translating; the two then rotate together to image a different angle; this is repeated until a single slice is scanned; and the two then move down the patient to start imaging a different slice. This method took 5 minutes per slice, and the picture beside it shows a first generation CT machine.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 3,
+     "img": "Assets/ct-generations/page-3.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Second generation: translate-rotate",
+     "captionAr": "السلايد دي عن Second generation، ونفس الطريقة Translate-Rotate بس بفروق: 1. The x-ray beam is picked-up by a row of up to 30 detectors؛ 2. The x-ray source and detector then move together (translate)؛ 3. The two then rotate together to image a different angle؛ 4. This is repeated until a single slice is scanned؛ 5. The two then move down the patient to start imaging a different slice in the patient. والطريقة دي بقت بتاخد 5-90 seconds per slice. والصورة بتوضح الـ 2nd generation of CT.",
+     "captionEn": "This slide covers the second generation, still translate-rotate but with differences: the x-ray beam is picked up by a row of up to 30 detectors; the source and detector move together, translating; the two rotate together to image a different angle; this is repeated until a single slice is scanned; and they then move down the patient to start imaging a different slice. This method took 5 to 90 seconds per slice, and the picture shows a second generation CT.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 4,
+     "img": "Assets/ct-generations/page-4.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Third generation: rotate-rotate",
+     "captionAr": "السلايد دي عن Third generation بطريقة Rotate-Rotate: 1. The x-ray beam hits a row of detectors wide enough to image the whole slice؛ 2. The two then rotate together to image a different angle؛ 3. This is repeated until a single slice is scanned then the array is moved to a different slice (axial scanning). Alternatively، الـ detector array بيتحرك باستمرار لأسفل جسم المريض وهو بيلف (spiral scanning). والسلايد بتقول إن ده the most commonly used method today وبياخد about 0.3 seconds to image a single slice. والصورة بتوضح الـ 3rd generation of CT machine.",
+     "captionEn": "This slide covers the third generation, rotate-rotate: the x-ray beam hits a row of detectors wide enough to image the whole slice; the two rotate together to image a different angle; this is repeated until a single slice is scanned, then the array is moved to a different slice, which is axial scanning. Alternatively the detector array is continually moved down the patient as it rotates, which is spiral scanning. The slide notes this is the most commonly used method today and takes about 0.3 seconds to image a single slice, and the picture shows a third generation CT machine.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 5,
+     "img": "Assets/ct-generations/page-5.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Fourth generation: rotate-fixed",
+     "captionAr": "السلايد دي عن Fourth generation بطريقة Rotate-fixed: 1. There is a fixed complete ring of detectors؛ 2. The x-ray source rotates around to capture a slice؛ 3. Both then move down the patient to begin imaging a different slice. والسلايد بتقول إن ده is not commonly used today، وبتذكر الـ Electron Beam Scanner. والصورة بتوضح الـ 4th generation of CT machine.",
+     "captionEn": "This slide covers the fourth generation, rotate-fixed: there is a fixed complete ring of detectors; the x-ray source rotates around to capture a slice; and both then move down the patient to begin imaging a different slice. The slide says this is not commonly used today and mentions the electron beam scanner. The picture shows a fourth generation CT machine.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 6,
+     "img": "Assets/ct-generations/page-6.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Fifth generation of CT machine",
+     "captionAr": "السلايد دي عن 5th generation: • An electron beam is deflected by an electromagnetic field onto a fixed array of tungsten anode target underneath the patient؛ • The electromagnetic field sweeps the electron beam across the target creating hundreds of x-ray beams firing through the patient to the detector above the patient؛ • Fast scanning of 50-250 milliseconds؛ • Mainly used for certain cardiac imaging. والصورة بتوضح الـ 5th generation of CT machine.",
+     "captionEn": "This slide covers the fifth generation: an electron beam is deflected by an electromagnetic field onto a fixed array of tungsten anode target underneath the patient; the electromagnetic field sweeps the electron beam across the target, creating hundreds of x-ray beams firing through the patient to the detector above the patient; fast scanning of 50 to 250 milliseconds; and it is mainly used for certain cardiac imaging. The picture shows a fifth generation CT machine.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    }
+   ],
+   "quiz": [
+    {
+     "tag": "1st generation",
+     "q": "The first generation took how long per slice?",
+     "opts": [
+      "5 minutes",
+      "5-90 seconds",
+      "0.3 seconds",
+      "50-250 milliseconds"
+     ],
+     "a": 0,
+     "ex": "Slide 2."
+    },
+    {
+     "tag": "2nd generation",
+     "q": "The second generation uses:",
+     "opts": [
+      "a row of up to 30 detectors",
+      "a single detector",
+      "a fixed complete ring",
+      "an electron beam"
+     ],
+     "a": 0,
+     "ex": "Slide 3."
+    },
+    {
+     "tag": "3rd generation",
+     "q": "Which generation is the most commonly used method today?",
+     "opts": [
+      "Third",
+      "First",
+      "Fourth",
+      "Fifth"
+     ],
+     "a": 0,
+     "ex": "Slide 4: This is the most commonly used method today."
+    },
+    {
+     "tag": "4th generation",
+     "q": "The fourth generation is:",
+     "opts": [
+      "rotate-fixed",
+      "translate-rotate",
+      "rotate-rotate",
+      "electron beam"
+     ],
+     "a": 0,
+     "ex": "Slide 5."
+    },
+    {
+     "tag": "5th generation",
+     "q": "The fifth generation scans in:",
+     "opts": [
+      "50-250 milliseconds",
+      "0.3 seconds",
+      "5 minutes",
+      "5-90 seconds"
+     ],
+     "a": 0,
+     "ex": "Slide 6."
+    }
+   ],
+   "partLecture": 7,
+   "part": null,
+   "label": "7",
+   "kickerEn": "Lecture 7",
+   "kickerAr": "المحاضرة ٧"
   }
  ]
 };
