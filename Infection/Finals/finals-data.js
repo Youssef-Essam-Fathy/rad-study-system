@@ -1991,8 +1991,8 @@ const FINALS ={
   {
    "n": 5,
    "status": "soon",
-   "titleAr": "إصابات الإبرة والوقاية بعد التعرض",
-   "titleEn": "Needle stick injury & post exposure prophylaxis",
+   "titleAr": "المحاضرة ٥ — إصابات الإبرة والوقاية بعد التعرض",
+   "titleEn": "Lecture 5 — Needle stick injury & post exposure prophylaxis",
    "source": "5.needle_stick_injury_post_exposure_2026_update.pdf",
    "rangeAr": "المحاضرة 5 — 40 سلايد",
    "rangeEn": "Lecture 5 — 40 slides",
