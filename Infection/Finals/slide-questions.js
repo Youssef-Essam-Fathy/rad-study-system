@@ -408,5 +408,565 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   }
+ },
+ "2": {
+  "2": {
+   "mcq": [
+    {
+     "q": "Standard precautions apply:",
+     "opts": [
+      "to all patient care, regardless of suspected or confirmed infection status of the patient",
+      "only to patients with a confirmed infection",
+      "only to patients in intensive care",
+      "only when the patient has a known blood-borne virus"
+     ],
+     "a": 0,
+     "why": "standard Precautions are the minimum infection prevention practices that apply to all patient care, regardless of suspected or confirmed infection status of the patient, in any setting where health care is delivered"
+    }
+   ],
+   "fill": [
+    {
+     "q": "standard Precautions are the minimum infection prevention practices that apply to all patient care, regardless of suspected or confirmed infection status of the patient, in any setting where health care is ______",
+     "a": [
+      "delivered"
+     ],
+     "sent": "standard Precautions are the minimum infection prevention practices that apply to all patient care, regardless of suspected or confirmed infection status of the patient, in any setting where health care is delivered",
+     "why": "The definition on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Define standard precautions as the slide states them.",
+     "model": "standard Precautions are the minimum infection prevention practices that apply to all patient care, regardless of suspected or confirmed infection status of the patient, in any setting where health care is delivered"
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "Which of these is listed among the components of standard precautions?",
+     "opts": [
+      "hand hygiene",
+      "surgical hand scrub only before surgery",
+      "antibiotic prophylaxis",
+      "isolation of every patient"
+     ],
+     "a": 0,
+     "why": "hand hygiene"
+    }
+   ],
+   "fill": [
+    {
+     "q": "safe injections and sharps injury ______",
+     "a": [
+      "prevention"
+     ],
+     "sent": "safe injections and sharps injury prevention",
+     "why": "One of the components on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the components of standard precautions as they appear on the slide.",
+     "model": "hand hygiene; respiratory hygiene and cough etiquette; patient placement; Personal protective equipment; aseptic technique; safe injections and sharps injury prevention; Environmental cleaning; handling of laundry and linen; waste management; Decontamination and reprocessing of reusable patient care items and equipment"
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "Which pathogens does the slide name in connection with hand hygiene?",
+     "opts": [
+      "MRSA, VRE and Clostridium difficile",
+      "Salmonella, Shigella and Vibrio cholerae",
+      "Rabies, measles and tuberculosis",
+      "Legionella pneumophila and Pseudomonas"
+     ],
+     "a": 0,
+     "why": "transmission of several key healthcare-associated pathogens including MRSA, VRE and Clostridium difficile"
+    }
+   ],
+   "fill": [
+    {
+     "q": "All these pathogens have been demonstrated to persist in the environment for days (in some cases ______)",
+     "a": [
+      "months"
+     ],
+     "sent": "All these pathogens have been demonstrated to persist in the environment for days (in some cases months)",
+     "why": "The persistence statement on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does hand hygiene include, and why does it matter according to the slide?",
+     "model": "Hand Hygiene includes cleaning hands with soap and water or alcohol-based hand rub in order to remove germs,; transmission of several key healthcare-associated pathogens including MRSA, VRE and Clostridium difficile. All these pathogens have been demonstrated to persist in the environment for days (in some cases months)"
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "Why is hand hygiene done before contact with a patient or patient environment?",
+     "opts": [
+      "this will protect the patient from harmful organisms carried on your hands",
+      "This prevents the patient's own organisms from entering his or her body",
+      "It removes dirt and organic matter from equipment",
+      "It disinfects the medication vial septum"
+     ],
+     "a": 0,
+     "why": "Before contact with a patient or patient environment this will protect the patient from harmful organisms carried on your hands."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Before aseptic/clean procedure This prevents the patient's own organisms from entering his or her ______",
+     "a": [
+      "body"
+     ],
+     "sent": "Before aseptic/clean procedure This prevents the patient's own organisms from entering his or her body.",
+     "why": "The reason given for the aseptic/clean procedure moment."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Which moments before contact does the slide list, and what reason is given for the first two?",
+     "model": "Before contact with a patient or patient environment this will protect the patient from harmful organisms carried on your hands.; Before aseptic/clean procedure This prevents the patient's own organisms from entering his or her body.; Handling dressings or touching open wounds; Performing invasive procedure"
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "Hand hygiene after body fluid exposure helps protect:",
+     "opts": [
+      "yourself and the health care environment from harmful patient organisms",
+      "the patient from organisms carried on your hands",
+      "the medication from contamination",
+      "the linen from cross-contamination"
+     ],
+     "a": 0,
+     "why": "After body fluid exposure This can help protect yourself and the health care environment from harmful patient organisms."
+    }
+   ],
+   "fill": [
+    {
+     "q": "After contact with a patient/patient env Help protect yourself and the health care environment from harmful patient ______",
+     "a": [
+      "organisms"
+     ],
+     "sent": "After contact with a patient/patient env Help protect yourself and the health care environment from harmful patient organisms",
+     "why": "The reason given for the post-contact moment."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Which post-contact moments does the slide list, and what is the reason given for each?",
+     "model": "After body fluid exposure This can help protect yourself and the health care environment from harmful patient organisms.; After contact with a patient/patient env Help protect yourself and the health care environment from harmful patient organisms"
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "When is alcoholic hand rub used, according to the slide?",
+     "opts": [
+      "after dirt removal",
+      "before dirt removal",
+      "only before surgery",
+      "only after touching the patient surroundings"
+     ],
+     "a": 0,
+     "why": "Alcoholic hand rub after dirt removal."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Surgical hand scrub before ______",
+     "a": [
+      "surgery"
+     ],
+     "sent": "Surgical hand scrub before surgery.",
+     "why": "The third method on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the three methods of hand hygiene on the slide.",
+     "model": "Washing by soap and water.; Alcoholic hand rub after dirt removal.; Surgical hand scrub before surgery."
+    }
+   ]
+  },
+  "10": {
+   "mcq": [
+    {
+     "q": "What does the slide say to wear in contact with a patient with respiratory disease?",
+     "opts": [
+      "surgical mask",
+      "N95 respirator",
+      "face shield only",
+      "gown only"
+     ],
+     "a": 0,
+     "why": "Wear surgical mask in contact with patient with respiratory disease"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Discard tissue with respiratory ______",
+     "a": [
+      "secretion"
+     ],
+     "sent": "Discard tissue with respiratory secretion",
+     "why": "The second point on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the three points of respiratory hygiene on the slide.",
+     "model": "Cover nose, mouth during cough, sneeze with tissue or upper sleeve; Discard tissue with respiratory secretion; Wear surgical mask in contact with patient with respiratory disease"
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "Single patient rooms are recommended for:",
+     "opts": [
+      "Patients with known or suspected infections that are contagious",
+      "Every patient admitted to the ward",
+      "Patients who ask for a private room only",
+      "Patients with a chronic disease only"
+     ],
+     "a": 0,
+     "why": "Single Patient Rooms :Recommended for: Patients with known or suspected infections that are contagious (e.g., certain respiratory infections, draining wounds)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Patients requiring additional privacy or if their condition poses a risk to ______",
+     "a": [
+      "others"
+     ],
+     "sent": "Patients requiring additional privacy or if their condition poses a risk to others.",
+     "why": "The second indication for a single room."
+    }
+   ],
+   "essay": [
+    {
+     "q": "For which patients does the slide recommend single patient rooms?",
+     "model": "Patients with known or suspected infections that are contagious (e.g., certain respiratory infections, draining wounds).; Patients requiring additional privacy or if their condition poses a risk to others."
+    }
+   ]
+  },
+  "12": {
+   "mcq": [
+    {
+     "q": "Cohorting patients can be done when:",
+     "opts": [
+      "Patients have the same infection type and are at similar risk levels",
+      "Patients have different infections but the ward is full",
+      "Patients are all afebrile",
+      "Patients are all in single rooms"
+     ],
+     "a": 0,
+     "why": "Cohorting Patients: can be done when: Patients have the same infection type (e.g., same pathogen) and are at similar risk levels."
+    }
+   ],
+   "fill": [
+    {
+     "q": "This approach can be useful during outbreaks but should be done with caution to prevent cross-______.",
+     "a": [
+      "contamination"
+     ],
+     "sent": "This approach can be useful during outbreaks but should be done with caution to prevent cross-contamination.",
+     "why": "The caution stated on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "When can cohorting be done, and what caution does the slide give?",
+     "model": "Patients have the same infection type (e.g., same pathogen) and are at similar risk levels.; This approach can be useful during outbreaks but should be done with caution to prevent cross-contamination."
+    }
+   ]
+  },
+  "13": {
+   "mcq": [
+    {
+     "q": "What does the choice of PPE depend on, according to the slide?",
+     "opts": [
+      "type of infection between patient and health care worker and type of disease transmission",
+      "the patient's age and weight",
+      "the number of staff on the shift",
+      "the size of the room"
+     ],
+     "a": 0,
+     "why": "Choice of PPE depends on type of infection between patient and health care worker and type of disease transmission"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Disposable PPE must be discarded in ______ bags",
+     "a": [
+      "biohozand"
+     ],
+     "sent": "Disposable PPE must be discarded in biohozand bags",
+     "why": "The last bullet on the slide, written as it appears."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is PPE, what does the choice depend on, and how is disposable PPE discarded?",
+     "model": "Equipment used to protect person during deals with patient or its towels or secretions, or body fluids; Choice of PPE depends on type of infection between patient and health care worker and type of disease transmission; E.g. gloves, gown, surgical mask, goggles face shield, eye protector glasses.; Disposable PPE must be discarded in biohozand bags"
+    }
+   ]
+  },
+  "14": {
+   "mcq": [
+    {
+     "q": "Aseptic technique aims to:",
+     "opts": [
+      "prevent contamination and reduce the risk of infection during medical procedures",
+      "remove dirt and organic matter from surfaces",
+      "reduce the volume of waste produced",
+      "replace hand hygiene before invasive procedures"
+     ],
+     "a": 0,
+     "why": "Aseptic technique is a fundamental practice in healthcare that aims to prevent contamination and reduce the risk of infection during medical procedures."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Aseptic technique is a fundamental practice in healthcare that aims to prevent contamination and reduce the risk of infection during medical ______",
+     "a": [
+      "procedures"
+     ],
+     "sent": "Aseptic technique is a fundamental practice in healthcare that aims to prevent contamination and reduce the risk of infection during medical procedures.",
+     "why": "The definition on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Define aseptic technique as the slide states it.",
+     "model": "Aseptic technique is a fundamental practice in healthcare that aims to prevent contamination and reduce the risk of infection during medical procedures."
+    }
+   ]
+  },
+  "15": {
+   "mcq": [
+    {
+     "q": "Which rule does the slide give for medication vials?",
+     "opts": [
+      "Use new needle and syringe in every medication vial",
+      "Keep one needle for the whole shift",
+      "Store the vial in the patient's room",
+      "Clean the septum with water only"
+     ],
+     "a": 0,
+     "why": "Use new needle and syringe in every medication vial."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Medication vials septum are disinfected before ______",
+     "a": [
+      "use"
+     ],
+     "sent": "Medication vials septum are disinfected before use.",
+     "why": "The fourth rule on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the safe injection rules on the slide.",
+     "model": "Use new needle and syringe in every medication vial.; Skin at site of injection is rubbed by antiseptic.; Preparation of medicine in a clean areas.; Medication vials septum are disinfected before use.; Wear disposal gloves during injection.; New needle and syringe for every patient."
+    }
+   ]
+  },
+  "16": {
+   "mcq": [
+    {
+     "q": "What does the slide say about syringes between patients?",
+     "opts": [
+      "Don't use the same syringes between patients even you changed the needle",
+      "The same syringe may be used if the needle is changed",
+      "The same syringe may be used for the same medication",
+      "The same syringe may be used within the same shift"
+     ],
+     "a": 0,
+     "why": "Don't use the same syringes between patients even you changed the needle."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Needles, syringes are discarded into sharp containers as ______",
+     "a": [
+      "biohazard"
+     ],
+     "sent": "Needles, syringes are discarded into sharp containers as biohazard.",
+     "why": "The last rule on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the rules on this slide.",
+     "model": "Use a medication vials for one patient only if possible.; Don't use the same syringes between patients even you changed the needle.; Don't use the same syringes used to infuse medication into an IV tubing port for anther patients.; Hand hygiene during injection and medication preparation.; Needles, syringes are discarded into sharp containers as biohazard."
+    }
+   ]
+  },
+  "17": {
+   "mcq": [
+    {
+     "q": "What should be done with a used needle?",
+     "opts": [
+      "Discard it immediately and do not recap, cut, or remove it from the syringe",
+      "Recap it carefully and keep it for the next patient",
+      "Cut it from the syringe and put it in a normal bin",
+      "Keep it on the trolley until the end of the round"
+     ],
+     "a": 0,
+     "why": "Used needle should be discarded immediately and not recapped, or cut, removed from syringe."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Any needles or sharps should be places in a leak proof puncture resistant ______",
+     "a": [
+      "container"
+     ],
+     "sent": "Any needles or sharps should be places in a leak proof puncture resistant container.",
+     "why": "The container requirement on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the sharps rules on the slide.",
+     "model": "Used needle should be discarded immediately and not recapped, or cut, removed from syringe.; Any needles or sharps should be places in a leak proof puncture resistant container.; The container to be filed to 2/3 only not more than discarded as biohazard label."
+    }
+   ]
+  },
+  "18": {
+   "mcq": [
+    {
+     "q": "What does the slide say to do after using detergent and disinfection?",
+     "opts": [
+      "Allow air to dry the area or item",
+      "Wipe it dry with a shared cloth",
+      "Cover it immediately with a sheet",
+      "Rinse it with water and store it wet"
+     ],
+     "a": 0,
+     "why": "Allow air to dry the area or item"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Removal of dirt, organic ______.",
+     "a": [
+      "mater"
+     ],
+     "sent": "Removal of dirt, organic mater.",
+     "why": "The first point, written as it appears on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the three points of environmental cleaning on the slide.",
+     "model": "Removal of dirt, organic mater.; Use detergent, disinfection.; Allow air to dry the area or item"
+    }
+   ]
+  },
+  "19": {
+   "mcq": [
+    {
+     "q": "Effective handling of laundry and linen reduces the risk of:",
+     "opts": [
+      "cross-contamination",
+      "needle stick injury",
+      "medication error",
+      "radiation exposure"
+     ],
+     "a": 0,
+     "why": "reduce the risk of cross-contamination and protect both patients and healthcare workers"
+    }
+   ],
+   "fill": [
+    {
+     "q": "By appropriate segregation, transportation, laundering, and ______",
+     "a": [
+      "storage"
+     ],
+     "sent": "By appropriate segregation, transportation, laundering, and storage",
+     "why": "The four steps named on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Why is handling of laundry and linen vital, and by which four steps is it done?",
+     "model": "Effective handling of laundry and linen is vital in controlling infection in healthcare settings.; reduce the risk of cross-contamination and protect both patients and healthcare workers; By appropriate segregation, transportation, laundering, and storage"
+    }
+   ]
+  },
+  "20": {
+   "mcq": [
+    {
+     "q": "When are the safety boxes transported for disposal?",
+     "opts": [
+      "when filled to 2/3",
+      "when completely full",
+      "after every single use",
+      "at the end of the month"
+     ],
+     "a": 0,
+     "why": "Safety boxes resistant for puncture and leak are used then when filled to 2/3 they are transported after closing and labeling as biohazard material to be discarded."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Other disposable PPE, b body, body fluid polluted items are discarded in biohazard bags resistant to leaks and puncture and labeled to be ______.",
+     "a": [
+      "discarded"
+     ],
+     "sent": "Other disposable PPE, b body, body fluid polluted items are discarded in biohazard bags resistant to leaks and puncture and labeled to be discarded.",
+     "why": "The second paragraph on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "How does the slide say waste and safety boxes are disposed of?",
+     "model": "Safety boxes resistant for puncture and leak are used then when filled to 2/3 they are transported after closing and labeling as biohazard material to be discarded.; Other disposable PPE, b body, body fluid polluted items are discarded in biohazard bags resistant to leaks and puncture and labeled to be discarded."
+    }
+   ]
+  },
+  "22": {
+   "mcq": [
+    {
+     "q": "Sterilization is:",
+     "opts": [
+      "the complete elimination of all microorganisms, including spores",
+      "the removal of dirt and organic matter only",
+      "the elimination of vegetative bacteria only",
+      "the use of detergent on surfaces"
+     ],
+     "a": 0,
+     "why": "This is the complete elimination of all microorganisms, including spores, usually performed on critical items (those that enter sterile tissue)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Reprocessing includes cleaning, disinfecting, and sterilizing reusable items to make them safe for patient ______.",
+     "a": [
+      "use"
+     ],
+     "sent": "Reprocessing includes cleaning, disinfecting, and sterilizing reusable items to make them safe for patient use.",
+     "why": "The reprocessing sentence on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does reprocessing include, and how does the slide define sterilization?",
+     "model": "Reprocessing includes cleaning, disinfecting, and sterilizing reusable items to make them safe for patient use.; This is the complete elimination of all microorganisms, including spores, usually performed on critical items (those that enter sterile tissue)."
+    }
+   ]
+  }
  }
 };
