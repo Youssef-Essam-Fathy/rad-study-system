@@ -2024,5 +2024,1218 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   }
+ },
+ "4": {
+  "2": {
+   "mcq": [
+    {
+     "q": "Which of these is one of the MEDICAL WASTE TYPES in the image?",
+     "opts": [
+      "INFECTIOUS WASTE",
+      "HOSPITAL LINEN",
+      "STERILE SUPPLIES",
+      "CLEANING EQUIPMENT"
+     ],
+     "a": 0,
+     "why": "The image lists INFECTIOUS WASTE among the eight types."
+    }
+   ],
+   "fill": [
+    {
+     "q": "GENERAL NON-HAZARDOUS ______",
+     "a": [
+      "WASTE"
+     ],
+     "sent": "GENERAL NON-HAZARDOUS WASTE",
+     "why": "The last type written in the image."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the eight types of medical waste shown in the image.",
+     "model": "INFECTIOUS WASTE; HAZARDOUS WASTE; RADIOACTIVE WASTE; PHARMACEUTICAL WASTE; SHARPS WASTE; PATHOLOGICAL WASTE; CHEMOTHERAPEUTIC WASTE; GENERAL NON-HAZARDOUS WASTE"
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "Which viruses does the slide list under VIRUSES?",
+     "opts": [
+      "HIV, Hepatitis B, Hepatitis A,C& Ocular infection",
+      "Salmonella typhi and cholerae",
+      "Malaria and Filariasis",
+      "Pseudomonas and Clostridium Tetani"
+     ],
+     "a": 0,
+     "why": "VIRUSES: HIV, Hepatitis B, Hepatitis A,C& Ocular infection"
+    }
+   ],
+   "fill": [
+    {
+     "q": "BACTERIA: Salmonella typhi, cholerae, Clostridium Tetani, Pseudomonas,, skin and soft tissue ______",
+     "a": [
+      "infections"
+     ],
+     "sent": "BACTERIA: Salmonella typhi, cholerae, Clostridium Tetani, Pseudomonas,, skin and soft tissue infections",
+     "why": "The bacterial list on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the parasites on the slide and how they are transmitted.",
+     "model": "PARASITES: Malaria, Cutaneous leishmaniasis, Filariasis,; can be transmitted through Human excreta, blood and body fluids in poorly managed sewage system."
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "What is the half-life of technetium-99m on the slide?",
+     "opts": [
+      "6 hours",
+      "13 hours",
+      "14 days",
+      "5730 years"
+     ],
+     "a": 0,
+     "why": "technitium-99m – 6 hours"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Others have long half-lives (carbon-14 – ______ years)",
+     "a": [
+      "5730"
+     ],
+     "sent": "Others have long half-lives (carbon-14 – 5730 years)",
+     "why": "The long half-life example on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "How is radioactive waste produced, and which half-lives does the slide give?",
+     "model": "in-vitro analysis of body tissue and fluid (PET using FDG); in-vivo organ imaging and tumor localization (PET/CT Fluorine-18); therapeutic practices (radiotherapy for tumor); technitium-99m – 6 hours; iodine-123 – 13 hours; phosphorus-32 – 14 days; carbon-14 – 5730 years"
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "What determines the health impacts of radioactive waste, according to the slide?",
+     "opts": [
+      "type and extent of exposure to ionizing radiation",
+      "the colour of the container",
+      "the number of staff on the shift",
+      "the storage temperature only"
+     ],
+     "a": 0,
+     "why": "Health impacts determined by type and extent of exposure to ionizing radiation"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Tissue destruction, hemorrhage, hair loss, diarrhea; ______ at high doses",
+     "a": [
+      "death"
+     ],
+     "sent": "Tissue destruction, hemorrhage, hair loss, diarrhea; death at high doses",
+     "why": "The last effect on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the health effects of radioactive waste given on the slide.",
+     "model": "Chromosomal damage; Headaches, dizziness, vomiting; Tissue destruction, hemorrhage, hair loss, diarrhea; death at high doses"
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "Where do most errors in the medical waste management system occur?",
+     "opts": [
+      "at the segregation point",
+      "at the incinerator",
+      "at the transport stage",
+      "at the storage room"
+     ],
+     "a": 0,
+     "why": "Most errors in the medical waste management system occur at the segregation point"
+    }
+   ],
+   "fill": [
+    {
+     "q": "into color coded bags at the place where it is ______.",
+     "a": [
+      "generated"
+     ],
+     "sent": "into color coded bags at the place where it is generated.",
+     "why": "The first line of the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "How and where should sorting be done, and who should do it?",
+     "model": "into color coded bags at the place where it is generated.; should be at the point of origin by the individuals most knowledgeable about the waste's origin and its hazard potential; Most errors in the medical waste management system occur at the segregation point"
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "Where are ordinary waste items that were not contaminated with body fluids discarded?",
+     "opts": [
+      "الكيس الأسود",
+      "الكيس الأحمر",
+      "صندوق الأمان",
+      "أي كيس متاح"
+     ],
+     "a": 0,
+     "why": "١- المخلفات العادية ... ويتم إلقاء ذلك النوع من المخلفات في ← الكيس الأسود"
+    }
+   ],
+   "fill": [
+    {
+     "q": "المخلفات المعدية: المواد التي تلوثت أو تشبعت بسوائل الجسم ... ويتم إلقاء ذلك النوع من المخلفات في ← الكيس ______",
+     "a": [
+      "الأحمر"
+     ],
+     "sent": "المخلفات المعدية: المواد التي تلوثت أو تشبعت بسوائل الجسم ... ويتم إلقاء ذلك النوع من المخلفات في ← الكيس الأحمر",
+     "why": "The second stream in the poster."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the three streams in the poster and the container written for each.",
+     "model": "١- المخلفات العادية ← الكيس الأسود; ٢- المخلفات المعدية ← الكيس الأحمر; ٣- المخلفات الحادة ← صندوق الأمان"
+    }
+   ]
+  },
+  "9": {
+   "mcq": [
+    {
+     "q": "Separation of radioactive waste is based on:",
+     "opts": [
+      "Half-life, Activity and radionuclide content, Physical and chemical form",
+      "the colour of the bag only",
+      "the weight of the container",
+      "the department that produced it"
+     ],
+     "a": 0,
+     "why": "based on : Half-life; Activity and radionuclide content; Physical and chemical form"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Activity and radionuclide ______",
+     "a": [
+      "content"
+     ],
+     "sent": "Activity and radionuclide content",
+     "why": "The second basis on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "On what three bases is radioactive waste separated?",
+     "model": "Half-life; Activity and radionuclide content; Physical and chemical form"
+    }
+   ]
+  },
+  "10": {
+   "mcq": [
+    {
+     "q": "What must every radioactive waste label show?",
+     "opts": [
+      "Isotope, activity, date stored, initials and dose rate",
+      "The patient's name and file number",
+      "The ward and bed number",
+      "Only the department name"
+     ],
+     "a": 0,
+     "why": "On every label: Radiation symbol; Isotope, activity, date stored, initials and dose rate"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Short-lived waste never mixed with long-lived ______",
+     "a": [
+      "waste"
+     ],
+     "sent": "Short-lived waste never mixed with long-lived waste",
+     "why": "The separation rule on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the container and labelling rules on the slide.",
+     "model": "On every label: Radiation symbol; Isotope, activity, date stored, initials and dose rate; Visible trefoil on container and bag; Separate by half-life: Short-lived waste never mixed with long-lived waste; Lids and seals: Closed containers; no loose waste"
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "Against which diseases should handling staff be vaccinated?",
+     "opts": [
+      "HBV and tetanus",
+      "influenza and measles",
+      "rabies and polio",
+      "typhoid and cholera"
+     ],
+     "a": 0,
+     "why": "Staff involved in handling should be vaccinated against HBV& tetanus."
+    }
+   ],
+   "fill": [
+    {
+     "q": "containers should be discarded when they are 2/3 full or at least once per day; sealed, lifted by the ______.",
+     "a": [
+      "top"
+     ],
+     "sent": "containers should be discarded when they are 2/3 full or at least once per day; sealed, lifted by the top.",
+     "why": "The last rule on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the handling rules on the slide.",
+     "model": "is collecting and transporting waste within the facility.; Staff involved in handling should be vaccinated against HBV& tetanus.; Housekeepers should wear heavy utility gloves and eye protection during cleaning of the containers.; Plastic bags Should be impervious, tear resistant; Sharps containers should be puncture-resistant, leak proof on the sides and bottom, and closable.; containers should be discarded when they are 2/3 full or at least once per day; sealed, lifted by the top."
+    }
+   ]
+  },
+  "12": {
+   "mcq": [
+    {
+     "q": "How many types of transport does the slide describe?",
+     "opts": [
+      "three",
+      "two",
+      "four",
+      "one"
+     ],
+     "a": 0,
+     "why": "three types"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Transportation should be done in sealed container/sanitation supervisor should ensure for ______.",
+     "a": [
+      "leakage"
+     ],
+     "sent": "Transportation should be done in sealed container/sanitation supervisor should ensure for leakage.",
+     "why": "The last line on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the three types of medical waste transport.",
+     "model": "Collection from the immediate generating area and transport to the temporary storage area on the generating unit.; Transport from the temporary storage area on the generating unit to the long term central collection and storage area.; Transport from the facility to a treatment or disposal site."
+    }
+   ]
+  },
+  "13": {
+   "mcq": [
+    {
+     "q": "For how long may waste be stored in the generation area?",
+     "opts": [
+      "not more than 48 hours",
+      "not more than 7 days",
+      "not more than 2 hours",
+      "there is no limit"
+     ],
+     "a": 0,
+     "why": "Waste should not be stored in the generation area for more than a period of 48 hours"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Interim storage is storing waste within the facility until it can be transported for final ______.",
+     "a": [
+      "disposal"
+     ],
+     "sent": "Interim storage is storing waste within the facility until it can be transported for final disposal.",
+     "why": "The definition on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Define interim storage and state the time limit on the slide.",
+     "model": "Interim storage is storing waste within the facility until it can be transported for final disposal.; Waste should not be stored in the generation area for more than a period of 48 hours"
+    }
+   ]
+  },
+  "14": {
+   "mcq": [
+    {
+     "q": "Which of these must be inside the storage room?",
+     "opts": [
+      "Separate bins by isotope and half-life",
+      "A waiting area for patients",
+      "A hand-washing sink only",
+      "An office desk"
+     ],
+     "a": 0,
+     "why": "Inside the room: Separate bins by isotope and half-life"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Spill tray under liquid ______",
+     "a": [
+      "waste"
+     ],
+     "sent": "Spill tray under liquid waste",
+     "why": "One of the items inside the room."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the room requirements and the in-room requirements for the waste storage room.",
+     "model": "The room: Locked, restricted access; Radiation trefoil sign on door; Shielded walls and floor as required; Ventilated and fire-resistant; Inside the room: Shielded, labeled containers; Separate bins by isotope and half-life; Spill tray under liquid waste; Survey meter kept nearby"
+    }
+   ]
+  },
+  "15": {
+   "mcq": [
+    {
+     "q": "How many treatment technologies does the slide list?",
+     "opts": [
+      "six",
+      "three",
+      "four",
+      "eight"
+     ],
+     "a": 0,
+     "why": "Treatment technologies: 1.Incineration 2.Chemical Disinfection 3.Wet and dry thermal treatment 4.Microwave irradiation 5.Land disposal 6. Decay in Storage"
+    }
+   ],
+   "fill": [
+    {
+     "q": "General waste should be dumped at municipal dumping ______.",
+     "a": [
+      "site"
+     ],
+     "sent": "General waste should be dumped at municipal dumping site.",
+     "why": "The first line on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the six treatment technologies on the slide.",
+     "model": "Incineration; Chemical Disinfection; Wet and dry thermal treatment; Microwave irradiation; Land disposal; Decay in Storage"
+    }
+   ]
+  },
+  "16": {
+   "mcq": [
+    {
+     "q": "Incineration is typically used for which waste?",
+     "opts": [
+      "pathological and pharmaceutical waste",
+      "radioactive waste",
+      "general household waste only",
+      "liquid chemical waste only"
+     ],
+     "a": 0,
+     "why": "Incineration is a common method of commercial disposal typically used for pathological and pharmaceutical waste."
+    }
+   ],
+   "fill": [
+    {
+     "q": "a high-temperature process that reduces organic and combustible waste to inorganic, ______ matter",
+     "a": [
+      "incombustible"
+     ],
+     "sent": "a high-temperature process that reduces organic and combustible waste to inorganic, incombustible matter",
+     "why": "The description on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is incineration, what is it used for, and what does it achieve?",
+     "model": "Incineration is a common method of commercial disposal typically used for pathological and pharmaceutical waste.; a high-temperature process that reduces organic and combustible waste to inorganic, incombustible matter and results in a very significant reduction of waste volume and weight"
+    }
+   ]
+  },
+  "17": {
+   "mcq": [
+    {
+     "q": "Chemical disinfection processes are most appropriate for:",
+     "opts": [
+      "liquid wastes",
+      "pathological waste only",
+      "radioactive waste",
+      "sharps only"
+     ],
+     "a": 0,
+     "why": "Chemical disinfection processes are most appropriate for liquid wastes, although they can still be used to treat solid wastes."
+    }
+   ],
+   "fill": [
+    {
+     "q": "This process involves the use of chemical agents for disinfection, such as ______",
+     "a": [
+      "chlorine"
+     ],
+     "sent": "This process involves the use of chemical agents for disinfection, such as chlorine",
+     "why": "The example given on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe chemical disinfection as the slide states it.",
+     "model": "This process involves the use of chemical agents for disinfection, such as chlorine,; Chemical disinfection processes are most appropriate for liquid wastes, although they can still be used to treat solid wastes."
+    }
+   ]
+  },
+  "18": {
+   "mcq": [
+    {
+     "q": "What percentage of regulated medical wastes is suitable for autoclaving?",
+     "opts": [
+      "90%",
+      "50%",
+      "10%",
+      "100%"
+     ],
+     "a": 0,
+     "why": "90% of regulated medical wastes are suitable for autoclaving."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Autoclaves are not suitable,, for pathological, cytotoxic, or other toxic ______ wastes.",
+     "a": [
+      "chemical"
+     ],
+     "sent": "Autoclaves are not suitable,, for pathological, cytotoxic, or other toxic chemical wastes.",
+     "why": "The exclusion on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "How does an autoclave work, and which wastes are not suitable for it?",
+     "model": "In this method, wastes are sterilized or disinfected prior to disposal in a landfill.; Bags of waste are placed in a chamber and steam is introduced for a determined period of time at a specified pressure and temperature. This assures the destruction of microorganisms.; 90% of regulated medical wastes are suitable for autoclaving.; Autoclaves are not suitable,, for pathological, cytotoxic, or other toxic chemical wastes."
+    }
+   ]
+  },
+  "19": {
+   "mcq": [
+    {
+     "q": "Land disposal must be done:",
+     "opts": [
+      "without creating hazards to public health or safety",
+      "only at night",
+      "only for liquid waste",
+      "after incineration only"
+     ],
+     "a": 0,
+     "why": "method of disposing of solid waste on land without creating hazards to public health or safety,"
+    }
+   ],
+   "fill": [
+    {
+     "q": "method of disposing of solid waste on land without creating hazards to public health or ______",
+     "a": [
+      "safety"
+     ],
+     "sent": "method of disposing of solid waste on land without creating hazards to public health or safety",
+     "why": "The definition on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Define land disposal as the slide states it.",
+     "model": "method of disposing of solid waste on land without creating hazards to public health or safety,"
+    }
+   ]
+  },
+  "20": {
+   "mcq": [
+    {
+     "q": "For how long is radioactive waste stored in decay in storage?",
+     "opts": [
+      "at least 10 times the half-life of the longest lived radionuclide in the waste",
+      "48 hours",
+      "one half-life of the shortest lived radionuclide",
+      "one year exactly"
+     ],
+     "a": 0,
+     "why": "Store the waste for at least 10 times the half-life of the longest lived radionuclide in the waste"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Conduct a radiation survey to confirm that radioactivity is below the ______ level",
+     "a": [
+      "clearance"
+     ],
+     "sent": "Conduct a radiation survey to confirm that radioactivity is below the clearance level",
+     "why": "The second step on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the steps of decay in storage.",
+     "model": "Store the waste for at least 10 times the half-life of the longest lived radionuclide in the waste; Conduct a radiation survey to confirm that radioactivity is below the clearance level; Disinfect mixed radioactive infectious waste before discarding with regular waste; Long-term storage at an authorized radioactive waste disposal facility"
+    }
+   ]
+  },
+  "22": {
+   "mcq": [
+    {
+     "q": "Disinfection minimizes the number of microorganisms except:",
+     "opts": [
+      "bacterial spores",
+      "viruses",
+      "fungi",
+      "all bacteria"
+     ],
+     "a": 0,
+     "why": "Disinfection: Process by which we can minimize the number of microorganisms except bacterial spores."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Antiseptic: Chemical substance can be used to disinfect (animate) ______.",
+     "a": [
+      "surface"
+     ],
+     "sent": "Antiseptic: Chemical substance can be used to disinfect (animate) surface.",
+     "why": "The antiseptic definition on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Define disinfectant and antiseptic as the slide does, and state the difference.",
+     "model": "Disinfectant: chemical substance to be used to disinfect (Inanimate) surface.; Antiseptic: Chemical substance can be used to disinfect (animate) surface."
+    }
+   ]
+  },
+  "24": {
+   "mcq": [
+    {
+     "q": "Which organisms are targeted by high-level disinfection?",
+     "opts": [
+      "Mycobacterium tuberculosis, all fungi& Hepatitis B virus",
+      "Staphylococcus aureus and Escherichia coli only",
+      "Streptococcus and Hepatitis A only",
+      "Bacterial spores only"
+     ],
+     "a": 0,
+     "why": "Organisms Targeted: Includes Mycobacterium tuberculosis, all fungi& Hepatitis B virus"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Disinfectant Examples: Glutaraldehyde, Hydrogen peroxide, ______ acid",
+     "a": [
+      "Peracetic"
+     ],
+     "sent": "Disinfectant Examples: Glutaraldehyde, Hydrogen peroxide, Peracetic acid",
+     "why": "The examples on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Give the effectiveness, the organisms targeted and the disinfectant examples for high-level disinfection.",
+     "model": "Kills most microorganisms, including bacteria, viruses, fungi, and spores, but not necessarily all spores (some highly resistant spores may survive).; Includes Mycobacterium tuberculosis, all fungi& Hepatitis B virus; Glutaraldehyde; Hydrogen peroxide; Peracetic acid"
+    }
+   ]
+  },
+  "25": {
+   "mcq": [
+    {
+     "q": "Which concentration of alcohol does the slide give for intermediate disinfection?",
+     "opts": [
+      "Alcohol (70%-90%)",
+      "Alcohol 10%",
+      "Alcohol 50%",
+      "Alcohol 100%"
+     ],
+     "a": 0,
+     "why": "Alcohol (70%-90%)"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Kills most bacteria, viruses, and fungi, but not bacterial ______",
+     "a": [
+      "spores"
+     ],
+     "sent": "Kills most bacteria, viruses, and fungi, but not bacterial spores",
+     "why": "The effectiveness line on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Give the organisms targeted and the disinfectant examples for intermediate disinfection.",
+     "model": "Includes Staphylococcus aureus, Escherichia coli,HCV, influenza virus and fungi.; Alcohol (70%-90%); Iodophors ex betadine"
+    }
+   ]
+  },
+  "26": {
+   "mcq": [
+    {
+     "q": "Which organisms are NOT killed by low-level disinfection, according to the slide?",
+     "opts": [
+      "resistant organisms like Mycobacterium tuberculosis or bacterial spores",
+      "Streptococcus and Staphylococcus aureus",
+      "Hepatitis A and HIV",
+      "some fungi"
+     ],
+     "a": 0,
+     "why": "Kills most bacteria and some viruses, but not resistant organisms like Mycobacterium tuberculosis or bacterial spores."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Quaternary ammonium compounds(Sterillium ,cavicid) ; Phenolic compounds (phenic,dettol) ; Soap and ______",
+     "a": [
+      "water"
+     ],
+     "sent": "Quaternary ammonium compounds(Sterillium ,cavicid) ; Phenolic compounds (phenic,dettol) ; Soap and water",
+     "why": "The examples on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Give the organisms targeted and the disinfectant examples for low-level disinfection.",
+     "model": "Includes Streptococcus, Staphylococcus aureus, Hepatitis A, some fungi and ,HIV; Quaternary ammonium compounds(Sterillium ,cavicid); Phenolic compounds (phenic,dettol); Soap and water"
+    }
+   ]
+  },
+  "27": {
+   "mcq": [
+    {
+     "q": "Which group sits at the top of the chart, most resistant to disinfectant?",
+     "opts": [
+      "Bacterial spores (e.g. Bacillus subtilis, Clostridium difficile)",
+      "Lipid, enveloped viruses",
+      "Vegetative bacteria",
+      "Fungi"
+     ],
+     "a": 0,
+     "why": "Bacterial spores (e.g. Bacillus subtilis, Clostridium difficile) sits at the top under More resistant to disinfectant."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Lipid, enveloped viruses (e.g. SARS-CoV-2, Influenza virus ______)",
+     "a": [
+      "A"
+     ],
+     "sent": "Lipid, enveloped viruses (e.g. SARS-CoV-2, Influenza virus A)",
+     "why": "The bottom row of the chart."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the groups in the chart from most resistant to least, with one example each.",
+     "model": "Bacterial spores (e.g. Bacillus subtilis, Clostridium difficile); Mycobacteria (e.g. Mycobacterium tuberculosis); Small non-lipid, non-enveloped viruses (e.g. Norovirus, Rhinovirus, HPV); Fungi (e.g. Cryptococcus neoformans); Vegetative bacteria (e.g. Staphylococcus aureus, Escherichia coli); Lipid, enveloped viruses (e.g. SARS-CoV-2, Influenza virus A)"
+    }
+   ]
+  },
+  "29": {
+   "mcq": [
+    {
+     "q": "An item that touches sterile tissue or the bloodstream requires:",
+     "opts": [
+      "Sterilization",
+      "High-level disinfection",
+      "Low-level disinfection",
+      "Soap and water only"
+     ],
+     "a": 0,
+     "why": "Critical: Touches Sterile tissue / bloodstream — Requires Sterilization"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Non-critical: Touches Intact skin only — Requires Low / intermediate-level ______",
+     "a": [
+      "disinfection"
+     ],
+     "sent": "Non-critical: Touches Intact skin only — Requires Low / intermediate-level disinfection",
+     "why": "The non-critical column on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the Spaulding classification: what each class touches and the level each requires.",
+     "model": "Critical — Touches Sterile tissue / bloodstream — Requires Sterilization; Semi-critical — Touches Mucous membranes, non-intact skin — Requires High-level disinfection; Non-critical — Touches Intact skin only — Requires Low / intermediate-level"
+    }
+   ]
+  },
+  "30": {
+   "mcq": [
+    {
+     "q": "What level do angiography catheters and guidewires require?",
+     "opts": [
+      "Sterilization (or sterile single-use)",
+      "High-level disinfection",
+      "Low-level disinfection",
+      "Soap and water"
+     ],
+     "a": 0,
+     "why": "Angiography catheters, guidewires — Sterilization (or sterile single-use)"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Biopsy needles under CT / ______",
+     "a": [
+      "US"
+     ],
+     "sent": "Biopsy needles under CT / US",
+     "why": "The first example on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the critical radiology items on the slide and the level they require.",
+     "model": "Biopsy needles under CT / US; Angiography catheters, guidewires; Interventional radiology instruments; Drainage catheters; Contrast syringes and tubing to the patient — Sterilization (or sterile single-use)"
+    }
+   ]
+  },
+  "31": {
+   "mcq": [
+    {
+     "q": "Does a probe cover change the class of the probe, according to the slide?",
+     "opts": [
+      "No, a probe cover does not change the class",
+      "Yes, it makes it non-critical",
+      "Yes, it removes the need for disinfection",
+      "Only for transrectal probes"
+     ],
+     "a": 0,
+     "why": "A probe cover does not change the class. Covers can leak: disinfect after every patient."
+    }
+   ],
+   "fill": [
+    {
+     "q": "US probe used on an open ______",
+     "a": [
+      "wound"
+     ],
+     "sent": "US probe used on an open wound",
+     "why": "The last semi-critical example on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the semi-critical radiology items and the level they require, plus the note about probe covers.",
+     "model": "Transvaginal / transrectal US probe; HSG cannula and instruments; Rectal tip in barium enema; US probe used on an open wound — High-level disinfection (minimum); A probe cover does not change the class. Covers can leak: disinfect after every patient."
+    }
+   ]
+  },
+  "32": {
+   "mcq": [
+    {
+     "q": "What level do non-critical items such as the CT gantry and examination table require?",
+     "opts": [
+      "Low or intermediate-level disinfection",
+      "Sterilization",
+      "High-level disinfection",
+      "No cleaning at all"
+     ],
+     "a": 0,
+     "why": "Non-critical items — Required level: Low or intermediate-level disinfection"
+    }
+   ],
+   "fill": [
+    {
+     "q": "High-touch surfaces spread infection via ______.",
+     "a": [
+      "hands"
+     ],
+     "sent": "High-touch surfaces spread infection via hands.",
+     "why": "The note on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the non-critical radiology items and what the slide says about a blood spill.",
+     "model": "Abdominal US probe on intact skin; Examination table, CT gantry; MRI coils, lead aprons, cassettes; Control panels, injector surface — Low or intermediate-level disinfection; Blood spill: raise to intermediate level."
+    }
+   ]
+  }
+ },
+ "6": {
+  "2": {
+   "mcq": [
+    {
+     "q": "Why do radiology departments face unique infection risks, according to the slide?",
+     "opts": [
+      "due to high patient turnover and shared equipment",
+      "because radiographers work alone",
+      "because imaging rooms have no ventilation",
+      "because patients stay for weeks"
+     ],
+     "a": 0,
+     "why": "Radiology departments face unique infection risks due to high patient turnover and shared equipment."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Radiologic technologists play a vital role in preventing healthcare-associated infections (______).",
+     "a": [
+      "HAIs"
+     ],
+     "sent": "Radiologic technologists play a vital role in preventing healthcare-associated infections (HAIs).",
+     "why": "The first bullet on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the three points the slide makes about the technologist's role.",
+     "model": "Radiologic technologists play a vital role in preventing healthcare-associated infections (HAIs).; Strict infection control practices protect patients, staff, and the healthcare environment.; Radiology departments face unique infection risks due to high patient turnover and shared equipment."
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "Which indicators of infection does the slide name?",
+     "opts": [
+      "fever, cough, skin lesions, or other indicators of infection",
+      "blood pressure and pulse only",
+      "weight loss only",
+      "the patient's age only"
+     ],
+     "a": 0,
+     "why": "Identify fever, cough, skin lesions, or other indicators of infection."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Screen for contagious diseases through history of recent illness, travel, or ______.",
+     "a": [
+      "exposure"
+     ],
+     "sent": "Screen for contagious diseases through history of recent illness, travel, or exposure.",
+     "why": "The third bullet on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does patient assessment and screening involve, according to the slide?",
+     "model": "Assess patients for signs and symptoms of infection before imaging procedures.; Identify fever, cough, skin lesions, or other indicators of infection.; Screen for contagious diseases through history of recent illness, travel, or exposure."
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "Standard precautions are applied:",
+     "opts": [
+      "for all patients",
+      "only for suspected infection",
+      "only in the operating theatre",
+      "only for inpatients"
+     ],
+     "a": 0,
+     "why": "Apply standard precautions for all patients."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Follow established infection control guidelines (CDC, WHO, hospital ______).",
+     "a": [
+      "policies"
+     ],
+     "sent": "Follow established infection control guidelines (CDC, WHO, hospital policies).",
+     "why": "The first bullet on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the three points on adhering to infection control protocols.",
+     "model": "Follow established infection control guidelines (CDC, WHO, hospital policies).; Apply standard precautions for all patients.; Ensure compliance with hand hygiene and PPE use among staff."
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "Under airborne precautions on the CT table, what is required for staff?",
+     "opts": [
+      "N95 respirator",
+      "surgical mask",
+      "face shield only",
+      "no mask if the room is ventilated"
+     ],
+     "a": 0,
+     "why": "Airborne Precautions (Tuberculosis) — N95 respirator for staff"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Droplet Precautions (Influenza) — Prefer scheduling at end of CT ______",
+     "a": [
+      "list"
+     ],
+     "sent": "Droplet Precautions (Influenza) — Prefer scheduling at end of CT list",
+     "why": "The droplet row on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Give the key practices for contact, droplet and airborne precautions on the CT table.",
+     "model": "Contact (MRSA, VRE): Wear gloves and gown during patient handling; Cover CT table and positioning aids; Clean gantry, table, and control panels after procedure; Droplet (Influenza): Surgical mask for technologist; Patient wears mask during transport; Prefer scheduling at end of CT list; Airborne (Tuberculosis): N95 respirator for staff; Perform only essential imaging; Ensure adequate room ventilation before next patient"
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "What does the slide say about the N95 for airborne precautions in MRI?",
+     "opts": [
+      "MRI-safe N95 if available",
+      "any N95 respirator",
+      "no respirator is needed",
+      "surgical mask only"
+     ],
+     "a": 0,
+     "why": "Airborne Precautions — MRI-safe N95 if available"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Droplet Precautions — Minimize number of staff inside MRI ______",
+     "a": [
+      "room"
+     ],
+     "sent": "Droplet Precautions — Minimize number of staff inside MRI room",
+     "why": "The droplet row on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Give the practices listed for contact, droplet and airborne precautions on the MRI table.",
+     "model": "Contact: Use MRI-safe gloves; Cover coils and patient table with disposable covers; Disinfect coils, pads, and immobilization devices; Droplet: MRI-safe surgical mask for staff and patient; Minimize number of staff inside MRI room; Airborne: MRI-safe N95 if available; Restrict room entry during examination; Thorough cleaning after procedure"
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "Under contact precautions, where is the cassette cover removed?",
+     "opts": [
+      "inside the room",
+      "in the corridor",
+      "in the darkroom",
+      "at the next patient"
+     ],
+     "a": 0,
+     "why": "Contact Precautions — Remove cover inside room and disinfect detector"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Airborne Precautions — Keep portable unit outside room when ______",
+     "a": [
+      "possible"
+     ],
+     "sent": "Airborne Precautions — Keep portable unit outside room when possible",
+     "why": "The airborne row on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Give the practices for contact, droplet and airborne precautions on the portable X-ray table.",
+     "model": "Contact: Wear gloves and gown before entering room; Cover cassette/detector with disposable plastic; Remove cover inside room and disinfect detector; Droplet: Surgical mask during bedside imaging; Minimize close contact time; Airborne: Wear N95 respirator before room entry; Keep portable unit outside room when possible; Disinfect equipment after exiting room"
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "When should imaging equipment be cleaned and disinfected?",
+     "opts": [
+      "after each patient as required",
+      "once per week",
+      "only when visibly soiled",
+      "at the end of the month"
+     ],
+     "a": 0,
+     "why": "Clean and disinfect imaging equipment after each patient as required."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Oversee sterilization and maintenance of instruments used in ______ procedures.",
+     "a": [
+      "interventional"
+     ],
+     "sent": "Oversee sterilization and maintenance of instruments used in interventional procedures.",
+     "why": "The third bullet on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the three points of equipment and environmental hygiene.",
+     "model": "Clean and disinfect imaging equipment after each patient as required.; Ensure proper cleaning of examination rooms and high-touch surfaces.; Oversee sterilization and maintenance of instruments used in interventional procedures."
+    }
+   ]
+  },
+  "9": {
+   "mcq": [
+    {
+     "q": "PPE should be used during procedures involving:",
+     "opts": [
+      "bodily fluids or potential contamination",
+      "any procedure at all",
+      "only surgery",
+      "only when the patient is known to be infected"
+     ],
+     "a": 0,
+     "why": "Use PPE during procedures involving bodily fluids or potential contamination."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Dispose of PPE safely to prevent cross-______.",
+     "a": [
+      "contamination"
+     ],
+     "sent": "Dispose of PPE safely to prevent cross-contamination.",
+     "why": "The third bullet on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the three points on PPE use.",
+     "model": "Wear appropriate PPE such as gloves, masks, gowns, and eye protection.; Use PPE during procedures involving bodily fluids or potential contamination.; Dispose of PPE safely to prevent cross-contamination."
+    }
+   ]
+  },
+  "10": {
+   "mcq": [
+    {
+     "q": "Which topics does the slide say staff should be educated on?",
+     "opts": [
+      "hand hygiene and cleaning protocols",
+      "billing and coding",
+      "machine maintenance schedules only",
+      "radiation physics only"
+     ],
+     "a": 0,
+     "why": "Educate radiology staff on hand hygiene and cleaning protocols."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Participate in ongoing infection control ______ programs.",
+     "a": [
+      "training"
+     ],
+     "sent": "Participate in ongoing infection control training programs.",
+     "why": "The first bullet on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the three points on education and training.",
+     "model": "Participate in ongoing infection control training programs.; Educate radiology staff on hand hygiene and cleaning protocols.; Inform patients about infection prevention measures and procedure expectations."
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "What should be done about suspected infections or breaches in infection control?",
+     "opts": [
+      "report them promptly",
+      "record them at the end of the month",
+      "wait for the next audit",
+      "leave them to the treating doctor"
+     ],
+     "a": 0,
+     "why": "Report suspected infections or breaches in infection control promptly."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Identify trends or potential ______ early.",
+     "a": [
+      "outbreaks"
+     ],
+     "sent": "Identify trends or potential outbreaks early.",
+     "why": "The second bullet on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the three points on monitoring and reporting.",
+     "model": "Track infections associated with radiologic procedures.; Identify trends or potential outbreaks early.; Report suspected infections or breaches in infection control promptly."
+    }
+   ]
+  },
+  "12": {
+   "mcq": [
+    {
+     "q": "What should be applied during interventional radiology procedures?",
+     "opts": [
+      "strict aseptic techniques",
+      "standard precautions only",
+      "no special technique",
+      "droplet precautions only"
+     ],
+     "a": 0,
+     "why": "Apply strict aseptic techniques during interventional radiology procedures."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Monitor patients post-procedure for signs of ______.",
+     "a": [
+      "infection"
+     ],
+     "sent": "Monitor patients post-procedure for signs of infection.",
+     "why": "The third bullet on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the three points on safe practices in interventional procedures.",
+     "model": "Apply strict aseptic techniques during interventional radiology procedures.; Maintain sterile fields and proper instrument handling.; Monitor patients post-procedure for signs of infection."
+    }
+   ]
+  },
+  "13": {
+   "mcq": [
+    {
+     "q": "What does adherence to protocols achieve, according to the conclusion?",
+     "opts": [
+      "reduces infection risks and improves patient outcomes",
+      "increases patient turnover",
+      "removes the need for PPE",
+      "replaces staff training"
+     ],
+     "a": 0,
+     "why": "Adherence to protocols reduces infection risks and improves patient outcomes."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Continuous education and ______ are essential for safe radiology practice.",
+     "a": [
+      "vigilance"
+     ],
+     "sent": "Continuous education and vigilance are essential for safe radiology practice.",
+     "why": "The third bullet of the conclusion."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the three points of the conclusion.",
+     "model": "Radiologic technologists are key contributors to infection prevention and control.; Adherence to protocols reduces infection risks and improves patient outcomes.; Continuous education and vigilance are essential for safe radiology practice."
+    }
+   ]
+  }
  }
 };

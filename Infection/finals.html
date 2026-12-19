@@ -422,7 +422,7 @@ function applyLang(){
   document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
   $('#languageBtn').textContent=lang==='ar'?'English':'العربية';
   document.querySelectorAll('[data-ar]').forEach(el=>{el.textContent=lang==='ar'?el.dataset.ar:el.dataset.en});
-  const tot={lec:FINALS.lectures.length,slides:FINALS.lectures.reduce((a,l)=>a+((l.slides||[]).length),0),quiz:FINALS.lectures.reduce((a,l)=>a+((l.quiz||[]).length),0)};
+  const RD=FINALS.lectures.filter(l=>l.status==='ready');const tot={lec:FINALS.lectures.length,slides:RD.reduce((a,l)=>a+((l.slides||[]).length),0),quiz:RD.reduce((a,l)=>a+((l.quiz||[]).length),0)};
   $('#numLectures').textContent=tot.lec;$('#numSlides').textContent=tot.slides;$('#numQuestions').textContent=tot.quiz;
   document.title=lang==='ar'?'الفاينال — مكافحة العدوى':'Finals — Infection control';
 }

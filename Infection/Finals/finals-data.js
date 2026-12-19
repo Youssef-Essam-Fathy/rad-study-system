@@ -1407,6 +1407,592 @@ const FINALS ={
    "status": "soon",
    "titleAr": "المحاضرة ٤ — إدارة المخلفات الطبية والتعقيم",
    "titleEn": "Lecture 4 — Medical waste management & sterilization",
+   "source": "4.Medical waste management& steriliz summary.pdf",
+   "rangeAr": "سلايدات ١–٣٢",
+   "rangeEn": "Slides 1–32",
+   "summaryAr": "أنواع المخلفات الطبية والأمراض المرتبطة بيها، والمخلفات المشعة ومخاطرها، وخطة إدارة المخلفات: الفصل والتجميع والنقل والتخزين المؤقت والمعالجة والتخلص، وبعدها التعقيم والتطهير: التعريفات ومستويات التطهير وتصنيف Spaulding وأمثلة من الأشعة.",
+   "summaryEn": "The types of medical waste and their associated diseases, radioactive waste and its health risks, the waste management plan from segregation through handling, transport, interim storage, treatment and disposal, then sterilization and disinfection: definitions, the levels of disinfection, the Spaulding classification and radiology examples.",
+   "objectivesAr": [
+    "تعدّد أنواع المخلفات الطبية والأمراض المرتبطة بكل نوع.",
+    "تشرح تولد المخلفات المشعة والـ half-life ومخاطرها.",
+    "ترتّب خطوات إدارة المخلفات من الفصل للتخلص.",
+    "تفرّق بين التعقيم والتطهير ومستويات التطهير التلاتة.",
+    "تطبّق تصنيف Spaulding على أدوات الأشعة."
+   ],
+   "objectivesEn": [
+    "List the types of medical waste and the diseases linked to each.",
+    "Explain how radioactive waste is produced, half-life and its health risks.",
+    "Order the waste management steps from segregation to disposal.",
+    "Separate sterilization from disinfection and the three levels of disinfection.",
+    "Apply the Spaulding classification to radiology items."
+   ],
+   "slides": [
+    {
+     "n": 1,
+     "img": "Assets/inf-waste/page-1.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Medical waste management",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 2,
+     "img": "Assets/inf-waste/page-2.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Types of medical waste",
+     "captionAr": "السلايد دي صورة عنوانها MEDICAL WASTE TYPES، وفيها تمن أنواع من المخلفات الطبية بأيقوناتها: INFECTIOUS WASTE؛ HAZARDOUS WASTE؛ RADIOACTIVE WASTE؛ PHARMACEUTICAL WASTE؛ SHARPS WASTE؛ PATHOLOGICAL WASTE؛ CHEMOTHERAPEUTIC WASTE؛ و GENERAL NON-HAZARDOUS WASTE. وكل نوع له شكل حاوية ورمز مختلف، وده أساس الفصل من أول لحظة.",
+     "captionEn": "This slide is an image titled medical waste types, showing eight types of medical waste with their icons: infectious waste; hazardous waste; radioactive waste; pharmaceutical waste; sharps waste; pathological waste; chemotherapeutic waste; and general non-hazardous waste. Each type has its own container and symbol, which is the basis of segregation from the first moment.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 3,
+     "img": "Assets/inf-waste/page-3.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Associated diseases",
+     "captionAr": "السلايد دي عن الأمراض المرتبطة بالمخلفات الطبية، مقسمة تلات مجموعات. VIRUSES: HIV، Hepatitis B، Hepatitis A,C و Ocular infection، وبتنتقل عن طريق Infected needles و body Fluids و Human excreta و Blood و body fluids و Eye secretion. BACTERIA: Salmonella typhi، cholerae، Clostridium Tetani، Pseudomonas، و skin and soft tissue infections، وبتنتقل عن طريق Human excreta و body fluid في hospital wards، والـ Sharps زي needles و surgical blades في hospital waste. PARASITES: Malaria، Cutaneous leishmaniasis، Filariasis، وبتنتقل عن طريق Human excreta و blood و body fluids في poorly managed sewage system.",
+     "captionEn": "This slide covers the diseases associated with medical waste, in three groups. Viruses: HIV, hepatitis B, hepatitis A and C, and ocular infection, transmitted through infected needles, body fluids, human excreta, blood, body fluids and eye secretion. Bacteria: Salmonella typhi, cholerae, Clostridium tetani, Pseudomonas and skin and soft tissue infections, transmitted through human excreta and body fluid in hospital wards and through sharps such as needles and surgical blades in hospital waste. Parasites: malaria, cutaneous leishmaniasis and filariasis, transmitted through human excreta, blood and body fluids in a poorly managed sewage system.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 4,
+     "img": "Assets/inf-waste/page-4.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Radioactive wastes",
+     "captionAr": "السلايد دي عن الـ Radioactive Wastes وإزاي بتتولد: in-vitro analysis of body tissue and fluid (PET using FDG)؛ in-vivo organ imaging and tumor localization (PET/CT Fluorine-18)؛ therapeutic practices (radiotherapy for tumor). وبعدين نقطة مهمة عن الـ half-life: فيه أنواع half-life بتاعها قصير فبتفقد الـ activity بسرعة، والأمثلة على السلايد: technitium-99m بـ 6 ساعات، iodine-123 بـ 13 ساعة، phosphorus-32 بـ 14 يوم. وفيه أنواع تانية half-life بتاعها طويل زي carbon-14 بـ 5730 سنة.",
+     "captionEn": "This slide covers radioactive waste and how it is produced: in-vitro analysis of body tissue and fluid, PET using FDG; in-vivo organ imaging and tumour localisation, PET/CT fluorine-18; and therapeutic practices, radiotherapy for tumour. Then the half-life point: some have relatively short half-lives so they lose activity quickly, with technetium-99m at 6 hours, iodine-123 at 13 hours and phosphorus-32 at 14 days on the slide. Others have long half-lives, such as carbon-14 at 5730 years.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 5,
+     "img": "Assets/inf-waste/page-5.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Health risks of radioactive waste",
+     "captionAr": "السلايد دي عن الـ Health Risks of Radioactive Waste: الـ health impacts بتتحدد بنوع ومقدار التعرض للـ ionizing radiation (type and extent of exposure). والنتائج على السلايد: Chromosomal damage؛ Headaches, dizziness, vomiting؛ Tissue destruction, hemorrhage, hair loss, diarrhea؛ و death at high doses. لاحظ الترتيب من الخلل الجيني لحد الوفاة في الجرعات العالية.",
+     "captionEn": "This slide covers the health risks of radioactive waste: the health impacts are determined by the type and extent of exposure to ionizing radiation. The effects on the slide are chromosomal damage; headaches, dizziness, vomiting; tissue destruction, hemorrhage, hair loss, diarrhea; and death at high doses. Note the order, from genetic damage up to death at high doses.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 6,
+     "img": "Assets/inf-waste/page-6.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Medical waste management plan",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 7,
+     "img": "Assets/inf-waste/page-7.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Separation / sorting",
+     "captionAr": "أول خطوة في خطة إدارة المخلفات هي الـ separation / Sorting، وبتتم في color coded bags at the place where it is generated، يعني في مكان التوليد نفسه. ولازم تكون at the point of origin على إيد الأشخاص الأكثر معرفة بأصل المخلف وخطرها (the individuals most knowledgeable about the waste's origin and its hazard potential). وأهم جملة: Most errors in the medical waste management system occur at the segregation point، يعني معظم الأخطاء بتحصل عند نقطة الفصل.",
+     "captionEn": "The first step in the waste management plan is separation or sorting, done into colour coded bags at the place where the waste is generated. It should be at the point of origin, by the individuals most knowledgeable about the waste's origin and its hazard potential. The most important sentence: most errors in the medical waste management system occur at the segregation point.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 8,
+     "img": "Assets/inf-waste/page-8.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Waste segregation in practice",
+     "captionAr": "السلايد دي صورة عربية عن فصل المخلفات، وفيها تلات أنواع: 1 المخلفات العادية — المواد اللي متلوثتش بسوائل الجسم، زي المخلفات الناتجة عن المطبع والورق والصناديق ومواد التغليف والمستلزمات والزجاجات والأواني البلاستيكية والمناديل ومخلفات الطعام، وبتترمي في الكيس الأسود. 2 المخلفات المعدية — المواد اللي تلوثت أو اتشبعت بسوائل الجسم، زي أكياس الدم ومشتقاته وبعض الواقيات الشخصية بعد الاستخدام والفازات بأنواعها والماستك والأبرون البلاستيك والأجهزة الوريد والقساطر الوريدية والبولية والمزارع الميكروبية ونواتج الفيار والقطن والشاش والضمادات والمسحات واللويرات والقرز الجراحية، وبتترمي في الكيس الأحمر. 3 المخلفات الحادة — كل ما هو حاد ويمكن أن يسبب خدش أو اختراق للجلد، زي السرنجات والسنون والأبر والمشارط والشكات والفيالات الخاصة بالأدوية والمضادات الحيوية وأنابيب الاختبار، وبتترمي في صندوق الأمان.",
+     "captionEn": "This slide is an Arabic poster on waste segregation with three streams. 1 Ordinary waste: materials not contaminated with body fluids, such as printing waste, paper, boxes, packaging, supplies, plastic bottles and containers, tissues and food waste, discarded in the black bag. 2 Infectious waste: materials contaminated or soaked with body fluids, such as blood bags and their products, some personal protective equipment after use, gauze of all kinds, adhesive tape, plastic aprons, IV devices, IV and urinary catheters, microbial cultures, infusion residues, cotton, gauze, dressings, swabs, gloves and surgical blades, discarded in the red bag. 3 Sharp waste: anything sharp that can scratch or penetrate the skin, such as syringes, needles, lancets, scalpels, razors, drug and antibiotic vials and test tubes, discarded in the safety box.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 9,
+     "img": "Assets/inf-waste/page-9.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Separation of radioactive waste",
+     "captionAr": "فصل المخلفات المشعة بيتم على أساس تلات حاجات: الـ Half-life؛ والـ Activity and radionuclide content؛ والـ Physical and chemical form. يعني مش بنفصل بالشكل، بنفصل بخصائص النشاط الإشعاعي.",
+     "captionEn": "Separation of radioactive waste is based on three things: half-life; activity and radionuclide content; and physical and chemical form. So the separation is by the radioactive properties, not by appearance.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 10,
+     "img": "Assets/inf-waste/page-10.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Containers and labelling",
+     "captionAr": "السلايد دي عن الـ Containers and labeling، وفيها أربع خانات. On every label: Radiation symbol، Isotope, activity, date stored, initials و dose rate. Visible trefoil on container and bag. Separate by half-life: Short-lived waste never mixed with long-lived waste. و Lids and seals: Closed containers; no loose waste. النقطة العملية إن الـ trefoil لازم يكون ظاهر على الحاوية والكيس، والمخلف قصير الـ half-life ممنوع يختلط بالطويل.",
+     "captionEn": "This slide covers containers and labelling in four boxes. On every label: radiation symbol; isotope, activity, date stored, initials and dose rate. Visible trefoil on container and bag. Separate by half-life: short-lived waste never mixed with long-lived waste. Lids and seals: closed containers, no loose waste. The practical point is that the trefoil must be visible on the container and the bag, and short-lived waste must never be mixed with long-lived waste.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 11,
+     "img": "Assets/inf-waste/page-11.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Handling",
+     "captionAr": "الـ Handling هو collecting and transporting waste within the facility. والـ Staff اللي بيتعاملوا مع المخلفات لازم يكونوا vaccinated against HBV & tetanus. والـ Housekeepers لازم يلبسوا heavy utility gloves و eye protection أثناء تنضيف الحاويات. والـ Plastic bags لازم تكون impervious و tear resistant. والـ Sharps containers لازم تكون puncture-resistant و leak proof on the sides and bottom و closable. وأخيراً الـ containers تتشال لما تكون 2/3 full أو مرة كل يوم على الأقل، وتتقفل، وتترفع من فوق (lifted by the top).",
+     "captionEn": "Handling is collecting and transporting waste within the facility. Staff involved in handling should be vaccinated against HBV and tetanus. Housekeepers should wear heavy utility gloves and eye protection during cleaning of the containers. Plastic bags should be impervious and tear resistant. Sharps containers should be puncture-resistant, leak proof on the sides and bottom, and closable. Finally, containers should be discarded when they are two thirds full or at least once per day, sealed, and lifted by the top.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 12,
+     "img": "Assets/inf-waste/page-12.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Transport of medical waste",
+     "captionAr": "الـ Transport of medical waste تلات أنواع: Collection from the immediate generating area و transport to the temporary storage area on the generating unit؛ Transport من الـ temporary storage area على الوحدة للـ long term central collection and storage area؛ و Transport من الـ facility لـ treatment or disposal site. والـ Transportation لازم تكون in sealed container، والـ sanitation supervisor لازم يتأكد من عدم وجود leakage.",
+     "captionEn": "Transport of medical waste has three types: collection from the immediate generating area and transport to the temporary storage area on the generating unit; transport from the temporary storage area on the generating unit to the long term central collection and storage area; and transport from the facility to a treatment or disposal site. Transportation should be done in a sealed container, and the sanitation supervisor should ensure there is no leakage.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 13,
+     "img": "Assets/inf-waste/page-13.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Interim storage",
+     "captionAr": "الـ Interim storage هو تخزين المخلفات جوه الـ facility لحد ما تتنقل للـ final disposal. والقاعدة المهمة: Waste should not be stored in the generation area for more than a period of 48 hours، يعني ممنوع تتخزن في مكان التوليد أكتر من ٤٨ ساعة.",
+     "captionEn": "Interim storage is storing waste within the facility until it can be transported for final disposal. The rule that matters: waste should not be stored in the generation area for more than a period of 48 hours.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 14,
+     "img": "Assets/inf-waste/page-14.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The waste storage room",
+     "captionAr": "السلايد دي بتقسم مواصفات غرفة تخزين المخلفات لجزئين. الـ Room نفسها: Locked, restricted access؛ Radiation trefoil sign on door؛ Shielded walls and floor as required؛ Ventilated and fire-resistant. وجوه الغرفة: Shielded, labeled containers؛ Separate bins by isotope and half-life؛ Spill tray under liquid waste؛ Survey meter kept nearby.",
+     "captionEn": "This slide splits the waste storage room requirements into two parts. The room itself: locked, restricted access; radiation trefoil sign on the door; shielded walls and floor as required; ventilated and fire-resistant. Inside the room: shielded, labelled containers; separate bins by isotope and half-life; a spill tray under liquid waste; and a survey meter kept nearby.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 15,
+     "img": "Assets/inf-waste/page-15.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Treatment and disposal",
+     "captionAr": "السلايد دي عن V. Treatment & Disposal: الـ General waste تترمى في municipal dumping site، والـ sanitation officer مسؤول عن التنسيق بين الـ municipal والـ hospital. وباقي المخلفات بتتعامل بتقنيات مختلفة حسب نوعها. والتقنيات الستة على السلايد: 1. Incineration؛ 2. Chemical Disinfection؛ 3. Wet and dry thermal treatment؛ 4. Microwave irradiation؛ 5. Land disposal؛ 6. Decay in Storage.",
+     "captionEn": "This slide covers treatment and disposal: general waste should be dumped at a municipal dumping site, with the sanitation officer responsible for coordination between the municipality and the hospital. Other wastes are managed by different technologies according to their type. The six technologies on the slide are incineration; chemical disinfection; wet and dry thermal treatment; microwave irradiation; land disposal; and decay in storage.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 16,
+     "img": "Assets/inf-waste/page-16.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Incineration",
+     "captionAr": "الـ Incineration طريقة disposal تجارية شائعة، وبتُستخدم عادة للـ pathological و pharmaceutical waste. وهي high-temperature process بتحوّل الـ organic and combustible waste لـ inorganic, incombustible matter، ونتيجتها very significant reduction of waste volume and weight، يعني تقليل كبير جداً في الحجم والوزن.",
+     "captionEn": "Incineration is a common method of commercial disposal, typically used for pathological and pharmaceutical waste. It is a high-temperature process that reduces organic and combustible waste to inorganic, incombustible matter and results in a very significant reduction of waste volume and weight.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 17,
+     "img": "Assets/inf-waste/page-17.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Chemical disinfection",
+     "captionAr": "الـ Chemical Disinfection بتستخدم chemical agents للـ disinfection زي chlorine. وهي most appropriate للـ liquid wastes، لكن ممكن تستخدم كمان في معالجة الـ solid wastes.",
+     "captionEn": "Chemical disinfection uses chemical agents for disinfection, such as chlorine. These processes are most appropriate for liquid wastes, although they can still be used to treat solid wastes.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 18,
+     "img": "Assets/inf-waste/page-18.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Thermal treatment — autoclave",
+     "captionAr": "الـ thermal treatment بـ Autoclave: المخلفات بتتعقم أو تتطهر قبل التخلص منها في landfill. الأكياس بتتحط في chamber وبخار (steam) بيدخل لفترة محددة تحت pressure و temperature محددين، وده بيضمن destruction of microorganisms. و 90% من الـ regulated medical wastes مناسبة للـ autoclaving. لكن الـ Autoclaves مش مناسبة للـ pathological أو الـ cytotoxic أو المخلفات الكيميائية السامة التانية.",
+     "captionEn": "Thermal treatment by autoclave: wastes are sterilized or disinfected prior to disposal in a landfill. Bags of waste are placed in a chamber and steam is introduced for a determined period of time at a specified pressure and temperature, which assures the destruction of microorganisms. 90 percent of regulated medical wastes are suitable for autoclaving. Autoclaves are not suitable for pathological, cytotoxic or other toxic chemical wastes.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 19,
+     "img": "Assets/inf-waste/page-19.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Land disposal",
+     "captionAr": "الـ Land disposal هو طريقة للتخلص من الـ solid waste على الأرض without creating hazards to public health or safety، يعني من غير ما نعمل خطر على الصحة العامة أو السلامة.",
+     "captionEn": "Land disposal is a method of disposing of solid waste on land without creating hazards to public health or safety.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 20,
+     "img": "Assets/inf-waste/page-20.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Decay in storage",
+     "captionAr": "الـ Decay in Storage مخصوص للـ radioactive waste: تخزين المخلفات لمدة at least 10 times the half-life of the longest lived radionuclide in the waste؛ وعمل radiation survey للتأكد إن الـ radioactivity تحت الـ clearance level؛ وتطهير الـ mixed radioactive infectious waste قبل التخلص منها مع الـ regular waste؛ و Long-term storage في authorized radioactive waste disposal facility.",
+     "captionEn": "Decay in storage is for radioactive waste: store the waste for at least 10 times the half-life of the longest lived radionuclide in the waste; conduct a radiation survey to confirm that radioactivity is below the clearance level; disinfect mixed radioactive infectious waste before discarding it with regular waste; and long-term storage at an authorized radioactive waste disposal facility.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 21,
+     "img": "Assets/inf-waste/page-21.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Steralization & disinfection",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 22,
+     "img": "Assets/inf-waste/page-22.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Definitions",
+     "captionAr": "السلايد دي فيها أربع تعريفات. Disinfection: العملية اللي بنقلل بيها عدد الـ microorganisms ما عدا الـ bacterial spores. Steralization: عملية إزالة كل أشكال الـ microorganisms، including bacteria, viruses, fungi, and spores، من الـ medical instruments و equipment و surfaces. Disinfectant: مادة كيميائية بتُستخدم لتطهير surface (Inanimate). Antiseptic: مادة كيميائية ممكن تستخدم لتطهير surface (animate). الفرق الجوهري بين الاتنين الأخيرين هو inanimate مقابل animate.",
+     "captionEn": "This slide gives four definitions. Disinfection: the process by which we can minimize the number of microorganisms except bacterial spores. Sterilization: the process of eliminating all forms of microorganisms, including bacteria, viruses, fungi and spores, from medical instruments, equipment and surfaces. Disinfectant: a chemical substance used to disinfect an inanimate surface. Antiseptic: a chemical substance that can be used to disinfect an animate surface. The essential difference between the last two is inanimate versus animate.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 23,
+     "img": "Assets/inf-waste/page-23.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Levels of disinfection",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 24,
+     "img": "Assets/inf-waste/page-24.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "High-level disinfection",
+     "captionAr": "الـ High disinfection: الـ Effectiveness إنها بتقتل most microorganisms، including bacteria, viruses, fungi, and spores، but not necessarily all spores، لأن بعض الـ highly resistant spores ممكن تفضل. والـ Organisms Targeted: Mycobacterium tuberculosis، all fungi و Hepatitis B virus. وأمثلة الـ Disinfectant: Glutaraldehyde، Hydrogen peroxide، Peracetic acid.",
+     "captionEn": "High-level disinfection: its effectiveness is that it kills most microorganisms, including bacteria, viruses, fungi and spores, but not necessarily all spores, because some highly resistant spores may survive. The organisms targeted include Mycobacterium tuberculosis, all fungi and hepatitis B virus. Disinfectant examples are glutaraldehyde, hydrogen peroxide and peracetic acid.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 25,
+     "img": "Assets/inf-waste/page-25.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Intermediate disinfection",
+     "captionAr": "الـ Intermediate Disinfection: بتقتل most bacteria, viruses, and fungi، لكن not bacterial spores. والـ Organisms Targeted: Staphylococcus aureus، Escherichia coli، HCV، influenza virus و fungi. وأمثلة الـ Disinfectant: Alcohol (70%-90%) و Iodophors زي betadine.",
+     "captionEn": "Intermediate disinfection kills most bacteria, viruses and fungi, but not bacterial spores. The organisms targeted include Staphylococcus aureus, Escherichia coli, HCV, influenza virus and fungi. Disinfectant examples are alcohol 70 to 90 percent and iodophors such as betadine.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 26,
+     "img": "Assets/inf-waste/page-26.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Low disinfection",
+     "captionAr": "الـ Low Disinfection: بتقتل most bacteria و some viruses، لكن مش الـ resistant organisms زي Mycobacterium tuberculosis ولا الـ bacterial spores. والـ Organisms Targeted: Streptococcus، Staphylococcus aureus، Hepatitis A، some fungi و HIV. وأمثلة الـ Disinfectant: Quaternary ammonium compounds (Sterillium, cavicid)؛ Phenolic compounds (phenic, dettol)؛ Soap and water.",
+     "captionEn": "Low-level disinfection kills most bacteria and some viruses, but not resistant organisms such as Mycobacterium tuberculosis or bacterial spores. The organisms targeted include Streptococcus, Staphylococcus aureus, hepatitis A, some fungi and HIV. Disinfectant examples are quaternary ammonium compounds such as Sterillium and cavicid, phenolic compounds such as phenic and dettol, and soap and water.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 27,
+     "img": "Assets/inf-waste/page-27.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "What each level of disinfection eliminates",
+     "captionAr": "السلايد دي صورة بتوضح إيه اللي كل مستوى تطهير بيقضي عليه، والترتيب من الأكثر مقاومة للأقل. فوق خالص Bacterial spores (e.g. Bacillus subtilis, Clostridium difficile) ودي محتاجة Sterilisation. وبعدها Mycobacteria (e.g. Mycobacterium tuberculosis) ودي محتاجة HLD. وبعدها Small non-lipid, non-enveloped viruses (e.g. Norovirus, Rhinovirus, HPV). وبعدها Fungi (e.g. Cryptococcus neoformans). وبعدها Vegetative bacteria (e.g. Staphylococcus aureus, Escherichia coli) ودي بتكفيها ILD. وأقل حاجة Lipid, enveloped viruses (e.g. SARS-CoV-2, Influenza virus A) ودي بتكفيها LLD. وعلى الشمال سهم من More resistant to disinfectant لـ Less resistant.",
+     "captionEn": "This slide is a chart showing what each level of disinfection eliminates, ordered from most resistant to least. At the top are bacterial spores, for example Bacillus subtilis and Clostridium difficile, which need sterilisation. Then mycobacteria, for example Mycobacterium tuberculosis, which need HLD. Then small non-lipid, non-enveloped viruses, for example norovirus, rhinovirus and HPV. Then fungi, for example Cryptococcus neoformans. Then vegetative bacteria, for example Staphylococcus aureus and Escherichia coli, which ILD covers. The least resistant are lipid, enveloped viruses, for example SARS-CoV-2 and influenza virus A, covered by LLD. On the left an arrow runs from more resistant to disinfectant down to less resistant.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 28,
+     "img": "Assets/inf-waste/page-28.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Spaudling classification",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 29,
+     "img": "Assets/inf-waste/page-29.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The Spaulding classification",
+     "captionAr": "السلايد دي جدول الـ Spaulding classification بتلات أعمدة. Critical: Touches Sterile tissue / bloodstream، و Requires Sterilization. Semi-critical: Touches Mucous membranes, non-intact skin، و Requires High-level disinfection. Non-critical: Touches Intact skin only، و Requires Low / intermediate-level. لاحظ إن المعيار هو إيه اللي بيتلمس، والنتيجة هي مستوى المعالجة المطلوب.",
+     "captionEn": "This slide is the Spaulding classification table with three columns. Critical touches sterile tissue or the bloodstream and requires sterilization. Semi-critical touches mucous membranes and non-intact skin and requires high-level disinfection. Non-critical touches intact skin only and requires low or intermediate level. The criterion is what the item touches, and the outcome is the required level of processing.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 30,
+     "img": "Assets/inf-waste/page-30.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Critical items — radiology examples",
+     "captionAr": "السلايد دي أمثلة الـ Critical items في الأشعة: Biopsy needles under CT / US؛ Angiography catheters, guidewires؛ Interventional radiology instruments؛ Drainage catheters؛ Contrast syringes and tubing to the patient. والـ Required level: Sterilization (or sterile single-use). يعني أي حاجة بتدخل sterile tissue أو الـ bloodstream لازم تكون معقمة أو single-use معقمة.",
+     "captionEn": "This slide gives radiology examples of critical items: biopsy needles under CT or US; angiography catheters and guidewires; interventional radiology instruments; drainage catheters; and contrast syringes and tubing to the patient. The required level is sterilization, or sterile single-use. Anything entering sterile tissue or the bloodstream must be sterile or sterile single-use.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 31,
+     "img": "Assets/inf-waste/page-31.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Semi-critical items — radiology examples",
+     "captionAr": "السلايد دي أمثلة الـ Semi-critical في الأشعة: Transvaginal / transrectal US probe؛ HSG cannula and instruments؛ Rectal tip in barium enema؛ US probe used on an open wound. والـ Required level: High-level disinfection (minimum). وفيه ملاحظة مهمة: A probe cover does not change the class، والـ Covers can leak، فلازم disinfect after every patient.",
+     "captionEn": "This slide gives radiology examples of semi-critical items: transvaginal or transrectal US probe; HSG cannula and instruments; rectal tip in barium enema; and a US probe used on an open wound. The required level is high-level disinfection as a minimum. There is an important note: a probe cover does not change the class, and covers can leak, so disinfect after every patient.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 32,
+     "img": "Assets/inf-waste/page-32.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Non-critical items — radiology examples",
+     "captionAr": "السلايد دي أمثلة الـ Non-critical في الأشعة: Abdominal US probe on intact skin؛ Examination table, CT gantry؛ MRI coils, lead aprons, cassettes؛ Control panels, injector surface. والـ Required level: Low or intermediate-level disinfection. وملاحظتين: High-touch surfaces spread infection via hands، ولو فيه blood spill بيرتفع المستوى لـ intermediate level.",
+     "captionEn": "This slide gives radiology examples of non-critical items: abdominal US probe on intact skin; examination table and CT gantry; MRI coils, lead aprons and cassettes; control panels and injector surface. The required level is low or intermediate-level disinfection. Two notes: high-touch surfaces spread infection via hands, and with a blood spill the level is raised to intermediate.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    }
+   ],
+   "quiz": [
+    {
+     "tag": "Waste types",
+     "q": "Which of these is one of the medical waste types on the slide?",
+     "opts": [
+      "CHEMOTHERAPEUTIC WASTE",
+      "HOSPITAL LINEN",
+      "STERILE SUPPLIES",
+      "CLEANING EQUIPMENT"
+     ],
+     "a": 0,
+     "ex": "Slide 2 lists chemotherapeutic waste among the eight types."
+    },
+    {
+     "tag": "Associated diseases",
+     "q": "Which viruses are listed under VIRUSES on the associated diseases slide?",
+     "opts": [
+      "HIV, Hepatitis B, Hepatitis A,C& Ocular infection",
+      "Salmonella typhi and cholerae",
+      "Malaria and Filariasis",
+      "Pseudomonas"
+     ],
+     "a": 0,
+     "ex": "Slide 3: VIRUSES: HIV, Hepatitis B, Hepatitis A,C& Ocular infection."
+    },
+    {
+     "tag": "Radioactive",
+     "q": "The half-life of technetium-99m on the slide is:",
+     "opts": [
+      "6 hours",
+      "13 hours",
+      "14 days",
+      "5730 years"
+     ],
+     "a": 0,
+     "ex": "Slide 4: technitium-99m – 6 hours."
+    },
+    {
+     "tag": "Radioactive",
+     "q": "Which of these is a health risk of radioactive waste listed on the slide?",
+     "opts": [
+      "Chromosomal damage",
+      "Needle stick injury",
+      "Contact dermatitis",
+      "Food poisoning"
+     ],
+     "a": 0,
+     "ex": "Slide 5 lists chromosomal damage, headaches, dizziness, vomiting, tissue destruction, hemorrhage, hair loss, diarrhea and death at high doses."
+    },
+    {
+     "tag": "Segregation",
+     "q": "Where do most errors in the medical waste management system occur?",
+     "opts": [
+      "at the segregation point",
+      "at the incinerator",
+      "during transport",
+      "in the storage room"
+     ],
+     "a": 0,
+     "ex": "Slide 7: Most errors in the medical waste management system occur at the segregation point."
+    },
+    {
+     "tag": "Containers",
+     "q": "What must every radioactive waste label show?",
+     "opts": [
+      "Isotope, activity, date stored, initials and dose rate",
+      "The patient's name",
+      "The ward number",
+      "Only the department"
+     ],
+     "a": 0,
+     "ex": "Slide 10: On every label: Radiation symbol; Isotope, activity, date stored, initials and dose rate."
+    },
+    {
+     "tag": "Handling",
+     "q": "Against which diseases should waste handling staff be vaccinated?",
+     "opts": [
+      "HBV and tetanus",
+      "influenza and measles",
+      "rabies and polio",
+      "typhoid and cholera"
+     ],
+     "a": 0,
+     "ex": "Slide 11: Staff involved in handling should be vaccinated against HBV& tetanus."
+    },
+    {
+     "tag": "Storage",
+     "q": "For how long may waste stay in the generation area?",
+     "opts": [
+      "not more than 48 hours",
+      "not more than 7 days",
+      "not more than 2 hours",
+      "no limit"
+     ],
+     "a": 0,
+     "ex": "Slide 13: Waste should not be stored in the generation area for more than a period of 48 hours."
+    },
+    {
+     "tag": "Treatment",
+     "q": "Which treatment method is typically used for pathological and pharmaceutical waste?",
+     "opts": [
+      "Incineration",
+      "Chemical disinfection",
+      "Land disposal",
+      "Decay in storage"
+     ],
+     "a": 0,
+     "ex": "Slide 16: Incineration is a common method of commercial disposal typically used for pathological and pharmaceutical waste."
+    },
+    {
+     "tag": "Treatment",
+     "q": "What percentage of regulated medical wastes is suitable for autoclaving?",
+     "opts": [
+      "90%",
+      "50%",
+      "10%",
+      "100%"
+     ],
+     "a": 0,
+     "ex": "Slide 18: 90% of regulated medical wastes are suitable for autoclaving."
+    },
+    {
+     "tag": "Disinfection",
+     "q": "Disinfection minimizes the number of microorganisms except:",
+     "opts": [
+      "bacterial spores",
+      "viruses",
+      "fungi",
+      "all bacteria"
+     ],
+     "a": 0,
+     "ex": "Slide 22: Process by which we can minimize the number of microorganisms except bacterial spores."
+    },
+    {
+     "tag": "Levels",
+     "q": "Which disinfectants does the slide give for high-level disinfection?",
+     "opts": [
+      "Glutaraldehyde, hydrogen peroxide, peracetic acid",
+      "Alcohol 70-90% and iodophors",
+      "Quaternary ammonium and phenolics",
+      "Soap and water"
+     ],
+     "a": 0,
+     "ex": "Slide 24: Glutaraldehyde; Hydrogen peroxide; Peracetic acid."
+    },
+    {
+     "tag": "Spaulding",
+     "q": "An item that touches mucous membranes or non-intact skin requires:",
+     "opts": [
+      "High-level disinfection",
+      "Sterilization",
+      "Low-level disinfection",
+      "No processing"
+     ],
+     "a": 0,
+     "ex": "Slide 29: Semi-critical — Touches Mucous membranes, non-intact skin — Requires High-level disinfection."
+    },
+    {
+     "tag": "Spaulding",
+     "q": "What level do angiography catheters and guidewires require?",
+     "opts": [
+      "Sterilization (or sterile single-use)",
+      "High-level disinfection",
+      "Low-level disinfection",
+      "Soap and water"
+     ],
+     "a": 0,
+     "ex": "Slide 30: Angiography catheters, guidewires — Sterilization (or sterile single-use)."
+    }
+   ],
+   "partLecture": 4,
+   "part": null,
+   "label": "4",
+   "kickerEn": "Lecture 4",
+   "kickerAr": "المحاضرة ٤"
+  },
+  {
+   "n": 5,
+   "status": "soon",
+   "titleAr": "المحاضرة ٥ — إصابة الإبرة وما بعد التعرض",
+   "titleEn": "Lecture 5 — Needle stick injury & post-exposure prophylaxis",
    "source": "",
    "rangeAr": "",
    "rangeEn": "",
@@ -1416,11 +2002,321 @@ const FINALS ={
    "objectivesEn": [],
    "slides": [],
    "quiz": [],
-   "partLecture": 4,
+   "partLecture": 5,
    "part": null,
-   "label": "4",
-   "kickerEn": "Lecture 4",
-   "kickerAr": "المحاضرة 4"
+   "label": "5",
+   "kickerEn": "Lecture 5",
+   "kickerAr": "المحاضرة 5"
+  },
+  {
+   "n": 6,
+   "status": "soon",
+   "titleAr": "المحاضرة ٦ — دور فني الأشعة في مكافحة العدوى",
+   "titleEn": "Lecture 6 — Role of the radiologic technologist in infection control",
+   "source": "6.Role_of_Radiologic_Technologist_in_Infection_Control.pdf",
+   "rangeAr": "سلايدات ١–١٣",
+   "rangeEn": "Slides 1–13",
+   "summaryAr": "دور فني الأشعة في مكافحة العدوى: تقييم المريض والـ screening، والالتزام بالـ protocols، واحتياطات الـ CT والـ MRI والـ portable X-ray لكل نوع انتقال، وتنضيف المعدات والبيئة، والـ PPE، والتدريب، والمتابعة والإبلاغ، والممارسة الآمنة في الإجراءات التداخلية.",
+   "summaryEn": "The radiologic technologist's role in infection control: patient assessment and screening, adherence to protocols, CT, MRI and portable X-ray precautions for each transmission type, equipment and environmental hygiene, PPE, training, monitoring and reporting, and safe practice in interventional procedures.",
+   "objectivesAr": [
+    "تشرح دور الفني في منع الـ HAIs.",
+    "تعمل تقييم وscreening للمريض قبل الفحص.",
+    "تطبّق احتياطات الـ CT والـ MRI والـ portable لكل نوع انتقال.",
+    "تحدد مسؤوليات تنضيف المعدات والـ PPE والتدريب.",
+    "تتابع وتبلّغ عن العدوى والإجراءات التداخلية بأمان."
+   ],
+   "objectivesEn": [
+    "Explain the technologist's role in preventing HAIs.",
+    "Assess and screen the patient before imaging.",
+    "Apply CT, MRI and portable precautions for each transmission type.",
+    "State responsibilities for equipment cleaning, PPE and training.",
+    "Monitor and report infections, and work safely in interventional procedures."
+   ],
+   "slides": [
+    {
+     "n": 1,
+     "img": "Assets/inf-technologist/page-01.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Role of Radiologic Technologist in Infection Control",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 2,
+     "img": "Assets/inf-technologist/page-02.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Introduction",
+     "captionAr": "السلايد دي مقدمة عن دور الـ Radiologic technologist في مكافحة العدوى. النقطة الأولى: الـ technologists بيلعبوا دور vital في منع الـ healthcare-associated infections (HAIs). والتانية: الـ strict infection control practices بتحمي المرضى والـ staff والـ healthcare environment. والتالتة: أقسام الأشعة عندها unique infection risks بسبب الـ high patient turnover والـ shared equipment. يعني الخطر عندنا مش من مريض واحد، لكن من سرعة تبادل المرضى على نفس الجهاز.",
+     "captionEn": "This slide is the introduction to the radiologic technologist's role in infection control. First, radiologic technologists play a vital role in preventing healthcare-associated infections, HAIs. Second, strict infection control practices protect patients, staff and the healthcare environment. Third, radiology departments face unique infection risks due to high patient turnover and shared equipment. The risk here is not one patient but the rapid turnover of patients on the same machine.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 3,
+     "img": "Assets/inf-technologist/page-03.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Patient assessment and screening",
+     "captionAr": "الـ Patient Assessment and Screening: اعمل assessment للمرضى للـ signs and symptoms of infection قبل الـ imaging procedures؛ وحدد fever، cough، skin lesions، أو أي indicators تانية للعدوى؛ واعمل screening للأمراض المعدية من خلال history of recent illness أو travel أو exposure. يعني السؤال والفحص البسيط قبل الفحص هو أول خط دفاع.",
+     "captionEn": "Patient assessment and screening: assess patients for signs and symptoms of infection before imaging procedures; identify fever, cough, skin lesions or other indicators of infection; and screen for contagious diseases through history of recent illness, travel or exposure. Asking and looking before the examination is the first line of defence.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 4,
+     "img": "Assets/inf-technologist/page-04.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Adhering to infection control protocols",
+     "captionAr": "السلايد دي عن الالتزام بالـ protocols: اتبع الـ established infection control guidelines (CDC, WHO, hospital policies)؛ طبّق الـ standard precautions على كل المرضى؛ واتأكد من الـ compliance بالـ hand hygiene والـ PPE use بين الـ staff. لاحظ إن الـ standard precautions لكل مريض، مش للحالات المشتبه فيها بس.",
+     "captionEn": "This slide is about adherence to protocols: follow established infection control guidelines, CDC, WHO and hospital policies; apply standard precautions for all patients; and ensure compliance with hand hygiene and PPE use among staff. Note that standard precautions are for every patient, not only suspected cases.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 5,
+     "img": "Assets/inf-technologist/page-05.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT scan — precautions and key practices",
+     "captionAr": "السلايد دي جدول الـ CT Scan وتلات أنواع من الاحتياطات. Contact Precautions (MRSA, VRE): Wear gloves and gown during patient handling؛ Cover CT table and positioning aids؛ Clean gantry, table, and control panels after procedure. Droplet Precautions (Influenza): Surgical mask for technologist؛ Patient wears mask during transport؛ Prefer scheduling at end of CT list. Airborne Precautions (Tuberculosis): N95 respirator for staff؛ Perform only essential imaging؛ Ensure adequate room ventilation before next patient.",
+     "captionEn": "This slide is the CT scan table with three precaution types. Contact precautions, MRSA and VRE: wear gloves and gown during patient handling; cover the CT table and positioning aids; clean gantry, table and control panels after the procedure. Droplet precautions, influenza: surgical mask for the technologist; patient wears a mask during transport; prefer scheduling at the end of the CT list. Airborne precautions, tuberculosis: N95 respirator for staff; perform only essential imaging; ensure adequate room ventilation before the next patient.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 6,
+     "img": "Assets/inf-technologist/page-06.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "MRI — precautions and practices",
+     "captionAr": "جدول الـ MRI. Contact Precautions: Use MRI-safe gloves؛ Cover coils and patient table with disposable covers؛ Disinfect coils, pads, and immobilization devices. Droplet Precautions: MRI-safe surgical mask for staff and patient؛ Minimize number of staff inside MRI room. Airborne Precautions: MRI-safe N95 if available؛ Restrict room entry during examination؛ Thorough cleaning after procedure. خد بالك من تكرار كلمة MRI-safe، لأن أي حاجة تدخل غرفة المغناطيس لازم تكون آمنة.",
+     "captionEn": "The MRI table. Contact precautions: use MRI-safe gloves; cover coils and the patient table with disposable covers; disinfect coils, pads and immobilization devices. Droplet precautions: MRI-safe surgical mask for staff and patient; minimise the number of staff inside the MRI room. Airborne precautions: MRI-safe N95 if available; restrict room entry during the examination; thorough cleaning after the procedure. Note the repeated MRI-safe wording, because anything entering the magnet room must be safe.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 7,
+     "img": "Assets/inf-technologist/page-07.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Portable X-ray — precautions and practices",
+     "captionAr": "جدول الـ Portable X-ray. Contact Precautions: Wear gloves and gown before entering room؛ Cover cassette/detector with disposable plastic؛ Remove cover inside room and disinfect detector. Droplet Precautions: Surgical mask during bedside imaging؛ Minimize close contact time. Airborne Precautions: Wear N95 respirator before room entry؛ Keep portable unit outside room when possible؛ Disinfect equipment after exiting room. الغلاف البلاستيك بيتشال جوه الغرفة، والجهاز بيتطهر بعد الخروج.",
+     "captionEn": "The portable X-ray table. Contact precautions: wear gloves and gown before entering the room; cover the cassette or detector with disposable plastic; remove the cover inside the room and disinfect the detector. Droplet precautions: surgical mask during bedside imaging; minimise close contact time. Airborne precautions: wear an N95 respirator before room entry; keep the portable unit outside the room when possible; disinfect equipment after exiting the room. The plastic cover comes off inside the room, and the equipment is disinfected after leaving.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 8,
+     "img": "Assets/inf-technologist/page-08.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Equipment and environmental hygiene",
+     "captionAr": "الـ Equipment and Environmental Hygiene: نضّف وطهّر الـ imaging equipment بعد كل مريض حسب المطلوب؛ اتأكد من التنضيف الصح للـ examination rooms والـ high-touch surfaces؛ وأشرف على الـ sterilization والـ maintenance للأدوات المستخدمة في الـ interventional procedures.",
+     "captionEn": "Equipment and environmental hygiene: clean and disinfect imaging equipment after each patient as required; ensure proper cleaning of examination rooms and high-touch surfaces; and oversee sterilization and maintenance of instruments used in interventional procedures.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 9,
+     "img": "Assets/inf-technologist/page-09.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Use of personal protective equipment (PPE)",
+     "captionAr": "الـ Use of PPE: البس الـ appropriate PPE زي gloves و masks و gowns و eye protection؛ واستخدمه أثناء الإجراءات اللي فيها bodily fluids أو potential contamination؛ وتخلص منه بأمان عشان نمنع الـ cross-contamination.",
+     "captionEn": "Use of PPE: wear appropriate PPE such as gloves, masks, gowns and eye protection; use it during procedures involving bodily fluids or potential contamination; and dispose of PPE safely to prevent cross-contamination.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 10,
+     "img": "Assets/inf-technologist/page-10.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Education and training",
+     "captionAr": "الـ Education and Training: شارك في برامج الـ ongoing infection control training؛ وعلّم الـ radiology staff الـ hand hygiene والـ cleaning protocols؛ ووعّي المرضى ب measures الـ infection prevention وبتوقعات الإجراء (procedure expectations).",
+     "captionEn": "Education and training: participate in ongoing infection control training programs; educate radiology staff on hand hygiene and cleaning protocols; and inform patients about infection prevention measures and procedure expectations.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 11,
+     "img": "Assets/inf-technologist/page-11.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Monitoring and reporting",
+     "captionAr": "الـ Monitoring and Reporting: تابع الـ infections المرتبطة بالـ radiologic procedures (Track infections associated with radiologic procedures)؛ وحدد الـ trends أو الـ potential outbreaks بدري؛ وبلّغ عن الـ suspected infections أو أي breaches في مكافحة العدوى promptly، يعني فوراً.",
+     "captionEn": "Monitoring and reporting: track infections associated with radiologic procedures; identify trends or potential outbreaks early; and report suspected infections or breaches in infection control promptly.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 12,
+     "img": "Assets/inf-technologist/page-12.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Safe practices in interventional procedures",
+     "captionAr": "الـ Safe Practices in Interventional Procedures: طبّق strict aseptic techniques أثناء الـ interventional radiology procedures؛ وحافظ على sterile fields والـ proper instrument handling؛ وتابع المرضى post-procedure لعلامات العدوى.",
+     "captionEn": "Safe practices in interventional procedures: apply strict aseptic techniques during interventional radiology procedures; maintain sterile fields and proper instrument handling; and monitor patients post-procedure for signs of infection.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 13,
+     "img": "Assets/inf-technologist/page-13.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Conclusion",
+     "captionAr": "الـ Conclusion: الـ Radiologic technologists من الـ key contributors في الـ infection prevention and control؛ والالتزام بالـ protocols بيقلل الـ infection risks وبيحسّن الـ patient outcomes؛ والـ continuous education والـ vigilance أساسيتين لممارسة أشعة آمنة.",
+     "captionEn": "The conclusion: radiologic technologists are key contributors to infection prevention and control; adherence to protocols reduces infection risks and improves patient outcomes; and continuous education and vigilance are essential for safe radiology practice.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    }
+   ],
+   "quiz": [
+    {
+     "tag": "Introduction",
+     "q": "Why do radiology departments face unique infection risks?",
+     "opts": [
+      "high patient turnover and shared equipment",
+      "no ventilation",
+      "long inpatient stays",
+      "working alone"
+     ],
+     "a": 0,
+     "ex": "Slide 2: Radiology departments face unique infection risks due to high patient turnover and shared equipment."
+    },
+    {
+     "tag": "Screening",
+     "q": "Which indicators of infection does the screening slide name?",
+     "opts": [
+      "fever, cough, skin lesions",
+      "blood pressure and pulse",
+      "weight loss",
+      "age"
+     ],
+     "a": 0,
+     "ex": "Slide 3: Identify fever, cough, skin lesions, or other indicators of infection."
+    },
+    {
+     "tag": "Protocols",
+     "q": "Which guidelines does the slide say to follow?",
+     "opts": [
+      "CDC, WHO, hospital policies",
+      "only the manufacturer's manual",
+      "only national law",
+      "only the radiology department's own rules"
+     ],
+     "a": 0,
+     "ex": "Slide 4: Follow established infection control guidelines (CDC, WHO, hospital policies)."
+    },
+    {
+     "tag": "CT",
+     "q": "Under airborne precautions on the CT table, staff wear:",
+     "opts": [
+      "N95 respirator",
+      "surgical mask",
+      "face shield only",
+      "nothing if the room is ventilated"
+     ],
+     "a": 0,
+     "ex": "Slide 5: Airborne Precautions (Tuberculosis) — N95 respirator for staff."
+    },
+    {
+     "tag": "CT",
+     "q": "Under contact precautions on the CT table, what is covered?",
+     "opts": [
+      "the CT table and positioning aids",
+      "only the control panel",
+      "the patient's clothes",
+      "nothing"
+     ],
+     "a": 0,
+     "ex": "Slide 5: Cover CT table and positioning aids."
+    },
+    {
+     "tag": "MRI",
+     "q": "Which N95 does the MRI table specify for airborne precautions?",
+     "opts": [
+      "MRI-safe N95 if available",
+      "any N95",
+      "none",
+      "a surgical mask"
+     ],
+     "a": 0,
+     "ex": "Slide 6: Airborne Precautions — MRI-safe N95 if available."
+    },
+    {
+     "tag": "Portable",
+     "q": "Under contact precautions, where is the cassette cover removed?",
+     "opts": [
+      "inside the room",
+      "in the corridor",
+      "at the next patient",
+      "in the darkroom"
+     ],
+     "a": 0,
+     "ex": "Slide 7: Remove cover inside room and disinfect detector."
+    },
+    {
+     "tag": "Equipment",
+     "q": "When is imaging equipment cleaned and disinfected?",
+     "opts": [
+      "after each patient as required",
+      "weekly",
+      "only when soiled",
+      "monthly"
+     ],
+     "a": 0,
+     "ex": "Slide 8: Clean and disinfect imaging equipment after each patient as required."
+    },
+    {
+     "tag": "Monitoring",
+     "q": "What is done with suspected infections or breaches in infection control?",
+     "opts": [
+      "report them promptly",
+      "record them monthly",
+      "wait for an audit",
+      "leave them to the doctor"
+     ],
+     "a": 0,
+     "ex": "Slide 11: Report suspected infections or breaches in infection control promptly."
+    },
+    {
+     "tag": "Interventional",
+     "q": "What is applied during interventional radiology procedures?",
+     "opts": [
+      "strict aseptic techniques",
+      "standard precautions only",
+      "droplet precautions only",
+      "no special technique"
+     ],
+     "a": 0,
+     "ex": "Slide 12: Apply strict aseptic techniques during interventional radiology procedures."
+    }
+   ],
+   "partLecture": 6,
+   "part": null,
+   "label": "6",
+   "kickerEn": "Lecture 6",
+   "kickerAr": "المحاضرة ٦"
   }
  ]
 };
