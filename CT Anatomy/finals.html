@@ -415,8 +415,8 @@ const TXT={
      answerAll:'جاوب على كل الأسئلة الأول.',soonNotice:'المحاضرة دي لسه متنزّلتش.',lastScore:(g,t,p)=>`آخر نتيجة: ${g}/${t} · ${p}%`,slidesDone:(d,t)=>`${d} من ${t} سلايد`,saved:'التقدم محفوظ على الجهاز'}};
 const t=()=>TXT[lang];
 let track=lang;
-let cur={lecture:1,slide:1};
-let ready=FINALS.lectures.find(l=>l.n===1);
+let ready=FINALS.lectures.find(l=>l.status==='ready')||FINALS.lectures[0];
+let cur={lecture:ready?ready.n:1,slide:1};
 
 function applyLang(){
   document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
