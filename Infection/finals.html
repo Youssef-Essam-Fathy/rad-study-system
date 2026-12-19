@@ -552,12 +552,19 @@ function renderSlide(){
   paintTime();
 }
 
-const SQ_KEY='study-system:finals:sq';
-let sqStore={};try{const r=localStorage.getItem(SQ_KEY);if(r)sqStore=JSON.parse(r)||{}}catch(e){}
-function sqSave(){try{localStorage.setItem(SQ_KEY,JSON.stringify(sqStore))}catch(e){}}
+/* Progress only: the page remembers which slides were answered and nothing else, so a fresh
+   open never shows colours, feedback or filled boxes. Answers live in memory for this visit only. */
+const SQ_KEY='study-system:infection-finals:sq:v2';
+const SQ_SUBJECT='infection';
+let sqStore={};
+try{const r=localStorage.getItem(SQ_KEY);if(r){const p=JSON.parse(r);if(p&&p.v===2&&p.subject===SQ_SUBJECT&&p.progress&&typeof p.progress==='object')sqStore=p.progress}}catch(e){}
+function sqSave(){try{localStorage.setItem(SQ_KEY,JSON.stringify({v:2,subject:SQ_SUBJECT,progress:sqStore}))}catch(e){}}
+let sqSession={};
 function sqFor(L,n){const a=(window.SLIDE_QUESTIONS||{})[String(L)];return a?a[String(n)]:null}
-function sqAns(L,n){sqStore[L]=sqStore[L]||{};sqStore[L][n]=sqStore[L][n]||{mcq:{},fill:{},fillOk:{},essay:{}};return sqStore[L][n]}
-function mcqDone(s){const q=sqFor(cur.lecture,s.n);if(!q||!q.mcq||!q.mcq.length)return true;const a=sqAns(cur.lecture,s.n).mcq;return q.mcq.every((_,i)=>a[i]!==undefined)}
+function sqAns(L,n){const k=String(L)+':'+String(n);sqSession[k]=sqSession[k]||{mcq:{},fill:{},fillOk:{},essay:{}};return sqSession[k]}
+function sqMarkDone(L,n){sqStore[L]=sqStore[L]||{};if(!sqStore[L].__done)sqStore[L].__done={};sqStore[L].__done[n]=true;sqSave()}
+function sqIsDone(L,n){const l=sqStore[L];return !!(l&&l.__done&&l.__done[n])}
+function mcqDone(s){const q=sqFor(cur.lecture,s.n);if(!q||!q.mcq||!q.mcq.length)return true;const a=sqAns(cur.lecture,s.n).mcq;return q.mcq.every((_,i)=>a[i]!==undefined)||sqIsDone(cur.lecture,s.n)}
 function slideQCount(L){const a=(window.SLIDE_QUESTIONS||{})[String(L)];return a?Object.keys(a).length:0}
 function passedMap(L){sqStore[L]=sqStore[L]||{};if(!sqStore[L].__passed)sqStore[L].__passed={};return sqStore[L].__passed}
 function markPassed(n){passedMap(cur.lecture)[n]=true;sqSave()}
@@ -618,7 +625,7 @@ function renderSlideQ(s){
     const qi=+blk.dataset.qi, m=q.mcq[qi];
     blk.querySelectorAll('.sq-opt').forEach(btn=>btn.addEventListener('click',()=>{
       if(ans.mcq[qi]!==undefined)return;
-      ans.mcq[qi]=+btn.dataset.oi;sqSave();renderSlideQ(s);refreshGate(s);renderQuiz();updateHero();
+      ans.mcq[qi]=+btn.dataset.oi;sqMarkDone(cur.lecture,s.n);renderSlideQ(s);refreshGate(s);renderQuiz();updateHero();
     }));
   });
   box.querySelectorAll('[data-check]').forEach(btn=>btn.addEventListener('click',()=>{
@@ -627,10 +634,10 @@ function renderSlideQ(s){
     const input=blk.querySelector('.sq-input');
     const val=input.value;
     const ok=(f.a||[]).some(a=>sqNorm(a)===sqNorm(val));
-    ans.fill[fi]=val;ans.fillOk[fi]=ok;sqSave();renderSlideQ(s);
+    ans.fill[fi]=val;ans.fillOk[fi]=ok;renderSlideQ(s);
   }));
   box.querySelectorAll('[data-model]').forEach(btn=>btn.addEventListener('click',()=>{
-    const ei=+btn.dataset.model;ans.essay[ei]=!ans.essay[ei];sqSave();renderSlideQ(s);
+    const ei=+btn.dataset.model;ans.essay[ei]=!ans.essay[ei];renderSlideQ(s);
   }));
 }
 
