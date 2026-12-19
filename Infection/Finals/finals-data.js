@@ -825,23 +825,513 @@ const FINALS ={
   },
   {
    "n": 3,
-   "status": "soon",
+   "status": "ready",
    "titleAr": "المحاضرة ٣ — الاحتياطات المبنية على طريقة الانتقال",
    "titleEn": "Lecture 3 — Transmission-based precautions",
-   "source": "",
-   "rangeAr": "",
-   "rangeEn": "",
-   "summaryAr": "",
-   "summaryEn": "",
-   "objectivesAr": [],
-   "objectivesEn": [],
-   "slides": [],
-   "quiz": [],
+   "source": "3.Transmission based precautions 2027.pdf",
+   "rangeAr": "سلايدات ١–٢٨",
+   "rangeEn": "Slides 1–28",
+   "summaryAr": "تعريف الـ transmission-based precautions وإنها فوق الـ standard ومش بدالها، والأنواع التلاتة contact و droplet و airborne، ولكل نوع: المريض بيتحط فين، والـ PPE، ونقل المريض، وتنضيف الغرفة، وأخيراً الـ radiology والـ optometry مع المرضى دول.",
+   "summaryEn": "What transmission-based precautions are and why they sit on top of standard precautions, the three types contact, droplet and airborne, and for each one: patient placement, PPE, transport, and room cleaning, then radiology and optometry with these patients.",
+   "objectivesAr": [
+    "تعرّف الـ transmission-based precautions ومكانها من الـ standard.",
+    "تفرّق بين contact و droplet و airborne بالأمثلة والمسافات.",
+    "تحدد الـ PPE الصح لكل نوع ومتى يتشال.",
+    "تشرح قواعد نقل المريض وتنضيف الغرفة لكل نوع.",
+    "تطبّق الاحتياطات في قسم الأشعة والـ optometry."
+   ],
+   "objectivesEn": [
+    "Define transmission-based precautions and their place relative to standard precautions.",
+    "Separate contact, droplet and airborne by examples and distances.",
+    "Name the right PPE for each type and when it is removed.",
+    "Explain transport and room-cleaning rules for each type.",
+    "Apply the precautions in radiology and optometry."
+   ],
+   "slides": [
+    {
+     "n": 1,
+     "img": "Assets/inf-transmission/page-1.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Transmission-based precautions",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0
+    },
+    {
+     "n": 2,
+     "img": "Assets/inf-transmission/page-2.png",
+     "audioAr": "Finals/lecture-03/audio/slide-02.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-02-en.mp3",
+     "titleEn": "Definition",
+     "captionAr": "السلايد دي بتعرّف الـ Transmission-based precautions: هي الـ second tier of basic infection control، يعني الطبقة التانية بعد الـ standard precautions. وبتُستخدم للمرضى اللي معروف أو مشتبه إنهم infected أو colonized بـ infectious agents معيّنة محتاجة additional control measures عشان نمنع الانتقال. وأهم جملة في السلايد: They are always used in addition to Standard Precautions, never instead of them — يعني دايمًا فوق الـ standard precautions، مش بدالها.",
+     "captionEn": "This slide defines transmission-based precautions: they are the second tier of basic infection control. They are used for patients who are known or suspected to be infected or colonized with certain infectious agents that need additional control measures to prevent transmission. The most important sentence on the slide: they are always used in addition to standard precautions, never instead of them.",
+     "durAr": 30.0,
+     "durEn": 20.5
+    },
+    {
+     "n": 3,
+     "img": "Assets/inf-transmission/page-3.png",
+     "audioAr": "Finals/lecture-03/audio/slide-03.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-03-en.mp3",
+     "titleEn": "The three types",
+     "captionAr": "السلايد دي بتقول إن الـ transmission-based precautions تلات أنواع: contact، droplet، و airborne. وبعدين نقطة مهمة: فيه infections محتاجة combination من الاحتياطات، والمثال على السلايد chickenpox و disseminated zoster، والاتنين airborne + contact مع بعض. يعني مش كل حالة نوع واحد بس.",
+     "captionEn": "This slide says there are three types of transmission-based precautions: contact, droplet and airborne. It then makes an important point: some infections need a combination of precautions, with chickenpox and disseminated zoster as the example, and both are airborne plus contact. So not every case is a single type.",
+     "durAr": 22.8,
+     "durEn": 17.9
+    },
+    {
+     "n": 4,
+     "img": "Assets/inf-transmission/page-4.png",
+     "audioAr": "Finals/lecture-03/audio/slide-04.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-04-en.mp3",
+     "titleEn": "Contact precautions",
+     "captionAr": "الـ Contact precautions بتُستخدم للـ known or suspected infections اللي بتنتقل بالـ direct or indirect contact مع المريض أو مع بيئته: أسطح الغرفة والمعدات والأدوات. والأمثلة المهمة هي الـ Multidrug-resistant organisms (MDROs) colonized أو infected: VRE، MRSA، ESBL، CRE، Candida auris. وفيه أمثلة تانية: C. difficile و norovirus، والاتنين السلايد بتقول عليهم إن الـ soap-and-water hand hygiene preferred، يعني الغسل بالماء والصابون هو المفضل، وكمان scabies و acute viral conjunctivitis.",
+     "captionEn": "Contact precautions are used for known or suspected infections that spread by direct or indirect contact with the patient or the patient's environment, meaning room surfaces, equipment and objects. The key examples are multidrug-resistant organisms, colonized or infected: VRE, MRSA, ESBL, CRE and Candida auris. Other examples are C. difficile and norovirus, for which the slide says soap-and-water hand hygiene is preferred, as well as scabies and acute viral conjunctivitis.",
+     "durAr": 38.3,
+     "durEn": 30.7
+    },
+    {
+     "n": 5,
+     "img": "Assets/inf-transmission/page-5.png",
+     "audioAr": "Finals/lecture-03/audio/slide-05.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-05-en.mp3",
+     "titleEn": "Contact precautions — patient placement",
+     "captionAr": "تحت الـ contact precautions، الـ Patient placement قاعدته بسيطة: single-patient room if available، ولو مش متاح، نعمل cohorting، يعني المرضى اللي عندهم نفس الـ organism يتشاركوا غرفة واحدة.",
+     "captionEn": "Under contact precautions, patient placement follows a simple rule: a single-patient room if available, and if not available, cohorting, where patients with the same organism share a room.",
+     "durAr": 13.6,
+     "durEn": 10.8
+    },
+    {
+     "n": 6,
+     "img": "Assets/inf-transmission/page-6.png",
+     "audioAr": "Finals/lecture-03/audio/slide-06.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-06-en.mp3",
+     "titleEn": "Contact precautions — PPE",
+     "captionAr": "الـ PPE في الـ contact precautions: gown and gloves لكل interaction ممكن يكون فيها contact مع المريض أو بيئته. والـ Donning، يعني لبس الـ PPE، بيحصل upon room entry، أول ما تدخل الغرفة. والـ Doffing، يعني خلعه، بيحصل before exiting the room، وبعده hand hygiene. يعني الخلع جوه الغرفة قبل الخروج، مش بعد ما تخرج.",
+     "captionEn": "PPE under contact precautions means gown and gloves for all interactions that may involve contact with the patient or the patient's environment. Donning, putting it on, happens upon room entry. Doffing, removing it, happens before exiting the room, followed by hand hygiene. So removal is inside the room, before you leave, not after.",
+     "durAr": 25.6,
+     "durEn": 19.6
+    },
+    {
+     "n": 7,
+     "img": "Assets/inf-transmission/page-7.png",
+     "audioAr": "Finals/lecture-03/audio/slide-07.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-07-en.mp3",
+     "titleEn": "Contact precautions — donning and doffing in pictures",
+     "captionAr": "السلايد دي صورة عنوانها CONTACT PRECAUTIONS — GOWN + GLOVES، وفيها الترتيب بالرسم. الـ DON (put on): 1 Clean hands، 2 Gown، 3 Gloves. والـ DOFF (take off): 1 Gloves، 2 Gown، 3 Clean hands، وبعدها Exit. وتحت الرسمة القاعدة: Put on before entering • Take off before leaving، وفي هامش صغير إن الـ PPE زيادة لو فيه risk of splash أو combined precautions. خد بالك إن ترتيب الخلع معكوس بالظبط عن ترتيب اللبس.",
+     "captionEn": "This slide is an image titled contact precautions, gown plus gloves, showing the order in pictures. Don, put on: 1 clean hands, 2 gown, 3 gloves. Doff, take off: 1 gloves, 2 gown, 3 clean hands, then exit. Under the drawing the rule reads put on before entering, take off before leaving, and a small note adds that extra PPE is used if needed for risk of splash or combined precautions. The removal order is exactly the reverse of the order of putting on.",
+     "durAr": 37.0,
+     "durEn": 12.6
+    },
+    {
+     "n": 8,
+     "img": "Assets/inf-transmission/page-8.png",
+     "audioAr": "Finals/lecture-03/audio/slide-08.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-08-en.mp3",
+     "titleEn": "Contact precautions — patient-care equipment",
+     "captionAr": "السلايد دي عن الـ patient-care equipment تحت الـ contact precautions: استخدم disposable أو dedicated equipment للمريض، زي blood pressure cuffs مخصّصة. ولو الاستخدام المشترك للمعدات بين أكتر من مريض unavoidable، لازم تنظّف وتطهّر المعدة قبل استخدامها لمريض تاني (clean and disinfect it before use on another patient).",
+     "captionEn": "This slide covers patient-care equipment under contact precautions: use disposable or dedicated patient-care equipment, such as a dedicated blood pressure cuff. If common use of equipment for multiple patients is unavoidable, clean and disinfect it before use on another patient.",
+     "durAr": 21.7,
+     "durEn": 16.0
+    },
+    {
+     "n": 9,
+     "img": "Assets/inf-transmission/page-9.png",
+     "audioAr": "Finals/lecture-03/audio/slide-09.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-09-en.mp3",
+     "titleEn": "Contact precautions — transport and movement",
+     "captionAr": "الـ Transport and movement of patients تحت الـ contact precautions: قلّل النقل والحركة للـ medically necessary purposes only؛ وغطّي أو احتوي (cover or contain) الأماكن المصابة أو الـ colonized في جسم المريض؛ وشيل وتخلص من الـ contaminated PPE واعمل hand hygiene قبل ما تسيب؛ وأخيراً البس clean PPE عشان تتعامل مع المريض في المكان اللي راح له (at the destination).",
+     "captionEn": "Transport and movement of patients under contact precautions: limit transport and movement to medically necessary purposes only; cover or contain the infected or colonized areas of the patient's body; remove and dispose of contaminated PPE and perform hand hygiene before leaving; and finally don clean PPE to handle the patient at the destination.",
+     "durAr": 24.8,
+     "durEn": 20.8
+    },
+    {
+     "n": 10,
+     "img": "Assets/inf-transmission/page-10.png",
+     "audioAr": "Finals/lecture-03/audio/slide-10.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-10-en.mp3",
+     "titleEn": "Contact precautions — cleaning and disinfection of the room",
+     "captionAr": "السلايد دي عن cleaning and disinfection of the rooms تحت الـ contact precautions: الأولوية للتنضيف والتطهير at least daily، أو قبل استخدام الغرفة لمريض تاني في الـ outpatient settings. والتركيز على frequently touched surfaces والمعدات القريبة من المريض، وباستخدام hospital-approved disinfectant، ومحددة إنها sporicidal for C. difficile، يعني لازم تقتل الـ spores في حالة الـ C. difficile.",
+     "captionEn": "This slide covers cleaning and disinfection of rooms under contact precautions: prioritise cleaning and disinfection at least daily, or before use by another patient in outpatient settings. Focus on frequently touched surfaces and equipment near the patient, and use a hospital-approved disinfectant, specified as sporicidal for C. difficile, meaning it has to kill spores in that case.",
+     "durAr": 24.8,
+     "durEn": 22.3
+    },
+    {
+     "n": 11,
+     "img": "Assets/inf-transmission/page-11.png",
+     "audioAr": "Finals/lecture-03/audio/slide-11.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-11-en.mp3",
+     "titleEn": "Airborne precautions",
+     "captionAr": "الـ Airborne precautions بتمنع انتقال الأمراض اللي بتنتقل بـ infectious respiratory particles بتفضل معلّقة في الهوا وبتتُستنشق (inhaled)، حتى بعيد عن المصدر، والسلايد بتقول traditionally droplet nuclei أقل من 5 µm. والأمثلة: tuberculosis، measles، chickenpox و disseminated zoster، smallpox، و COVID-19. لاحظ إن measles و chickenpox و TB هما اللي بيتكرروا في الامتحانات.",
+     "captionEn": "Airborne precautions prevent transmission of diseases spread by infectious respiratory particles that stay suspended in the air and are inhaled, even far from the source, traditionally droplet nuclei under 5 micrometres. The examples are tuberculosis, measles, chickenpox and disseminated zoster, smallpox, and COVID-19. Measles, chickenpox and TB are the ones that recur in exams.",
+     "durAr": 27.9,
+     "durEn": 24.0
+    },
+    {
+     "n": 12,
+     "img": "Assets/inf-transmission/page-12.png",
+     "audioAr": "Finals/lecture-03/audio/slide-12.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-12-en.mp3",
+     "titleEn": "Airborne precautions — patient placement",
+     "captionAr": "الـ patient placement في الـ airborne: في airborne infection isolation room (AIIR) بـ negative air pressure، ولو المريض لازم يخرج من الغرفة لازم يكون لابس mask. ولو الموارد محدودة: نماسك المريض في private room والباب مقفول لحد ما يتم نقله لـ AIIR facility أو يرجع البيت. وأخيراً Restrict susceptible healthcare personnel من الدخول في حالات measles و chickenpox و disseminated zoster و smallpox، لو فيه immune staff متاح.",
+     "captionEn": "Patient placement under airborne precautions: an airborne infection isolation room, AIIR, with negative air pressure, and the patient is masked if they must leave the room. With limited resources, mask the patient in a private room with the door closed until transfer to an AIIR facility or return home. Finally, restrict susceptible healthcare personnel from entering for measles, chickenpox, disseminated zoster and smallpox if immune staff are available.",
+     "durAr": 28.7,
+     "durEn": 25.9
+    },
+    {
+     "n": 13,
+     "img": "Assets/inf-transmission/page-13.png",
+     "audioAr": "Finals/lecture-03/audio/slide-13.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-13-en.mp3",
+     "titleEn": "Airborne infection isolation rooms — positive vs negative pressure",
+     "captionAr": "السلايد دي صورة بتقارن نوعين من الغرف: A Positive Pressure Room، والهوا بيدخل الغرفة وبيطرده برة، والهوا الداخلي اللي فيه الفيروس من المريض بيتطرد للخارج. و B Negative Pressure Room، والهوا بيدخل الغرفة وبيتشفيط منها بالـ forced suction ويعدي على filter، وده اللي بيمنع الهوا الملوث إنه يخرج للكوريدور. والـ AIIR اللي اتكلمنا عنها في السلايد اللي قبلها لازم تكون negative pressure.",
+     "captionEn": "This slide is an image comparing two rooms. In A, a positive pressure room, air enters the patient's room and the air inside is pushed out, carrying the contaminated air from the patient outward. In B, a negative pressure room, air enters the patient's room and is forced suction out from the room and filter passed, which stops contaminated air leaving into the corridor. The AIIR mentioned on the previous slide must be negative pressure.",
+     "durAr": 27.1,
+     "durEn": 24.4
+    },
+    {
+     "n": 14,
+     "img": "Assets/inf-transmission/page-14.png",
+     "audioAr": "Finals/lecture-03/audio/slide-14.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-14-en.mp3",
+     "titleEn": "Airborne precautions — PPE",
+     "captionAr": "الـ PPE في الـ airborne precautions: Wear a fit-tested NIOSH-approved N95، أو أعلى منه أو equivalent FFP2، respirator قبل ما تدخل غرفة المريض. وبعدين Remove the respirator after leaving the room and closing the door، يعني الخلع بعد الخروج وقفل الباب، وبعدها hand hygiene. لاحظ الفرق عن الـ contact: هناك الـ PPE بيتشال جوه الغرفة، هنا الـ respirator بيتشال بعد الخروج والقفل.",
+     "captionEn": "PPE under airborne precautions: wear a fit-tested NIOSH-approved N95, or higher, or equivalent FFP2 respirator before entering the patient's room. Then remove the respirator after leaving the room and closing the door, followed by hand hygiene. Note the difference from contact precautions: there PPE is removed inside the room, here the respirator comes off after leaving and closing the door.",
+     "durAr": 19.2,
+     "durEn": 23.3
+    },
+    {
+     "n": 15,
+     "img": "Assets/inf-transmission/page-15.png",
+     "audioAr": "Finals/lecture-03/audio/slide-15.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-15-en.mp3",
+     "titleEn": "How to properly wear an N95 respirator",
+     "captionAr": "السلايد دي صورة توضيحية لطريقة لبس الـ N95 mask (respirator) خطوة بخطوة. في الأول ملاحظة: CDC does not recommend that the general public wear N95 respirators to protect themselves from COVID-19، و Only healthcare personnel with exposure to respiratory droplets should wear N95 respirators. وبعدها خطوات الـ donning: اغسل إيديك بالماء والصابون أو alcohol based hand rub؛ امسك الـ respirator في راحة إيدك والـ straps متجهة لتحت؛ حطّه على وشك يغطي الأنف والفم؛ خد الـ upper strap وحطه ورا راسك ناحية قمة الراس؛ اسحب الـ bottom strap فوق راسك وحطه تحت ودانك؛ اضغط الـ nosepiece على bridge الأنف عشان تعمل tight seal؛ وأخيراً fit check: انفخ هوا من بقك وحس بيه حوالين الماسك بإيديك عشان تتأكد إن فيه good seal against the skin.",
+     "captionEn": "This slide is an illustrated guide to putting on an N95 mask, the respirator, step by step. It opens with a note: the CDC does not recommend that the general public wear N95 respirators to protect themselves from COVID-19, and only healthcare personnel with exposure to respiratory droplets should wear N95 respirators. Then the donning steps: wash your hands with soap and water or use an alcohol based hand rub; hold the respirator in the palm of your hand with the straps facing the floor; place the N95 respirator on your face covering your nose and mouth; take the upper strap and put it behind your head towards the crown of your head; pull the bottom strap up and over the top of your head and put it behind your head below your ears; mould the nosepiece of the respirator over the bridge of your nose to obtain a tight seal; and finally perform a fit check by blowing up air from your mouth and feeling it all around the mask with your fingers to ensure a good seal against the skin.",
+     "durAr": 7.2,
+     "durEn": 54.3
+    },
+    {
+     "n": 16,
+     "img": "Assets/inf-transmission/page-16.png",
+     "audioAr": "Finals/lecture-03/audio/slide-16.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-16-en.mp3",
+     "titleEn": "Airborne precautions — donning and doffing in pictures",
+     "captionAr": "السلايد دي صورة AIRBORNE PRECAUTIONS — N95 RESPIRATOR، وفيها الترتيب. الـ DON: 1 Clean hands، 2 Gown، 3 N95، 4 Eyewear، 5 Gloves. والـ DOFF: 1 Gloves، 2 Eyewear، 3 Gown، وبعدها Close door، 4 N95، 5 Clean hands. والقاعدة تحت: Fit-tested N95 • Remove it after the door is closed. والنجمة على الـ gown والـ eyewear معناها إنهم لو احتاجوا (per risk of splash أو combined precautions).",
+     "captionEn": "This slide is an image titled airborne precautions, N95 respirator, showing the order. Don: 1 clean hands, 2 gown, 3 N95, 4 eyewear, 5 gloves. Doff: 1 gloves, 2 eyewear, 3 gown, then close door, 4 N95, 5 clean hands. The rule underneath reads fit-tested N95, remove it after the door is closed. The asterisk on gown and eyewear means they are used if needed, per risk of splash or combined precautions.",
+     "durAr": 39.5,
+     "durEn": 30.0
+    },
+    {
+     "n": 17,
+     "img": "Assets/inf-transmission/page-17.png",
+     "audioAr": "Finals/lecture-03/audio/slide-17.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-17-en.mp3",
+     "titleEn": "Airborne precautions — transport and movement",
+     "captionAr": "الـ transport تحت الـ airborne: Limit transport and movement to medically necessary purposes؛ و Instruct the patient to wear a surgical mask و observe cough etiquette؛ و Plan transport to limit exposure of others، زي إن مفيش waiting in reception areas و empty elevator؛ و Transport staff need no mask or respirator if the patient is masked and skin lesions are covered. يعني الماسك على المريض بيحمي اللي حواليه، ولذلك الـ staff مش لازم respirator في الحالة دي.",
+     "captionEn": "Transport under airborne precautions: limit transport and movement to medically necessary purposes; instruct the patient to wear a surgical mask and observe cough etiquette; plan transport to limit exposure of others, for example no waiting in reception areas and an empty elevator; and transport staff need no mask or respirator if the patient is masked and skin lesions are covered. The mask on the patient protects those around, which is why staff do not need a respirator in that case.",
+     "durAr": 27.8,
+     "durEn": 27.2
+    },
+    {
+     "n": 18,
+     "img": "Assets/inf-transmission/page-18.png",
+     "audioAr": "Finals/lecture-03/audio/slide-18.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-18-en.mp3",
+     "titleEn": "Airborne precautions — cleaning and disinfection of the room",
+     "captionAr": "تنضيف الغرفة تحت الـ airborne: Routine cleaning of high-touch surfaces is standard؛ و Environmental services personnel should wear an N95 respirator on room entry؛ وبعد ما المريض يمشي، الغرفة تفضل unoccupied لمدة كافية لعمل complete air exchange، والسلايد بتقول 1 hour or less، حسب الـ air handling capacity بتاعة المكان. الرقم ده بيتسأل عليه.",
+     "captionEn": "Cleaning the room under airborne precautions: routine cleaning of high-touch surfaces is standard; environmental services personnel should wear an N95 respirator on room entry; and after the patient has left, the room should remain unoccupied for enough time to allow for complete air exchange, which the slide puts at 1 hour or less, depending on the air handling capacity of the facility. That number is worth remembering.",
+     "durAr": 24.0,
+     "durEn": 23.6
+    },
+    {
+     "n": 19,
+     "img": "Assets/inf-transmission/page-19.png",
+     "audioAr": "Finals/lecture-03/audio/slide-19.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-19-en.mp3",
+     "titleEn": "Droplet precautions",
+     "captionAr": "الـ Droplet precautions بتمنع انتقال الأمراض اللي بتنتقل بـ large respiratory droplets، يعني particles أكبر من 5 µm، واللي بتمشي مسافات قصيرة بس (about 1–2 m / 3–6 ft) قبل ما تقع. والـ droplets بتتكوّن لما المريض المعدي يتكلم أو يكح أو يعطس، وأثناء بعض الإجراءات زي suctioning و bronchoscopy. والأمثلة: seasonal influenza، pertussis، mumps، rubella، adenovirus، rhinovirus، Neisseria meningitidis.",
+     "captionEn": "Droplet precautions prevent transmission of diseases spread by large respiratory droplets, particles over 5 micrometres, that travel only short distances, about 1 to 2 metres or 3 to 6 feet, before falling. They are produced when the infected patient talks, coughs or sneezes, and during some procedures such as suctioning and bronchoscopy. The examples are seasonal influenza, pertussis, mumps, rubella, adenovirus, rhinovirus and Neisseria meningitidis.",
+     "durAr": 36.1,
+     "durEn": 28.1
+    },
+    {
+     "n": 20,
+     "img": "Assets/inf-transmission/page-20.png",
+     "audioAr": "Finals/lecture-03/audio/slide-20.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-20-en.mp3",
+     "titleEn": "Droplet precautions — patient placement",
+     "captionAr": "الـ patient placement في الـ droplet: A single-patient room is preferred، ولو مش متاح، المرضى اللي عندهم نفس العدوى ممكن يتشاركوا غرفة. وبعدين مسافة مهمة: Separate beds by at least 1 m (3 ft)، وكثير من الـ facilities بتستخدم 2 m (6 ft).",
+     "captionEn": "Patient placement under droplet precautions: a single-patient room is preferred, and if unavailable, patients with the same infection may share a room. Then the distance: separate beds by at least 1 m, 3 feet, and many facilities use 2 m, 6 feet.",
+     "durAr": 21.2,
+     "durEn": 15.4
+    },
+    {
+     "n": 21,
+     "img": "Assets/inf-transmission/page-21.png",
+     "audioAr": "Finals/lecture-03/audio/slide-21.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-21-en.mp3",
+     "titleEn": "Droplet precautions — PPE",
+     "captionAr": "الـ PPE في الـ droplet: Wear a surgical mask when entering the room، وكذلك حط mask على المريض نفسه. وبعدين Add eye protection, gloves and gown per Standard Precautions if splash risk، يعني لو فيه خطر رشاش. وأخيراً For aerosol-generating procedures, wear an N95. يعني الـ surgical mask هي الأساس، والـ N95 بتظهر بس مع الإجراءات اللي بتعمل aerosols.",
+     "captionEn": "PPE under droplet precautions: wear a surgical mask when entering the room, and also put a mask on the patient. Then add eye protection, gloves and gown per standard precautions if there is splash risk. Finally, for aerosol-generating procedures, wear an N95. So the surgical mask is the baseline, and the N95 appears only with aerosol-generating procedures.",
+     "durAr": 28.4,
+     "durEn": 21.7
+    },
+    {
+     "n": 22,
+     "img": "Assets/inf-transmission/page-22.png",
+     "audioAr": "Finals/lecture-03/audio/slide-22.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-22-en.mp3",
+     "titleEn": "Droplet precautions — donning and doffing in pictures",
+     "captionAr": "السلايد دي صورة DROPLET PRECAUTIONS — SURGICAL MASK. الـ DON: 1 Clean hands، 2 Gown، 3 Mask، 4 Eyewear، 5 Gloves. والـ DOFF: 1 Gloves، 2 Eyewear، 3 Gown، وبعدها Exit، 4 Mask، 5 Clean hands. والقاعدة تحت: Mask on before entering • Mask off at the door. لاحظ إن الـ mask بيتشال عند الباب بعد الخروج، مش جوه الغرفة.",
+     "captionEn": "This slide is an image titled droplet precautions, surgical mask. Don: 1 clean hands, 2 gown, 3 mask, 4 eyewear, 5 gloves. Doff: 1 gloves, 2 eyewear, 3 gown, then exit, 4 mask, 5 clean hands. The rule underneath reads mask on before entering, mask off at the door. The mask comes off at the door after leaving, not inside the room.",
+     "durAr": 4.8,
+     "durEn": 23.4
+    },
+    {
+     "n": 23,
+     "img": "Assets/inf-transmission/page-23.png",
+     "audioAr": "Finals/lecture-03/audio/slide-23.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-23-en.mp3",
+     "titleEn": "Droplet precautions — transport and movement",
+     "captionAr": "الـ transport في الـ droplet: Limit the movement and transport of the patient to medically necessary purposes؛ والمريض لازم يلبس surgical mask أثناء النقل ويتبع respiratory hygiene و cough etiquette.",
+     "captionEn": "Transport under droplet precautions: limit the movement and transport of the patient to medically necessary purposes; the patient should wear a surgical mask during transport and follow respiratory hygiene and cough etiquette.",
+     "durAr": 12.2,
+     "durEn": 12.5
+    },
+    {
+     "n": 24,
+     "img": "Assets/inf-transmission/page-24.png",
+     "audioAr": "Finals/lecture-03/audio/slide-24.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-24-en.mp3",
+     "titleEn": "Droplet precautions — cleaning and disinfection of the room",
+     "captionAr": "تنضيف الغرفة في الـ droplet: Daily cleaning of high-touch and horizontal surfaces بـ hospital-approved disinfectant؛ و Environmental services personnel should don a surgical mask before room entry. يعني هنا surgical mask، مش N95 زي الـ airborne.",
+     "captionEn": "Cleaning the room under droplet precautions: daily cleaning of high-touch and horizontal surfaces with a hospital-approved disinfectant; and environmental services personnel should don a surgical mask before room entry. Here it is a surgical mask, not an N95 as in airborne precautions.",
+     "durAr": 16.9,
+     "durEn": 16.3
+    },
+    {
+     "n": 25,
+     "img": "Assets/inf-transmission/page-25.png",
+     "audioAr": "Finals/lecture-03/audio/slide-25.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-25-en.mp3",
+     "titleEn": "Radiology — imaging a patient on transmission-based precautions",
+     "captionAr": "السلايد دي عن الـ Radiology، وهي أهم سلايد ليك كتكنولوجيست. أول حاجة: Notify the radiology department before the patient arrives، وخلّي الـ isolation sign في مكانه. وبعدين Prefer portable imaging in the patient's room، ولو المريض لازم ييجي، يدخل على طول من غير waiting area، ويفضّل في آخر القايمة. وتفصيل حسب النوع: في الـ Contact، gown و gloves، و disposable cover للـ detector أو الـ cassette، وبعدها تنظيف وتطهير الجهاز والترابيزة والـ probes. وفي الـ Droplet، surgical mask للمريض وللـ staff. وفي الـ Airborne، المريض بمسك، والـ staff بـ N95، والغرفة تفضل فاضية لحد ما الهوا يتنضف. وأخيراً Hand hygiene before and after every patient، و remove PPE before leaving the room.",
+     "captionEn": "This slide covers radiology, and it is the key slide for a technologist. First, notify the radiology department before the patient arrives and keep the isolation sign in place. Then prefer portable imaging in the patient's room; if the patient must come, go straight in with no waiting area, ideally at the end of the list. The detail by type: contact, gown and gloves, a disposable cover for the detector or cassette, then clean and disinfect the machine, table and probes. Droplet, a surgical mask for patient and staff. Airborne, a masked patient, an N95 for staff, and the room kept empty until the air has cleared. Finally, hand hygiene before and after every patient, and remove PPE before leaving the room.",
+     "durAr": 52.6,
+     "durEn": 43.4
+    },
+    {
+     "n": 26,
+     "img": "Assets/inf-transmission/page-26.png",
+     "audioAr": "Finals/lecture-03/audio/slide-26.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-26-en.mp3",
+     "titleEn": "Optometry",
+     "captionAr": "السلايد دي عن الـ Optometry. في الـ Contact: adenoviral conjunctivitis بتنتشر بسهولة، فلازم gloves و hand hygiene، وممنوع مشاركة eye-drop bottles. ونضّف slit-lamp chin و forehead rests والـ handles والأسطح اللي بتتلمس بين المرضى، واستخدم breath shield. واستخدم single-use أو disinfected tonometer tips و trial lenses و diagnostic contact lenses حسب تعليمات الـ manufacturer. وفي الـ Droplet: المريض اللي عنده cough أو fever يلبس surgical mask، ويبعد 1–2 m عن غيره، والفحوصات غير العاجلة تتأجل. وأخيراً شوف الحالات المعدية المشتبه فيها في آخر الـ session ونضّف الغرفة بعدها.",
+     "captionEn": "This slide covers optometry. Under contact: adenoviral conjunctivitis spreads easily, so use gloves and hand hygiene, and never share eye-drop bottles. Clean the slit-lamp chin and forehead rests, the handles and other touched surfaces between patients, and use a breath shield. Use single-use or disinfected tonometer tips, trial lenses and diagnostic contact lenses per the manufacturer's instructions. Under droplet: a patient with cough or fever wears a surgical mask, stays 1 to 2 metres from others, and non-urgent exams are postponed. Finally, see suspected infectious cases at the end of the session and clean the room afterwards.",
+     "durAr": 42.2,
+     "durEn": 37.8
+    },
+    {
+     "n": 27,
+     "img": "Assets/inf-transmission/page-27.png",
+     "audioAr": "Finals/lecture-03/audio/slide-27.mp3",
+     "audioEn": "Finals/lecture-03/audio/slide-27-en.mp3",
+     "titleEn": "Sources",
+     "captionAr": "السلايد دي فيها الـ Sources اللي المحاضرة اتبنت عليها: CDC، Transmission-Based Precautions، Infection Control guidance for healthcare providers، صفحة اتراجعت أبريل 2024؛ و CDC/HICPAC، Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings، 2007؛ و WHO، Global technical consultation report on proposed terminology for pathogens that transmit through the air، أبريل 2024. يعني المحتوى محدّث على إرشادات CDC و WHO، وده اللي بيشرح الأرقام اللي في المحاضرة زي 5 µm والـ 1–2 m والـ 1 hour air exchange.",
+     "captionEn": "This slide lists the sources the lecture is built on: CDC, Transmission-Based Precautions, Infection Control guidance for healthcare providers, page reviewed April 2024; CDC/HICPAC, Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Healthcare Settings, 2007; and WHO, Global technical consultation report on proposed terminology for pathogens that transmit through the air, April 2024. The content therefore follows CDC and WHO guidance, which is where the numbers in the lecture come from, such as 5 micrometres, 1 to 2 metres, and the 1 hour air exchange.",
+     "durAr": 20.4,
+     "durEn": 27.0
+    },
+    {
+     "n": 28,
+     "img": "Assets/inf-transmission/page-28.png",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Any questions?",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0
+    }
+   ],
+   "quiz": [
+    {
+     "tag": "Definition",
+     "q": "Transmission-based precautions are used:",
+     "opts": [
+      "in addition to Standard Precautions, never instead of them",
+      "instead of Standard Precautions",
+      "only in the operating theatre",
+      "only for patients with a confirmed diagnosis"
+     ],
+     "a": 0,
+     "ex": "Slide 2: They are always used in addition to Standard Precautions, never instead of them."
+    },
+    {
+     "tag": "Types",
+     "q": "Which combination does the slide give for chickenpox and disseminated zoster?",
+     "opts": [
+      "airborne + contact",
+      "droplet + contact",
+      "airborne only",
+      "contact only"
+     ],
+     "a": 0,
+     "ex": "Slide 3: chickenpox and disseminated zoster: airborne + contact."
+    },
+    {
+     "tag": "Contact",
+     "q": "For which two organisms does the slide prefer soap-and-water hand hygiene?",
+     "opts": [
+      "C. difficile and norovirus",
+      "VRE and MRSA",
+      "CRE and Candida auris",
+      "ESBL and MRSA"
+     ],
+     "a": 0,
+     "ex": "Slide 4: C. difficile and norovirus (soap-and-water hand hygiene preferred)."
+    },
+    {
+     "tag": "Contact",
+     "q": "Under contact precautions, when is PPE removed?",
+     "opts": [
+      "before exiting the room, then hand hygiene",
+      "after exiting the room",
+      "at the end of the shift",
+      "in the sluice room"
+     ],
+     "a": 0,
+     "ex": "Slide 6: Doffing (remove): before exiting the room, then hand hygiene."
+    },
+    {
+     "tag": "Contact",
+     "q": "What is required before shared equipment is used on another patient?",
+     "opts": [
+      "clean and disinfect it",
+      "rinse it with water",
+      "cover it with a sheet",
+      "nothing if gloves were worn"
+     ],
+     "a": 0,
+     "ex": "Slide 8: If common use of equipment for multiple patients is unavoidable, clean and disinfect it before use on another patient."
+    },
+    {
+     "tag": "Airborne",
+     "q": "Airborne precautions are for particles that:",
+     "opts": [
+      "stay suspended in the air and are inhaled, even far from the source",
+      "travel only 1-2 m before falling",
+      "are spread by direct contact only",
+      "are carried by insects"
+     ],
+     "a": 0,
+     "ex": "Slide 11: infectious respiratory particles that stay suspended in the air and are inhaled, even far from the source."
+    },
+    {
+     "tag": "Airborne",
+     "q": "Which room is required for airborne precautions?",
+     "opts": [
+      "an airborne infection isolation room (AIIR) with negative air pressure",
+      "a room with positive air pressure",
+      "any single room",
+      "the last bed in the ward"
+     ],
+     "a": 0,
+     "ex": "Slide 12: In an airborne infection isolation room (AIIR) with negative air pressure."
+    },
+    {
+     "tag": "Airborne",
+     "q": "Which respirator is required for airborne precautions?",
+     "opts": [
+      "a fit-tested NIOSH-approved N95 (or higher / equivalent FFP2)",
+      "a surgical mask",
+      "a cloth mask",
+      "a face shield"
+     ],
+     "a": 0,
+     "ex": "Slide 14: Wear a fit-tested NIOSH-approved N95 (or higher / equivalent FFP2) respirator before entering the patient's room."
+    },
+    {
+     "tag": "Airborne",
+     "q": "After the patient leaves, how long should the room stay unoccupied?",
+     "opts": [
+      "1 hour or less, depending on the air handling capacity",
+      "10 minutes",
+      "24 hours",
+      "no time"
+     ],
+     "a": 0,
+     "ex": "Slide 18: 1 hour or less, depending on the air handling capacity of the facility."
+    },
+    {
+     "tag": "Droplet",
+     "q": "Droplet precautions apply to particles:",
+     "opts": [
+      "larger than 5 µm that travel only short distances before falling",
+      "smaller than 5 µm that stay suspended",
+      "carried only by fomites",
+      "produced only by surgery"
+     ],
+     "a": 0,
+     "ex": "Slide 19: large respiratory droplets (particles > 5 µm) that travel only short distances (about 1–2 m / 3–6 ft) before falling."
+    },
+    {
+     "tag": "Droplet",
+     "q": "What is the bed separation under droplet precautions?",
+     "opts": [
+      "at least 1 m (3 ft), many facilities use 2 m (6 ft)",
+      "at least 50 cm",
+      "at least 5 m",
+      "no separation"
+     ],
+     "a": 0,
+     "ex": "Slide 20: Separate beds by at least 1 m (3 ft); many facilities use 2 m (6 ft)."
+    },
+    {
+     "tag": "Droplet",
+     "q": "For aerosol-generating procedures under droplet precautions, staff wear:",
+     "opts": [
+      "an N95",
+      "a surgical mask only",
+      "a face shield only",
+      "no mask"
+     ],
+     "a": 0,
+     "ex": "Slide 21: For aerosol-generating procedures, wear an N95."
+    },
+    {
+     "tag": "Radiology",
+     "q": "Which imaging option does the slide prefer for a patient on transmission-based precautions?",
+     "opts": [
+      "portable imaging in the patient's room",
+      "imaging in the department at peak time",
+      "imaging in the waiting area",
+      "no imaging at all"
+     ],
+     "a": 0,
+     "ex": "Slide 25: Prefer portable imaging in the patient's room."
+    },
+    {
+     "tag": "Optometry",
+     "q": "What does the slide say about eye-drop bottles?",
+     "opts": [
+      "never share eye-drop bottles",
+      "they may be shared after wiping",
+      "they may be shared between two patients",
+      "they are not mentioned"
+     ],
+     "a": 0,
+     "ex": "Slide 26: adenoviral conjunctivitis spreads easily, so use gloves and hand hygiene, and never share eye-drop bottles."
+    }
+   ],
    "partLecture": 3,
    "part": null,
    "label": "3",
    "kickerEn": "Lecture 3",
-   "kickerAr": "المحاضرة 3"
+   "kickerAr": "المحاضرة ٣"
   },
   {
    "n": 4,

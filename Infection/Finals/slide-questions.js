@@ -968,5 +968,627 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   }
+ },
+ "3": {
+  "2": {
+   "mcq": [
+    {
+     "q": "Transmission-based precautions are:",
+     "opts": [
+      "the second tier of basic infection control, used in addition to standard precautions",
+      "the first tier of infection control, used instead of standard precautions",
+      "only for patients in the operating theatre",
+      "the same as standard precautions"
+     ],
+     "a": 0,
+     "why": "Transmission-based precautions are the second tier of basic infection control."
+    }
+   ],
+   "fill": [
+    {
+     "q": "They are always used in addition to Standard Precautions, never ______ of them.",
+     "a": [
+      "instead"
+     ],
+     "sent": "They are always used in addition to Standard Precautions, never instead of them.",
+     "why": "The sentence on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Define transmission-based precautions and state their relation to standard precautions.",
+     "model": "Transmission-based precautions are the second tier of basic infection control. They are used for patients who are known or suspected to be infected or colonized with certain infectious agents that need additional control measures to prevent transmission.; They are always used in addition to Standard Precautions, never instead of them."
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "Which three types of transmission-based precautions does the slide name?",
+     "opts": [
+      "contact, droplet and airborne",
+      "contact, airborne and sterile",
+      "droplet, airborne and isolation",
+      "contact, droplet and cohorting"
+     ],
+     "a": 0,
+     "why": "Three types of transmission-based precautions have been developed: contact, droplet and airborne."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Some infections need a combination of precautions (e.g., chickenpox and disseminated zoster: airborne + ______).",
+     "a": [
+      "contact"
+     ],
+     "sent": "Some infections need a combination of precautions (e.g., chickenpox and disseminated zoster: airborne + contact).",
+     "why": "The combination example on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the three types of transmission-based precautions and the combination the slide gives.",
+     "model": "Three types of transmission-based precautions have been developed: contact, droplet and airborne.; Some infections need a combination of precautions (e.g., chickenpox and disseminated zoster: airborne + contact)."
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "For which organisms does the slide say soap-and-water hand hygiene is preferred?",
+     "opts": [
+      "C. difficile and norovirus",
+      "VRE and MRSA",
+      "Candida auris and ESBL",
+      "scabies and conjunctivitis"
+     ],
+     "a": 0,
+     "why": "Other examples: C. difficile and norovirus (soap-and-water hand hygiene preferred)"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Used for known or suspected infections that spread by direct or indirect contact with the patient or the patient's ______ (room surfaces, equipment and objects).",
+     "a": [
+      "environment"
+     ],
+     "sent": "Used for known or suspected infections that spread by direct or indirect contact with the patient or the patient's environment (room surfaces, equipment and objects).",
+     "why": "The scope of contact precautions on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "When are contact precautions used, and which examples does the slide give?",
+     "model": "Used for known or suspected infections that spread by direct or indirect contact with the patient or the patient's environment (room surfaces, equipment and objects).; Multidrug-resistant organisms (MDROs), colonized or infected: VRE, MRSA, ESBL, CRE, Candida auris.; Other examples: C. difficile and norovirus (soap-and-water hand hygiene preferred), scabies, acute viral conjunctivitis."
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "If a single-patient room is not available under contact precautions, the slide says to:",
+     "opts": [
+      "cohort patients with the same organism in one room",
+      "put the patient in the corridor",
+      "move the patient to another ward",
+      "keep the patient in a room with any other patient"
+     ],
+     "a": 0,
+     "why": "If not available: cohorting (patients with the same organism share a room)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "If not available: ______ (patients with the same organism share a room).",
+     "a": [
+      "cohorting"
+     ],
+     "sent": "If not available: cohorting (patients with the same organism share a room).",
+     "why": "The second line of the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "How are patients placed under contact precautions?",
+     "model": "In a single-patient room if available.; If not available: cohorting (patients with the same organism share a room)."
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "When is PPE removed under contact precautions?",
+     "opts": [
+      "before exiting the room, then hand hygiene",
+      "after exiting the room",
+      "at the nurses' station",
+      "at the end of the shift"
+     ],
+     "a": 0,
+     "why": "Doffing (remove): before exiting the room, then hand hygiene"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Donning (put on): upon room ______",
+     "a": [
+      "entry"
+     ],
+     "sent": "Donning (put on): upon room entry",
+     "why": "The donning line on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Which PPE is used under contact precautions, and when is it put on and removed?",
+     "model": "Gown and gloves; for all interactions that may involve contact with the patient or the patient's environment; Donning (put on): upon room entry; Doffing (remove): before exiting the room, then hand hygiene"
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "If equipment must be shared between patients under contact precautions, what does the slide require?",
+     "opts": [
+      "clean and disinfect it before use on another patient",
+      "wipe it with water only",
+      "cover it with a sheet",
+      "use it only at the end of the shift"
+     ],
+     "a": 0,
+     "why": "If common use of equipment for multiple patients is unavoidable, clean and disinfect it before use on another patient."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Use disposable or dedicated patient-care equipment (e.g., blood pressure ______).",
+     "a": [
+      "cuffs"
+     ],
+     "sent": "Use disposable or dedicated patient-care equipment (e.g., blood pressure cuffs).",
+     "why": "The example given on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the slide require for patient-care equipment under contact precautions?",
+     "model": "Use disposable or dedicated patient-care equipment (e.g., blood pressure cuffs).; If common use of equipment for multiple patients is unavoidable, clean and disinfect it before use on another patient."
+    }
+   ]
+  },
+  "9": {
+   "mcq": [
+    {
+     "q": "What is done with the infected or colonized areas of the patient's body during transport?",
+     "opts": [
+      "cover or contain them",
+      "leave them exposed for observation",
+      "clean them with alcohol at the destination",
+      "cover them only in the elevator"
+     ],
+     "a": 0,
+     "why": "Cover or contain the infected or colonized areas of the patient's body."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Limit transport and movement to medically necessary purposes ______.",
+     "a": [
+      "only"
+     ],
+     "sent": "Limit transport and movement to medically necessary purposes only.",
+     "why": "The first line of the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the transport rules under contact precautions.",
+     "model": "Limit transport and movement to medically necessary purposes only.; Cover or contain the infected or colonized areas of the patient's body.; Remove and dispose of contaminated PPE and perform hand hygiene before leaving.; Don clean PPE to handle the patient at the destination."
+    }
+   ]
+  },
+  "10": {
+   "mcq": [
+    {
+     "q": "For C. difficile, the disinfectant used must be:",
+     "opts": [
+      "sporicidal",
+      "alcohol-based only",
+      "a plain detergent",
+      "used once a week"
+     ],
+     "a": 0,
+     "why": "use a hospital-approved disinfectant (sporicidal for C. difficile)"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Prioritize cleaning and disinfection: at least ______, or before use by another patient in outpatient settings.",
+     "a": [
+      "daily"
+     ],
+     "sent": "Prioritize cleaning and disinfection: at least daily, or before use by another patient in outpatient settings.",
+     "why": "The frequency given on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the slide require for cleaning the room under contact precautions?",
+     "model": "Prioritize cleaning and disinfection: at least daily, or before use by another patient in outpatient settings.; Focus on frequently touched surfaces and equipment near the patient; use a hospital-approved disinfectant (sporicidal for C. difficile)."
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "Airborne precautions are used for particles that:",
+     "opts": [
+      "stay suspended in the air and are inhaled, even far from the source",
+      "travel only about 1-2 m before falling",
+      "spread only by direct contact with the patient's skin",
+      "are carried by flies and fomites"
+     ],
+     "a": 0,
+     "why": "Prevent transmission of diseases spread by infectious respiratory particles that stay suspended in the air and are inhaled, even far from the source"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Examples: tuberculosis, measles, chickenpox and disseminated zoster, smallpox. ______",
+     "a": [
+      "COVID-19"
+     ],
+     "sent": "Examples: tuberculosis, measles, chickenpox and disseminated zoster, smallpox. COVID-19",
+     "why": "The last example on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What do airborne precautions prevent, and which examples does the slide list?",
+     "model": "Prevent transmission of diseases spread by infectious respiratory particles that stay suspended in the air and are inhaled, even far from the source (traditionally droplet nuclei < 5 µm; Examples: tuberculosis, measles, chickenpox and disseminated zoster, smallpox. COVID-19"
+    }
+   ]
+  },
+  "12": {
+   "mcq": [
+    {
+     "q": "Which room does the slide require for airborne precautions?",
+     "opts": [
+      "an airborne infection isolation room (AIIR) with negative air pressure",
+      "any single room with the window open",
+      "a room with positive air pressure",
+      "the patient's room on the general ward"
+     ],
+     "a": 0,
+     "why": "In an airborne infection isolation room (AIIR) with negative air pressure"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Limited resources: mask the patient in a private room with the door ______ until transfer to an AIIR facility or return home.",
+     "a": [
+      "closed"
+     ],
+     "sent": "Limited resources: mask the patient in a private room with the door closed until transfer to an AIIR facility or return home.",
+     "why": "The limited-resources rule on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the placement rules for airborne precautions.",
+     "model": "In an airborne infection isolation room (AIIR) with negative air pressure; mask the patient if they must leave the room.; Limited resources: mask the patient in a private room with the door closed until transfer to an AIIR facility or return home.; Restrict susceptible healthcare personnel from entering (measles, chickenpox, disseminated zoster, smallpox) if immune staff are available."
+    }
+   ]
+  },
+  "14": {
+   "mcq": [
+    {
+     "q": "Which respirator does the slide require for airborne precautions?",
+     "opts": [
+      "a fit-tested NIOSH-approved N95 (or higher / equivalent FFP2)",
+      "a surgical mask",
+      "a cloth mask",
+      "no respirator if the door is closed"
+     ],
+     "a": 0,
+     "why": "Wear a fit-tested NIOSH-approved N95 (or higher / equivalent FFP2) respirator before entering the patient's room."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Remove the respirator after leaving the room and closing the ______.",
+     "a": [
+      "door"
+     ],
+     "sent": "Remove the respirator after leaving the room and closing the door.",
+     "why": "The removal rule on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the PPE rule for airborne precautions, including when the respirator is removed.",
+     "model": "Wear a fit-tested NIOSH-approved N95 (or higher / equivalent FFP2) respirator before entering the patient's room.; Remove the respirator after leaving the room and closing the door.; Then perform hand hygiene."
+    }
+   ]
+  },
+  "17": {
+   "mcq": [
+    {
+     "q": "Do transport staff need a mask or respirator if the patient is masked and skin lesions are covered?",
+     "opts": [
+      "No",
+      "Yes, an N95",
+      "Yes, a surgical mask",
+      "Only in the elevator"
+     ],
+     "a": 0,
+     "why": "Transport staff need no mask or respirator if the patient is masked and skin lesions are covered."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Instruct the patient to wear a surgical mask and observe cough ______.",
+     "a": [
+      "etiquette"
+     ],
+     "sent": "Instruct the patient to wear a surgical mask and observe cough etiquette.",
+     "why": "The second rule on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the transport rules for airborne precautions.",
+     "model": "Limit transport and movement to medically necessary purposes.; Instruct the patient to wear a surgical mask and observe cough etiquette.; Plan transport to limit exposure of others (e.g., no waiting in reception areas, empty elevator).; Transport staff need no mask or respirator if the patient is masked and skin lesions are covered."
+    }
+   ]
+  },
+  "18": {
+   "mcq": [
+    {
+     "q": "After an airborne-precautions patient leaves, the room should remain unoccupied for:",
+     "opts": [
+      "1 hour or less, depending on the air handling capacity of the facility",
+      "10 minutes in all facilities",
+      "24 hours in all facilities",
+      "no time at all if the window is open"
+     ],
+     "a": 0,
+     "why": "the room should remain unoccupied for enough time to allow for complete air exchange (1 hour or less, depending on the air handling capacity of the facility)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Environmental services personnel should wear an ______ respirator on room entry.",
+     "a": [
+      "N95"
+     ],
+     "sent": "Environmental services personnel should wear an N95 respirator on room entry.",
+     "why": "The second line on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the slide require for cleaning a room under airborne precautions?",
+     "model": "Routine cleaning of high-touch surfaces is standard.; Environmental services personnel should wear an N95 respirator on room entry.; After the patient has left, the room should remain unoccupied for enough time to allow for complete air exchange (1 hour or less, depending on the air handling capacity of the facility)."
+    }
+   ]
+  },
+  "19": {
+   "mcq": [
+    {
+     "q": "Droplets in droplet precautions are particles that:",
+     "opts": [
+      "are larger than 5 µm and travel only short distances before falling",
+      "are smaller than 5 µm and stay suspended in the air",
+      "are carried only by fomites",
+      "are produced only during surgery"
+     ],
+     "a": 0,
+     "why": "Prevent transmission of diseases spread by large respiratory droplets (particles > 5 µm) that travel only short distances (about 1–2 m / 3–6 ft) before falling."
+    }
+   ],
+   "fill": [
+    {
+     "q": "They are produced when the infected patient talks, coughs, or sneezes, and during some procedures (e.g., suctioning, ______).",
+     "a": [
+      "bronchoscopy"
+     ],
+     "sent": "They are produced when the infected patient talks, coughs, or sneezes, and during some procedures (e.g., suctioning, bronchoscopy).",
+     "why": "The procedures named on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What do droplet precautions prevent, when are droplets produced, and which examples are listed?",
+     "model": "Prevent transmission of diseases spread by large respiratory droplets (particles > 5 µm) that travel only short distances (about 1–2 m / 3–6 ft) before falling.; They are produced when the infected patient talks, coughs, or sneezes, and during some procedures (e.g., suctioning, bronchoscopy).; Examples: seasonal influenza, pertussis, mumps, rubella, adenovirus, rhinovirus, Neisseria meningitidis."
+    }
+   ]
+  },
+  "20": {
+   "mcq": [
+    {
+     "q": "What is the minimum separation between beds under droplet precautions on the slide?",
+     "opts": [
+      "at least 1 m (3 ft)",
+      "at least 50 cm",
+      "at least 5 m",
+      "no separation is required"
+     ],
+     "a": 0,
+     "why": "Separate beds by at least 1 m (3 ft); many facilities use 2 m (6 ft)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "A single-patient room is preferred; if unavailable, patients with the same infection may share a ______.",
+     "a": [
+      "room"
+     ],
+     "sent": "A single-patient room is preferred; if unavailable, patients with the same infection may share a room.",
+     "why": "The placement rule on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the placement rule and the bed separation for droplet precautions.",
+     "model": "A single-patient room is preferred; if unavailable, patients with the same infection may share a room.; Separate beds by at least 1 m (3 ft); many facilities use 2 m (6 ft)."
+    }
+   ]
+  },
+  "21": {
+   "mcq": [
+    {
+     "q": "What does the slide say to wear for aerosol-generating procedures under droplet precautions?",
+     "opts": [
+      "an N95",
+      "a surgical mask only",
+      "a face shield only",
+      "no mask"
+     ],
+     "a": 0,
+     "why": "For aerosol-generating procedures, wear an N95."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Wear a surgical mask when entering the room; also put a mask on the ______.",
+     "a": [
+      "patient"
+     ],
+     "sent": "Wear a surgical mask when entering the room; also put a mask on the patient.",
+     "why": "The first line on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the PPE rules for droplet precautions.",
+     "model": "Wear a surgical mask when entering the room; also put a mask on the patient.; Add eye protection, gloves and gown per Standard Precautions if splash risk.; For aerosol-generating procedures, wear an N95."
+    }
+   ]
+  },
+  "23": {
+   "mcq": [
+    {
+     "q": "During transport under droplet precautions, the patient should wear:",
+     "opts": [
+      "a surgical mask",
+      "an N95 respirator",
+      "a face shield",
+      "no mask"
+     ],
+     "a": 0,
+     "why": "The patient should wear a surgical mask during transport and follow respiratory hygiene and cough etiquette."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Limit the movement and transport of the patient to medically necessary ______.",
+     "a": [
+      "purposes"
+     ],
+     "sent": "Limit the movement and transport of the patient to medically necessary purposes.",
+     "why": "The first sentence on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the transport rule for droplet precautions.",
+     "model": "Limit the movement and transport of the patient to medically necessary purposes. The patient should wear a surgical mask during transport and follow respiratory hygiene and cough etiquette."
+    }
+   ]
+  },
+  "24": {
+   "mcq": [
+    {
+     "q": "What should environmental services personnel wear before entering the room under droplet precautions?",
+     "opts": [
+      "a surgical mask",
+      "an N95 respirator",
+      "a gown only",
+      "nothing"
+     ],
+     "a": 0,
+     "why": "Environmental services personnel should don a surgical mask before room entry."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Daily cleaning of high-touch and horizontal surfaces with a hospital-approved ______.",
+     "a": [
+      "disinfectant"
+     ],
+     "sent": "Daily cleaning of high-touch and horizontal surfaces with a hospital-approved disinfectant.",
+     "why": "The first line on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the slide require for cleaning a room under droplet precautions?",
+     "model": "Daily cleaning of high-touch and horizontal surfaces with a hospital-approved disinfectant.; Environmental services personnel should don a surgical mask before room entry."
+    }
+   ]
+  },
+  "25": {
+   "mcq": [
+    {
+     "q": "Which imaging option does the slide prefer for a patient on transmission-based precautions?",
+     "opts": [
+      "portable imaging in the patient's room",
+      "imaging in the main department at peak time",
+      "imaging in the waiting area",
+      "postponing all imaging"
+     ],
+     "a": 0,
+     "why": "Prefer portable imaging in the patient's room."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Contact: gown and gloves, disposable cover for the detector or cassette, then clean and disinfect the machine, table and ______.",
+     "a": [
+      "probes"
+     ],
+     "sent": "Contact: gown and gloves, disposable cover for the detector or cassette, then clean and disinfect the machine, table and probes.",
+     "why": "The contact paragraph on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the radiology rules for a patient on transmission-based precautions, including what changes for contact, droplet and airborne.",
+     "model": "Notify the radiology department before the patient arrives; keep the isolation sign in place.; Prefer portable imaging in the patient's room. If the patient must come, go straight in (no waiting area), ideally at the end of the list.; Contact: gown and gloves, disposable cover for the detector or cassette, then clean and disinfect the machine, table and probes.; Droplet: surgical mask for patient and staff. Airborne: masked patient, N95 for staff, room kept empty until the air has cleared.; Hand hygiene before and after every patient; remove PPE before leaving the room."
+    }
+   ]
+  },
+  "26": {
+   "mcq": [
+    {
+     "q": "What does the slide say about eye-drop bottles?",
+     "opts": [
+      "never share eye-drop bottles",
+      "they may be shared if wiped",
+      "they may be shared between two patients",
+      "they are not mentioned"
+     ],
+     "a": 0,
+     "why": "adenoviral conjunctivitis spreads easily, so use gloves and hand hygiene, and never share eye-drop bottles."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Use single-use or disinfected tonometer tips, trial lenses and diagnostic contact lenses, per the manufacturer's ______.",
+     "a": [
+      "instructions"
+     ],
+     "sent": "Use single-use or disinfected tonometer tips, trial lenses and diagnostic contact lenses, per the manufacturer's instructions.",
+     "why": "The third line on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the contact and droplet measures the slide gives for optometry.",
+     "model": "Contact: adenoviral conjunctivitis spreads easily, so use gloves and hand hygiene, and never share eye-drop bottles.; Clean slit-lamp chin and forehead rests, handles and other touched surfaces between patients; use a breath shield.; Use single-use or disinfected tonometer tips, trial lenses and diagnostic contact lenses, per the manufacturer's instructions.; Droplet: patient with cough or fever wears a surgical mask, stays 1–2 m from others, and non-urgent exams are postponed.; See suspected infectious cases at the end of the session and clean the room afterwards."
+    }
+   ]
+  }
  }
 };
