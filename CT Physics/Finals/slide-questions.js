@@ -1,0 +1,660 @@
+/* Per-slide questions for the finals page.
+   RULE: every question and every answer is taken verbatim from the text on the slide itself.
+   Nothing here is paraphrased and nothing comes from outside the slide.
+   Shape: SLIDE_QUESTIONS[lecture][slide] = {mcq:[{q,opts,a,why}], fill:[{q,a:[...],sent,why}], essay:[{q,model}]}
+   MCQ answers gate forward navigation; fill and short answers show the answer without blocking. */
+window.SLIDE_QUESTIONS = {
+ "1": {
+  "2": {
+   "mcq": [
+    {
+     "q": "Conventional radiography produces:",
+     "opts": [
+      "an image in 2D",
+      "a 3D model assembled by a computer",
+      "a series of X-rays taken from different angles",
+      "a functional nuclear image"
+     ],
+     "a": 0,
+     "why": "an x-ray beam is generated and passed through a patient to a piece of film or a radiation detector producing an image in 2D"
+    }
+   ],
+   "fill": [
+    {
+     "q": "A computed tomography (CT) • a series of X-rays taken from different angles • assembled into a 3D model by a ______",
+     "a": [
+      "computer"
+     ],
+     "sent": "A computed tomography (CT) • a series of X-rays taken from different angles • assembled into a 3D model by a computer",
+     "why": "The second bullet under CT on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State how the slide describes conventional radiography and how it describes CT.",
+     "model": "Conventional radiography: an x-ray beam is generated and passed through a patient to a piece of film or a radiation detector, producing an image in 2D. CT: a series of X-rays taken from different angles; assembled into a 3D model by a computer; useful for understanding blood vessels and soft tissue."
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "In the slide, Tomography = Tomo + Graphy, where Tomo means:",
+     "opts": [
+      "Picture",
+      "To write",
+      "Computer",
+      "Tomoscan"
+     ],
+     "a": 0,
+     "why": "Tomo + Graphy — Picture — To write"
+    }
+   ],
+   "fill": [
+    {
+     "q": "CT     Computed ______",
+     "a": [
+      "Tomography"
+     ],
+     "sent": "CT     Computed Tomography",
+     "why": "The expansion of CT on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Expand CT and explain what Tomo and Graphy mean according to the slide.",
+     "model": "CT = Computed Tomography; Tomography = Tomo + Graphy; Tomo = Picture; Graphy = To write"
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "Which of these is listed as a CT acquisition system component?",
+     "opts": [
+      "Photon detectors",
+      "Ultrasound probe",
+      "Gamma camera",
+      "Film cassette"
+     ],
+     "a": 0,
+     "why": "The list includes Photon detectors."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The scanning unit (gantry), which includes one or more X-ray ______",
+     "a": [
+      "tubes"
+     ],
+     "sent": "The scanning unit (gantry), which includes one or more X-ray tubes",
+     "why": "The gantry line on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the CT acquisition system components on the slide.",
+     "model": "The generator; The scanning unit (gantry), which includes one or more X-ray tubes; Photon detectors; Shielding elements; The patient table; The image processor; The console (control unit)"
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "In the image, number 8 labels the:",
+     "opts": [
+      "Data Acquisition System (DAS)",
+      "Detectors",
+      "Slip Rings",
+      "X-Ray Tube"
+     ],
+     "a": 0,
+     "why": "8. Data Acquisition System (DAS)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "10. Slip ______",
+     "a": [
+      "Rings"
+     ],
+     "sent": "10. Slip Rings",
+     "why": "Item 10 in the list on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name five of the numbered parts of the gantry shown on the slide.",
+     "model": "1. X-Ray Tube; 2. Filters, Collimator; 4. X-Ray tube heat exchanger (Oil Cooler); 5. High Voltage Generator (0-75 kV); 6. Direct Drive Gantry Motor; 7. Rotation Control Unit; 8. Data Acquisition System (DAS); 9. Detectors; 10. Slip Rings; 11. Detector Temperature Controller; 12. High Voltage Generator (75-150 kV); 13. Power Unit (AC to DC)."
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "Where are the special digital x-ray detectors located?",
+     "opts": [
+      "directly opposite the x-ray source",
+      "inside the patient table",
+      "in the control console",
+      "behind the generator"
+     ],
+     "a": 0,
+     "why": "CT scanners use special digital x-ray detectors, which are located directly opposite the x-ray source"
+    }
+   ],
+   "fill": [
+    {
+     "q": "CT scanner uses a motorized x-ray source that rotates around the circular opening of a donut-shaped structure called a ______",
+     "a": [
+      "gantry"
+     ],
+     "sent": "CT scanner uses a motorized x-ray source that rotates around the circular opening of a donut-shaped structure called a gantry",
+     "why": "The gantry sentence on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe how a CT scanner works, using the points on the slide.",
+     "model": "For medical imaging, x-rays are generated by an x-ray tube; CT scanner uses a motorized x-ray source that rotates around the circular opening of a donut-shaped structure called a gantry; During a CT scan, the patient lies on a bed that slowly moves through the gantry while the x-ray tube rotates around the patient, shooting narrow beams of x-rays through the body; CT scanners use special digital x-ray detectors, which are located directly opposite the x-ray source; x-rays leave the patient, they are picked up by the detectors and transmitted to a computer"
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "An x-ray tube converts electrical energy into x-radiation and heat in what proportion?",
+     "opts": [
+      "x-radiation (1%) and heat (99%)",
+      "x-radiation (99%) and heat (1%)",
+      "x-radiation (50%) and heat (50%)",
+      "x-radiation (10%) and heat (90%)"
+     ],
+     "a": 0,
+     "why": "receiving electrical energy and converting it into two other forms of energy: x-radiation (1%) and heat (99%)"
+    }
+   ],
+   "fill": [
+    {
+     "q": "tube window: usually made from ______, not glass",
+     "a": [
+      "beryllium"
+     ],
+     "sent": "tube window: usually made from beryllium, not glass",
+     "why": "The last additional component on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the two principal elements of the x-ray tube and three additional components.",
+     "model": "1.filament (also acts as cathode): boils off electrons by thermionic emission 2. target (also acts as anode): electrons strike to produce x-rays; expansion bellows, tube envelope (evacuated), tube housing, cooling dielectric oil, rotor, induction stator, tube window"
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "Why must the tube window be made of low atomic number materials?",
+     "opts": [
+      "because of the highly Z-dependent absorption of X-rays, especially at low energies",
+      "because low-Z materials are cheaper",
+      "because high-Z materials melt at low temperature",
+      "because beryllium is radioactive"
+     ],
+     "a": 0,
+     "why": "Because of the highly Z-dependent absorption of X-rays, especially at low energies, it is necessary that the window is made of low atomic number materials and low thicknesses."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Thus, it is possible to manufacture Be-windows with thicknesses of 100-8 ______",
+     "a": [
+      "microns"
+     ],
+     "sent": "Thus, it is possible to manufacture Be-windows with thicknesses of 100-8 microns",
+     "why": "The last sentence on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Give the reasons the slide gives for using beryllium for the tube window.",
+     "model": "radiolucent windows are needed in many cases; These windows can work as a transparent gas barrier for X-ray tubes and detectors; Because of the highly Z-dependent absorption of X-rays, especially at low energies, it is necessary that the window is made of low atomic number materials and low thicknesses; At this beryllium has a special position in the periodic table. It is one of the light metals and nevertheless it has a remarkably high melting point and a significantly higher young´s modulus than steel."
+    }
+   ]
+  },
+  "9": {
+   "mcq": [
+    {
+     "q": "What is the usual anode angle used to direct the x-ray photon beam towards the patient?",
+     "opts": [
+      "5º – 15º",
+      "15º – 30º",
+      "1º – 3º",
+      "45º"
+     ],
+     "a": 0,
+     "why": "Set at angle to direct x-ray photon beam down towards patient. Usual angle is 5º – 15º"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Filament: Made of thin (0.2 mm) tungsten wire because tungsten: has a very high melting temperature (______°c)",
+     "a": [
+      "3422"
+     ],
+     "sent": "Filament: Made of thin (0.2 mm) tungsten wire because tungsten: has a very high melting temperature (3422°c)",
+     "why": "The melting temperature given on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Give the reasons the slide lists for using tungsten for the filament, and the properties it lists for the anode.",
+     "model": "tungsten: has a high atomic number (A 184, Z 74); is a good thermionic emitter; can be manufactured into a thin wire; has a very high melting temperature (3422°c); The size of the filament relates to the size of the focal spot; some cathodes have two filaments for broad and fine focusing; Anode: Target made of tungsten for same reasons as for filament; Rhenium added to tungsten to prevent cracking of anode at high temperatures and usage; Set into an anode disk of molybdenum with stem; Positively charged to attract electrons; Set at angle to direct x-ray photon beam down towards patient. Usual angle is 5º – 15º"
+    }
+   ]
+  },
+  "10": {
+   "mcq": [
+    {
+     "q": "The total amount of energy acquired by the electron in the accelerating electric field is equal to the product of:",
+     "opts": [
+      "the potential (peak kilovoltage, kVp) times the unit of electrical charge",
+      "current times exposure time",
+      "tube voltage times filament length",
+      "focal spot size times mA"
+     ],
+     "a": 0,
+     "why": "The total amount of energy acquired by the electron in the accelerating electric field is equal to the product of the potential (peak kilovoltage, kVp) times the unit of electrical charge"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Typically, this focal spot has dimensions of about ______ mm.",
+     "a": [
+      "1"
+     ],
+     "sent": "Typically, this focal spot has dimensions of about 1 mm.",
+     "why": "The focal spot size on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Explain how x-rays are produced in the x-ray tube, using the points on the slide.",
+     "model": "a metal filament is heated until energetic electrons escape from the cathode surface into a vacuum; accelerated by an electric field; the product of the potential (kVp) times the unit of electrical charge, keV; mA is the amount of charge per unit time; the product of voltage and current is the amount of power (watts); focal spot about 1 mm; most of their energy dissipated into heat but a small fraction (<1%) is converted into several forms of electromagnetic radiation; potential gap of 20-150kV; Bremsstrahlung process and characteristic x-ray production are the two ways"
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "An elastic interaction at the anode is described on the slide as:",
+     "opts": [
+      "rare, only happens if kVp < 10 eV; electrons interact but conserve all their energy",
+      "common, and releases all energy as a photon",
+      "the source of characteristic radiation",
+      "the main cause of tube heating"
+     ],
+     "a": 0,
+     "why": "Elastic interaction: rare, only happens if kVp < 10 eV. Electrons interact but conserve all their energy"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Inelastic interaction: causes excitation / ionization in atoms and releases energy via electromagnetic (EM) radiation and thermal ______",
+     "a": [
+      "energy"
+     ],
+     "sent": "Inelastic interaction: causes excitation / ionization in atoms and releases energy via electromagnetic (EM) radiation and thermal energy",
+     "why": "The inelastic interaction line on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Explain elastic and inelastic interactions at the anode as the slide describes them.",
+     "model": "Elastic interaction: rare, only happens if kVp < 10 eV. Electrons interact but conserve all their energy; Inelastic interaction: causes excitation / ionization in atoms and releases energy via electromagnetic (EM) radiation and thermal energy"
+    }
+   ]
+  },
+  "12": {
+   "mcq": [
+    {
+     "q": "Which interaction produces characteristic radiation?",
+     "opts": [
+      "Inner shell interaction",
+      "Outer shell interaction",
+      "Nucleus field interaction",
+      "Elastic interaction"
+     ],
+     "a": 0,
+     "why": "2. Inner shell interaction: produces characteristic radiation"
+    }
+   ],
+   "fill": [
+    {
+     "q": "For tungsten: Ek – El (aka Kα) = ______ keV",
+     "a": [
+      "59.3"
+     ],
+     "sent": "For tungsten: Ek – El (aka Kα) = 59.3 keV",
+     "why": "The K alpha value given for tungsten."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the four steps of characteristic radiation on the slide, and why it is called characteristic.",
+     "model": "1. A bombarding electron knocks a k-shell or l-shell electron out. 2. A higher shell electron moves into the empty space. 3. This movement to a lower energy state releases energy in the form of an x-ray photon. 4. The bombarding electron continues on its path but is diverted.; It is called “characteristic” as energy of emitted electrons is dependent upon the anode material, not on the tube voltage."
+    }
+   ]
+  },
+  "13": {
+   "mcq": [
+    {
+     "q": "What percentage of x-rays are emitted via Bremsstrahlung?",
+     "opts": [
+      "80%",
+      "20%",
+      "50%",
+      "1%"
+     ],
+     "a": 0,
+     "why": "80% of x-rays are emitted via Bremsstrahlung."
+    }
+   ],
+   "fill": [
+    {
+     "q": "A focusing cup have a tungsten filament coil wire with 2- 5cm in diameter and 10-20mm in ______",
+     "a": [
+      "length"
+     ],
+     "sent": "A focusing cup have a tungsten filament coil wire with 2- 5cm in diameter and 10-20mm in length.",
+     "why": "The focusing cup description on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Give the three steps of Bremsstrahlung and what the cathode assembly consists of.",
+     "model": "1. Bombarding electron approaches the nucleus. 2. Electron is diverted by the electric field of the nucleus. 3. The energy loss from this diversion is released as a photon (Bremsstrahlung radiation).; Cathode assembly is composed of the filament of a tungsten wire inside a focus point cup."
+    }
+   ]
+  },
+  "14": {
+   "mcq": [
+    {
+     "q": "How many filaments does a cathode unit typically consist of, according to the slide?",
+     "opts": [
+      "two",
+      "one",
+      "three",
+      "four"
+     ],
+     "a": 0,
+     "why": "A cathode unit typically consists of two filaments"
+    }
+   ],
+   "fill": [
+    {
+     "q": "There are usually two types of anode: fixed and ______.",
+     "a": [
+      "rotating"
+     ],
+     "sent": "There are usually two types of anode: fixed and rotating.",
+     "why": "The anode types on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Why did the rotating anode allow a significant input in x-ray intensity?",
+     "model": "The instantaneous heat loaded in the middle of accelerated electrons is dispersed with a rotating anode across a much broader region."
+    }
+   ]
+  },
+  "15": {
+   "mcq": [
+    {
+     "q": "According to the slide, X-rays in an electronic, gravitational or hybrid field are:",
+     "opts": [
+      "electrically neutral; they have no interference or variation",
+      "strongly deflected",
+      "positively charged",
+      "absorbed completely"
+     ],
+     "a": 0,
+     "why": "In an electronic, gravitational, or hybrid field, X-rays are electrically neutral; they have no interference or variation."
+    }
+   ],
+   "fill": [
+    {
+     "q": "X-rays travels straight at light ______",
+     "a": [
+      "speed"
+     ],
+     "sent": "X-rays travels straight at light speed",
+     "why": "The second property on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List four of the properties of X-rays given on the slide.",
+     "model": "1. In an electronic, gravitational, or hybrid field, X-rays are electrically neutral; 2. X-rays travels straight at light speed; 3. X-rays cause biological and chemical effects; 4. X-rays occupy a part of the continuum and not only have one but many wavelengths; 5. The human eye or body cannot detect X-rays; 6. Radiographic images on photographic films, fluorescence on certain crystal types are produced by X-rays; 7. X-rays emits secondary radiation and dispersed radiation"
+    }
+   ]
+  },
+  "17": {
+   "mcq": [
+    {
+     "q": "In the down-conversion described on the slide, how many secondary quanta are generated?",
+     "opts": [
+      "typically thousands per primary quanta",
+      "one per primary quanta",
+      "a few dozen per primary quanta",
+      "none"
+     ],
+     "a": 0,
+     "why": "In this down-conversion, many secondary quanta are generated, typically thousands per primary quanta."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Electronic amplifiers condition this signal, and an analog-to-digital converter converts it into a digital ______.",
+     "a": [
+      "number"
+     ],
+     "sent": "Electronic amplifiers condition this signal, and an analog-to-digital converter converts it into a digital number.",
+     "why": "Point 4 on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name three detector materials the slide gives, and the range of signals produced in tomography.",
+     "model": "phosphors, scintillating ceramics, or pressurized xenon gas; varying from a scan of air (no attenuation, or 100% transmission) to that of a large patient with metal implants"
+    }
+   ]
+  },
+  "18": {
+   "mcq": [
+    {
+     "q": "According to the slide, penetration is:",
+     "opts": [
+      "the inverse of attenuation",
+      "the same as attenuation",
+      "independent of attenuation",
+      "always 100%"
+     ],
+     "a": 0,
+     "why": "Penetration is the inverse of attenuation."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The amount of penetration depends on: 1- The energy of the individual photons 2-The atomic number, density, and ______ of the object",
+     "a": [
+      "thickness"
+     ],
+     "sent": "The amount of penetration depends on: 1- The energy of the individual photons 2-The atomic number, density, and thickness of the object",
+     "why": "The two factors listed on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Why are X- and gamma radiations useful for medical imaging, and what does the amount of penetration depend on?",
+     "model": "The main reason is their penetrating ability.; The amount of penetration depends on: 1- The energy of the individual photons 2-The atomic number, density, and thickness of the object"
+    }
+   ]
+  },
+  "19": {
+   "mcq": [
+    {
+     "q": "Which three object properties are labelled under the object in the diagram?",
+     "opts": [
+      "Thickness, Density, Atomic Number (Z)",
+      "Temperature, Colour, Mass",
+      "Voltage, Current, Time",
+      "Energy, Frequency, Wavelength"
+     ],
+     "a": 0,
+     "why": "Thickness Density Atomic Number (Z) are the labels under the object."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Factors that affect the penetration of radiation through a specific ______",
+     "a": [
+      "object"
+     ],
+     "sent": "Factors that affect the penetration of radiation through a specific object",
+     "why": "The caption of the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the two arrows and the three object properties shown in the diagram.",
+     "model": "Photon Energy arrow from the X-ray photons side; Thickness, Density, Atomic Number (Z) under the object; ATTENUATION is the part stopped inside the object and PENETRATION is the part that passes through."
+    }
+   ]
+  },
+  "20": {
+   "mcq": [
+    {
+     "q": "Increasing photon energy generally:",
+     "opts": [
+      "decreases the probability of interactions (attenuation) and therefore increases penetration",
+      "increases attenuation and decreases penetration",
+      "has no effect on attenuation",
+      "increases the object's atomic number"
+     ],
+     "a": 0,
+     "why": "Increasing photon energy generally decreases the probability of interactions (attenuation) and, therefore, increases penetration."
+    }
+   ],
+   "fill": [
+    {
+     "q": "As a rule, high-energy photons are more penetrating than ______-energy photons.",
+     "a": [
+      "low"
+     ],
+     "sent": "As a rule, high-energy photons are more penetrating than low-energy photons.",
+     "why": "The third note on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the three important notes on the slide.",
+     "model": "1- The probability of photons interacting, especially with the photoelectric effect, is related to their energy. 2- Increasing photon energy generally decreases the probability of interactions (attenuation) and, therefore, increases penetration. 3- As a rule, high-energy photons are more penetrating than low-energy photons."
+    }
+   ]
+  },
+  "21": {
+   "mcq": [
+    {
+     "q": "Photon range is:",
+     "opts": [
+      "the range, or distance, traveled by the individual photons before they are absorbed or scattered",
+      "the thickness of the detector",
+      "the distance between the tube and the detector",
+      "the wavelength of the photon"
+     ],
+     "a": 0,
+     "why": "Photon range is the range, or distance, traveled by the individual photons before they are absorbed or scattered."
+    }
+   ],
+   "fill": [
+    {
+     "q": "A characteristic of radiation is that all photons do not have the same range, even when they have the same ______.",
+     "a": [
+      "energy"
+     ],
+     "sent": "A characteristic of radiation is that all photons do not have the same range, even when they have the same energy.",
+     "why": "The note on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Define photon range and state the note the slide adds about it.",
+     "model": "Photon range is the range, or distance, traveled by the individual photons before they are absorbed or scattered.; all photons do not have the same range, even when they have the same energy. In fact, there is no way to predict the range of a specific photon."
+    }
+   ]
+  },
+  "22": {
+   "mcq": [
+    {
+     "q": "The relationship between the number of photons reaching a specific point and the thickness of the material to that point is:",
+     "opts": [
+      "exponential",
+      "linear",
+      "constant",
+      "inverse square"
+     ],
+     "a": 0,
+     "why": "The relationship between the number of photons reaching a specific point and the thickness of the material to that point is exponential."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Let us consider a group of mono-energetic photons entering an object, as shown ______.",
+     "a": [
+      "below"
+     ],
+     "sent": "Let us consider a group of mono-energetic photons entering an object, as shown below.",
+     "why": "The first sentence on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What happens to mono-energetic photons entering an object, and what is the shape of the relationship with thickness?",
+     "model": "Some of the photons travel a relatively short distance before interacting, whereas others pass through or penetrate the object.; The relationship between the number of photons reaching a specific point and the thickness of the material to that point is exponential."
+    }
+   ]
+  },
+  "23": {
+   "mcq": [
+    {
+     "q": "The average range of a group of photons is:",
+     "opts": [
+      "inversely related to the attenuation rate",
+      "directly proportional to the attenuation rate",
+      "independent of the attenuation rate",
+      "equal to the attenuation coefficient"
+     ],
+     "a": 0,
+     "why": "The average range of a group of photons is inversely related to the attenuation rate."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Average Range (cm) =1/Attenuation Coefficient (cm-1)",
+     "a": [
+      "1"
+     ],
+     "sent": "Average Range (cm) =1/Attenuation Coefficient (cm-1)",
+     "why": "The formula on the slide: average range equals 1 over the attenuation coefficient."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Define the average range and give the formula on the slide.",
+     "model": "The average range is the average distance traveled by the photons before they interact.; Average Range (cm) =1/Attenuation Coefficient (cm-1)"
+    }
+   ]
+  }
+ }
+};
