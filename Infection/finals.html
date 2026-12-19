@@ -403,7 +403,7 @@ const TXT={
      check:'Check',showModel:'Show model answer',hideModel:'Hide model answer',correct:'Correct',incorrect:'Incorrect',
      modelAnswer:'Model answer',gateHint:'Answer the multiple-choice question to unlock the next slide',yourAnswer:'Your answer',
      quiz:'Lecture quiz',quizNote:'English MCQs — auto-graded, with explanations',submit:'Check answers',retry:'Retry',graded:'Graded',
-     answerAll:'Answer all the questions first.',soonNotice:'This lecture is not published yet.',lastScore:(g,t,p)=>`Last score: ${g}/${t} · ${p}%`,saved:'Progress saved on this device'},
+     answerAll:'Answer all the questions first.',soonNotice:'This lecture is not published yet.',lastScore:(g,t,p)=>`Last score: ${g}/${t} · ${p}%`,slidesDone:(d,t)=>`${d} of ${t} slides`,saved:'Progress saved on this device'},
  ar:{ready:'متاح',soon:'قريبًا',railTitle:'محاضرات الفاينال',slides:'السلايدات والصوت',slidesNote:'صورة السلايد، وتحتها الشرح بالصوت',
      slideOf:(n,t)=>`سلايد ${n} من ${t}`,prev:'السلايد اللي فات',next:'السلايد اللي بعده',openImg:'افتح الصورة بحجمها',autoNext:'شغّل اللي بعده لوحده',speed:'السرعة',
      explanation:'الشرح',trackAr:'عربي',trackEn:'English',objectives:'هنخرج بإيه',source:'المرجع',lectureOf:(n,t)=>`المحاضرة ${n} / ${t}`,
@@ -412,7 +412,7 @@ const TXT={
      check:'تحقق',showModel:'اعرض الإجابة النموذجية',hideModel:'اخفي الإجابة النموذجية',correct:'صح',incorrect:'غلط',
      modelAnswer:'الإجابة النموذجية',gateHint:'جاوب سؤال الاختيار عشان تفتح السلايد اللي بعدها',yourAnswer:'إجابتك',
      quiz:'أسئلة المحاضرة',quizNote:'English MCQs — auto-graded, with explanations',submit:'صحّح الأسئلة',retry:'أعد الأسئلة',graded:'تم التصحيح',
-     answerAll:'جاوب على كل الأسئلة الأول.',soonNotice:'المحاضرة دي لسه متنزّلتش.',lastScore:(g,t,p)=>`آخر نتيجة: ${g}/${t} · ${p}%`,saved:'التقدم محفوظ على الجهاز'}};
+     answerAll:'جاوب على كل الأسئلة الأول.',soonNotice:'المحاضرة دي لسه متنزّلتش.',lastScore:(g,t,p)=>`آخر نتيجة: ${g}/${t} · ${p}%`,slidesDone:(d,t)=>`${d} من ${t} سلايد`,saved:'التقدم محفوظ على الجهاز'}};
 const t=()=>TXT[lang];
 let track=lang;
 let cur={lecture:1,slide:1};
@@ -485,8 +485,7 @@ function renderLecture(){
   </section>`;
   renderSlide();
   renderQuiz();
-  $('#progressFill').style.width=(prior?prior.pct:0)+'%';
-  $('#saveStatus').textContent=prior?t().lastScore(prior.got,prior.total,prior.pct):t().saved;
+  updateHero();
   $('#prevSlide').addEventListener('click',()=>go(cur.slide-1));
   $('#nextSlide').addEventListener('click',()=>go(cur.slide+1));
   document.querySelectorAll('.track-btn').forEach(b=>b.addEventListener('click',()=>{const wasPlaying=!AUD.paused;track=b.dataset.track;renderSlide();if(wasPlaying)AUD.play().catch(()=>{})}));
@@ -521,7 +520,10 @@ function seek(e){const r=e.currentTarget.getBoundingClientRect();const p=(e.clie
 
 function go(n,play){if(n<1||n>ready.slides.length)return;
   if(n>cur.slide&&!mcqDone(ready.slides[cur.slide-1])){gateHintFlash();return}
-  cur.slide=n;renderSlide();if(play)AUD.play().catch(()=>{})}
+  if(n>cur.slide){markPassed(ready.slides[cur.slide-1].n)}
+  cur.slide=n;
+  if(cur.slide===ready.slides.length){const ls=ready.slides[cur.slide-1];const lq=sqFor(cur.lecture,ls.n);if(!(lq&&lq.mcq&&lq.mcq.length))markPassed(ls.n)}
+  renderSlide();updateHero();renderQuiz();if(play)AUD.play().catch(()=>{})}
 
 function renderSlide(){
   const s=ready.slides[cur.slide-1];
@@ -557,7 +559,14 @@ function sqFor(L,n){const a=(window.SLIDE_QUESTIONS||{})[String(L)];return a?a[S
 function sqAns(L,n){sqStore[L]=sqStore[L]||{};sqStore[L][n]=sqStore[L][n]||{mcq:{},fill:{},fillOk:{},essay:{}};return sqStore[L][n]}
 function mcqDone(s){const q=sqFor(cur.lecture,s.n);if(!q||!q.mcq||!q.mcq.length)return true;const a=sqAns(cur.lecture,s.n).mcq;return q.mcq.every((_,i)=>a[i]!==undefined)}
 function slideQCount(L){const a=(window.SLIDE_QUESTIONS||{})[String(L)];return a?Object.keys(a).length:0}
-function slideProgress(){let d=0,t=0;ready.slides.forEach(s=>{const q=sqFor(cur.lecture,s.n);if(q&&q.mcq&&q.mcq.length){t++;if(mcqDone(s))d++}});return {done:d,total:t}}
+function passedMap(L){sqStore[L]=sqStore[L]||{};if(!sqStore[L].__passed)sqStore[L].__passed={};return sqStore[L].__passed}
+function markPassed(n){passedMap(cur.lecture)[n]=true;sqSave()}
+function slideDone(s){const q=sqFor(cur.lecture,s.n);if(q&&q.mcq&&q.mcq.length)return mcqDone(s);return !!passedMap(cur.lecture)[s.n]}
+function slideProgress(){let d=0,t=0;ready.slides.forEach(s=>{t++;if(slideDone(s))d++});return {done:d,total:t}}
+function updateHero(){const st=slideProgress();const pct=st.total?Math.round(st.done/st.total*100):0;const prior=store.done[ready.n];
+  const f=$('#progressFill');if(f)f.style.width=pct+'%';
+  const st2=$('#saveStatus');if(st2)st2.textContent=prior?t().lastScore(prior.got,prior.total,prior.pct):t().slidesDone(st.done,st.total)}
+function slideProgressOLD(){let d=0,t=0;ready.slides.forEach(s=>{const q=sqFor(cur.lecture,s.n);if(q&&q.mcq&&q.mcq.length){t++;if(mcqDone(s))d++}});return {done:d,total:t}}
 function quizLocked(){if(!slideQCount(cur.lecture))return false;const st=slideProgress();return st.done<st.total}
 function refreshGate(s){const gated=!mcqDone(s);$('#nextSlide').disabled=cur.slide===ready.slides.length||gated;const n=$('#gateNote');if(n){n.hidden=!gated;n.textContent=gated?t().gateHint:''}}
 function gateHintFlash(){const n=$('#gateNote');if(n){n.hidden=false;n.textContent=t().gateHint;n.classList.add('flash');setTimeout(()=>n.classList.remove('flash'),700)}}
@@ -608,7 +617,7 @@ function renderSlideQ(s){
     const qi=+blk.dataset.qi, m=q.mcq[qi];
     blk.querySelectorAll('.sq-opt').forEach(btn=>btn.addEventListener('click',()=>{
       if(ans.mcq[qi]!==undefined)return;
-      ans.mcq[qi]=+btn.dataset.oi;sqSave();renderSlideQ(s);refreshGate(s);renderQuiz();
+      ans.mcq[qi]=+btn.dataset.oi;sqSave();renderSlideQ(s);refreshGate(s);renderQuiz();updateHero();
     }));
   });
   box.querySelectorAll('[data-check]').forEach(btn=>btn.addEventListener('click',()=>{
