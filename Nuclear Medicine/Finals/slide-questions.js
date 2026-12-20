@@ -2595,6 +2595,660 @@ window.SLIDE_QUESTIONS ={
    ]
   }
  },
+ "6": {
+  "4": {
+   "mcq": [
+    {
+     "q": "The superior parathyroid glands generally originate from the:",
+     "opts": [
+      "Fourth pharyngeal pouch",
+      "Third pharyngeal pouch",
+      "Second pharyngeal pouch",
+      "First pharyngeal pouch"
+     ],
+     "a": 0,
+     "why": "Slide: Superior glands generally originate from the fourth pharyngeal pouch."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Inferior glands originate from the third pharyngeal pouch and migrate with the ______.",
+     "a": [
+      "thymus"
+     ],
+     "sent": "migrate with the thymus",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "Why may ectopic parathyroid glands occur in the thymus or mediastinum?",
+     "a": "Because the inferior glands originate from the third pharyngeal pouch and migrate with the thymus"
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "According to the slide, calcium is the only element with:",
+     "opts": [
+      "Its own regulatory system (the parathyroid glands)",
+      "No hormonal control",
+      "A renal-only excretion route",
+      "No role in bone"
+     ],
+     "a": 0,
+     "why": "Slide: calcium is the only element with it's own regulatory system (the parathyroid glands)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Parathyroid glands regulate the calcium by producing a hormone called ______.",
+     "a": [
+      "Parathyroid Hormone",
+      "PTH"
+     ],
+     "sent": "producing a hormone called Parathyroid Hormone (PTH)",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "What do the parathyroid glands control?",
+     "a": "The calcium levels in blood, in bones, and throughout the body"
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "Parathyroid hormone activates which cells in bone?",
+     "opts": [
+      "Osteoclasts",
+      "Osteoblasts",
+      "Osteocytes only",
+      "Chondrocytes"
+     ],
+     "a": 0,
+     "why": "Slide: Parathyroid hormone activates osteoclasts."
+    }
+   ],
+   "fill": [
+    {
+     "q": "In the renal tubules PTH increases resorption of calcium from the urine back into the ______.",
+     "a": [
+      "blood"
+     ],
+     "sent": "from the urine back into the blood",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "How does PTH act on the gut?",
+     "a": "Indirectly: it promotes conversion of 25-OH vitamin D to 1,25-OH vitamin D3 in the kidneys, which acts on intestinal epithelial cells to promote calcium flow into the blood"
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "The main clinical objective of parathyroid scintigraphy is:",
+     "opts": [
+      "Preoperative localization",
+      "Primary diagnosis of hyperparathyroidism",
+      "Assessment of thyroid nodules",
+      "Measurement of renal function"
+     ],
+     "a": 0,
+     "why": "Slide: The main clinical objective is preoperative localization, not the primary diagnosis."
+    }
+   ],
+   "fill": [
+    {
+     "q": "That diagnosis is established by biochemical assessment, particularly serum calcium and parathyroid hormone (______).",
+     "a": [
+      "PTH"
+     ],
+     "sent": "particularly serum calcium and parathyroid hormone (PTH)",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "Define parathyroid scintigraphy as stated on the slide.",
+     "a": "A functional nuclear medicine examination used primarily to localize hyperfunctioning parathyroid tissue in patients with biochemical evidence of hyperparathyroidism"
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "The classification of hyperparathyroidism on the slide includes all of these EXCEPT:",
+     "opts": [
+      "Quaternary hyperparathyroidism",
+      "Primary hyperparathyroidism",
+      "Secondary hyperparathyroidism",
+      "Tertiary hyperparathyroidism"
+     ],
+     "a": 0,
+     "why": "Slide: I. Primary, II. Secondary, III. Tertiary."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Classification of hyperparathyroidism: I. Primary, II. Secondary, III. ______.",
+     "a": [
+      "Tertiary"
+     ],
+     "sent": "III. Tertiary hyperparathyroidism",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "List the three types of hyperparathyroidism.",
+     "a": "Primary, secondary and tertiary"
+    }
+   ]
+  },
+  "9": {
+   "mcq": [
+    {
+     "q": "Primary hyperparathyroidism may be due to all of these EXCEPT:",
+     "opts": [
+      "Hypocalcemia",
+      "Parathyroid adenoma",
+      "Parathyroid hyperplasia",
+      "Parathyroid carcinoma"
+     ],
+     "a": 0,
+     "why": "Slide: due to a parathyroid adenoma, parathyroid hyperplasia, or rarely, a parathyroid carcinoma."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Primary hyperparathyroidism results from a hyperfunction of the parathyroid glands ______.",
+     "a": [
+      "themselves"
+     ],
+     "sent": "hyperfunction of the parathyroid glands themselves",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "Define primary hyperparathyroidism as stated on the slide.",
+     "a": "Primary hyperparathyroidism results from a hyperfunction of the parathyroid glands themselves; the oversecretion of PTH is due to a parathyroid adenoma, parathyroid hyperplasia, or rarely, a parathyroid carcinoma"
+    }
+   ]
+  },
+  "10": {
+   "mcq": [
+    {
+     "q": "The most common cause of secondary hyperparathyroidism on the slide is:",
+     "opts": [
+      "Vitamin D deficiency",
+      "Parathyroid carcinoma",
+      "Autonomous PTH secretion",
+      "Previous neck surgery"
+     ],
+     "a": 0,
+     "why": "Slide: The most common causes are vitamin D deficiency."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Lack of vitamin D leads to reduced calcium absorption by the intestine leading to ______ and increased parathyroid hormone secretion.",
+     "a": [
+      "hypocalcemia"
+     ],
+     "sent": "leading to hypocalcemia",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "Why is the PTH secretion in secondary hyperparathyroidism described as physiological?",
+     "a": "Because it is an appropriate response of the glands to hypocalcemia"
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "Tertiary hyperparathyroidism is most often seen in patients with:",
+     "opts": [
+      "End-stage kidney disease",
+      "Primary adenoma",
+      "Vitamin D excess",
+      "Hypercalcemia of malignancy"
+     ],
+     "a": 0,
+     "why": "Slide: most often seen in patients with end-stage kidney disease."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Long-term secondary hyperparathyroidism eventually leads to hyperplasia of the parathyroid glands and a loss of response to serum ______ levels.",
+     "a": [
+      "calcium"
+     ],
+     "sent": "a loss of response to serum calcium levels",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "Define tertiary hyperparathyroidism as stated on the slide.",
+     "a": "Tertiary hyperparathyroidism is seen in those with long-term secondary hyperparathyroidism, which eventually leads to hyperplasia of the parathyroid glands and a loss of response to serum calcium levels"
+    }
+   ]
+  },
+  "12": {
+   "mcq": [
+    {
+     "q": "For primary hyperparathyroidism the imaging relevance on the table is:",
+     "opts": [
+      "Preoperative localization",
+      "Multigland hyperplasia may be present",
+      "Localization may help selected surgical cases",
+      "No imaging role"
+     ],
+     "a": 0,
+     "why": "Slide: Primary - Preoperative localization."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Important: A negative scan does not exclude hyperparathyroidism, and a positive scan alone does not establish the ______ diagnosis.",
+     "a": [
+      "biochemical"
+     ],
+     "sent": "does not establish the biochemical diagnosis",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "What is the imaging relevance of tertiary hyperparathyroidism on the table?",
+     "a": "Localization may help selected surgical cases"
+    }
+   ]
+  },
+  "13": {
+   "mcq": [
+    {
+     "q": "The photon energy of technetium-99m given on the slide is:",
+     "opts": [
+      "140 keV",
+      "364 keV",
+      "511 keV",
+      "159 keV"
+     ],
+     "a": 0,
+     "why": "Slide: Photon energy: 140 keV."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Physical half-life: approximately ______ hours.",
+     "a": [
+      "6"
+     ],
+     "sent": "approximately 6 hours",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "List the physical properties of Tc-99m sestamibi on the slide.",
+     "a": "Radionuclide technetium-99m; photon energy 140 keV; physical half-life approximately 6 hours; detection with a gamma camera; low-energy high-resolution (LEHR) collimator"
+    }
+   ]
+  },
+  "14": {
+   "mcq": [
+    {
+     "q": "MIBI accumulates in:",
+     "opts": [
+      "Mitochondria",
+      "The nucleus",
+      "Lysosomes",
+      "The cell membrane only"
+     ],
+     "a": 0,
+     "why": "Slide: accumulates in mitochondria according to membrane potentials."
+    }
+   ],
+   "fill": [
+    {
+     "q": "MIBI is a lipophilic ______ that crosses cell membranes.",
+     "a": [
+      "cation"
+     ],
+     "sent": "MIBI is a lipophilic cation",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "Why is MIBI not specific to parathyroid tissue?",
+     "a": "Because normal thyroid tissue and some thyroid nodules can also retain it"
+    }
+   ]
+  },
+  "15": {
+   "mcq": [
+    {
+     "q": "Which tracer is described on the table as useful for selected negative or equivocal cases?",
+     "opts": [
+      "18F-fluorocholine PET/CT",
+      "Tc-99m tetrofosmin",
+      "Tc-99m pertechnetate",
+      "131-iodide"
+     ],
+     "a": 0,
+     "why": "Slide: 18F-fluorocholine PET/CT - Useful alternative for selected negative or equivocal cases."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Tc-99m pertechnetate maps ______ tissue in subtraction protocols.",
+     "a": [
+      "thyroid"
+     ],
+     "sent": "Maps thyroid tissue in subtraction protocols",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "Name the tracers listed on the slide and their main roles.",
+     "a": "Tc-99m MIBI most widely used routine tracer; Tc-99m tetrofosmin alternative lipophilic cation; Tc-99m pertechnetate maps thyroid tissue in subtraction protocols; 131-iodide alternative thyroid-specific tracer for subtraction; 18F-fluorocholine PET/CT useful for selected negative or equivocal cases"
+    }
+   ]
+  },
+  "16": {
+   "mcq": [
+    {
+     "q": "Which is listed as an indication for parathyroid scintigraphy?",
+     "opts": [
+      "Persistent or recurrent hyperparathyroidism after previous surgery",
+      "Thyroid malignancy staging",
+      "Graves disease therapy",
+      "Salivary gland imaging"
+     ],
+     "a": 0,
+     "why": "Slide: Persistent or recurrent hyperparathyroidism after previous surgery."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Localization of suspected adenoma before ______ surgery.",
+     "a": [
+      "minimally invasive"
+     ],
+     "sent": "before minimally invasive surgery",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "List the indications of parathyroid scintigraphy on the slide.",
+     "a": "Primary hyperparathyroidism with a planned parathyroidectomy; localization of suspected adenoma before minimally invasive surgery; ectopic parathyroid tissue; persistent or recurrent hyperparathyroidism after previous surgery; selected patients with secondary or tertiary hyperparathyroidism especially when ectopic tissue is suspected"
+    }
+   ]
+  },
+  "17": {
+   "mcq": [
+    {
+     "q": "Thyroid nodules on MIBI can cause:",
+     "opts": [
+      "False-positive findings",
+      "False-negative findings",
+      "No effect on interpretation",
+      "Rapid washout"
+     ],
+     "a": 0,
+     "why": "Slide: Thyroid nodules can cause false-positive findings."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Rapid MIBI washout can cause false-______ results.",
+     "a": [
+      "negative"
+     ],
+     "sent": "Rapid MIBI washout can cause false-negative results",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "Why is multigland hyperplasia a limitation of parathyroid scintigraphy?",
+     "a": "Because it can be more difficult to detect than a solitary adenoma"
+    }
+   ]
+  },
+  "18": {
+   "mcq": [
+    {
+     "q": "Which laboratory value is reviewed before imaging according to the slide?",
+     "opts": [
+      "25-hydroxyvitamin D",
+      "Serum amylase",
+      "Serum TSH only",
+      "Serum ferritin"
+     ],
+     "a": 0,
+     "why": "Slide: 25-hydroxyvitamin D."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Before imaging, review serum parathyroid hormone (______).",
+     "a": [
+      "PTH"
+     ],
+     "sent": "Serum parathyroid hormone (PTH)",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "What must be reviewed before parathyroid imaging?",
+     "a": "Serum PTH; albumin-corrected or ionized calcium; 25-hydroxyvitamin D; renal function, phosphate and previous relevant imaging; previous neck surgery, thyroid nodules and MEN syndrome history when relevant"
+    }
+   ]
+  },
+  "19": {
+   "mcq": [
+    {
+     "q": "Regarding fasting for a standard MIBI study, the slide states:",
+     "opts": [
+      "Routine fasting is generally unnecessary",
+      "Fasting for 12 hours is mandatory",
+      "Fasting for 6 hours is required",
+      "Only water is allowed for 24 hours"
+     ],
+     "a": 0,
+     "why": "Slide: Routine fasting is generally unnecessary for a standard MIBI study."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Encourage hydration and frequent ______ after imaging when clinically appropriate.",
+     "a": [
+      "voiding"
+     ],
+     "sent": "frequent voiding after imaging",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "What does the slide say about medication changes?",
+     "a": "They should not be made routinely without a specific clinical reason and consultation with the responsible physician"
+    }
+   ]
+  },
+  "20": {
+   "mcq": [
+    {
+     "q": "In protocol A, the early images are acquired approximately:",
+     "opts": [
+      "10-15 minutes after injection",
+      "90-150 minutes after injection",
+      "2-3 hours after injection",
+      "24 hours after injection"
+     ],
+     "a": 0,
+     "why": "Slide: Approximately 10-15 minutes after injection."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Delayed images approximately ______ minutes after injection.",
+     "a": [
+      "90-150"
+     ],
+     "sent": "Approximately 90-150 minutes after injection",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "Describe the field of view and additional views of protocol A.",
+     "a": "Neck and mediastinum, ideally from skull base to heart base; anterior and oblique planar images, pinhole images for the thyroid bed if available, and SPECT or preferably SPECT/CT when available and indicated"
+    }
+   ]
+  },
+  "21": {
+   "mcq": [
+    {
+     "q": "A focal area of uptake that persists on delayed images while thyroid activity decreases:",
+     "opts": [
+      "Supports a hyperfunctioning parathyroid lesion",
+      "Is diagnostic in isolation",
+      "Excludes a parathyroid lesion",
+      "Indicates thyroid malignancy"
+     ],
+     "a": 0,
+     "why": "Slide: supports a hyperfunctioning parathyroid lesion. It is not diagnostic in isolation."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Follow current local dose policies, pregnancy precautions and the manufacturer's ______.",
+     "a": [
+      "instructions"
+     ],
+     "sent": "the manufacturer's instructions",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "What does the slide say about the 555-925 MBq activity range?",
+     "a": "It is an example of commonly used adult practice, not a universal prescription"
+    }
+   ]
+  },
+  "22": {
+   "mcq": [
+    {
+     "q": "In protocol B, step 1 maps the thyroid using:",
+     "opts": [
+      "Tc-99m pertechnetate or 131-I",
+      "Tc-99m MIBI",
+      "18F-FDG",
+      "Tc-99m DMSA"
+     ],
+     "a": 0,
+     "why": "Slide: Acquire a thyroid image using 99mTc-pertechnetate or 131-I."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The aim of protocol B is to distinguish ______ activity from suspected parathyroid activity.",
+     "a": [
+      "thyroid"
+     ],
+     "sent": "distinguish thyroid activity from suspected parathyroid activity",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "What are steps 1 and 2 of the dual-tracer subtraction protocol?",
+     "a": "Step 1: map the thyroid with Tc-99m pertechnetate or 131-I; Step 2: image with MIBI with appropriate timing and patient positioning"
+    }
+   ]
+  },
+  "23": {
+   "mcq": [
+    {
+     "q": "In step 3, the thyroid image is:",
+     "opts": [
+      "Subtracted from the MIBI image",
+      "Added to the MIBI image",
+      "Used without registration",
+      "Replaced by a CT image"
+     ],
+     "a": 0,
+     "why": "Slide: subtract the thyroid image from the MIBI image."
+    }
+   ],
+   "fill": [
+    {
+     "q": "After suitable image registration and ______, subtract the thyroid image from the MIBI image.",
+     "a": [
+      "normalization"
+     ],
+     "sent": "registration and normalization",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "What can focal residual activity outside or at the margin of the thyroid indicate?",
+     "a": "A parathyroid lesion"
+    }
+   ]
+  },
+  "24": {
+   "mcq": [
+    {
+     "q": "For SPECT/CT the slide recommends a CT that is:",
+     "opts": [
+      "Low-dose, for attenuation correction and anatomical localization",
+      "High-dose diagnostic in all cases",
+      "Non-contrast with 5 mm slices only",
+      "Acquired without the gamma camera"
+     ],
+     "a": 0,
+     "why": "Slide: Use a low-dose CT for attenuation correction and anatomical localization, unless diagnostic CT is specifically indicated."
+    }
+   ],
+   "fill": [
+    {
+     "q": "SPECT/CT combines three-dimensional tracer localization with anatomical ______.",
+     "a": [
+      "detail"
+     ],
+     "sent": "with anatomical detail",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "In which situations is SPECT/CT especially useful?",
+     "a": "Deep lesions, ectopic glands, retroesophageal lesions, mediastinal adenomas and localization in altered postoperative anatomy"
+    }
+   ]
+  }
+ },
  "7": {
   "3": {
    "mcq": [
