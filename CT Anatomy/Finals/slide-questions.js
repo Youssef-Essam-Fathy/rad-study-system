@@ -4,6 +4,1364 @@
    Shape: SLIDE_QUESTIONS[lecture][slide] = {mcq:[{q,opts,a,why}], fill:[{q,a:[...],sent,why}], essay:[{q,model}]}
    MCQ answers gate forward navigation; fill and short answers show the answer without blocking. */
 window.SLIDE_QUESTIONS = {
+ "1": {
+  "2": {
+   "mcq": [
+    {
+     "q": "Which week of the course is the mid term?",
+     "opts": [
+      "Week 6",
+      "Week 7",
+      "Week 8",
+      "Week 13"
+     ],
+     "a": 1,
+     "why": "The outline places the mid term in week 7."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Week ______ Mid term.",
+     "a": [
+      "7"
+     ],
+     "sent": "Week 7 Mid term.",
+     "why": "Week 7 is the mid term."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Which topics are covered from week 8 to week 12?",
+     "model": "Week 8 abdomen, week 9 pelvis, week 10 spine, week 11 petrous and week 12 neck."
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "The scientist shown on this slide is:",
+     "opts": [
+      "R",
+      "o",
+      "e",
+      "n",
+      "t",
+      "g",
+      "e",
+      "n"
+     ],
+     "a": "Hounsfield",
+     "why": "Bloch"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "What does this slide show?",
+     "model": "A portrait of Roentgen, the discoverer of X-rays, beside an X-ray image of a hand."
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "The first X-ray photograph was of:",
+     "opts": [
+      "A",
+      " ",
+      "h",
+      "a",
+      "n",
+      "d"
+     ],
+     "a": "A chest",
+     "why": "A skull"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "Why is the ring clearly seen in the first X-ray photograph?",
+     "model": "Because metal absorbs X-rays more than the surrounding soft tissue and bone, so it stands out on the image."
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "The machine shown on this slide is:",
+     "opts": [
+      "A",
+      "n",
+      " ",
+      "X",
+      "-",
+      "r",
+      "a",
+      "y",
+      " ",
+      "m",
+      "a",
+      "c",
+      "h",
+      "i",
+      "n",
+      "e"
+     ],
+     "a": "A CT scanner",
+     "why": "An MRI scanner"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "Describe what the X-ray machine on this slide consists of.",
+     "model": "A patient table with an X-ray tube mounted above it, the basic set-up needed to produce a radiograph."
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "Which of the following is a disadvantage of X-ray?",
+     "opts": [
+      "R",
+      "a",
+      "d",
+      "i",
+      "a",
+      "t",
+      "i",
+      "o",
+      "n",
+      " ",
+      "e",
+      "x",
+      "p",
+      "o",
+      "s",
+      "u",
+      "r",
+      "e"
+     ],
+     "a": "High cost",
+     "why": "Long examination time"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Advantages: Primary imaging tool, cheap, ______.",
+     "a": [
+      "Available"
+     ],
+     "sent": "Advantages: Primary imaging tool. Cheap. ______.",
+     "why": "X-ray is available everywhere, which is listed as an advantage."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the advantages and disadvantages of X-ray.",
+     "model": "Advantages: it is the primary imaging tool, cheap and available. Disadvantages: radiation exposure and contraindications such as pregnancy."
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "In an antero-posterior view the X-ray beam passes:",
+     "opts": [
+      "F",
+      "r",
+      "o",
+      "m",
+      " ",
+      "a",
+      "n",
+      "t",
+      "e",
+      "r",
+      "i",
+      "o",
+      "r",
+      " ",
+      "t",
+      "o",
+      " ",
+      "p",
+      "o",
+      "s",
+      "t",
+      "e",
+      "r",
+      "i",
+      "o",
+      "r"
+     ],
+     "a": "From posterior to anterior",
+     "why": "From side to side"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "What does the antero-posterior view show, and on which joints is it demonstrated here?",
+     "model": "It shows the frontal view of the bones with the beam passing anterior to posterior, demonstrated on the wrist, elbow and knee."
+    }
+   ]
+  },
+  "9": {
+   "mcq": [
+    {
+     "q": "A lateral view is obtained with the beam entering:",
+     "opts": [
+      "F",
+      "r",
+      "o",
+      "m",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "s",
+      "i",
+      "d",
+      "e"
+     ],
+     "a": "From anterior to posterior",
+     "why": "From posterior to anterior"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "Why is a lateral view taken in addition to the AP view?",
+     "model": "Because it shows the bone in profile and demonstrates structures that are hidden on the frontal projection."
+    }
+   ]
+  },
+  "10": {
+   "mcq": [
+    {
+     "q": "The oblique view is useful because it:",
+     "opts": [
+      "S",
+      "e",
+      "p",
+      "a",
+      "r",
+      "a",
+      "t",
+      "e",
+      "s",
+      " ",
+      "s",
+      "t",
+      "r",
+      "u",
+      "c",
+      "t",
+      "u",
+      "r",
+      "e",
+      "s",
+      " ",
+      "t",
+      "h",
+      "a",
+      "t",
+      " ",
+      "o",
+      "v",
+      "e",
+      "r",
+      "l",
+      "a",
+      "p",
+      " ",
+      "o",
+      "n",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "f",
+      "r",
+      "o",
+      "n",
+      "t",
+      "a",
+      "l",
+      " ",
+      "v",
+      "i",
+      "e",
+      "w"
+     ],
+     "a": "Shows only soft tissue",
+     "why": "Needs no positioning"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "What is the value of the oblique view?",
+     "model": "Rotating the body part to an angle separates structures that overlap on the frontal view, as shown in the hand and spine examples."
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "The dynamic study on this slide shows the cervical spine in:",
+     "opts": [
+      "F",
+      "l",
+      "e",
+      "x",
+      "i",
+      "o",
+      "n",
+      " ",
+      "a",
+      "n",
+      "d",
+      " ",
+      "e",
+      "x",
+      "t",
+      "e",
+      "n",
+      "s",
+      "i",
+      "o",
+      "n"
+     ],
+     "a": "Inspiration and expiration",
+     "why": "Supine and erect"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "What is a dynamic study and what does it demonstrate here?",
+     "model": "Repeated images of the same part in different positions, here cervical spine flexion and extension, demonstrating instability that a static image would miss."
+    }
+   ]
+  },
+  "13": {
+   "mcq": [
+    {
+     "q": "The CT attenuation unit is named after:",
+     "opts": [
+      "H",
+      "o",
+      "u",
+      "n",
+      "s",
+      "f",
+      "i",
+      "e",
+      "l",
+      "d"
+     ],
+     "a": "Roentgen",
+     "why": "Bloch"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "What is Hounsfield known for?",
+     "model": "He is the inventor of computed tomography, and the Hounsfield unit of CT attenuation is named after him."
+    }
+   ]
+  },
+  "14": {
+   "mcq": [
+    {
+     "q": "The circular part of the CT scanner that the patient passes through is the:",
+     "opts": [
+      "G",
+      "a",
+      "n",
+      "t",
+      "r",
+      "y"
+     ],
+     "a": "Collimator",
+     "why": "Cassette"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "Describe the CT machine shown on this slide.",
+     "model": "A gantry with a circular opening containing the X-ray tube and detectors, and a patient table that moves the patient into the gantry."
+    }
+   ]
+  },
+  "15": {
+   "mcq": [
+    {
+     "q": "CT is described as particularly accurate in:",
+     "opts": [
+      "A",
+      "r",
+      "e",
+      "a",
+      "s",
+      " ",
+      "o",
+      "f",
+      " ",
+      "c",
+      "o",
+      "m",
+      "p",
+      "l",
+      "e",
+      "x",
+      " ",
+      "a",
+      "n",
+      "a",
+      "t",
+      "o",
+      "m",
+      "y",
+      " ",
+      "s",
+      "u",
+      "c",
+      "h",
+      " ",
+      "a",
+      "s",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "s",
+      "p",
+      "i",
+      "n",
+      "e",
+      " ",
+      "a",
+      "n",
+      "d",
+      " ",
+      "p",
+      "e",
+      "l",
+      "v",
+      "i",
+      "s"
+     ],
+     "a": "Superficial soft tissue only",
+     "why": "The eye only"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Advantages: Fast, accurate specially in areas of complex anatomy e.g. spine and pelvis, ______.",
+     "a": [
+      "Sensitive"
+     ],
+     "sent": "Advantages: Fast. Accurate specially in areas of complex anatomy e.g. spine and pelvis. ______",
+     "why": "Sensitive is the third advantage listed."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the advantages and disadvantages of CT.",
+     "model": "Advantages: fast, accurate especially in complex anatomy such as spine and pelvis, and sensitive. Disadvantages: radiation exposure and contraindications such as pregnancy."
+    }
+   ]
+  },
+  "16": {
+   "mcq": [
+    {
+     "q": "The plane that divides the body into anterior and posterior parts is the:",
+     "opts": [
+      "C",
+      "o",
+      "r",
+      "o",
+      "n",
+      "a",
+      "l"
+     ],
+     "a": "Sagittal",
+     "why": "Axial"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "Name the three planes drawn on this figure and what each divides.",
+     "model": "Coronal divides anterior from posterior, sagittal divides right from left, and axial divides superior from inferior."
+    }
+   ]
+  },
+  "17": {
+   "mcq": [
+    {
+     "q": "The basic plane of a CT acquisition is:",
+     "opts": [
+      "A",
+      "x",
+      "i",
+      "a",
+      "l"
+     ],
+     "a": "Coronal",
+     "why": "Sagittal"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "What does the axial plane divide, and which images on this slide show it?",
+     "model": "It divides the body into superior and inferior portions; the slide shows an axial section of the spine and one of the chest."
+    }
+   ]
+  },
+  "18": {
+   "mcq": [
+    {
+     "q": "Coronal images are reconstructed from:",
+     "opts": [
+      "A",
+      "x",
+      "i",
+      "a",
+      "l",
+      " ",
+      "d",
+      "a",
+      "t",
+      "a"
+     ],
+     "a": "Sagittal data only",
+     "why": "Plain radiographs"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "What does the coronal plane divide, and how are coronal images produced?",
+     "model": "It divides the body into anterior and posterior parts; coronal images are reformatted from the axial data set."
+    }
+   ]
+  },
+  "19": {
+   "mcq": [
+    {
+     "q": "The sagittal plane divides the body into:",
+     "opts": [
+      "R",
+      "i",
+      "g",
+      "h",
+      "t",
+      " ",
+      "a",
+      "n",
+      "d",
+      " ",
+      "l",
+      "e",
+      "f",
+      "t",
+      " ",
+      "s",
+      "i",
+      "d",
+      "e",
+      "s"
+     ],
+     "a": "Anterior and posterior parts",
+     "why": "Superior and inferior portions"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "What does the sagittal plane divide, and what does the image show?",
+     "model": "It divides the body into right and left sides, showing the spine and chest in profile."
+    }
+   ]
+  },
+  "20": {
+   "mcq": [
+    {
+     "q": "3D CT images are built from:",
+     "opts": [
+      "T",
+      "h",
+      "e",
+      " ",
+      "s",
+      "a",
+      "m",
+      "e",
+      " ",
+      "a",
+      "x",
+      "i",
+      "a",
+      "l",
+      " ",
+      "d",
+      "a",
+      "t",
+      "a",
+      " ",
+      "s",
+      "e",
+      "t"
+     ],
+     "a": "A separate radiograph",
+     "why": "An ultrasound scan"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "What do the 3D images on this slide show and what are they built from?",
+     "model": "A rendered spine and a skull surface; they are volume renderings built from the axial CT data."
+    }
+   ]
+  },
+  "22": {
+   "mcq": [
+    {
+     "q": "Bloch and Purcell won the Nobel Prize in:",
+     "opts": [
+      "1",
+      "9",
+      "5",
+      "2"
+     ],
+     "a": "1972",
+     "why": "1895"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "What did Bloch and Purcell contribute?",
+     "model": "They shared the 1952 Nobel Prize for nuclear magnetic resonance, the basis of MRI."
+    }
+   ]
+  },
+  "23": {
+   "mcq": [
+    {
+     "q": "The MRI scanner on this slide is of which type?",
+     "opts": [
+      "A",
+      " ",
+      "c",
+      "l",
+      "o",
+      "s",
+      "e",
+      "d",
+      "-",
+      "b",
+      "o",
+      "r",
+      "e",
+      " ",
+      "s",
+      "c",
+      "a",
+      "n",
+      "n",
+      "e",
+      "r"
+     ],
+     "a": "An open scanner",
+     "why": "A mobile radiograph unit"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "Describe the MRI machine shown and one practical consequence of its design.",
+     "model": "A closed-bore scanner with a console; the closed bore causes claustrophobia in some patients, and the strong field excludes ferromagnetic implants."
+    }
+   ]
+  },
+  "24": {
+   "mcq": [
+    {
+     "q": "Which of the following is a contraindication to MRI?",
+     "opts": [
+      "I",
+      "n",
+      "t",
+      "r",
+      "a",
+      "c",
+      "r",
+      "a",
+      "n",
+      "i",
+      "a",
+      "l",
+      " ",
+      "a",
+      "n",
+      "e",
+      "u",
+      "r",
+      "y",
+      "s",
+      "m",
+      " ",
+      "c",
+      "l",
+      "i",
+      "p",
+      "s"
+     ],
+     "a": "A healed fracture",
+     "why": "Hypertension"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Advantages: Excellent resolution, ______.",
+     "a": [
+      "Soft tissue"
+     ],
+     "sent": "Advantages: Excellent resolution. ______.",
+     "why": "Soft tissue is the second advantage listed."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the advantages and disadvantages of MRI.",
+     "model": "Advantages: excellent resolution and soft tissue contrast. Disadvantages: expensive, long time, claustrophobia in closed MRI, and contraindications such as cardiac valve prosthesis, non-ferromagnetic metallic internal fixators and intracranial aneurysm clips."
+    }
+   ]
+  },
+  "25": {
+   "mcq": [
+    {
+     "q": "The image on this slide is an MRI in which plane?",
+     "opts": [
+      "C",
+      "o",
+      "r",
+      "o",
+      "n",
+      "a",
+      "l"
+     ],
+     "a": "Axial",
+     "why": "Sagittal"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "Which muscles are labelled on this MRI and what does the image demonstrate?",
+     "model": "Iliacus, psoas major, adductor longus and gracilis; it demonstrates the soft tissue detail MRI provides in the pelvis."
+    }
+   ]
+  },
+  "27": {
+   "mcq": [
+    {
+     "q": "The part of the ultrasound machine that contacts the patient is the:",
+     "opts": [
+      "P",
+      "r",
+      "o",
+      "b",
+      "e"
+     ],
+     "a": "Gantry",
+     "why": "Tube"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "Describe the ultrasound machine shown on this slide.",
+     "model": "A monitor, a keyboard and a probe; the probe sends and receives the sound waves and the examination depends on operator skill."
+    }
+   ]
+  },
+  "28": {
+   "mcq": [
+    {
+     "q": "The main disadvantage of ultrasound listed on this slide is:",
+     "opts": [
+      "I",
+      "t",
+      " ",
+      "n",
+      "e",
+      "e",
+      "d",
+      "s",
+      " ",
+      "h",
+      "i",
+      "g",
+      "h",
+      " ",
+      "o",
+      "p",
+      "e",
+      "r",
+      "a",
+      "t",
+      "o",
+      "r",
+      " ",
+      "e",
+      "x",
+      "p",
+      "e",
+      "r",
+      "i",
+      "e",
+      "n",
+      "c",
+      "e"
+     ],
+     "a": "It uses ionising radiation",
+     "why": "It is very slow"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Advantages: No radiation exposure, simple, fast, cost-effective, patient friendly specially for claustrophobic patients not fit for ______.",
+     "a": [
+      "MRI"
+     ],
+     "sent": "Patient friendly specially for claustrophobic patients not fit for ______.",
+     "why": "MRI is the modality such patients cannot tolerate."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the advantages and disadvantages of ultrasound.",
+     "model": "Advantages: no radiation, simple, fast, cost-effective, and friendly for claustrophobic patients not fit for MRI. Disadvantage: it needs high operator experience."
+    }
+   ]
+  },
+  "29": {
+   "mcq": [
+    {
+     "q": "On ultrasound, fluid such as a joint effusion appears:",
+     "opts": [
+      "D",
+      "a",
+      "r",
+      "k",
+      " ",
+      "a",
+      "n",
+      "d",
+      " ",
+      "a",
+      "n",
+      "e",
+      "c",
+      "h",
+      "o",
+      "i",
+      "c"
+     ],
+     "a": "Bright white with shadowing",
+     "why": "Green"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "What does this ultrasound image show and why is ultrasound suited to it?",
+     "model": "A joint effusion appearing as a dark anechoic collection between the soft tissue layers and bone; ultrasound distinguishes fluid from solid tissue without radiation."
+    }
+   ]
+  },
+  "30": {
+   "mcq": [
+    {
+     "q": "Which plane divides the body into superior and inferior portions?",
+     "opts": [
+      "A",
+      "x",
+      "i",
+      "a",
+      "l"
+     ],
+     "a": "Coronal",
+     "why": "Sagittal"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Sagittal: A plane extending along the long axis of the body dividing it into ______ and left sides.",
+     "a": [
+      "right"
+     ],
+     "sent": "Sagittal: A plane extending along the long axis of the body dividing it into ______ and left sides.",
+     "why": "The sagittal plane divides the body into right and left sides."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Define the sagittal, coronal and axial planes.",
+     "model": "Sagittal runs along the long axis dividing right from left; coronal runs through the body dividing anterior from posterior; axial runs side to side dividing superior from inferior."
+    }
+   ]
+  },
+  "31": {
+   "mcq": [
+    {
+     "q": "An axial image of the chest shows the body as if it were:",
+     "opts": [
+      "S",
+      "l",
+      "i",
+      "c",
+      "e",
+      "d",
+      " ",
+      "a",
+      "c",
+      "r",
+      "o",
+      "s",
+      "s",
+      " ",
+      "t",
+      "r",
+      "a",
+      "n",
+      "s",
+      "v",
+      "e",
+      "r",
+      "s",
+      "e",
+      "l",
+      "y"
+     ],
+     "a": "Cut into front and back halves",
+     "why": "Cut into left and right halves"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "What does an axial chest image display?",
+     "model": "A transverse slice through the chest, dividing the body into superior and inferior portions."
+    }
+   ]
+  },
+  "32": {
+   "mcq": [
+    {
+     "q": "A coronal CT image resembles which other examination in its orientation?",
+     "opts": [
+      "A",
+      " ",
+      "f",
+      "r",
+      "o",
+      "n",
+      "t",
+      "a",
+      "l",
+      " ",
+      "r",
+      "a",
+      "d",
+      "i",
+      "o",
+      "g",
+      "r",
+      "a",
+      "p",
+      "h"
+     ],
+     "a": "A lateral radiograph",
+     "why": "An ultrasound scan"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "How does a coronal CT image differ from a frontal radiograph?",
+     "model": "It has the same frontal orientation but shows the structures as a slice, without the overlap seen on a radiograph."
+    }
+   ]
+  },
+  "33": {
+   "mcq": [
+    {
+     "q": "Sagittal CT is especially useful in the spine because it:",
+     "opts": [
+      "S",
+      "h",
+      "o",
+      "w",
+      "s",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "v",
+      "e",
+      "r",
+      "t",
+      "e",
+      "b",
+      "r",
+      "a",
+      "l",
+      " ",
+      "b",
+      "o",
+      "d",
+      "i",
+      "e",
+      "s",
+      " ",
+      "a",
+      "n",
+      "d",
+      " ",
+      "c",
+      "a",
+      "n",
+      "a",
+      "l",
+      " ",
+      "i",
+      "n",
+      " ",
+      "o",
+      "n",
+      "e",
+      " ",
+      "l",
+      "i",
+      "n",
+      "e"
+     ],
+     "a": "Shows only soft tissue",
+     "why": "Removes all radiation"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "Why is the sagittal plane important in spinal imaging?",
+     "model": "Because it shows the vertebral bodies, the canal and their alignment in a single anterior-to-posterior line."
+    }
+   ]
+  },
+  "34": {
+   "mcq": [
+    {
+     "q": "On the Hounsfield scale, water is:",
+     "opts": [
+      "0"
+     ],
+     "a": "1,000",
+     "why": "-1,000"
+    }
+   ],
+   "fill": [
+    {
+     "q": "The numbers generated are registered on the Hounsfield scale, by which bone is ______, water is 0, and air is -1,000.",
+     "a": [
+      "1,000"
+     ],
+     "sent": "The numbers generated are registered on the Hounsfield scale, by which bone is ______, water is 0, and air is -1,000.",
+     "why": "Bone is 1,000 on the Hounsfield scale."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the Hounsfield values for bone, water and air.",
+     "model": "Bone is 1,000, water is 0 and air is -1,000."
+    }
+   ]
+  },
+  "35": {
+   "mcq": [
+    {
+     "q": "On a CT image, the structure with the lowest Hounsfield value is:",
+     "opts": [
+      "A",
+      "i",
+      "r"
+     ],
+     "a": "Fat",
+     "why": "Fluid"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "Arrange air, fat, fluid and bone from darkest to brightest on CT.",
+     "model": "Air, then fat, then fluid, then bone; their Hounsfield values run from -1,000 to 1,000."
+    }
+   ]
+  },
+  "36": {
+   "mcq": [
+    {
+     "q": "CT windowing adjusts:",
+     "opts": [
+      "B",
+      "r",
+      "i",
+      "g",
+      "h",
+      "t",
+      "n",
+      "e",
+      "s",
+      "s",
+      " ",
+      "a",
+      "n",
+      "d",
+      " ",
+      "c",
+      "o",
+      "n",
+      "t",
+      "r",
+      "a",
+      "s",
+      "t",
+      " ",
+      "b",
+      "y",
+      " ",
+      "m",
+      "a",
+      "n",
+      "i",
+      "p",
+      "u",
+      "l",
+      "a",
+      "t",
+      "i",
+      "n",
+      "g",
+      " ",
+      "g",
+      "r",
+      "e",
+      "y",
+      "s",
+      "c",
+      "a",
+      "l",
+      "e",
+      " ",
+      "v",
+      "a",
+      "l",
+      "u",
+      "e",
+      "s"
+     ],
+     "a": "The radiation dose",
+     "why": "The scan speed"
+    }
+   ],
+   "fill": [
+    {
+     "q": "CT windowing is an image processing technique that adjusts the brightness and ______ of a CT scan.",
+     "a": [
+      "contrast"
+     ],
+     "sent": "CT windowing is an image processing technique that adjusts the brightness and ______ of a CT scan.",
+     "why": "Windowing adjusts brightness and contrast."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Define CT windowing and state its purpose.",
+     "model": "An image processing technique that adjusts brightness and contrast by manipulating greyscale values to highlight specific tissues or structures such as bone or soft tissue."
+    }
+   ]
+  },
+  "37": {
+   "mcq": [
+    {
+     "q": "The window used to display lung parenchyma is the:",
+     "opts": [
+      "L",
+      "u",
+      "n",
+      "g",
+      " ",
+      "w",
+      "i",
+      "n",
+      "d",
+      "o",
+      "w"
+     ],
+     "a": "Bone window",
+     "why": "Brain window"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "What does the lung window display?",
+     "model": "It displays the lung parenchyma, with air dark and fine structures visible, showing lung detail and fissures."
+    }
+   ]
+  },
+  "38": {
+   "mcq": [
+    {
+     "q": "The mediastinum window is used to assess:",
+     "opts": [
+      "T",
+      "h",
+      "e",
+      " ",
+      "h",
+      "e",
+      "a",
+      "r",
+      "t",
+      ",",
+      " ",
+      "v",
+      "e",
+      "s",
+      "s",
+      "e",
+      "l",
+      "s",
+      " ",
+      "a",
+      "n",
+      "d",
+      " ",
+      "m",
+      "e",
+      "d",
+      "i",
+      "a",
+      "s",
+      "t",
+      "i",
+      "n",
+      "u",
+      "m"
+     ],
+     "a": "Lung parenchyma only",
+     "why": "Bone trabeculae"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "What is the mediastinum window used for?",
+     "model": "Displaying soft tissue, fat and fluid in the mediastinum so the heart, vessels and mediastinal structures can be assessed; the lungs appear black."
+    }
+   ]
+  },
+  "39": {
+   "mcq": [
+    {
+     "q": "The bone window is used to assess:",
+     "opts": [
+      "F",
+      "r",
+      "a",
+      "c",
+      "t",
+      "u",
+      "r",
+      "e",
+      "s",
+      " ",
+      "a",
+      "n",
+      "d",
+      " ",
+      "b",
+      "o",
+      "n",
+      "e",
+      " ",
+      "d",
+      "e",
+      "t",
+      "a",
+      "i",
+      "l"
+     ],
+     "a": "Lung nodules",
+     "why": "Brain infarcts"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "What does the bone window show?",
+     "model": "Bone at its density with cortex and medulla visible, soft tissues dark; used for fractures and bone detail."
+    }
+   ]
+  },
+  "40": {
+   "mcq": [
+    {
+     "q": "The window that separates grey matter, white matter and CSF is the:",
+     "opts": [
+      "B",
+      "r",
+      "a",
+      "i",
+      "n",
+      " ",
+      "w",
+      "i",
+      "n",
+      "d",
+      "o",
+      "w"
+     ],
+     "a": "Lung window",
+     "why": "Bone window"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "Why is the brain window needed?",
+     "model": "Because brain tissue differences are small, so a narrow window around brain density is needed to separate grey matter, white matter and CSF and to show infarction or haemorrhage."
+    }
+   ]
+  }
+ },
  "2": {
   "2": {
    "mcq": [
@@ -3169,6 +4527,1653 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Name the structures numbered 1 to 6 on Image 17.",
      "model": "1 foramen rotundum; 2 zygomatic bone; 3 maxillary bone; 4 nasal bone; 5 inferior orbital fissure; 6 sphenoidal sinus"
+    }
+   ]
+  }
+ },
+ "5": {
+  "2": {
+   "mcq": [
+    {
+     "q": "According to the slide, you cannot recognise the abnormal until you:",
+     "opts": [
+      "I",
+      "n",
+      "t",
+      "i",
+      "m",
+      "a",
+      "t",
+      "e",
+      "l",
+      "y",
+      " ",
+      "k",
+      "n",
+      "o",
+      "w",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "n",
+      "o",
+      "r",
+      "m",
+      "a",
+      "l"
+     ],
+     "a": "Learn the differential diagnosis",
+     "why": "Memorise the segments"
+    }
+   ],
+   "fill": [
+    {
+     "q": "You cannot recognize the abnormal until you intimately know the ______.",
+     "a": [
+      "normal"
+     ],
+     "sent": "You cannot recognize the abnormal until you intimately know the ______.",
+     "why": "Anatomy of the normal is the prerequisite."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Why does the slide say anatomy is your first tool?",
+     "model": "Because you cannot recognise the abnormal without knowing the normal, anatomy gives the roadmap for describing disease location, and it informs the differential diagnosis."
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "Which structure is checked last in the search pattern?",
+     "opts": [
+      "U",
+      "p",
+      "p",
+      "e",
+      "r",
+      " ",
+      "a",
+      "b",
+      "d",
+      "o",
+      "m",
+      "e",
+      "n"
+     ],
+     "a": "Trachea",
+     "why": "Hila"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Always use the same pattern. This is how you avoid missing a small nodule because you were distracted by a large ______ hernia.",
+     "a": [
+      "hiatal"
+     ],
+     "sent": "Always use the same pattern. This is how you avoid missing a small nodule because you were distracted by a large ______ hernia.",
+     "why": "A large hiatal hernia is the distraction named on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the steps of the systematic search pattern.",
+     "model": "Trachea and central airways, mediastinum and great vessels, hila with vessels and nodes, lungs with lobes, fissures and parenchyma, pleura and chest wall, then the upper abdomen including liver, spleen and adrenals."
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "The airways section runs from the trachea to the:",
+     "opts": [
+      "S",
+      "e",
+      "g",
+      "m",
+      "e",
+      "n",
+      "t",
+      "a",
+      "l",
+      " ",
+      "b",
+      "r",
+      "o",
+      "n",
+      "c",
+      "h",
+      "i"
+     ],
+     "a": "Alveoli",
+     "why": "Pleura"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "What does this slide introduce?",
+     "model": "The airway pathway from the trachea down to the segmental bronchi, which is read level by level on CT."
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "On axial CT the trachea appears as:",
+     "opts": [
+      "A",
+      "n",
+      " ",
+      "a",
+      "i",
+      "r",
+      "-",
+      "f",
+      "i",
+      "l",
+      "l",
+      "e",
+      "d",
+      " ",
+      "r",
+      "i",
+      "n",
+      "g",
+      " ",
+      "w",
+      "i",
+      "t",
+      "h",
+      " ",
+      "C",
+      "-",
+      "s",
+      "h",
+      "a",
+      "p",
+      "e",
+      "d",
+      " ",
+      "c",
+      "a",
+      "r",
+      "t",
+      "i",
+      "l",
+      "a",
+      "g",
+      "i",
+      "n",
+      "o",
+      "u",
+      "s",
+      " ",
+      "r",
+      "i",
+      "n",
+      "g",
+      "s"
+     ],
+     "a": "A solid soft tissue mass",
+     "why": "A cluster of vessels"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "Describe the trachea as seen on axial CT.",
+     "model": "A midline air-filled ring whose wall is formed of C-shaped cartilaginous rings."
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "The carina is:",
+     "opts": [
+      "T",
+      "h",
+      "e",
+      " ",
+      "r",
+      "i",
+      "d",
+      "g",
+      "e",
+      " ",
+      "s",
+      "e",
+      "p",
+      "a",
+      "r",
+      "a",
+      "t",
+      "i",
+      "n",
+      "g",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "r",
+      "i",
+      "g",
+      "h",
+      "t",
+      " ",
+      "a",
+      "n",
+      "d",
+      " ",
+      "l",
+      "e",
+      "f",
+      "t",
+      " ",
+      "m",
+      "a",
+      "i",
+      "n",
+      "s",
+      "t",
+      "e",
+      "m",
+      " ",
+      "b",
+      "r",
+      "o",
+      "n",
+      "c",
+      "h",
+      "i"
+     ],
+     "a": "The first segmental bronchus",
+     "why": "A lymph node station"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "What is the carina and which plane shows it best?",
+     "model": "The ridge that separates the right and left mainstem bronchi; it is shown best in the coronal plane."
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "Foreign bodies tend to pass into the right main bronchus because it is:",
+     "opts": [
+      "W",
+      "i",
+      "d",
+      "e",
+      "r",
+      ",",
+      " ",
+      "s",
+      "h",
+      "o",
+      "r",
+      "t",
+      "e",
+      "r",
+      " ",
+      "a",
+      "n",
+      "d",
+      " ",
+      "m",
+      "o",
+      "r",
+      "e",
+      " ",
+      "v",
+      "e",
+      "r",
+      "t",
+      "i",
+      "c",
+      "a",
+      "l"
+     ],
+     "a": "Narrower and longer",
+     "why": "More horizontal"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Mainstem Bronchi: The right is wider, shorter, and more ______ than the left.",
+     "a": [
+      "vertical"
+     ],
+     "sent": "Mainstem Bronchi: The right is wider, shorter, and more ______ than the left.",
+     "why": "The right main bronchus runs more vertically."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the key airway structures listed on this slide.",
+     "model": "Trachea with C-shaped cartilaginous rings, the carina separating the mainstem bronchi, the right main bronchus being wider, shorter and more vertical than the left, and the lobar and segmental bronchi whose names must be learned."
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "If an airway is dilated with a small accompanying artery, think:",
+     "opts": [
+      "B",
+      "r",
+      "o",
+      "n",
+      "c",
+      "h",
+      "i",
+      "e",
+      "c",
+      "t",
+      "a",
+      "s",
+      "i",
+      "s"
+     ],
+     "a": "Pulmonary embolism",
+     "why": "Pneumothorax"
+    }
+   ],
+   "fill": [
+    {
+     "q": "If the airway is dilated and the artery looks small, think ______.",
+     "a": [
+      "bronchiectasis"
+     ],
+     "sent": "If the airway is dilated and the artery looks small, think ______.",
+     "why": "Dilated airway with small artery suggests bronchiectasis."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the clinical pearl about airways and arteries on axial CT.",
+     "model": "An airway and its accompanying pulmonary artery should be the same size; a dilated airway with a small artery suggests bronchiectasis."
+    }
+   ]
+  },
+  "9": {
+   "mcq": [
+    {
+     "q": "Pulmonary arteries carry:",
+     "opts": [
+      "D",
+      "e",
+      "o",
+      "x",
+      "y",
+      "g",
+      "e",
+      "n",
+      "a",
+      "t",
+      "e",
+      "d",
+      " ",
+      "b",
+      "l",
+      "o",
+      "o",
+      "d"
+     ],
+     "a": "Oxygenated blood",
+     "why": "Lymph"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "How do pulmonary arteries differ from pulmonary veins on this diagram?",
+     "model": "Arteries are shown in blue and carry deoxygenated blood, veins in red and carry oxygenated blood."
+    }
+   ]
+  },
+  "10": {
+   "mcq": [
+    {
+     "q": "Pulmonary arteries on CT are identified because they:",
+     "opts": [
+      "F",
+      "o",
+      "l",
+      "l",
+      "o",
+      "w",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "b",
+      "r",
+      "o",
+      "n",
+      "c",
+      "h",
+      "i",
+      " ",
+      "a",
+      "n",
+      "d",
+      " ",
+      "b",
+      "r",
+      "a",
+      "n",
+      "c",
+      "h",
+      " ",
+      "w",
+      "i",
+      "t",
+      "h",
+      " ",
+      "t",
+      "h",
+      "e",
+      "m"
+     ],
+     "a": "Run in the septa",
+     "why": "Drain into the left atrium"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "How are pulmonary arteries identified on CT?",
+     "model": "They run alongside the bronchi and branch with them, and they carry deoxygenated blood from the right ventricle."
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "Pulmonary veins drain into the:",
+     "opts": [
+      "L",
+      "e",
+      "f",
+      "t",
+      " ",
+      "a",
+      "t",
+      "r",
+      "i",
+      "u",
+      "m"
+     ],
+     "a": "Right atrium",
+     "why": "Right ventricle"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "Where do the pulmonary veins run and where do they drain?",
+     "model": "They run between the segments towards the left atrium, and there are four of them."
+    }
+   ]
+  },
+  "12": {
+   "mcq": [
+    {
+     "q": "The pulmonary trunk divides into:",
+     "opts": [
+      "R",
+      "i",
+      "g",
+      "h",
+      "t",
+      " ",
+      "a",
+      "n",
+      "d",
+      " ",
+      "l",
+      "e",
+      "f",
+      "t",
+      " ",
+      "m",
+      "a",
+      "i",
+      "n",
+      " ",
+      "p",
+      "u",
+      "l",
+      "m",
+      "o",
+      "n",
+      "a",
+      "r",
+      "y",
+      " ",
+      "a",
+      "r",
+      "t",
+      "e",
+      "r",
+      "i",
+      "e",
+      "s"
+     ],
+     "a": "Four pulmonary veins",
+     "why": "Two bronchi"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "Trace the branching of the pulmonary trunk.",
+     "model": "Pulmonary trunk to right and left main pulmonary arteries, then lobar branches, then segmental and subsegmental branches, following the bronchi."
+    }
+   ]
+  },
+  "13": {
+   "mcq": [
+    {
+     "q": "How many pulmonary veins are there?",
+     "opts": [
+      "F",
+      "o",
+      "u",
+      "r"
+     ],
+     "a": "Two",
+     "why": "Three"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Four pulmonary veins (2 right and 2 ______):",
+     "a": [
+      "left"
+     ],
+     "sent": "Four pulmonary veins (2 right and 2 ______):",
+     "why": "Two right and two left pulmonary veins."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the four pulmonary veins.",
+     "model": "Right superior, right inferior, left superior and left inferior veins."
+    }
+   ]
+  },
+  "14": {
+   "mcq": [
+    {
+     "q": "Pulmonary arteries branch together with the:",
+     "opts": [
+      "B",
+      "r",
+      "o",
+      "n",
+      "c",
+      "h",
+      "i"
+     ],
+     "a": "Pulmonary veins",
+     "why": "Pleura"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Pulmonary Arteries: Carry ______ blood.",
+     "a": [
+      "deoxygenated"
+     ],
+     "sent": "Pulmonary Arteries: Carry ______ blood.",
+     "why": "Pulmonary arteries carry deoxygenated blood."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the course and rule of the pulmonary arteries.",
+     "model": "They carry deoxygenated blood from the trunk through the main, lobar, segmental and subsegmental branches, and they follow the bronchi, branching together with them."
+    }
+   ]
+  },
+  "15": {
+   "mcq": [
+    {
+     "q": "Pulmonary veins run:",
+     "opts": [
+      "B",
+      "e",
+      "t",
+      "w",
+      "e",
+      "e",
+      "n",
+      " ",
+      "s",
+      "e",
+      "g",
+      "m",
+      "e",
+      "n",
+      "t",
+      "s",
+      " ",
+      "t",
+      "o",
+      "w",
+      "a",
+      "r",
+      "d",
+      "s",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "l",
+      "e",
+      "f",
+      "t",
+      " ",
+      "a",
+      "t",
+      "r",
+      "i",
+      "u",
+      "m"
+     ],
+     "a": "Alongside the bronchi",
+     "why": "Inside the bronchi"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Pulmonary Veins: Carry ______ blood.",
+     "a": [
+      "oxygenated"
+     ],
+     "sent": "Pulmonary Veins: Carry ______ blood.",
+     "why": "Pulmonary veins carry oxygenated blood."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the pulmonary veins and how they differ from the arteries.",
+     "model": "Four veins carrying oxygenated blood, right superior and inferior and left superior and inferior, running between segments to the left atrium; they do not follow the bronchi, unlike the arteries."
+    }
+   ]
+  },
+  "16": {
+   "mcq": [
+    {
+     "q": "The lobes of the lung are separated by:",
+     "opts": [
+      "F",
+      "i",
+      "s",
+      "s",
+      "u",
+      "r",
+      "e",
+      "s"
+     ],
+     "a": "Bronchi",
+     "why": "Veins"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "Why must the fissures be known before reading a CT chest?",
+     "model": "Because they separate the lobes and define which lobe a lesion lies in."
+    }
+   ]
+  },
+  "17": {
+   "mcq": [
+    {
+     "q": "The left lung has how many lobes?",
+     "opts": [
+      "T",
+      "w",
+      "o"
+     ],
+     "a": "Three",
+     "why": "Four"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Right Lung: 3 Lobes (Upper, Middle, Lower). Left Lung: ______ Lobes (Upper, Lower).",
+     "a": [
+      "2"
+     ],
+     "sent": "Right Lung: 3 Lobes (Upper, Middle, Lower). Left Lung: ______ Lobes (Upper, Lower).",
+     "why": "The left lung has two lobes."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Compare the lobes of the right and left lungs as drawn.",
+     "model": "Right lung has upper, middle and lower lobes; left lung has upper and lower only, with the lingula corresponding to the middle lobe."
+    }
+   ]
+  },
+  "18": {
+   "mcq": [
+    {
+     "q": "On CT the fissures appear as:",
+     "opts": [
+      "T",
+      "h",
+      "i",
+      "n",
+      " ",
+      "l",
+      "i",
+      "n",
+      "e",
+      "s",
+      " ",
+      "s",
+      "e",
+      "p",
+      "a",
+      "r",
+      "a",
+      "t",
+      "i",
+      "n",
+      "g",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "l",
+      "o",
+      "b",
+      "e",
+      "s"
+     ],
+     "a": "Thick bands of soft tissue",
+     "why": "Air-filled tubes"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "What do the arrows on these CT images point to?",
+     "model": "The fissures: the major oblique fissure and the minor horizontal fissure, seen as thin lines separating the lobes."
+    }
+   ]
+  },
+  "19": {
+   "mcq": [
+    {
+     "q": "One air (trachea) corresponds to:",
+     "opts": [
+      "O",
+      "n",
+      "e",
+      " ",
+      "l",
+      "o",
+      "b",
+      "e",
+      ",",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "u",
+      "p",
+      "p",
+      "e",
+      "r",
+      " ",
+      "l",
+      "o",
+      "b",
+      "e"
+     ],
+     "a": "Two lobes",
+     "why": "Three lobes"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "State the rule linking the number of airways to the number of lobes.",
+     "model": "One airway, the trachea, means one lobe, the upper lobe; two airways mean two lobes."
+    }
+   ]
+  },
+  "20": {
+   "mcq": [
+    {
+     "q": "Two air (two bronchi) correspond to:",
+     "opts": [
+      "T",
+      "w",
+      "o",
+      " ",
+      "l",
+      "o",
+      "b",
+      "e",
+      "s",
+      ",",
+      " ",
+      "u",
+      "p",
+      "p",
+      "e",
+      "r",
+      " ",
+      "a",
+      "n",
+      "d",
+      " ",
+      "l",
+      "o",
+      "w",
+      "e",
+      "r"
+     ],
+     "a": "One lobe",
+     "why": "Three lobes"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Two air (two bronchi)…______ lobes (upper and lower).",
+     "a": [
+      "two"
+     ],
+     "sent": "Two air (two bronchi)…______ lobes (upper and lower).",
+     "why": "Two bronchi mean two lobes."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does seeing two bronchi on an axial slice tell you?",
+     "model": "That you are at a level with two lobes, upper and lower."
+    }
+   ]
+  },
+  "21": {
+   "mcq": [
+    {
+     "q": "At heart level, the lobe seen on the left is the:",
+     "opts": [
+      "L",
+      "i",
+      "n",
+      "g",
+      "u",
+      "l",
+      "a"
+     ],
+     "a": "Middle lobe",
+     "why": "Lower lobe"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "Which lobes are seen at heart level?",
+     "model": "The middle lobe on the right and the lingula on the left."
+    }
+   ]
+  },
+  "22": {
+   "mcq": [
+    {
+     "q": "The minor (horizontal) fissure is found:",
+     "opts": [
+      "O",
+      "n",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "r",
+      "i",
+      "g",
+      "h",
+      "t",
+      " ",
+      "s",
+      "i",
+      "d",
+      "e",
+      " ",
+      "o",
+      "n",
+      "l",
+      "y"
+     ],
+     "a": "On the left side only",
+     "why": "On both sides"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Minor (Horizontal) Fissure: Right side only. Separates ______ from RML.",
+     "a": [
+      "RUL"
+     ],
+     "sent": "Minor (Horizontal) Fissure: Right side only. Separates ______ from RML.",
+     "why": "The horizontal fissure separates the right upper lobe from the right middle lobe."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the number of lobes in each lung and what each fissure separates.",
+     "model": "Right lung three lobes and left lung two; the major oblique fissure separates upper and middle from lower and is often incomplete, and the minor horizontal fissure, right side only, separates the RUL from the RML."
+    }
+   ]
+  }
+ },
+ "6": {
+  "2": {
+   "mcq": [
+    {
+     "q": "In the diagram, the middle lobe segments are:",
+     "opts": [
+      "L",
+      "a",
+      "t",
+      "e",
+      "r",
+      "a",
+      "l",
+      " ",
+      "a",
+      "n",
+      "d",
+      " ",
+      "m",
+      "e",
+      "d",
+      "i",
+      "a",
+      "l"
+     ],
+     "a": "Apical and posterior",
+     "why": "Superior and medial basal"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Lower lobe: Superior, Med. basal, Ant. basal, Lat. basal, ______ basal.",
+     "a": [
+      "Post."
+     ],
+     "sent": "Lower lobe: Superior, Med. basal, Ant. basal, Lat. basal, ______ basal.",
+     "why": "The posterior basal segment is the fifth of the lower lobe."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the segments of the upper, middle and lower lobes shown in the diagram.",
+     "model": "Upper lobe: apical, posterior, anterior. Middle lobe: lateral, medial. Lower lobe: superior, medial basal, anterior basal, lateral basal, posterior basal."
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "The right lower lobe has how many segments?",
+     "opts": [
+      "F",
+      "i",
+      "v",
+      "e"
+     ],
+     "a": "Three",
+     "why": "Two"
+    }
+   ],
+   "fill": [
+    {
+     "q": "RML: 2 segments - Lateral, ______.",
+     "a": [
+      "Medial"
+     ],
+     "sent": "RML: 2 segments - Lateral, ______.",
+     "why": "The middle lobe has lateral and medial segments."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Compare the segmental anatomy of the right and left lungs.",
+     "model": "Right: 10 segments, RUL 3, RML 2, RLL 5. Left: 8 segments, LUL 4 with apicoposterior fusion and the lingula, LLL 4 with no medial segment."
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "The mediastinum is approached by dividing it into:",
+     "opts": [
+      "C",
+      "o",
+      "m",
+      "p",
+      "a",
+      "r",
+      "t",
+      "m",
+      "e",
+      "n",
+      "t",
+      "s"
+     ],
+     "a": "Segments",
+     "why": "Lobes"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "Why is the mediastinum read by compartments?",
+     "model": "Because each compartment has its own contents, so localising a mass to one narrows the differential and makes the reading systematic."
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "The compartment lying anteriorly behind the sternum is the:",
+     "opts": [
+      "A",
+      "n",
+      "t",
+      "e",
+      "r",
+      "i",
+      "o",
+      "r",
+      " ",
+      "m",
+      "e",
+      "d",
+      "i",
+      "a",
+      "s",
+      "t",
+      "i",
+      "n",
+      "u",
+      "m"
+     ],
+     "a": "Middle mediastinum",
+     "why": "Posterior mediastinum"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "Describe the three mediastinal compartments drawn on the diagram and one structure in each.",
+     "model": "Anterior with the sternum, middle with the aorta and heart, posterior with the spine."
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "The image on this slide is a CT of the chest in which plane?",
+     "opts": [
+      "S",
+      "a",
+      "g",
+      "i",
+      "t",
+      "t",
+      "a",
+      "l"
+     ],
+     "a": "Axial",
+     "why": "Coronal"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "What does the sagittal chest CT on this slide demonstrate?",
+     "model": "It shows the heart, lungs and spine in profile and demonstrates the mediastinal compartments and their relations on a real slice."
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "The thymus lies in which mediastinal compartment?",
+     "opts": [
+      "A",
+      "n",
+      "t",
+      "e",
+      "r",
+      "i",
+      "o",
+      "r"
+     ],
+     "a": "Superior",
+     "why": "Middle"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Middle Mediastinum: Heart, pericardium, ______ vessels.",
+     "a": [
+      "great"
+     ],
+     "sent": "Middle Mediastinum: Heart, pericardium, ______ vessels.",
+     "why": "The great vessels lie in the middle mediastinum."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Give the contents of each of the four mediastinal compartments.",
+     "model": "Superior: aortic arch and branches and the brachiocephalic veins ending in the SVC. Anterior: thymus, nodes, fat. Middle: heart, pericardium, great vessels. Posterior: descending aorta, oesophagus, azygos and hemiazygos veins, nerves, nodes."
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "Localising a mass to a compartment narrows the differential to about:",
+     "opts": [
+      "F",
+      "i",
+      "v",
+      "e",
+      " ",
+      "p",
+      "o",
+      "s",
+      "s",
+      "i",
+      "b",
+      "i",
+      "l",
+      "i",
+      "t",
+      "i",
+      "e",
+      "s"
+     ],
+     "a": "Fifty possibilities",
+     "why": "Two possibilities"
+    }
+   ],
+   "fill": [
+    {
+     "q": "When you see a mass, first localize it to a ______.",
+     "a": [
+      "compartment"
+     ],
+     "sent": "When you see a mass, first localize it to a ______.",
+     "why": "Localisation to a compartment is the first step."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the clinical pearl about mediastinal masses.",
+     "model": "First localise the mass to a compartment, which narrows the differential diagnosis from about fifty possibilities to about five."
+    }
+   ]
+  },
+  "9": {
+   "mcq": [
+    {
+     "q": "The hilum contains the:",
+     "opts": [
+      "P",
+      "u",
+      "l",
+      "m",
+      "o",
+      "n",
+      "a",
+      "r",
+      "y",
+      " ",
+      "v",
+      "e",
+      "s",
+      "s",
+      "e",
+      "l",
+      "s",
+      " ",
+      "a",
+      "n",
+      "d",
+      " ",
+      "b",
+      "r",
+      "o",
+      "n",
+      "c",
+      "h",
+      "i"
+     ],
+     "a": "Only lymph nodes",
+     "why": "Only the pleura"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "What is the hilum and why is it easy to get lost there?",
+     "model": "It is the entry point for the pulmonary vessels and bronchi; it is a crowded region, so its contents must be identified in their fixed order."
+    }
+   ]
+  },
+  "10": {
+   "mcq": [
+    {
+     "q": "From anterior to posterior, the order of structures at the hilum is:",
+     "opts": [
+      "V",
+      "e",
+      "i",
+      "n",
+      ",",
+      " ",
+      "a",
+      "r",
+      "t",
+      "e",
+      "r",
+      "y",
+      ",",
+      " ",
+      "b",
+      "r",
+      "o",
+      "n",
+      "c",
+      "h",
+      "u",
+      "s"
+     ],
+     "a": "Bronchus, artery, vein",
+     "why": "Artery, vein, bronchus"
+    }
+   ],
+   "fill": [
+    {
+     "q": "From anterior to posterior: Vein, Artery, ______ (V-A-B).",
+     "a": [
+      "Bronchus"
+     ],
+     "sent": "From anterior to posterior: Vein, Artery, ______ (V-A-B).",
+     "why": "The bronchus is the most posterior structure at the hilum."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the V-A-B rule.",
+     "model": "At the hilum, from anterior to posterior the order is vein, artery, bronchus."
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "Which vessel is labelled anteriorly in the mediastinum on this slice?",
+     "opts": [
+      "A",
+      "s",
+      "c",
+      "e",
+      "n",
+      "d",
+      "i",
+      "n",
+      "g",
+      " ",
+      "a",
+      "o",
+      "r",
+      "t",
+      "a"
+     ],
+     "a": "Descending aorta",
+     "why": "Azygos vein"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "Which structures are labelled on this axial slice?",
+     "model": "The SVC, ascending aorta, descending aorta and pulmonary trunk, with the bronchi, showing the relations at the hilum."
+    }
+   ]
+  },
+  "12": {
+   "mcq": [
+    {
+     "q": "The basic unit of the lung parenchyma is the:",
+     "opts": [
+      "S",
+      "e",
+      "c",
+      "o",
+      "n",
+      "d",
+      "a",
+      "r",
+      "y",
+      " ",
+      "p",
+      "u",
+      "l",
+      "m",
+      "o",
+      "n",
+      "a",
+      "r",
+      "y",
+      " ",
+      "l",
+      "o",
+      "b",
+      "u",
+      "l",
+      "e"
+     ],
+     "a": "Alveolus",
+     "why": "Segmental bronchus"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "Why is the secondary pulmonary lobule important?",
+     "model": "It is the basic unit of the parenchyma, and knowing its components lets you localise disease on HRCT to the core or the periphery."
+    }
+   ]
+  },
+  "13": {
+   "mcq": [
+    {
+     "q": "In image (b) the outlined structure is a:",
+     "opts": [
+      "S",
+      "e",
+      "c",
+      "o",
+      "n",
+      "d",
+      "a",
+      "r",
+      "y",
+      " ",
+      "p",
+      "u",
+      "l",
+      "m",
+      "o",
+      "n",
+      "a",
+      "r",
+      "y",
+      " ",
+      "l",
+      "o",
+      "b",
+      "u",
+      "l",
+      "e"
+     ],
+     "a": "Pulmonary vein",
+     "why": "Bronchus"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "What does the outlined area on image (b) represent?",
+     "model": "A secondary pulmonary lobule, the unit bounded by connective tissue septa."
+    }
+   ]
+  },
+  "14": {
+   "mcq": [
+    {
+     "q": "The centre of the secondary pulmonary lobule contains the:",
+     "opts": [
+      "C",
+      "e",
+      "n",
+      "t",
+      "r",
+      "i",
+      "l",
+      "o",
+      "b",
+      "u",
+      "l",
+      "a",
+      "r",
+      " ",
+      "a",
+      "r",
+      "t",
+      "e",
+      "r",
+      "y",
+      " ",
+      "a",
+      "n",
+      "d",
+      " ",
+      "b",
+      "r",
+      "o",
+      "n",
+      "c",
+      "h",
+      "i",
+      "o",
+      "l",
+      "e"
+     ],
+     "a": "Lymphatics and septa",
+     "why": "Pleura"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Components: Centrilobular Artery & Bronchiole (______).",
+     "a": [
+      "center"
+     ],
+     "sent": "Components: Centrilobular Artery & Bronchiole (______).",
+     "why": "The artery and bronchiole sit at the centre of the lobule."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the components of the secondary pulmonary lobule.",
+     "model": "Centrilobular artery and bronchiole at the centre, lymphatics and septa at the periphery."
+    }
+   ]
+  },
+  "15": {
+   "mcq": [
+    {
+     "q": "HRCT is used to display:",
+     "opts": [
+      "T",
+      "h",
+      "e",
+      " ",
+      "s",
+      "e",
+      "c",
+      "o",
+      "n",
+      "d",
+      "a",
+      "r",
+      "y",
+      " ",
+      "p",
+      "u",
+      "l",
+      "m",
+      "o",
+      "n",
+      "a",
+      "r",
+      "y",
+      " ",
+      "l",
+      "o",
+      "b",
+      "u",
+      "l",
+      "e"
+     ],
+     "a": "The mediastinal compartments",
+     "why": "The hila"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Lobular Core vs. Septal/Peripheral Disease: This is the key to ______ interpretation.",
+     "a": [
+      "HRCT"
+     ],
+     "sent": "Lobular Core vs. Septal/Peripheral Disease: This is the key to ______ interpretation.",
+     "why": "The core versus peripheral distinction is the key to HRCT."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Define HRCT and give its components.",
+     "model": "A technique showing the smallest unit of lung surrounded by connective tissue septa, made of the centrilobular artery and bronchiole centrally and lymphatics and septa peripherally; the core versus peripheral distinction is the key to interpretation."
+    }
+   ]
+  },
+  "16": {
+   "mcq": [
+    {
+     "q": "Which organs of the upper abdomen must not be missed at the end of a CT chest?",
+     "opts": [
+      "L",
+      "i",
+      "v",
+      "e",
+      "r",
+      ",",
+      " ",
+      "s",
+      "p",
+      "l",
+      "e",
+      "e",
+      "n",
+      " ",
+      "a",
+      "n",
+      "d",
+      " ",
+      "a",
+      "d",
+      "r",
+      "e",
+      "n",
+      "a",
+      "l",
+      "s"
+     ],
+     "a": "Kidneys and bladder",
+     "why": "Pancreas and bowel"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Upper Abdomen (Liver, Spleen, Adrenals - \"Don't ______!\")",
+     "a": [
+      "miss"
+     ],
+     "sent": "Upper Abdomen (Liver, Spleen, Adrenals - \"Don't ______!\")",
+     "why": "The slide warns not to miss the upper abdomen."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Why does the search pattern include the upper abdomen?",
+     "model": "Because the liver, spleen and adrenals lie at the bottom of a chest CT and are easy to miss, yet they may carry metastases or incidental lesions."
+    }
+   ]
+  },
+  "17": {
+   "mcq": [
+    {
+     "q": "According to the summary, what prevents errors?",
+     "opts": [
+      "A",
+      " ",
+      "s",
+      "y",
+      "s",
+      "t",
+      "e",
+      "m",
+      "a",
+      "t",
+      "i",
+      "c",
+      " ",
+      "a",
+      "p",
+      "p",
+      "r",
+      "o",
+      "a",
+      "c",
+      "h"
+     ],
+     "a": "Memorising the differentials",
+     "why": "Reading fast"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Summary: Anatomy is the language of radiology. A systematic approach prevents ______.",
+     "a": [
+      "errors"
+     ],
+     "sent": "Summary: Anatomy is the language of radiology. A systematic approach prevents ______.",
+     "why": "A systematic approach prevents errors."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the homework given at the end of the lecture.",
+     "model": "Look at one normal CT this week, a normal CT chest case on Radiopedia, and use an anatomy atlas."
     }
    ]
   }

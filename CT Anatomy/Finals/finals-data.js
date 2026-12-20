@@ -5,6 +5,628 @@ const FINALS ={
  "version": 1,
  "lectures": [
   {
+   "n": 1,
+   "status": "soon",
+   "titleAr": "مقدمة تشريح الـ CT",
+   "titleEn": "Introduction to CT anatomy",
+   "source": "1.introduction of CT Anatomy.pptx",
+   "rangeAr": "٤١ سلايد",
+   "rangeEn": "41 slides",
+   "summaryAr": "أساسيات التصوير: مبدأ الأشعة السينية وروينتجين وأول صورة، وأوضاع الأشعة (AP وlateral وoblique وdynamic) ومميزاتها وعيوبها، وبعدها الـCT (هونسفيلد والجهاز والمستويات والمقاطع)، والـMRI، والسونار، ومستويات الجسم التلاتة، والـHounsfield unit والـwindowing.",
+   "summaryEn": "Imaging fundamentals: the X-ray principle with Roentgen and the first radiograph, the radiographic projections (AP, lateral, oblique and dynamic) with their advantages and disadvantages, then CT (Hounsfield, the machine, the planes and the cuts), MRI, ultrasound, the three body planes, and the Hounsfield unit with CT windowing.",
+   "objectivesAr": [
+    "يفرّق بين الأشعة والـCT والـMRI والسونار.",
+    "يسمّي أوضاع الأشعة ويشرح فايدة كل وضع.",
+    "يعدّد مميزات وعيوب كل موداليتي.",
+    "يعرّف المستويات التلاتة للجسم.",
+    "يشرح الـHounsfield unit والـwindowing."
+   ],
+   "objectivesEn": [
+    "Differentiate radiography, CT, MRI and ultrasound.",
+    "Name the radiographic projections and the value of each.",
+    "List the advantages and disadvantages of each modality.",
+    "Define the three body planes.",
+    "Explain the Hounsfield unit and CT windowing."
+   ],
+   "slides": [
+    {
+     "n": 1,
+     "img": "Assets/cta-intro/page-01.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Introduction to CT anatomy — lecture 1",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 2,
+     "img": "Assets/cta-intro/page-02.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Course map — fourteen weeks",
+     "captionAr": "السلايد دي خريطة الكورس كله على ١٤ أسبوع: الأسبوع ١ مقدمة، ٢ و٣ صدر، ٤ و٥ مخ، ٦ بارانازال وorbits، ٧ ميد تيرم، ٨ بطن، ٩ حوض، ١٠ عمود فقري، ١١ petrous، ١٢ رقبة، و١٣ و١٤ مراجعة. يعني الكورس ماشي من الرأس للأسفل، والميد تيرم في نص الطريق بالظبط.",
+     "captionEn": "This slide is the map of the whole course over fourteen weeks: week 1 introduction, weeks 2 and 3 chest, weeks 4 and 5 brain, week 6 paranasal and orbits, week 7 the mid term, week 8 abdomen, week 9 pelvis, week 10 spine, week 11 petrous, week 12 neck, and weeks 13 and 14 revision. The course runs from the head downwards, with the mid term halfway.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 3,
+     "img": "Assets/cta-intro/page-03.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "X-ray",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 4,
+     "img": "Assets/cta-intro/page-04.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Roentgen",
+     "captionAr": "السلايد دي فيها صورة Röentgen، العالم اللي اكتشف الأشعة السينية، وجنبها صورة يد بالأشعة. الصورة دي هي بداية كل التصوير الطبي اللي بنعمله النهارده.",
+     "captionEn": "This slide shows Roentgen, the scientist who discovered X-rays, beside an X-ray image of a hand. That image is the starting point of all the medical imaging we use today.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 5,
+     "img": "Assets/cta-intro/page-05.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "First X-ray photograph",
+     "captionAr": "أول صورة أشعة سينية في التاريخ، وصورتها ليد Bertha، مرات Röentgen. الحلقة اللي على الصباع باينة لأن المعدن بيمتص الأشعة أكتر من العضم واللحم.",
+     "captionEn": "The first X-ray photograph ever taken, of Bertha’s hand, Roentgen’s wife. The ring shows because metal absorbs more X-rays than bone and soft tissue.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 6,
+     "img": "Assets/cta-intro/page-06.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "X-ray machine",
+     "captionAr": "صورة لجهاز أشعة عادي: الترابيزة والمريض والـtube اللي فوق. الجهاز بسيط ورخيص ومتوفر في أي مكان، وده اللي خلا الأشعة السينية أداة التصوير الأولى.",
+     "captionEn": "A photograph of a conventional X-ray machine: the table, the patient and the tube above. The machine is simple, cheap and available everywhere, which is what made radiography the primary imaging tool.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 7,
+     "img": "Assets/cta-intro/page-07.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Advantages and disadvantages of X-ray",
+     "captionAr": "مميزات الأشعة السينية: إنها أداة التصوير الأساسية، ورخيصة، ومتوفرة. وعيوبها: تعريض المريض للإشعاع، وفي موانع استعمال زي الحمل.",
+     "captionEn": "The advantages of X-ray are that it is the primary imaging tool, cheap and available. Its disadvantages are radiation exposure and contraindications such as pregnancy.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 8,
+     "img": "Assets/cta-intro/page-08.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "X-ray antero-posterior view",
+     "captionAr": "صور أشعة بموضع antero-posterior: الرسغ والكوع والركبة. في الوضع ده الشعاع بيدخل من قدام ويطلع من ورا، فبيبان العرض الأمامي للعضم.",
+     "captionEn": "Antero-posterior radiographs of the wrist, elbow and knee. In this projection the beam enters anteriorly and exits posteriorly, showing the frontal view of the bones.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 9,
+     "img": "Assets/cta-intro/page-09.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "X-ray lateral view",
+     "captionAr": "صور lateral للركبة: الشعاع بيدخل من جنب، فبنشوف العضم من الجنب. الوضع الجانبي بيكمل الـAP لأنه بيورّي حاجات مش باينة في الوضع الأمامي.",
+     "captionEn": "Lateral radiographs of the knee: the beam enters from the side, so the bone is seen in profile. The lateral view complements the AP view because it shows things the frontal view hides.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 10,
+     "img": "Assets/cta-intro/page-10.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "X-ray oblique view",
+     "captionAr": "صور oblique لليد وللعمود الفقري: الجسم ملفوف بزاوية، فالشعاع بيعدّي الحاجات اللي فوق بعضها في الوضع الأمامي وبيوريها منفصلة.",
+     "captionEn": "Oblique radiographs of the hand and the spine: the part is rotated to an angle, so structures that overlap on the frontal view are thrown apart and seen separately.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 11,
+     "img": "Assets/cta-intro/page-11.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "X-ray dynamic study",
+     "captionAr": "الـdynamic study: صور متكررة لنفس الجزء في أوضاع مختلفة، زي عمود الرقبة في الـflexion والـextension. الحركة بتكشف عدم الاستقرار اللي مش بيبان في صورة واحدة ثابتة.",
+     "captionEn": "A dynamic study takes repeated images of the same part in different positions, here the cervical spine in flexion and extension. Movement reveals instability that a single static film cannot show.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 12,
+     "img": "Assets/cta-intro/page-12.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Computed tomography (CT)",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 13,
+     "img": "Assets/cta-intro/page-13.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Hounsfield",
+     "captionAr": "السلايد دي فيها صورة Sir Godfrey Hounsfield، اللي اخترع الـCT وسميت وحدة القياس بتاعتها باسمه.",
+     "captionEn": "This slide shows Sir Godfrey Hounsfield, who invented CT and after whom the CT attenuation unit is named.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 14,
+     "img": "Assets/cta-intro/page-14.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT machine",
+     "captionAr": "صورة جهاز CT: الـgantry بحلقته الدائرية والترابيزة اللي المريض بينام عليها وبتدخل جوه الحلقة. الـgantry هو اللي فيه الـtube والـdetectors وبيلف حوالين المريض.",
+     "captionEn": "A photograph of a CT scanner: the gantry with its circular opening, and the table the patient lies on that moves into the ring. The gantry houses the tube and detectors and rotates around the patient.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 15,
+     "img": "Assets/cta-intro/page-15.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Advantages and disadvantages of CT",
+     "captionAr": "مميزات الـCT: سريع، ودقيق بالأخص في المناطق اللي فيها أناتومي معقد زي العمود الفقري والحوض، وحساس. وعيوبه: تعريض للإشعاع، وموانع استعمال زي الحمل.",
+     "captionEn": "The advantages of CT are that it is fast, accurate especially in areas of complex anatomy such as the spine and pelvis, and sensitive. Its disadvantages are radiation exposure and contraindications such as pregnancy.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 16,
+     "img": "Assets/cta-intro/page-16.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Planes of the body",
+     "captionAr": "السلايد دي بترسم المستويات التلاتة على جسم الإنسان: الـcoronal plane بيقسم الجسم لقدام وورا، والـsagittal بيقسمه يمين وشمال، والـaxial بيقسمه فوق وتحت.",
+     "captionEn": "This slide draws the three body planes on a human figure: the coronal plane divides the body into anterior and posterior parts, the sagittal plane into right and left, and the axial plane into superior and inferior.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 17,
+     "img": "Assets/cta-intro/page-17.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT axial cuts",
+     "captionAr": "صور CT في المستوى الـaxial: مقطع للعمود الفقري ومقطع للصدر. الـaxial هو المستوى اللي بيقسم الجسم فوق وتحت، وهو المستوى الأساسي في الـCT لأن الـgantry بيلف في المستوى ده.",
+     "captionEn": "CT images in the axial plane: a section through the spine and one through the chest. The axial plane divides the body into superior and inferior portions, and it is the basic plane of CT because the gantry rotates in it.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 18,
+     "img": "Assets/cta-intro/page-18.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT coronal cuts",
+     "captionAr": "صور coronal: مقطع للعمود الفقري ومقطع للصدر من قدام. المستوى الـcoronal بيقسم الجسم لقدام وورا، وبنعمله بالـreconstruction من البيانات الـaxial.",
+     "captionEn": "Coronal CT images: a section of the spine and a frontal section of the chest. The coronal plane divides the body into anterior and posterior parts and is reconstructed from the axial data.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 19,
+     "img": "Assets/cta-intro/page-19.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT sagittal cuts",
+     "captionAr": "صور sagittal: مقطع للعمود الفقري ومقطع للصدر من الجنب. المستوى الـsagittal بيقسم الجسم يمين وشمال، وبيعرض العلاقات من قدام لورا في خط واحد.",
+     "captionEn": "Sagittal CT images: a section through the spine and one through the chest seen from the side. The sagittal plane divides the body into right and left, and displays structures from anterior to posterior in one line.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 20,
+     "img": "Assets/cta-intro/page-20.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT 3D",
+     "captionAr": "صور 3D: عمود فقري كامل بمنظور ثلاثي الأبعاد، وجمجمة بمنظر من قدام. الـ3D بيتعمل من نفس بيانات الـaxial بس بيعرض السطح الخارجي بشكل مجسم بيساعد في الجراحات والتشخيص.",
+     "captionEn": "3D images: a whole spine rendered in three dimensions and a skull seen from the front. The 3D view is built from the same axial data and displays the surface as a volume, which helps surgical planning and diagnosis.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 21,
+     "img": "Assets/cta-intro/page-21.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Magnetic resonance imaging (MRI)",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 22,
+     "img": "Assets/cta-intro/page-22.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Bloch and Purcell",
+     "captionAr": "السلايد دي فيها Bloch وPurcell اللي خدوا نوبل ١٩٥٢ في الـNMR، وهو الأساس الفيزيائي اللي اتبنى عليه الـMRI بعد كده.",
+     "captionEn": "This slide shows Bloch and Purcell, who won the 1952 Nobel Prize for NMR, the physical basis on which MRI was later built.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 23,
+     "img": "Assets/cta-intro/page-23.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "MRI machine",
+     "captionAr": "صورة جهاز MRI: البور المغلق اللي المريض بيدخل جواه، وجنبه الـconsole. الجهاز بيستخدم مجال مغناطيسي قوي جدًا، وده اللي بيمنع دخول أي معدن مغناطيسي مع المريض.",
+     "captionEn": "A photograph of an MRI scanner: the closed bore the patient enters, with the console beside it. The scanner uses a very strong magnetic field, which is why no ferromagnetic metal can go in with the patient.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 24,
+     "img": "Assets/cta-intro/page-24.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Advantages and disadvantages of MRI",
+     "captionAr": "مميزات الـMRI: دقة عالية جدًا، وأحسن طريقة لتصوير الـsoft tissue. وعيوبه: غالي، وبياخد وقت طويل، والـclaustrophobia في الأجهزة المغلقة، وموانع استعمال زي صمامات القلب المعدنية والـfixators المغناطيسية والـclips بتاعة الأوعية المخية.",
+     "captionEn": "The advantages of MRI are excellent resolution and soft tissue imaging. Its disadvantages are cost, long examination time, claustrophobia in closed scanners, and contraindications such as cardiac valve prostheses, non-ferromagnetic metallic internal fixators and intracranial aneurysm clips.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 25,
+     "img": "Assets/cta-intro/page-25.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "MRI of the pelvis — muscle anatomy",
+     "captionAr": "صورة MRI coronal للحوض، وعليها أسامي العضلات: الـiliacus والـpsoas major والـadductor longus والـgracilis، والمسطرة بتاعة القياس على الجنب. السلايد بتورّي إن الـMRI بيوضح الـsoft tissue والعضلات بتفصيل مش موجود في الأشعة العادية.",
+     "captionEn": "A coronal MRI of the pelvis labelled with the muscles: iliacus, psoas major, adductor longus and gracilis, with a scale bar at the side. The slide shows how MRI displays soft tissue and muscle in detail that plain radiography cannot.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 26,
+     "img": "Assets/cta-intro/page-26.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Ultrasound (US)",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 27,
+     "img": "Assets/cta-intro/page-27.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Ultrasound machine",
+     "captionAr": "صورة جهاز سونار: الشاشة والـkeyboard والـprobe. الجهاز بيبعت موجات صوتية عالية التردد وبيستقبلها، ومحتاج مهارة من اللي بيمسك الـprobe.",
+     "captionEn": "A photograph of an ultrasound machine: the monitor, the keyboard and the probe. The machine sends and receives high-frequency sound waves and depends on the skill of the operator holding the probe.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 28,
+     "img": "Assets/cta-intro/page-28.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Advantages and disadvantages of ultrasound",
+     "captionAr": "مميزات السونار: مفيش إشعاع، وبسيط، وسريع، ورخيص، ومريح للمريض خصوصًا اللي عنده claustrophobia أو مش مناسب للـMRI. وعيوبه: محتاج خبرة كبيرة من اللي بيعمل الفحص.",
+     "captionEn": "The advantages of ultrasound are no radiation exposure, simplicity, speed, cost-effectiveness and patient friendliness, especially for claustrophobic patients not fit for MRI. Its disadvantage is that it needs high operator experience.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 29,
+     "img": "Assets/cta-intro/page-29.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Fluid — joint effusion on ultrasound",
+     "captionAr": "صورة سونار لمفصل فيه effusion: السائل بيبان area سودا (anechoic) تحت الجلد، وعليها أرقام بتأشر على الطبقات والـtendon والـbone. السونار من أحسن الحاجات لتشخيص السائل في المفصل لأنه بيفرّق السائل عن الأنسجة الصلبة.",
+     "captionEn": "An ultrasound image of a joint effusion: the fluid appears as a dark anechoic area under the skin, with numbers marking the layers, tendon and bone. Ultrasound is one of the best ways to detect joint fluid because it separates fluid from solid tissue.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 30,
+     "img": "Assets/cta-intro/page-30.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Planes of the body — definitions",
+     "captionAr": "تعريفات المستويات: الـsagittal plane بيمتد على المحور الطويل للجسم ويقسمه يمين وشمال، والـcoronal plane بيعدّي في الجسم ويقسمه لقدام وورا، والـaxial plane بيعدّي من جنب لجنب ويقسم الجسم لفوق وتحت.",
+     "captionEn": "The definitions of the planes: the sagittal plane extends along the long axis of the body and divides it into right and left sides; the coronal plane extends through the body dividing it into anterior and posterior parts; the axial plane extends from side to side dividing the body into superior and inferior portions.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 31,
+     "img": "Assets/cta-intro/page-31.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT axial cuts",
+     "captionAr": "نفس مقاطع الـaxial تاني: العمود الفقري والصدر. التكرار هنا مقصود إن الطالب يثبت المستوى في دماغه: الـaxial هو اللي بنشوف فيه الجسم كأنه متقطع بالعرض.",
+     "captionEn": "The same axial sections again: the spine and the chest. The repetition is deliberate, to fix the plane in mind: the axial view cuts the body across, as if sliced transversely.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 32,
+     "img": "Assets/cta-intro/page-32.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT coronal cuts",
+     "captionAr": "مقاطع coronal تاني: العمود الفقري والصدر من قدام. الفكرة إن الـcoronal هو المستوى اللي بيشبه صورة الأشعة العادية، بس من غير تراكب الأعضاء.",
+     "captionEn": "Coronal sections again: the spine and the chest seen frontally. The point is that the coronal plane resembles a conventional radiograph but without the overlap of structures.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 33,
+     "img": "Assets/cta-intro/page-33.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT sagittal cuts",
+     "captionAr": "مقاطع sagittal تاني: العمود الفقري والصدر من الجنب. المستوى ده بيورّي العلاقات من قدام لورا، ومهم جدًا في العمود الفقري لأنه بيعرض الأجسام الفقرية والقناة في خط واحد.",
+     "captionEn": "Sagittal sections again: the spine and chest in profile. This plane shows relationships from anterior to posterior and is especially useful in the spine because it displays the vertebral bodies and canal in one line.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 34,
+     "img": "Assets/cta-intro/page-34.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Hounsfield unit",
+     "captionAr": "الـHounsfield unit: الكمبيوتر بيعيد بناء الصورة من أرقام، والأرقام دي بتتسجل على مقياس Hounsfield اللي فيه العضم ‎+1000، والمية صفر، والهوا ‎-1000. الأرقام دي هي اللي بتخلي كل نسيج له قيمة ثابتة نقدر نقيس بيها كثافته.",
+     "captionEn": "The Hounsfield unit: the computer reconstructs the image from a series of digital numbers, and these numbers are registered on the Hounsfield scale, on which bone is 1,000, water is 0 and air is -1,000. The numbers give every tissue a fixed value by which its density can be measured.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 35,
+     "img": "Assets/cta-intro/page-35.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Identify air, fat, fluid and bone",
+     "captionAr": "السلايد دي تمرين: حدد الهوا والدهن والسائل والعضم في مقطع الـCT للصدر. الهوا أغمق حاجة (‎-1000)، والدهن غامق بس أقل من الهوا، والسائل في النص، والعضم أفتح حاجة (‎+1000).",
+     "captionEn": "This slide is an exercise: identify air, fat, fluid and bone on the axial chest CT. Air is the darkest (-1,000), fat is dark but less than air, fluid lies in between, and bone is the brightest (1,000).",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 36,
+     "img": "Assets/cta-intro/page-36.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT windowing",
+     "captionAr": "الـCT windowing: تقنية معالجة صورة بتظبط الـbrightness والـcontrast عن طريق تغيير قيم الـgreyscale، عشان تبرز أنسجة معينة زي العضم أو الـsoft tissue. نفس البيانات بتتعرض بأكتر من window، وكل window بيوري حاجة مختلفة.",
+     "captionEn": "CT windowing is an image processing technique that adjusts the brightness and contrast of a CT scan by manipulating its greyscale values to highlight specific tissues or structures, such as bone or soft tissue. The same data is displayed with different windows, and each window shows something different.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 37,
+     "img": "Assets/cta-intro/page-37.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Lung window",
+     "captionAr": "الـlung window: إعداد مخصص للرئة، بيخلي الهوا جوه الرئة يبان غامق والأنسجة الرقيقة تبان، وده اللي بنشوف بيه الـparenchyma والـfissures. من غيره الرئة كلها بتبان سودا ومفيش تفاصيل.",
+     "captionEn": "The lung window is a setting for the lungs that makes the air inside the lung dark and the fine structures visible, which is how the parenchyma and fissures are seen. Without it the lungs appear uniformly black with no detail.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 38,
+     "img": "Assets/cta-intro/page-38.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Mediastinum window",
+     "captionAr": "الـmediastinum window (soft tissue window): بيخلي الـsoft tissue والدهن والسائل يبانوا بدرجات مختلفة، والرئة بتبان سودا. ده الـwindow الأساسي لتقييم القلب والأوعية والـmediastinum.",
+     "captionEn": "The mediastinum, or soft tissue, window shows soft tissue, fat and fluid in different shades while the lungs appear black. It is the standard window for assessing the heart, vessels and mediastinum.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 39,
+     "img": "Assets/cta-intro/page-39.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Bone window",
+     "captionAr": "الـbone window: بيوسّع المدى للعضم فبيبان العضم بكثافته والـcortex والـmedulla، والأنسجة الرخوة بتبان سودا. بنستخدمه في تقييم الكسور وتفاصيل العضم.",
+     "captionEn": "The bone window widens the range for bone so the cortex and medulla are seen at their densities while soft tissues appear black. It is used to assess fractures and bone detail.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 40,
+     "img": "Assets/cta-intro/page-40.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Brain window",
+     "captionAr": "الـbrain window: إعداد مخصص للمخ، بيفرّق بين الـgrey matter والـwhite matter والـCSF، وده اللي بيخلي الـinfarct أو النزيف يبانوا. المدى ضيق حوالين كثافة المخ.",
+     "captionEn": "The brain window is a setting for the brain that separates grey matter, white matter and CSF, which is what makes an infarct or a haemorrhage visible. Its range is narrow around brain density.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 41,
+     "img": "Assets/cta-intro/page-41.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Thank you",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which modality is described as the primary imaging tool, cheap and available?",
+     "opts": [
+      "X-ray",
+      "CT",
+      "MRI",
+      "Ultrasound"
+     ],
+     "a": 0,
+     "ex": "The slide lists primary imaging tool, cheap and available as X-ray advantages.",
+     "tag": "Imaging modalities"
+    },
+    {
+     "q": "The CT attenuation unit is named after:",
+     "opts": [
+      "Hounsfield",
+      "Roentgen",
+      "Bloch",
+      "Purcell"
+     ],
+     "a": 0,
+     "ex": "The Hounsfield unit carries the name of the CT inventor.",
+     "tag": "CT"
+    },
+    {
+     "q": "On the Hounsfield scale, air is:",
+     "opts": [
+      "-1,000",
+      "0",
+      "1,000",
+      "-100"
+     ],
+     "a": 0,
+     "ex": "The slide states air is -1,000 on the Hounsfield scale.",
+     "tag": "CT numbers"
+    },
+    {
+     "q": "Which window is used to assess lung parenchyma?",
+     "opts": [
+      "Lung window",
+      "Bone window",
+      "Brain window",
+      "Mediastinum window"
+     ],
+     "a": 0,
+     "ex": "The lung window displays the parenchyma and fissures.",
+     "tag": "Windowing"
+    },
+    {
+     "q": "A contraindication to MRI listed on the slides is:",
+     "opts": [
+      "Intracranial aneurysm clips",
+      "Healed fracture",
+      "Obesity",
+      "Hypertension"
+     ],
+     "a": 0,
+     "ex": "Aneurysm clips are listed among MRI contraindications.",
+     "tag": "MRI"
+    },
+    {
+     "q": "The plane dividing the body into right and left sides is:",
+     "opts": [
+      "Sagittal",
+      "Coronal",
+      "Axial",
+      "Oblique"
+     ],
+     "a": 0,
+     "ex": "The sagittal plane divides the body into right and left sides.",
+     "tag": "Planes"
+    },
+    {
+     "q": "A lateral radiograph is taken with the beam entering:",
+     "opts": [
+      "From the side",
+      "Anterior to posterior",
+      "Posterior to anterior",
+      "From above"
+     ],
+     "a": 0,
+     "ex": "The lateral view is obtained with the beam passing from side to side.",
+     "tag": "Radiography"
+    },
+    {
+     "q": "The main disadvantage of ultrasound listed is:",
+     "opts": [
+      "It needs high operator experience",
+      "Radiation exposure",
+      "Long time",
+      "High cost"
+     ],
+     "a": 0,
+     "ex": "High operator experience is the disadvantage given for ultrasound.",
+     "tag": "Ultrasound"
+    }
+   ],
+   "partLecture": 1,
+   "part": null,
+   "label": "1",
+   "kickerEn": "Lecture 1",
+   "kickerAr": "المحاضرة 1"
+  },
+  {
    "n": 2,
    "status": "ready",
    "titleAr": "المحاضرة ٢ — تشريح الـ brain المقطعي",
@@ -1713,6 +2335,758 @@ const FINALS ={
    "label": "4",
    "kickerEn": "Lecture 4",
    "kickerAr": "المحاضرة ٤"
+  },
+  {
+   "n": 5,
+   "status": "soon",
+   "titleAr": "تشريح الرئة بالـ CT — الجزء الأول",
+   "titleEn": "CT lung anatomy — part 1",
+   "source": "5.CT Lung Anatomy P 1.pptx",
+   "rangeAr": "٢٣ سلايد",
+   "rangeEn": "23 slides",
+   "summaryAr": "أساسيات قراءة CT الصدر: ليه الأناتومي أول أداة، والـsearch pattern المنظم، والـairways من الـtrachea للـsegmental bronchi، والفرق بين الـpulmonary arteries والـveins، والـlobes والـfissures وقواعد عدد الـairways مقابل عدد الـlobes.",
+   "summaryEn": "The basis of reading a CT chest: why anatomy is the first tool, the systematic search pattern, the airways from trachea to segmental bronchi, the difference between pulmonary arteries and veins, and the lobes and fissures with the rules linking the number of airways to the number of lobes.",
+   "objectivesAr": [
+    "يشرح ليه الأناتومي أساس قراءة الـCT.",
+    "يعدّد خطوات الـsearch pattern بالترتيب.",
+    "يفرّق بين الـpulmonary arteries والـveins على الـCT.",
+    "يسمّي الـlobes والـfissures.",
+    "يطبّق قاعدة عدد الـairways مقابل عدد الـlobes."
+   ],
+   "objectivesEn": [
+    "Explain why anatomy is the basis of CT reading.",
+    "List the steps of the search pattern in order.",
+    "Differentiate pulmonary arteries and veins on CT.",
+    "Name the lobes and fissures.",
+    "Apply the rule linking the number of airways to the number of lobes."
+   ],
+   "slides": [
+    {
+     "n": 1,
+     "img": "Assets/cta-lung1/page-01.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT lung anatomy — part 1",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 2,
+     "img": "Assets/cta-lung1/page-02.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Why anatomy comes first",
+     "captionAr": "الفكرة الأولى في المحاضرة: ما تقدرش تعرف الشاذ (abnormal) غير لما تعرف الطبيعي كويس. الأناتومي هي الـroadmap اللي بتوصف بيها مكان المرض، زي \"nodule في الـright lower lobe\" بدل \"حاجة في الرئة\"، وبتوجه الـdifferential diagnosis، لأن mass في الـanterior mediastinum ليها احتمالات مختلفة عن mass في قمة الرئة. والنهارده بنبني طريقة منظمة نمشي بيها في أي CT chest من الأوعية الكبيرة لحد الـsecondary pulmonary lobule.",
+     "captionEn": "The first idea of the lecture: you cannot recognise the abnormal until you intimately know the normal. Anatomy is the roadmap for describing where disease is, for example a right lower lobe nodule rather than a spot in the lung, and it informs the differential diagnosis, since a mass in the anterior mediastinum has a different differential from one at the lung apex. Today the aim is to build a systematic approach to any CT chest, from the great vessels down to the secondary pulmonary lobule.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 3,
+     "img": "Assets/cta-lung1/page-03.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The systematic search pattern",
+     "captionAr": "الـchecklist اللي بنمشي بيها بالترتيب: الـtrachea والـcentral airways، بعدها الـmediastinum والـgreat vessels، بعدها الـhila (الأوعية والـlymph nodes)، بعدها الرئتين (الـlobes والـfissures والـparenchyma)، بعدها الـpleura والـchest wall، وفي الآخر الـupper abdomen (الكبد والطحال والـadrenals) عشان ما ننساهاش. والقاعدة: استخدم نفس الترتيب كل مرة، لأن ده اللي يمنع إن nodule صغير يفوتك وأنت مشغول بـhiatal hernia كبيرة.",
+     "captionEn": "The checklist, in order: trachea and central airways, then mediastinum and great vessels, then the hila with pulmonary vessels and lymph nodes, then the lungs with lobes, fissures and parenchyma, then pleura and chest wall, and finally the upper abdomen with liver, spleen and adrenals so that it is not missed. The rule is to use the same pattern every time, which is how a small nodule is not missed while attention is taken by a large hiatal hernia.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 4,
+     "img": "Assets/cta-lung1/page-04.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The airways: from trachea to segmental bronchi",
+     "captionAr": "السلايد دي مدخل لقسم الـairways: بنمشي من الـtrachea لحد الـsegmental bronchi. الفكرة إن كل مستوى من مستويات الشجرة الهوائية له شكل مميز على الـCT، ولازم تعرف تقرأه بالترتيب من فوق لتحت.",
+     "captionEn": "This slide opens the airways section: the path runs from the trachea down to the segmental bronchi. Each level of the airway tree has a characteristic appearance on CT and has to be read in order from above downwards.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 5,
+     "img": "Assets/cta-lung1/page-05.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Trachea on axial CT",
+     "captionAr": "صورة axial بتورّي الـtrachea: حلقة هوائية سودا في النص، والـC-shaped cartilaginous rings بتاعتة بتبان في الجدار. الـtrachea هو أول حاجة بنشوفها في الـsearch pattern، وعشان كده بنبدأ بيه.",
+     "captionEn": "An axial image showing the trachea: a black air-filled ring in the midline, with its C-shaped cartilaginous rings in the wall. The trachea is the first structure of the search pattern, which is why the read starts there.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 6,
+     "img": "Assets/cta-lung1/page-06.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Carina and main bronchi",
+     "captionAr": "صورة coronal بتورّي الـcarina: الحرف اللي بيفصل الـright والـleft mainstem bronchi. من هنا الشجرة الهوائية بتتقسم لاتنين، والـCT بيعرض الانقسام ده أوضح في الـcoronal plane.",
+     "captionEn": "A coronal image showing the carina, the ridge separating the right and left mainstem bronchi. Here the airway divides into two, and CT displays this division best in the coronal plane.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 7,
+     "img": "Assets/cta-lung1/page-07.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Key airway structures",
+     "captionAr": "أهم الحاجات في الـairways: الـtrachea بحلقاتها الـC-shaped، والـcarina اللي بتفصل الـmainstem bronchi، والـmainstem bronchi — واليمين أوسع وأقصر وأكتر عمودية من الشمال، وعشان كده الأجسام الغريبة بتروح للناحية اليمين. وبعدها الـlobar والـsegmental bronchi، ولازم تتعلم أسماء الـsegments الكبيرة زي RUL apical وLLL superior.",
+     "captionEn": "The key structures: the trachea with its C-shaped cartilaginous rings, the carina separating the right and left mainstem bronchi, and the mainstem bronchi, where the right is wider, shorter and more vertical than the left, which is why foreign bodies go to the right. Then the lobar and segmental bronchi, whose major segments such as RUL apical and LLL superior have to be learned.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 8,
+     "img": "Assets/cta-lung1/page-08.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Clinical pearl: airway and artery size",
+     "captionAr": "الـclinical pearl: في المستوى الـaxial، الـairway والـpulmonary artery اللي جنبه المفروض يكونوا بنفس الحجم تقريبًا. لو لقيت الـairway متوسع والـartery بتبان صغيرة، فكّر في bronchiectasis — التوسع هنا حقيقي في الـairway مش وهم.",
+     "captionEn": "The clinical pearl: in the axial plane an airway and its accompanying pulmonary artery should be about the same size. If the airway is dilated and the artery looks small, think bronchiectasis; the dilatation is real and in the airway.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 9,
+     "img": "Assets/cta-lung1/page-09.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The vasculature: arteries versus veins",
+     "captionAr": "السلايد دي بتفرّق بين الـpulmonary arteries والـpulmonary veins: الـarteries بتبان زرقا في الـdiagram لأنها شايلة دم غير مؤكسج، والـveins حمرا لأنها شايلة دم مؤكسج. الاتنين بيمشوا في الرئة بس باتجاهات وقواعد مختلفة، ولازم تفرق بينهم على الـCT.",
+     "captionEn": "This slide separates pulmonary arteries from pulmonary veins: arteries are shown in blue because they carry deoxygenated blood, veins in red because they carry oxygenated blood. Both run through the lung but with different courses and rules, and they must be told apart on CT.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 10,
+     "img": "Assets/cta-lung1/page-10.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Pulmonary arteries",
+     "captionAr": "الـpulmonary arteries في الـdiagram بالأزرق، وبتبدأ من الـright ventricle وتتفرع مع الـbronchi. القاعدة اللي بتميزها: الـarteries بتمشي جنب الـbronchi وتتفرع معاهم، فلو لقيت وعاء جنب bronchus بنفس المستوى فهو artery.",
+     "captionEn": "The pulmonary arteries are shown in blue; they arise from the right ventricle and branch alongside the bronchi. The rule that identifies them is that arteries follow the bronchi and branch with them, so a vessel running beside a bronchus at the same level is an artery.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 11,
+     "img": "Assets/cta-lung1/page-11.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Pulmonary veins",
+     "captionAr": "الـpulmonary veins في الـdiagram بالأحمر: أربع أوردة بتصرف الدم المؤكسج للـleft atrium. القاعدة: الـveins بتمشي في الـsepta بين الـsegments ومش بتتبع الـbronchi، وده اللي بيفرقها عن الـarteries.",
+     "captionEn": "The pulmonary veins are shown in red: four veins draining oxygenated blood to the left atrium. The rule is that veins run in the septa between segments and do not follow the bronchi, which separates them from the arteries.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 12,
+     "img": "Assets/cta-lung1/page-12.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Pulmonary trunk and its branches",
+     "captionAr": "الـpulmonary trunk بيتقسم لاتنين: الـright والـleft main pulmonary arteries، وبعدها الـlobar branches، وبعدها الـsegmental والـsubsegmental branches. الشجرة دي بتمشي بالتوازي مع الشجرة الهوائية، وده اللي بيسهل تتبعها على الـCT.",
+     "captionEn": "The pulmonary trunk divides into two, the right and left main pulmonary arteries, then the lobar branches, then the segmental and subsegmental branches. This tree runs in parallel with the airway tree, which makes it easy to follow on CT.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 13,
+     "img": "Assets/cta-lung1/page-13.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Four pulmonary veins",
+     "captionAr": "أربع أوردة رئوية: right superior وright inferior وleft superior وleft inferior، كلهم بيصبوا في الـleft atrium. العدد ده مهم: أربعة مش اتنين، وده اللي بيميز الـpulmonary veins عن باقي الأوعية في الـmediastinum.",
+     "captionEn": "Four pulmonary veins: right superior, right inferior, left superior and left inferior, all draining into the left atrium. The number matters: four, not two, which distinguishes the pulmonary veins from the other mediastinal vessels.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 14,
+     "img": "Assets/cta-lung1/page-14.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Pulmonary arteries — details",
+     "captionAr": "تفاصيل الـpulmonary arteries: شايلة دم غير مؤكسج، والمسار: pulmonary trunk ← right وleft main pulmonary arteries ← lobar branches ← segmental وsubsegmental branches. والقاعدة الأهم: الـarteries بتمشي مع الـbronchi وبتتفرع معاهم في نفس الوقت.",
+     "captionEn": "The details of the pulmonary arteries: they carry deoxygenated blood, and the course runs pulmonary trunk to right and left main pulmonary arteries, to lobar branches, to segmental and subsegmental branches. The key rule is that the arteries follow the bronchi and branch together with them.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 15,
+     "img": "Assets/cta-lung1/page-15.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Pulmonary veins — details",
+     "captionAr": "تفاصيل الـpulmonary veins: شايلة دم مؤكسج، وأربع أوردة (right superior وinferior، left superior وinferior)، وبتمشي بين الـsegments ناحية الـleft atrium. يعني عكس الـarteries: مش بتتبع الـbronchi، وده الفرق الأساسي على الـCT.",
+     "captionEn": "The details of the pulmonary veins: they carry oxygenated blood, there are four of them, right superior and inferior and left superior and inferior, and they run between the segments towards the left atrium. Unlike the arteries they do not follow the bronchi, and that is the main difference on CT.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 16,
+     "img": "Assets/cta-lung1/page-16.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Lobes and fissures",
+     "captionAr": "السلايد دي مدخل لقسم الـlobes والـfissures: الرئة مقسمة لـlobes بـfissures، والـfissures دي هي اللي بتحدد على الـCT أنت في أنهي lobe. من غير ما تعرف الـfissures مش هتقدر تقول الـlesion في أنهي lobe.",
+     "captionEn": "This slide opens the lobes and fissures section: the lung is divided into lobes by fissures, and the fissures are what tell you on CT which lobe you are in. Without knowing the fissures you cannot say which lobe a lesion lies in.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 17,
+     "img": "Assets/cta-lung1/page-17.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Lobes and fissures — diagram",
+     "captionAr": "الـdiagram بيورّي الرئتين والـlobes: اليمين فيه upper وmiddle وlower، والشمال فيه upper وlower بس، والـlingula هي المكافئ الأيسر للـmiddle lobe. والـfissures مكتوبة على الرسم: oblique fissure وhorizontal fissure على اليمين، وoblique fissure على الشمال، والـcardiac notch في الرئة الشمال.",
+     "captionEn": "The diagram shows both lungs and their lobes: on the right upper, middle and lower; on the left only upper and lower, with the lingula as the left equivalent of the middle lobe. The fissures are labelled: oblique and horizontal on the right, oblique on the left, with the cardiac notch on the left lung.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 18,
+     "img": "Assets/cta-lung1/page-18.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Fissures on CT",
+     "captionAr": "صور CT بتورّي الـfissures: (a) مقطع axial و(b) مقطع coronal، والأسهم بتأشر على الـmajor (oblique) fissure والـminor (horizontal) fissure. الـfissures بتبان كخطوط رقيقة، وهي اللي بتفصل الـlobes على الصورة.",
+     "captionEn": "CT images showing the fissures: (a) axial and (b) coronal, with arrows pointing to the major oblique fissure and the minor horizontal fissure. The fissures appear as thin lines and they are what separates the lobes on the image.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 19,
+     "img": "Assets/cta-lung1/page-19.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "One airway, one lobe",
+     "captionAr": "قاعدة عملية: عند مستوى فيه airway واحد (الـtrachea) بيبقى فيه lobe واحد (الـupper lobe). يعني عدد الـairways في المقطع بيدلك على عدد الـlobes اللي أنت واقف عندها، وده أسرع طريقة تحدد بيها مستواك على الـCT.",
+     "captionEn": "A practical rule: at a level where there is one airway, the trachea, there is one lobe, the upper lobe. The number of airways in the slice tells you how many lobes you are at, which is the quickest way to know your level on the CT.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 20,
+     "img": "Assets/cta-lung1/page-20.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Two airways, two lobes",
+     "captionAr": "قاعدة تانية: عند مستوى فيه اتنين airway (اتنين bronchi) بيبقى فيه lobeين (upper وlower). القاعدة دي بتخليك تعرف مستواك بسرعة من عدد الـairways اللي شايفها في المقطع.",
+     "captionEn": "The next rule: at a level with two airways, two bronchi, there are two lobes, upper and lower. This lets you recognise your level quickly from the number of airways in the slice.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 21,
+     "img": "Assets/cta-lung1/page-21.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Heart level: middle lobe and lingula",
+     "captionAr": "عند مستوى القلب بيبان الـmiddle lobe على اليمين والـlingula على الشمال، وجنبهم صورة lateral radiograph بتورّي نفس المستوى. يعني لما تنزل لمستوى القلب، الـlobes اللي بتشوفها هي الـmiddle والـlingula، وده اللي بيكمل الصورة عندك.",
+     "captionEn": "At the level of the heart the middle lobe appears on the right and the lingula on the left, with a lateral radiograph beside it showing the same level. So when you descend to the heart, the lobes in view are the middle lobe and the lingula.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 22,
+     "img": "Assets/cta-lung1/page-22.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Lobes and fissures — summary",
+     "captionAr": "الملخص: الرئة اليمين ٣ lobes (upper وmiddle وlower)، والشمال ٢ lobes (upper وlower). والـfissures: الـmajor (oblique) fissure بتفصل الـupper/middle عن الـlower وكتير بتكون incomplete، والـminor (horizontal) fissure على اليمين بس وبتفصل الـRUL عن الـRML.",
+     "captionEn": "The summary: the right lung has three lobes, upper, middle and lower, and the left has two, upper and lower. The fissures: the major oblique fissure separates upper and middle from lower and is often incomplete, and the minor horizontal fissure is on the right only and separates the RUL from the RML.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 23,
+     "img": "Assets/cta-lung1/page-23.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Thank you",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Which structure is checked first in the search pattern?",
+     "opts": [
+      "Trachea and central airways",
+      "Upper abdomen",
+      "Pleura",
+      "Hila"
+     ],
+     "a": 0,
+     "ex": "The pattern begins with the trachea and central airways.",
+     "tag": "Search pattern"
+    },
+    {
+     "q": "The carina is the ridge separating the:",
+     "opts": [
+      "Right and left mainstem bronchi",
+      "Upper and lower lobes",
+      "Two pulmonary veins",
+      "Trachea from the larynx"
+     ],
+     "a": 0,
+     "ex": "The carina separates the two mainstem bronchi.",
+     "tag": "Airways"
+    },
+    {
+     "q": "Foreign bodies go to the right main bronchus because it is:",
+     "opts": [
+      "Wider, shorter and more vertical",
+      "Narrower and longer",
+      "More horizontal",
+      "Non-cartilaginous"
+     ],
+     "a": 0,
+     "ex": "The right main bronchus is wider, shorter and more vertical.",
+     "tag": "Airways"
+    },
+    {
+     "q": "Pulmonary arteries are identified on CT because they:",
+     "opts": [
+      "Follow the bronchi",
+      "Run in the septa",
+      "Drain to the left atrium",
+      "Cross between segments"
+     ],
+     "a": 0,
+     "ex": "Arteries follow the bronchi and branch with them.",
+     "tag": "Vasculature"
+    },
+    {
+     "q": "The number of pulmonary veins is:",
+     "opts": [
+      "Four",
+      "Two",
+      "Three",
+      "Six"
+     ],
+     "a": 0,
+     "ex": "There are four pulmonary veins, two right and two left.",
+     "tag": "Vasculature"
+    },
+    {
+     "q": "The minor (horizontal) fissure is found:",
+     "opts": [
+      "On the right side only",
+      "On the left side only",
+      "On both sides",
+      "In the lower lobe only"
+     ],
+     "a": 0,
+     "ex": "The horizontal fissure separates the RUL from the RML, right side only.",
+     "tag": "Lobes"
+    },
+    {
+     "q": "At heart level the lobe seen on the left is the:",
+     "opts": [
+      "Lingula",
+      "Middle lobe",
+      "Lower lobe",
+      "Apical segment"
+     ],
+     "a": 0,
+     "ex": "The middle lobe is right and the lingula left at heart level.",
+     "tag": "Lobes"
+    },
+    {
+     "q": "A dilated airway with a small accompanying artery suggests:",
+     "opts": [
+      "Bronchiectasis",
+      "Pulmonary embolism",
+      "Pneumothorax",
+      "Pleural effusion"
+     ],
+     "a": 0,
+     "ex": "That combination is the clinical pearl for bronchiectasis.",
+     "tag": "Airways"
+    }
+   ],
+   "partLecture": 5,
+   "part": null,
+   "label": "5",
+   "kickerEn": "Lecture 5",
+   "kickerAr": "المحاضرة 5"
+  },
+  {
+   "n": 6,
+   "status": "soon",
+   "titleAr": "تشريح الرئة بالـ CT — الجزء الثاني",
+   "titleEn": "CT lung anatomy — part 2",
+   "source": "6.CT Lung Anatomy P 2 .pdf",
+   "rangeAr": "١٨ سلايد",
+   "rangeEn": "18 slides",
+   "summaryAr": "الـsegments (١٠ يمين و٨ شمال)، والـmediastinum بـ٤ compartments ومحتويات كل واحد، والـhilum وقاعدة V-A-B، والـsecondary pulmonary lobule ومكوناته، والـHRCT، والـupper abdomen اللي ما ينفعش تفوته.",
+   "summaryEn": "The segments, ten on the right and eight on the left; the mediastinum in four compartments with their contents; the hilum and the V-A-B rule; the secondary pulmonary lobule and its components; HRCT; and the upper abdomen that must not be missed.",
+   "objectivesAr": [
+    "يعدّد segments كل lobe على اليمين والشمال.",
+    "يوزّع محتويات الـmediastinum على ٤ compartments.",
+    "يطبّق قاعدة V-A-B في الـhilum.",
+    "يشرح مكونات الـsecondary pulmonary lobule.",
+    "يشرح ليه الـupper abdomen جزء من القراءة."
+   ],
+   "objectivesEn": [
+    "List the segments of each lobe on both sides.",
+    "Distribute the mediastinal contents over four compartments.",
+    "Apply the V-A-B rule at the hilum.",
+    "Explain the components of the secondary pulmonary lobule.",
+    "Explain why the upper abdomen is part of the read."
+   ],
+   "slides": [
+    {
+     "n": 1,
+     "img": "Assets/cta-lung2/page-01.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT lung anatomy — part 2",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 2,
+     "img": "Assets/cta-lung2/page-02.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Lung segments — diagram",
+     "captionAr": "الـdiagram بيورّي شجرة الـsegments: (A) الشجرة من الـtrachea للـsegmental bronchi، وكل segment بلون، و(B) نفس الـsegments مرسومة على الرئة من anterior وposterior وlateral وmedial. الـupper lobe فيه apical وposterior وanterior، والـmiddle lobe فيه lateral وmedial، والـlower lobe فيه superior وmedial basal وanterior basal وlateral basal وposterior basal.",
+     "captionEn": "The diagram shows the segmental tree: (A) the tree from the trachea to the segmental bronchi with each segment coloured, and (B) the same segments painted on the lung in anterior, posterior, lateral and medial views. The upper lobe has apical, posterior and anterior segments, the middle lobe lateral and medial, and the lower lobe superior, medial basal, anterior basal, lateral basal and posterior basal.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 3,
+     "img": "Assets/cta-lung2/page-03.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Right lung ten segments, left lung eight",
+     "captionAr": "الرئة اليمين ١٠ segments: الـRUL ٣ (apical وposterior وanterior)، والـRML ٢ (lateral وmedial)، والـRLL ٥ (superior وmedial basal وanterior basal وlateral basal وposterior basal). والرئة الشمال ٨ segments: الـLUL ٤ — الـapical والـposterior بيتحدوا كتير ويعملوا apicoposterior، والـanterior، والـlingula فيها superior وinferior زي الـRML — والـLLL عادة ٤ (superior وanterior وlateral basal وposterior basal) ومن غير medial segment.",
+     "captionEn": "The right lung has ten segments: the RUL three, apical, posterior and anterior; the RML two, lateral and medial; the RLL five, superior, medial basal, anterior basal, lateral basal and posterior basal. The left lung has eight: the LUL four, where the apical and posterior often fuse to form the apicoposterior segment, plus the anterior, and the lingula with a superior and inferior segment analogous to the RML; and the LLL usually four, superior, anterior, lateral basal and posterior basal, with no medial segment.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 4,
+     "img": "Assets/cta-lung2/page-04.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The mediastinum: a compartmental approach",
+     "captionAr": "السلايد دي مدخل لقسم الـmediastinum: بدل ما تحفظ كل حاجة جواه، بتقسّمه compartments وكل compartment له محتوياته. التقسيم ده هو اللي بيخليك تقرأ الـmediastinum بسرعة وتعرف الـmass جاية من أنهي مجموعة.",
+     "captionEn": "This slide opens the mediastinum section: instead of memorising everything inside it, you divide it into compartments, each with its own contents. The division is what lets you read the mediastinum quickly and know which group a mass belongs to.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 5,
+     "img": "Assets/cta-lung2/page-05.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Mediastinal compartments — diagram",
+     "captionAr": "الـdiagram بيورّي التقسيم من الجنب: anterior mediastinum قدام (فيه الـsternum)، وmiddle mediastinum في النص (فيه الـaorta والقلب)، وposterior mediastinum ورا (فيه الـspine). التقسيم ده هو اللي بيحدد الـdifferential لما تلاقي mass.",
+     "captionEn": "The diagram shows the division from the side: the anterior mediastinum in front with the sternum, the middle mediastinum in the centre with the aorta and heart, and the posterior mediastinum behind with the spine. This division is what defines the differential when a mass is found.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 6,
+     "img": "Assets/cta-lung2/page-06.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Sagittal chest CT anatomy",
+     "captionAr": "صورة sagittal CT للصدر مع الـlabels: القلب والرئة والعمود الفقري، ومنظر من الجنب بيورّي علاقات الـmediastinum ببعضه. الصورة دي بتثبت إن التقسيم لـcompartments مش نظري — أنت شايفه على المقطع.",
+     "captionEn": "A sagittal CT image of the chest with labels showing the heart, lung and spine, a side view that displays the relations within the mediastinum. The image shows that the compartmental division is not theoretical; it is visible on the slice.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 7,
+     "img": "Assets/cta-lung2/page-07.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The four-compartment model",
+     "captionAr": "الموديل المبسّط ٤ compartments: الـsuperior mediastinum فيه الـaortic arch وفروعه (brachiocephalic وleft common carotid وleft subclavian) والـbrachiocephalic veins اللي بتنتهي في الـSVC؛ والـanterior mediastinum فيه الـthymus والـlymph nodes والدهن؛ والـmiddle mediastinum فيه القلب والـpericardium والـgreat vessels؛ والـposterior mediastinum فيه الـdescending aorta والـesophagus والـazygos/hemiazygos veins والأعصاب والـlymph nodes.",
+     "captionEn": "The simplified four-compartment model: the superior mediastinum contains the aortic arch and its branches, the brachiocephalic, left common carotid and left subclavian, and the two brachiocephalic veins ending in the SVC; the anterior mediastinum contains the thymus, lymph nodes and fat; the middle mediastinum contains the heart, pericardium and great vessels; the posterior mediastinum contains the descending aorta, oesophagus, azygos and hemiazygos veins, nerves and lymph nodes.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 8,
+     "img": "Assets/cta-lung2/page-08.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Clinical pearl: localise the mass",
+     "captionAr": "الـclinical pearl: لما تلاقي mass، أول حاجة حددها لـcompartment. الخطوة دي لوحدها بتقلل الـdifferential من حوالي ٥٠ احتمال لحوالي ٥، لأن كل compartment له أورامه المعروفة.",
+     "captionEn": "The clinical pearl: when you see a mass, first localise it to a compartment. That single step narrows the differential from about fifty possibilities to about five, because each compartment has its own known tumours.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 9,
+     "img": "Assets/cta-lung2/page-09.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The hilum: don't get lost",
+     "captionAr": "الـhilum هو المدخل اللي الأوعية والـbronchi بيخرجوا منه للرئة، ومحدد باللون الأخضر على الرسم. الفكرة إن الـhilum منطقة مزدحمة، ولازم تعرف ترتيب محتوياته عشان ما تتوهش فيه.",
+     "captionEn": "The hilum is the entry through which the vessels and bronchi leave for the lung, highlighted in green on the drawing. The point is that the hilum is a crowded region, and its contents have a fixed order that must be known so as not to get lost.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 10,
+     "img": "Assets/cta-lung2/page-10.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Hilum order: vein, artery, bronchus",
+     "captionAr": "الترتيب في الـhilum من قدام لورا: vein ثم artery ثم bronchus، وباختصار V-A-B. الترتيب ده هو اللي بيمنعك من إنك تخلط بين الأوعية والـbronchus في المقطع الـaxial.",
+     "captionEn": "The order in the hilum from anterior to posterior is vein, then artery, then bronchus, V-A-B for short. That order keeps you from confusing the vessels with the bronchus on an axial slice.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 11,
+     "img": "Assets/cta-lung2/page-11.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Identify the hilum",
+     "captionAr": "مقطع axial وعليه أسامي الأوعية: الـSVC والـascending aorta والـdescending aorta والـpulmonary trunk، وجنبهم الـbronchi. التمرين إنك تحدد كل وعاء بمكانه بالنسبة للـbronchus، وده اللي بيثبتلك قاعدة V-A-B عمليًا.",
+     "captionEn": "An axial slice labelled with the vessels: SVC, ascending aorta, descending aorta and pulmonary trunk, with the bronchi beside them. The exercise is to place each vessel relative to the bronchus, which proves the V-A-B rule in practice.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 12,
+     "img": "Assets/cta-lung2/page-12.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The lung parenchyma: secondary pulmonary lobule",
+     "captionAr": "السلايد دي مدخل للـparenchyma: الوحدة الأساسية هي الـsecondary pulmonary lobule. فهمها هو اللي بيخليك تقرأ الـHRCT وتعرف المرض في الـcore ولا في الـperiphery.",
+     "captionEn": "This slide opens the parenchyma section: the basic unit is the secondary pulmonary lobule. Understanding it is what lets you read HRCT and decide whether disease is in the core or the periphery.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 13,
+     "img": "Assets/cta-lung2/page-13.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Secondary lobule on CT",
+     "captionAr": "صور axial للرئة: (a) صورة عادية و(b) نفس الصورة وعليها الـlobule محدد باللون الأصفر. الـlobule بتبان كوحدة صغيرة محاطة بـsepta، وده اللي بيخليك تحدد إذا المرض centrilobular ولا perilymphatic.",
+     "captionEn": "Axial lung images: (a) a plain slice and (b) the same slice with the lobule outlined in yellow. The lobule appears as a small unit bounded by septa, which lets you decide whether disease is centrilobular or perilymphatic.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 14,
+     "img": "Assets/cta-lung2/page-14.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Normal secondary pulmonary lobule",
+     "captionAr": "الرسم بيورّي تركيب الـlobule: الـcentrilobular artery والـbronchiole في النص، والـlymphatics والـsepta على المحيط، وجنبه صورة CT بتورّي نفس الشكل. القاعدة: المرض اللي في النص centrilobular، واللي على المحيط perilymphatic أو septal.",
+     "captionEn": "The drawing shows the structure of the lobule: the centrilobular artery and bronchiole in the centre, the lymphatics and septa at the periphery, with a CT image beside it showing the same pattern. The rule: disease in the centre is centrilobular, disease at the periphery is perilymphatic or septal.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 15,
+     "img": "Assets/cta-lung2/page-15.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "High resolution CT",
+     "captionAr": "الـHRCT: تعريفه إنه تصوير بيورّي أصغر وحدة في الرئة اللي محاطة بـconnective tissue septa، ومكوناته: الـcentrilobular artery والـbronchiole في النص، والـlymphatics والـsepta على المحيط. والفرق بين lobular core disease والـseptal/peripheral disease هو مفتاح تفسير الـHRCT.",
+     "captionEn": "HRCT shows the smallest unit of the lung surrounded by connective tissue septa. Its components are the centrilobular artery and bronchiole at the centre, and the lymphatics and septa at the periphery. The distinction between lobular core disease and septal or peripheral disease is the key to HRCT interpretation.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 16,
+     "img": "Assets/cta-lung2/page-16.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Upper abdomen: liver, spleen and adrenals",
+     "captionAr": "في آخر أي CT chest لازم تبص على الـupper abdomen: الكبد والطحال والـadrenals. السلايد بتحذّر Don't miss، لأن الـadrenals على وشك إنها تفوت، وفيها metastases أو adenomas كتير بتتكشف بالصدفة.",
+     "captionEn": "At the end of every CT chest the upper abdomen must be checked: liver, spleen and adrenals. The slide warns not to miss them, because the adrenals are easy to overlook and metastases or adenomas are often found there incidentally.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 17,
+     "img": "Assets/cta-lung2/page-17.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Summary and homework",
+     "captionAr": "الملخص: الأناتومي هي لغة الأشعة، والطريقة المنظمة هي اللي بتمنع الأخطاء. والواجب: بص على CT طبيعي واحد الأسبوع ده (حالة CT chest طبيعية من Radiopedia)، واستخدم anatomy atlas.",
+     "captionEn": "The summary: anatomy is the language of radiology, and a systematic approach prevents errors. The homework is to look at one normal CT this week, a normal CT chest case from Radiopedia, and to use an anatomy atlas.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 18,
+     "img": "Assets/cta-lung2/page-18.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Thank you",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The right lower lobe contains how many segments?",
+     "opts": [
+      "Five",
+      "Three",
+      "Two",
+      "Four"
+     ],
+     "a": 0,
+     "ex": "The RLL has five segments.",
+     "tag": "Segments"
+    },
+    {
+     "q": "The thymus lies in which compartment?",
+     "opts": [
+      "Anterior mediastinum",
+      "Superior mediastinum",
+      "Middle mediastinum",
+      "Posterior mediastinum"
+     ],
+     "a": 0,
+     "ex": "The anterior mediastinum contains thymus, nodes and fat.",
+     "tag": "Mediastinum"
+    },
+    {
+     "q": "Localising a mass to a compartment narrows the differential to about:",
+     "opts": [
+      "Five possibilities",
+      "Fifty",
+      "Ten",
+      "Two"
+     ],
+     "a": 0,
+     "ex": "From about fifty to about five possibilities.",
+     "tag": "Mediastinum"
+    },
+    {
+     "q": "From anterior to posterior, the hilum order is:",
+     "opts": [
+      "Vein, artery, bronchus",
+      "Bronchus, artery, vein",
+      "Artery, vein, bronchus",
+      "Vein, bronchus, artery"
+     ],
+     "a": 0,
+     "ex": "The V-A-B rule: vein, artery, bronchus.",
+     "tag": "Hilum"
+    },
+    {
+     "q": "The centre of the secondary pulmonary lobule contains:",
+     "opts": [
+      "Centrilobular artery and bronchiole",
+      "Lymphatics and septa",
+      "Pleura",
+      "Pulmonary vein"
+     ],
+     "a": 0,
+     "ex": "Artery and bronchiole are central, lymphatics and septa peripheral.",
+     "tag": "Parenchyma"
+    },
+    {
+     "q": "The key to HRCT interpretation is distinguishing:",
+     "opts": [
+      "Lobular core from septal/peripheral disease",
+      "Arteries from veins",
+      "Lobes from segments",
+      "Bone from soft tissue"
+     ],
+     "a": 0,
+     "ex": "The slide states this distinction is the key to HRCT.",
+     "tag": "HRCT"
+    },
+    {
+     "q": "Which upper abdominal organs must not be missed on a chest CT?",
+     "opts": [
+      "Liver, spleen and adrenals",
+      "Kidneys and bladder",
+      "Pancreas and bowel",
+      "Stomach only"
+     ],
+     "a": 0,
+     "ex": "The slide warns not to miss liver, spleen and adrenals.",
+     "tag": "Search pattern"
+    },
+    {
+     "q": "The left lung has how many segments?",
+     "opts": [
+      "Eight",
+      "Ten",
+      "Six",
+      "Twelve"
+     ],
+     "a": 0,
+     "ex": "The left lung has eight segments.",
+     "tag": "Segments"
+    }
+   ],
+   "partLecture": 6,
+   "part": null,
+   "label": "6",
+   "kickerEn": "Lecture 6",
+   "kickerAr": "المحاضرة 6"
   }
  ]
 };
