@@ -45,14 +45,14 @@ const FINALS ={
     {
      "n": 2,
      "img": "Assets/ctt-L1/page-02.jpg",
-     "audioAr": "Finals/lecture-01/audio/slide-02.mp3",
-     "audioEn": "Finals/lecture-01/audio/slide-02-en.mp3",
+     "audioAr": "",
+     "audioEn": "",
      "titleEn": "CT imaging — course map",
-     "captionAr": "السلايد دي خريطة المحاضرة: المادة بتغطي أربع حاجات كبيرة — basic principles (أساسيات التصوير)، CT scanner system (مكونات الجهاز)، concepts and protocols (المفاهيم والبروتوكولات)، وpost processing (المعالجة بعد الفحص). الدكتور قالت إن كل محاضرة في المادة بتتكلم عن نفس الأربع نقط دول لجزء معين من الجسم.",
-     "captionEn": "This slide is the map of the lecture: CT imaging covers four main parts, the basic principles, the CT scanner system, the concepts and protocols, and post processing. The doctor said every lecture in this course takes the same four headings and applies them to one body region.",
+     "captionAr": "",
+     "captionEn": "",
      "durAr": 25.2,
      "durEn": 15.8,
-     "titleOnly": false
+     "titleOnly": true
     },
     {
      "n": 3,

@@ -44,14 +44,14 @@ const FINALS ={
     {
      "n": 2,
      "img": "Assets/cta-intro/page-02.jpg",
-     "audioAr": "Finals/lecture-01/audio/slide-02.mp3",
-     "audioEn": "Finals/lecture-01/audio/slide-02-en.mp3",
+     "audioAr": "",
+     "audioEn": "",
      "titleEn": "Course map — fourteen weeks",
-     "captionAr": "السلايد دي خريطة الكورس كله على ١٤ أسبوع: الأسبوع ١ مقدمة، ٢ و٣ صدر، ٤ و٥ مخ، ٦ بارانازال وorbits، ٧ ميد تيرم، ٨ بطن، ٩ حوض، ١٠ عمود فقري، ١١ petrous، ١٢ رقبة، و١٣ و١٤ مراجعة. يعني الكورس ماشي من الرأس للأسفل، والميد تيرم في نص الطريق بالظبط.",
-     "captionEn": "This slide is the map of the whole course over fourteen weeks: week 1 introduction, weeks 2 and 3 chest, weeks 4 and 5 brain, week 6 paranasal and orbits, week 7 the mid term, week 8 abdomen, week 9 pelvis, week 10 spine, week 11 petrous, week 12 neck, and weeks 13 and 14 revision. The course runs from the head downwards, with the mid term halfway.",
+     "captionAr": "",
+     "captionEn": "",
      "durAr": 25.6,
      "durEn": 28.2,
-     "titleOnly": false
+     "titleOnly": true
     },
     {
      "n": 3,
@@ -3126,14 +3126,14 @@ const FINALS ={
     {
      "n": 2,
      "img": "Assets/cta-abd1/page-02.jpg",
-     "audioAr": "Finals/lecture-07/audio/slide-02.mp3",
-     "audioEn": "Finals/lecture-07/audio/slide-02-en.mp3",
+     "audioAr": "",
+     "audioEn": "",
      "titleEn": "Learning objectives",
-     "captionAr": "أهداف المحاضرة: إنك تعرف كل الـmajor organs والـvessels والـbony structures على الـaxial والـcoronal والـsagittal، وتطبّق طريقة مراجعة systematic لأي CT، وتشرح فايدة كل contrast phase وتختار المناسب.",
-     "captionEn": "The objectives: identify the major organs, vessels and bony structures on axial, coronal and sagittal images; apply a systematic approach to reviewing any CT; and explain the purpose of each contrast phase and choose the right one.",
+     "captionAr": "",
+     "captionEn": "",
      "durAr": 0,
      "durEn": 0,
-     "titleOnly": false
+     "titleOnly": true
     },
     {
      "n": 3,
@@ -5318,14 +5318,14 @@ const FINALS ={
     {
      "n": 2,
      "img": "Assets/cta-spine/page-02.jpg",
-     "audioAr": "Finals/lecture-11/audio/slide-02.mp3",
-     "audioEn": "Finals/lecture-11/audio/slide-02-en.mp3",
+     "audioAr": "",
+     "audioEn": "",
      "titleEn": "Lecture objectives",
-     "captionAr": "السلايد دي بتقول هنخرج بإيه من المحاضرة: إننا نعرف الـkey bony structures بتاعة الـcervical والـthoracic والـlumbar spine على الـCT، ونفرّق بين الـtypical vertebrae والـunique vertebrae اللي هي C1 وC2 وC7 والـsacrum. يعني المحاضرة كلها ماشية بالترتيب ده: كل region لوحده، وبعدها الأربعة اللي شكلهم مختلف.",
-     "captionEn": "The slide lists what you should be able to do by the end: identify the key bony structures of the cervical, thoracic and lumbar spine on CT, and differentiate typical vertebrae from the unique ones, C1, C2, C7 and the sacrum. The lecture follows that order, one region at a time, then the four vertebrae that break the pattern.",
+     "captionAr": "",
+     "captionEn": "",
      "durAr": 0,
      "durEn": 0,
-     "titleOnly": false
+     "titleOnly": true
     },
     {
      "n": 3,

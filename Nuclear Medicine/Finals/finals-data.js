@@ -45,14 +45,14 @@ const FINALS ={
     {
      "n": 2,
      "img": "Assets/nm-L1/page-02.jpg",
-     "audioAr": "Finals/lecture-01/audio/slide-02.mp3",
-     "audioEn": "Finals/lecture-01/audio/slide-02-en.mp3",
+     "audioAr": "",
+     "audioEn": "",
      "titleEn": "Learning objectives",
-     "captionAr": "أهداف المحاضرة: إن الفني يقدر يشرح مبدأ الـbone scintigraphy، ويوصف الـradiopharmaceuticals المستخدمة في تصوير العظم، ويجهّز ويحقن الـradiopharmaceutical بأمان، ويعمل التلات phases بتاعة الفحص، ويفهم تحضير المريض وبروتوكولات التصوير، ويتعرّف على التوزيع الطبيعي في الهيكل العظمي.",
-     "captionEn": "The learning objectives: by the end of the lecture the technologist should be able to explain the principle of bone scintigraphy, describe the radiopharmaceuticals used for bone imaging, prepare and administer the radiopharmaceutical safely, perform the three phases of bone scintigraphy, understand patient preparation and imaging protocols, and recognise the normal skeletal distribution.",
+     "captionAr": "",
+     "captionEn": "",
      "durAr": 21.0,
      "durEn": 22.6,
-     "titleOnly": false
+     "titleOnly": true
     },
     {
      "n": 3,
@@ -475,14 +475,14 @@ const FINALS ={
     {
      "n": 2,
      "img": "Assets/nm-L2/page-02.jpg",
-     "audioAr": "Finals/lecture-02/audio/slide-02.mp3",
-     "audioEn": "Finals/lecture-02/audio/slide-02-en.mp3",
+     "audioAr": "",
+     "audioEn": "",
      "titleEn": "Learning objectives",
-     "captionAr": "نفس أهداف المحاضرة الأولى: مبدأ الـbone scintigraphy، والـradiopharmaceuticals، والتحضير والحقن الآمن، والتلات phases، وتحضير المريض وبروتوكولات التصوير، والتوزيع الطبيعي في الهيكل العظمي. والمحاضرة دي بتركّز على التحضير والـprotocol والشكل الطبيعي والـindications.",
-     "captionEn": "The same objectives as the first lecture: the principle of bone scintigraphy, the radiopharmaceuticals, safe preparation and administration, the three phases, patient preparation and imaging protocols, and normal skeletal distribution. This lecture concentrates on preparation, protocol, normal appearances and indications.",
+     "captionAr": "",
+     "captionEn": "",
      "durAr": 18.4,
      "durEn": 20.6,
-     "titleOnly": false
+     "titleOnly": true
     },
     {
      "n": 3,
@@ -917,14 +917,14 @@ const FINALS ={
     {
      "n": 2,
      "img": "Assets/nm-L3/page-02.jpg",
-     "audioAr": "Finals/lecture-03/audio/slide-02.mp3",
-     "audioEn": "Finals/lecture-03/audio/slide-02-en.mp3",
+     "audioAr": "",
+     "audioEn": "",
      "titleEn": "Learning objectives",
-     "captionAr": "أهداف المحاضرة: شرح الأساس الفسيولوجي لالتقاط الـradionuclide في الغدة الدرقية، ووصف الخواص الفيزيائية والبيولوجية لـ99mTc-pertechnetate و123I-sodium iodide و131I-sodium iodide، والتفريق بين الـthyroid trapping والـiodine organification، وتحديد الـindications الإكلينيكية المناسبة.",
-     "captionEn": "The objectives: explain the physiological basis of thyroid radionuclide uptake, describe the physical and biological properties of 99mTc-pertechnetate, 123I-sodium iodide and 131I-sodium iodide, explain the difference between thyroid trapping and iodine organification, and identify appropriate clinical indications.",
+     "captionAr": "",
+     "captionEn": "",
      "durAr": 24.4,
      "durEn": 22.1,
-     "titleOnly": false
+     "titleOnly": true
     },
     {
      "n": 3,
@@ -1914,14 +1914,14 @@ const FINALS ={
     {
      "n": 3,
      "img": "Assets/nm-para/page-03.jpg",
-     "audioAr": "Finals/lecture-06/audio/slide-03.mp3",
-     "audioEn": "Finals/lecture-06/audio/slide-03-en.mp3",
+     "audioAr": "",
+     "audioEn": "",
      "titleEn": "Learning outcomes",
-     "captionAr": "أهداف المحاضرة: إنك تشرح الـpathophysiology والـindications لتصوير الـparathyroid، وتوصف ميكانيزم uptake وretention الـTc99m-sestamibi، وتقارن بين الـdual-phase والـdual-tracer subtraction والـSPECT/CT، وتفسّر النتائج في سياق الـbiochemistry، وتذكر الـlimitations والـpitfalls.",
-     "captionEn": "By the end of this lecture the student should be able to explain the pathophysiology and indications for parathyroid imaging, describe the mechanism of Tc99m-sestamibi uptake and retention, compare dual-phase and dual-tracer subtraction imaging and SPECT/CT, interpret the findings in the biochemical context, and state the limitations and pitfalls.",
+     "captionAr": "",
+     "captionEn": "",
      "durAr": 0,
      "durEn": 0,
-     "titleOnly": false
+     "titleOnly": true
     },
     {
      "n": 4,
@@ -2233,14 +2233,14 @@ const FINALS ={
     {
      "n": 2,
      "img": "Assets/nm-srenal/page-02.jpg",
-     "audioAr": "Finals/lecture-07/audio/slide-02.mp3",
-     "audioEn": "Finals/lecture-07/audio/slide-02-en.mp3",
+     "audioAr": "",
+     "audioEn": "",
      "titleEn": "Learning outcomes",
-     "captionAr": "أهداف المحاضرة: إنك تفرّق بين الـstatic cortical imaging والـdynamic renal scintigraphy، وتختار الـradiopharmaceutical المناسب للسؤال السريري، وتجهّز وتضع المريض وتختار الـacquisition parameters، وتعالج الصور وترسم الـROIs.",
-     "captionEn": "The outcomes: differentiate static cortical imaging from dynamic renal scintigraphy, select the appropriate radiopharmaceutical for the clinical question, prepare and position patients and choose suitable acquisition parameters, and process the images and draw regions of interest.",
+     "captionAr": "",
+     "captionEn": "",
      "durAr": 0,
      "durEn": 0,
-     "titleOnly": false
+     "titleOnly": true
     },
     {
      "n": 3,
@@ -2480,14 +2480,14 @@ const FINALS ={
     {
      "n": 2,
      "img": "Assets/nm-drenal/page-02.jpg",
-     "audioAr": "Finals/lecture-08/audio/slide-02.mp3",
-     "audioEn": "Finals/lecture-08/audio/slide-02-en.mp3",
+     "audioAr": "",
+     "audioEn": "",
      "titleEn": "Learning outcomes",
-     "captionAr": "أهداف المحاضرة: تفرّق بين الـstatic cortical imaging والـdynamic renal scintigraphy، وتختار الـradiopharmaceutical المناسب للسؤال السريري، وتجهّز المريض وتختار الـacquisition parameters، وتعالج الصور وترسم الـROIs وتحسب الـdifferential renal function، وتوصف الـpurpose والـworkflow والـsafety والـlimitations، وتتعرف على الـartifacts وتوثّق الـtechnical limitations.",
-     "captionEn": "The outcomes are to differentiate static cortical imaging from dynamic renal scintigraphy, select the appropriate radiopharmaceutical for the clinical question, prepare and position patients and select suitable acquisition parameters, process the images, draw regions of interest and calculate differential renal function, describe the purpose, workflow, safety considerations and limitations of the scan, and identify common artifacts and document technical limitations.",
+     "captionAr": "",
+     "captionEn": "",
      "durAr": 0,
      "durEn": 0,
-     "titleOnly": false
+     "titleOnly": true
     },
     {
      "n": 3,
@@ -2931,14 +2931,14 @@ const FINALS ={
     {
      "n": 2,
      "img": "Assets/nm-cardiac/page-02.jpg",
-     "audioAr": "Finals/lecture-09/audio/slide-02.mp3",
-     "audioEn": "Finals/lecture-09/audio/slide-02-en.mp3",
+     "audioAr": "",
+     "audioEn": "",
      "titleEn": "Learning objectives",
-     "captionAr": "الأهداف: إنك تشرح الغرض والمبادئ الأساسية للـmyocardial perfusion imaging، وتحدد الـradiopharmaceuticals وطرق الـstress الشائعة، وتجهّز المريض والجهاز بأمان، وتعمل الـstress/rest workflow وتصوّر صور تشخيصية، وتتعرف على الـartifacts وتعمل فحوصات الـquality control الأساسية، وتفهم parameters الـgated SPECT وأهمية جودة الـECG.",
-     "captionEn": "By the end of this lecture the student should be able to explain the purpose and basic principles of myocardial perfusion imaging; identify common radiopharmaceuticals and stress methods; prepare patients and equipment safely; perform the assigned stress/rest workflow and acquire diagnostic images; recognise common artifacts and apply basic quality-control checks; and understand gated SPECT parameters and the importance of ECG quality.",
+     "captionAr": "",
+     "captionEn": "",
      "durAr": 0,
      "durEn": 0,
-     "titleOnly": false
+     "titleOnly": true
     },
     {
      "n": 3,

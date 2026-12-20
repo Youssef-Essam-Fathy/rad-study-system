@@ -2,37 +2,6 @@
    Slides that are an image only, with no text on them, carry no questions. */
 window.SLIDE_QUESTIONS ={
  "1": {
-  "2": {
-   "mcq": [
-    {
-     "q": "Which week of the course is the mid term?",
-     "opts": [
-      "Week 6",
-      "Week 7",
-      "Week 8",
-      "Week 13"
-     ],
-     "a": 1,
-     "why": "The outline places the mid term in week 7."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Week ______ Mid term.",
-     "a": [
-      "7"
-     ],
-     "sent": "Week 7 Mid term.",
-     "why": "Week 7 is the mid term."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Which topics are covered from week 8 to week 12?",
-     "model": "Week 8 abdomen, week 9 pelvis, week 10 spine, week 11 petrous and week 12 neck."
-    }
-   ]
-  },
   "4": {
    "mcq": [
     {

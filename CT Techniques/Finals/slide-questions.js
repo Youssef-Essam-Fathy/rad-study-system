@@ -2,20 +2,6 @@
    Slides that are an image only, with no text on them, carry no questions. */
 window.SLIDE_QUESTIONS ={
  "1": {
-  "2": {
-   "essay": [
-    {
-     "q": "List the four main headings of CT imaging as they appear on this slide.",
-     "model": "CT imaging: basic principles; CT scanner system; concepts and protocols; post processing."
-    }
-   ],
-   "short": [
-    {
-     "q": "What does the fourth heading of the lecture deal with?",
-     "model": "Post processing."
-    }
-   ]
-  },
   "3": {
    "essay": [
     {
