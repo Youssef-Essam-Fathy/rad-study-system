@@ -203,6 +203,37 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "12": {
+   "mcq": [
+    {
+     "q": "The length of the angiography room on the plan is:",
+     "opts": [
+      "5.44 m",
+      "2.64 m",
+      "3.9 m",
+      "3.4 m"
+     ],
+     "a": 0,
+     "why": "The room length on the plan is 5.44 metres."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The workbench is ______ to 3.6 metres away.",
+     "a": [
+      "3.4"
+     ],
+     "sent": "The workbench is ______ to 3.6 metres away.",
+     "why": "The workbench stands 3.4 to 3.6 m from the table."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Why do the room dimensions on this plan matter in practice?",
+     "model": "Because they set how far the table and C-arm can travel, how quickly supplies can be reached from the workbench and the emergency route from the nursing station; a cramped room becomes a collision and contamination risk."
+    }
+   ]
+  },
   "13": {
    "mcq": [
     {
@@ -346,37 +377,6 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "What is the rule for using fluoroscopy, and why?",
      "model": "Use fluoroscopy only when needed: Reducing unnecessary beam-on time is one of the most important radiation-protection measures."
-    }
-   ]
-  },
-  "12": {
-   "mcq": [
-    {
-     "q": "The length of the angiography room on the plan is:",
-     "opts": [
-      "5.44 m",
-      "2.64 m",
-      "3.9 m",
-      "3.4 m"
-     ],
-     "a": 0,
-     "why": "The room length on the plan is 5.44 metres."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The workbench is ______ to 3.6 metres away.",
-     "a": [
-      "3.4"
-     ],
-     "sent": "The workbench is ______ to 3.6 metres away.",
-     "why": "The workbench stands 3.4 to 3.6 m from the table."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Why do the room dimensions on this plan matter in practice?",
-     "model": "Because they set how far the table and C-arm can travel, how quickly supplies can be reached from the workbench and the emergency route from the nursing station; a cramped room becomes a collision and contamination risk."
     }
    ]
   }
@@ -904,6 +904,68 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "4": {
+   "mcq": [
+    {
+     "q": "In the lateral view of the left coronary artery, the branches that supply the anterior wall of the heart are the:",
+     "opts": [
+      "Diagonal branches",
+      "Obtuse marginal arteries",
+      "Septal perforators",
+      "Right ventricular branches"
+     ],
+     "a": 0,
+     "why": "The diagonal branches supply the anterior wall."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The second drawing is titled Left coronary artery and its branches from the ______ view.",
+     "a": [
+      "lateral"
+     ],
+     "sent": "The second drawing is titled Left coronary artery and its branches from the ______ view.",
+     "why": "The drawing is a lateral view."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the labelled branches of the left coronary artery shown in these two drawings.",
+     "model": "Left conus artery, LAD, left circumflex, right ventricular branches, septal perforating branch, obtuse marginal (left marginal) arteries and diagonal branches, with the aorta and right coronary artery shown in the frontal view."
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "The posterior descending artery runs in the:",
+     "opts": [
+      "Posterior interventricular groove",
+      "Anterior interventricular groove",
+      "Atrioventricular groove",
+      "Coronary sinus"
+     ],
+     "a": 0,
+     "why": "The PDA runs in the posterior interventricular groove."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The left marginal artery is also called the ______.",
+     "a": [
+      "LMA"
+     ],
+     "sent": "The left marginal artery is also called the ______.",
+     "why": "LMA abbreviates the left marginal artery."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Which vessels are labelled on this view, and what is the key thing to separate?",
+     "model": "Pulmonary arteries, left circumflex, left marginal artery (LMA), posterior descending artery (PDA), right coronary artery and pulmonary veins; the key is separating arteries from veins, since coronary arteries run in the atrioventricular and interventricular grooves."
+    }
+   ]
+  },
   "7": {
    "mcq": [
     {
@@ -1132,71 +1194,71 @@ window.SLIDE_QUESTIONS = {
      "model": "Confirm correct patient and procedure; Confirm appropriate catheter position with the operator; Select correct acquisition protocol; Ensure adequate field of view; Avoid unnecessary repeat runs; Monitor image quality; Watch for motion and respiratory artifacts; Record/store diagnostic images"
     }
    ]
-  },
-  "4": {
-   "mcq": [
-    {
-     "q": "In the lateral view of the left coronary artery, the branches that supply the anterior wall of the heart are the:",
-     "opts": [
-      "Diagonal branches",
-      "Obtuse marginal arteries",
-      "Septal perforators",
-      "Right ventricular branches"
-     ],
-     "a": 0,
-     "why": "The diagonal branches supply the anterior wall."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The second drawing is titled Left coronary artery and its branches from the ______ view.",
-     "a": [
-      "lateral"
-     ],
-     "sent": "The second drawing is titled Left coronary artery and its branches from the ______ view.",
-     "why": "The drawing is a lateral view."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Name the labelled branches of the left coronary artery shown in these two drawings.",
-     "model": "Left conus artery, LAD, left circumflex, right ventricular branches, septal perforating branch, obtuse marginal (left marginal) arteries and diagonal branches, with the aorta and right coronary artery shown in the frontal view."
-    }
-   ]
-  },
-  "5": {
-   "mcq": [
-    {
-     "q": "The posterior descending artery runs in the:",
-     "opts": [
-      "Posterior interventricular groove",
-      "Anterior interventricular groove",
-      "Atrioventricular groove",
-      "Coronary sinus"
-     ],
-     "a": 0,
-     "why": "The PDA runs in the posterior interventricular groove."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The left marginal artery is also called the ______.",
-     "a": [
-      "LMA"
-     ],
-     "sent": "The left marginal artery is also called the ______.",
-     "why": "LMA abbreviates the left marginal artery."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Which vessels are labelled on this view, and what is the key thing to separate?",
-     "model": "Pulmonary arteries, left circumflex, left marginal artery (LMA), posterior descending artery (PDA), right coronary artery and pulmonary veins; the key is separating arteries from veins, since coronary arteries run in the atrioventricular and interventricular grooves."
-    }
-   ]
   }
  },
  "4": {
+  "1": {
+   "mcq": [
+    {
+     "q": "The four basic angiographic directions are:",
+     "opts": [
+      "RAO, LAO, cranial and caudal",
+      "AP, PA, oblique and lateral",
+      "Cranial, caudal, Towne and Water",
+      "Sagittal, coronal, axial and oblique"
+     ],
+     "a": 0,
+     "why": "RAO and LAO give the side, cranial and caudal the tilt."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The coronary arteries wrap around the heart in three dimensions while the image is ______.",
+     "a": [
+      "flat"
+     ],
+     "sent": "The coronary arteries wrap around the heart in three dimensions while the image is ______.",
+     "why": "A flat image of a three dimensional tree forces a choice of angle."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is this part about and why do the projections matter?",
+     "model": "Understanding angiographic directions: RAO and LAO for the side and cranial and caudal for the tilt, chosen so the segment of interest is seen without foreshortening or overlap."
+    }
+   ]
+  },
+  "2": {
+   "mcq": [
+    {
+     "q": "In the direction diagram, the position at the top centre is:",
+     "opts": [
+      "AP cranial",
+      "RAO caudal",
+      "LAO caudal",
+      "LAO cranial"
+     ],
+     "a": 0,
+     "why": "AP cranial sits at the top centre of the diagram."
+    }
+   ],
+   "fill": [
+    {
+     "q": "In the middle of the diagram the RCA is drawn in ______.",
+     "a": [
+      "grey"
+     ],
+     "sent": "In the middle of the diagram the RCA is drawn in ______.",
+     "why": "The RCA is grey, the LAD blue."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the diagram show about angiographic directions?",
+     "model": "The directions arranged as a circle around the coronary tree with AP cranial, RAO cranial, LAO cranial, RAO caudal and LAO caudal; each arrow is the beam path, so each direction brings one segment closer and another further."
+    }
+   ]
+  },
   "3": {
    "mcq": [
     {
@@ -1267,131 +1329,6 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "What is the SPIDER VIEW particularly useful for demonstrating?",
      "model": "Left main coronary artery; LM bifurcation; Proximal LAD; Proximal LCx; Ramus intermedius when present"
-    }
-   ]
-  },
-  "11": {
-   "mcq": [
-    {
-     "q": "Cranial angulation is particularly useful for which branches?",
-     "opts": [
-      "Septal branches",
-      "Acute marginal branches",
-      "Obtuse marginal branches",
-      "Posterolateral branches"
-     ],
-     "a": 0,
-     "why": "Cranial angulation: Particularly useful for: LAD; Diagonal branches; Septal branches; Distal LAD"
-    }
-   ],
-   "essay": [
-    {
-     "q": "Cranial angulation is particularly useful for which structures?",
-     "model": "LAD; Diagonal branches; Septal branches; Distal LAD"
-    }
-   ]
-  },
-  "13": {
-   "mcq": [
-    {
-     "q": "Which projection demonstrates the RCA ostium and proximal RCA?",
-     "opts": [
-      "LAO",
-      "RAO",
-      "LAO cranial",
-      "AP cranial"
-     ],
-     "a": 0,
-     "why": "LAO: RCA ostium and proximal RCA"
-    }
-   ],
-   "essay": [
-    {
-     "q": "Which anatomy does the AP cranial projection demonstrate?",
-     "model": "Distal RCA bifurcation/PDA"
-    }
-   ]
-  },
-  "14": {
-   "mcq": [
-    {
-     "q": "What does LAO 30–45° demonstrate?",
-     "opts": [
-      "RCA ostium",
-      "Distal RCA",
-      "PDA",
-      "Posterolateral branches"
-     ],
-     "a": 0,
-     "why": "LAO 30–45° Demonstrates: RCA ostium; Proximal RCA; Mid RCA"
-    }
-   ],
-   "essay": [
-    {
-     "q": "What does RAO 20–30° demonstrate?",
-     "model": "Mid RCA; Distal RCA; PDA"
-    }
-   ]
-  },
-  "1": {
-   "mcq": [
-    {
-     "q": "The four basic angiographic directions are:",
-     "opts": [
-      "RAO, LAO, cranial and caudal",
-      "AP, PA, oblique and lateral",
-      "Cranial, caudal, Towne and Water",
-      "Sagittal, coronal, axial and oblique"
-     ],
-     "a": 0,
-     "why": "RAO and LAO give the side, cranial and caudal the tilt."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The coronary arteries wrap around the heart in three dimensions while the image is ______.",
-     "a": [
-      "flat"
-     ],
-     "sent": "The coronary arteries wrap around the heart in three dimensions while the image is ______.",
-     "why": "A flat image of a three dimensional tree forces a choice of angle."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What is this part about and why do the projections matter?",
-     "model": "Understanding angiographic directions: RAO and LAO for the side and cranial and caudal for the tilt, chosen so the segment of interest is seen without foreshortening or overlap."
-    }
-   ]
-  },
-  "2": {
-   "mcq": [
-    {
-     "q": "In the direction diagram, the position at the top centre is:",
-     "opts": [
-      "AP cranial",
-      "RAO caudal",
-      "LAO caudal",
-      "LAO cranial"
-     ],
-     "a": 0,
-     "why": "AP cranial sits at the top centre of the diagram."
-    }
-   ],
-   "fill": [
-    {
-     "q": "In the middle of the diagram the RCA is drawn in ______.",
-     "a": [
-      "grey"
-     ],
-     "sent": "In the middle of the diagram the RCA is drawn in ______.",
-     "why": "The RCA is grey, the LAD blue."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What does the diagram show about angiographic directions?",
-     "model": "The directions arranged as a circle around the coronary tree with AP cranial, RAO cranial, LAO cranial, RAO caudal and LAO caudal; each arrow is the beam path, so each direction brings one segment closer and another further."
     }
    ]
   },
@@ -1488,6 +1425,27 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "11": {
+   "mcq": [
+    {
+     "q": "Cranial angulation is particularly useful for which branches?",
+     "opts": [
+      "Septal branches",
+      "Acute marginal branches",
+      "Obtuse marginal branches",
+      "Posterolateral branches"
+     ],
+     "a": 0,
+     "why": "Cranial angulation: Particularly useful for: LAD; Diagonal branches; Septal branches; Distal LAD"
+    }
+   ],
+   "essay": [
+    {
+     "q": "Cranial angulation is particularly useful for which structures?",
+     "model": "LAD; Diagonal branches; Septal branches; Distal LAD"
+    }
+   ]
+  },
   "12": {
    "mcq": [
     {
@@ -1516,6 +1474,48 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Give the three right coronary views on this slide and what each shows best.",
      "model": "LAO 30 for the ostial and proximal RCA, RAO 30 for the mid RCA and the PDA, and PA 0 cranial 30 for the distal RCA and its branches."
+    }
+   ]
+  },
+  "13": {
+   "mcq": [
+    {
+     "q": "Which projection demonstrates the RCA ostium and proximal RCA?",
+     "opts": [
+      "LAO",
+      "RAO",
+      "LAO cranial",
+      "AP cranial"
+     ],
+     "a": 0,
+     "why": "LAO: RCA ostium and proximal RCA"
+    }
+   ],
+   "essay": [
+    {
+     "q": "Which anatomy does the AP cranial projection demonstrate?",
+     "model": "Distal RCA bifurcation/PDA"
+    }
+   ]
+  },
+  "14": {
+   "mcq": [
+    {
+     "q": "What does LAO 30–45° demonstrate?",
+     "opts": [
+      "RCA ostium",
+      "Distal RCA",
+      "PDA",
+      "Posterolateral branches"
+     ],
+     "a": 0,
+     "why": "LAO 30–45° Demonstrates: RCA ostium; Proximal RCA; Mid RCA"
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does RAO 20–30° demonstrate?",
+     "model": "Mid RCA; Distal RCA; PDA"
     }
    ]
   }
@@ -1585,156 +1585,6 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "5": {
-   "mcq": [
-    {
-     "q": "Segmental arteries are functionally what?",
-     "opts": [
-      "End arteries",
-      "Veins",
-      "Lymphatic vessels",
-      "Collateral vessels"
-     ],
-     "a": 0,
-     "why": "Segmental arteries are functionally end arteries."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The parenchymal or nephrographic phase shows contrast ______ of the renal tissue.",
-     "a": [
-      "enhancement"
-     ],
-     "sent": "The parenchymal or nephrographic phase shows contrast enhancement of the renal tissue.",
-     "why": "The last line of the slide."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Which arteries do the segmental arteries give rise to?",
-     "model": "Interlobar, arcuate, and interlobular arteries"
-    }
-   ]
-  },
-  "11": {
-   "mcq": [
-    {
-     "q": "Which of these is a main indication for renal angiography?",
-     "opts": [
-      "Renal artery stenosis",
-      "Severe aortic atherosclerosis",
-      "Pregnancy or possible pregnancy",
-      "Infection at proposed access site"
-     ],
-     "a": 0,
-     "why": "Main indications: Renal artery stenosis, particularly when invasive assessment or treatment is being considered; Suspected renovascular hypertension in appropriately selected patients; Renal artery aneurysm or pseudoaneurysm; Renal arteriovenous malformation or fistula; Renal arterial occlusion, trauma, or selected cases of active bleeding; Mapping renal arterial anatomy before selected vascular or surgical procedures; Assessment before or during renal artery angioplasty and stenting."
-    }
-   ],
-   "essay": [
-    {
-     "q": "List the main indications for renal angiography.",
-     "model": "Renal artery stenosis, particularly when invasive assessment or treatment is being considered; Suspected renovascular hypertension in appropriately selected patients; Renal artery aneurysm or pseudoaneurysm; Renal arteriovenous malformation or fistula; Renal arterial occlusion, trauma, or selected cases of active bleeding; Mapping renal arterial anatomy before selected vascular or surgical procedures; Assessment before or during renal artery angioplasty and stenting"
-    }
-   ]
-  },
-  "12": {
-   "mcq": [
-    {
-     "q": "For infection at the proposed access site, what is the technologist's responsibility?",
-     "opts": [
-      "Notify the procedural team.",
-      "Check renal function and help minimize contrast volume.",
-      "Alert the radiologist and confirm the agreed risk-management plan.",
-      "Verify coagulation results and medication instructions."
-     ],
-     "a": 0,
-     "why": "Infection at proposed access site: Notify the procedural team."
-    }
-   ]
-  },
-  "13": {
-   "mcq": [
-    {
-     "q": "What is reviewed in previous imaging for renal artery assessment?",
-     "opts": [
-      "Renal artery origins, accessory arteries, stenosis, aortic calcification, and kidney size",
-      "Kidney size only",
-      "Aortic calcification only",
-      "Accessory arteries only"
-     ],
-     "a": 0,
-     "why": "Confirm the indication and review CTA, MRA, or Doppler findings for renal artery origins, accessory arteries, stenosis, aortic calcification, and kidney size."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Medication changes must be directed by the ______ team.",
-     "a": [
-      "treating"
-     ],
-     "sent": "Medication changes must be directed by the treating team.",
-     "why": "The closing line of the slide."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What is reviewed in the laboratory results?",
-     "model": "Creatinine/eGFR, blood count, and coagulation tests when clinically indicated."
-    }
-   ]
-  },
-  "14": {
-   "mcq": [
-    {
-     "q": "What should be documented for the access site?",
-     "opts": [
-      "Baseline distal pulses",
-      "Room temperature",
-      "Detector size",
-      "Contrast brand"
-     ],
-     "a": 0,
-     "why": "Document baseline distal pulses."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Assess hydration and any fluid restrictions in patients with renal or ______ disease.",
-     "a": [
-      "cardiac"
-     ],
-     "sent": "Assess hydration and any fluid restrictions in patients with renal or cardiac disease.",
-     "why": "The hydration line on the slide."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What is prepared for monitoring?",
-     "model": "Establish IV access as ordered; monitor ECG, blood pressure, oxygen saturation, and patient symptoms as appropriate"
-    }
-   ]
-  },
-  "21": {
-   "mcq": [
-    {
-     "q": "Which catheter is commonly used for nonselective abdominal aortography?",
-     "opts": [
-      "Pigtail catheter",
-      "Selective renal/visceral catheter",
-      "Guidewire and vascular sheath",
-      "Pressure transducer"
-     ],
-     "a": 0,
-     "why": "Pigtail catheter: Commonly used for nonselective abdominal aortography"
-    }
-   ],
-   "essay": [
-    {
-     "q": "What is the selective renal/visceral catheter used for?",
-     "model": "Catheterization of a renal artery origin"
-    }
-   ]
-  },
   "4": {
    "mcq": [
     {
@@ -1763,6 +1613,37 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "What do the two drawings on this slide show?",
      "model": "An anterior view of the abdomen with the aorta, both kidneys, renal arteries and veins and ureters, and a detailed labelled figure with the coeliac trunk, superior mesenteric artery, renal vessels and a haemostatic clip on the right renal vein."
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "Segmental arteries are functionally what?",
+     "opts": [
+      "End arteries",
+      "Veins",
+      "Lymphatic vessels",
+      "Collateral vessels"
+     ],
+     "a": 0,
+     "why": "Segmental arteries are functionally end arteries."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The parenchymal or nephrographic phase shows contrast ______ of the renal tissue.",
+     "a": [
+      "enhancement"
+     ],
+     "sent": "The parenchymal or nephrographic phase shows contrast enhancement of the renal tissue.",
+     "why": "The last line of the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Which arteries do the segmental arteries give rise to?",
+     "model": "Interlobar, arcuate, and interlobular arteries"
     }
    ]
   },
@@ -1890,6 +1771,104 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "11": {
+   "mcq": [
+    {
+     "q": "Which of these is a main indication for renal angiography?",
+     "opts": [
+      "Renal artery stenosis",
+      "Severe aortic atherosclerosis",
+      "Pregnancy or possible pregnancy",
+      "Infection at proposed access site"
+     ],
+     "a": 0,
+     "why": "Main indications: Renal artery stenosis, particularly when invasive assessment or treatment is being considered; Suspected renovascular hypertension in appropriately selected patients; Renal artery aneurysm or pseudoaneurysm; Renal arteriovenous malformation or fistula; Renal arterial occlusion, trauma, or selected cases of active bleeding; Mapping renal arterial anatomy before selected vascular or surgical procedures; Assessment before or during renal artery angioplasty and stenting."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the main indications for renal angiography.",
+     "model": "Renal artery stenosis, particularly when invasive assessment or treatment is being considered; Suspected renovascular hypertension in appropriately selected patients; Renal artery aneurysm or pseudoaneurysm; Renal arteriovenous malformation or fistula; Renal arterial occlusion, trauma, or selected cases of active bleeding; Mapping renal arterial anatomy before selected vascular or surgical procedures; Assessment before or during renal artery angioplasty and stenting"
+    }
+   ]
+  },
+  "12": {
+   "mcq": [
+    {
+     "q": "For infection at the proposed access site, what is the technologist's responsibility?",
+     "opts": [
+      "Notify the procedural team.",
+      "Check renal function and help minimize contrast volume.",
+      "Alert the radiologist and confirm the agreed risk-management plan.",
+      "Verify coagulation results and medication instructions."
+     ],
+     "a": 0,
+     "why": "Infection at proposed access site: Notify the procedural team."
+    }
+   ]
+  },
+  "13": {
+   "mcq": [
+    {
+     "q": "What is reviewed in previous imaging for renal artery assessment?",
+     "opts": [
+      "Renal artery origins, accessory arteries, stenosis, aortic calcification, and kidney size",
+      "Kidney size only",
+      "Aortic calcification only",
+      "Accessory arteries only"
+     ],
+     "a": 0,
+     "why": "Confirm the indication and review CTA, MRA, or Doppler findings for renal artery origins, accessory arteries, stenosis, aortic calcification, and kidney size."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Medication changes must be directed by the ______ team.",
+     "a": [
+      "treating"
+     ],
+     "sent": "Medication changes must be directed by the treating team.",
+     "why": "The closing line of the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is reviewed in the laboratory results?",
+     "model": "Creatinine/eGFR, blood count, and coagulation tests when clinically indicated."
+    }
+   ]
+  },
+  "14": {
+   "mcq": [
+    {
+     "q": "What should be documented for the access site?",
+     "opts": [
+      "Baseline distal pulses",
+      "Room temperature",
+      "Detector size",
+      "Contrast brand"
+     ],
+     "a": 0,
+     "why": "Document baseline distal pulses."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Assess hydration and any fluid restrictions in patients with renal or ______ disease.",
+     "a": [
+      "cardiac"
+     ],
+     "sent": "Assess hydration and any fluid restrictions in patients with renal or cardiac disease.",
+     "why": "The hydration line on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is prepared for monitoring?",
+     "model": "Establish IV access as ordered; monitor ECG, blood pressure, oxygen saturation, and patient symptoms as appropriate"
+    }
+   ]
+  },
   "16": {
    "mcq": [
     {
@@ -1949,6 +1928,27 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "What do the three panels show?",
      "model": "The sheath taped to the skin at the femoral access site, the hands holding the sheath, and a labelled panel with the lead-glass screen, image intensifier, longer sheath, femoral access site and a distance of about 34 cm."
+    }
+   ]
+  },
+  "21": {
+   "mcq": [
+    {
+     "q": "Which catheter is commonly used for nonselective abdominal aortography?",
+     "opts": [
+      "Pigtail catheter",
+      "Selective renal/visceral catheter",
+      "Guidewire and vascular sheath",
+      "Pressure transducer"
+     ],
+     "a": 0,
+     "why": "Pigtail catheter: Commonly used for nonselective abdominal aortography"
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is the selective renal/visceral catheter used for?",
+     "model": "Catheterization of a renal artery origin"
     }
    ]
   }
@@ -3125,6 +3125,68 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "5": {
+   "mcq": [
+    {
+     "q": "On this lateral vertebral view, the artery formed by the union of the vertebral arteries is the:",
+     "opts": [
+      "Basilar artery",
+      "Posterior cerebral artery",
+      "Superior cerebellar artery",
+      "Ophthalmic artery"
+     ],
+     "a": 0,
+     "why": "The vertebral arteries join to form the basilar artery."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The posterior inferior cerebellar artery is a branch of the ______ artery.",
+     "a": [
+      "vertebral"
+     ],
+     "sent": "The vertebral artery, the posterior inferior cerebellar artery.",
+     "why": "The PICA arises from the vertebral artery."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Which vessels are labelled on this lateral vertebral angiogram?",
+     "model": "The vertebral artery, the posterior inferior cerebellar artery, the anterior inferior cerebellar artery, the superior cerebellar artery, the basilar artery, the posterior communicating artery and the posterior cerebral artery."
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "On this view of the base of the brain, the artery connecting the anterior and posterior circulations is the:",
+     "opts": [
+      "Posterior communicating artery",
+      "Middle cerebral artery",
+      "Anterior choroidal artery",
+      "Pontine artery"
+     ],
+     "a": 0,
+     "why": "The posterior communicating artery links the two circulations in the Circle of Willis."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The middle cerebral artery and the anterior choroidal artery are labelled, with the pontine and ______ arteries.",
+     "a": [
+      "labyrinthine"
+     ],
+     "sent": "The pontine arteries, the labyrinthine artery.",
+     "why": "The labyrinthine artery is labelled beside the pontine arteries."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the vessels labelled on this drawing of the base of the brain.",
+     "model": "Anterior communicating artery, middle cerebral artery, anterior choroidal artery, posterior cerebral artery, pontine arteries, labyrinthine artery, anterior spinal artery and the corresponding vessels of the other side."
+    }
+   ]
+  },
   "7": {
    "mcq": [
     {
@@ -3651,68 +3713,6 @@ window.SLIDE_QUESTIONS = {
      "why": "Radiation and contrast information are documented."
     }
    ]
-  },
-  "5": {
-   "mcq": [
-    {
-     "q": "On this lateral vertebral view, the artery formed by the union of the vertebral arteries is the:",
-     "opts": [
-      "Basilar artery",
-      "Posterior cerebral artery",
-      "Superior cerebellar artery",
-      "Ophthalmic artery"
-     ],
-     "a": 0,
-     "why": "The vertebral arteries join to form the basilar artery."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The posterior inferior cerebellar artery is a branch of the ______ artery.",
-     "a": [
-      "vertebral"
-     ],
-     "sent": "The vertebral artery, the posterior inferior cerebellar artery.",
-     "why": "The PICA arises from the vertebral artery."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Which vessels are labelled on this lateral vertebral angiogram?",
-     "model": "The vertebral artery, the posterior inferior cerebellar artery, the anterior inferior cerebellar artery, the superior cerebellar artery, the basilar artery, the posterior communicating artery and the posterior cerebral artery."
-    }
-   ]
-  },
-  "6": {
-   "mcq": [
-    {
-     "q": "On this view of the base of the brain, the artery connecting the anterior and posterior circulations is the:",
-     "opts": [
-      "Posterior communicating artery",
-      "Middle cerebral artery",
-      "Anterior choroidal artery",
-      "Pontine artery"
-     ],
-     "a": 0,
-     "why": "The posterior communicating artery links the two circulations in the Circle of Willis."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The middle cerebral artery and the anterior choroidal artery are labelled, with the pontine and ______ arteries.",
-     "a": [
-      "labyrinthine"
-     ],
-     "sent": "The pontine arteries, the labyrinthine artery.",
-     "why": "The labyrinthine artery is labelled beside the pontine arteries."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Name the vessels labelled on this drawing of the base of the brain.",
-     "model": "Anterior communicating artery, middle cerebral artery, anterior choroidal artery, posterior cerebral artery, pontine arteries, labyrinthine artery, anterior spinal artery and the corresponding vessels of the other side."
-    }
-   ]
   }
  },
  "10": {
@@ -3819,6 +3819,68 @@ window.SLIDE_QUESTIONS = {
      ],
      "sent": "Tibioperoneal trunk: Usually divides into the posterior tibial and peroneal (fibular) arteries.",
      "why": "The tibioperoneal trunk usually divides into the posterior tibial and peroneal arteries."
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "Which artery continues from the external iliac artery?",
+     "opts": [
+      "Femoral",
+      "Internal iliac",
+      "Popliteal",
+      "Peroneal"
+     ],
+     "a": 0,
+     "why": "The external iliac continues as the femoral artery."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The deep femoral artery and the ______ arteries are labelled.",
+     "a": [
+      "perforating"
+     ],
+     "sent": "Perforating branches and the deep femoral artery.",
+     "why": "Perforating branches arise from the deep femoral artery."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the arteries labelled on the right side of this drawing.",
+     "model": "Common iliac, internal iliac, external iliac, femoral circumflex, perforating branches, deep femoral, femoral and popliteal arteries."
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "The large angiogram on the left is labelled with the:",
+     "opts": [
+      "Tibioperoneal trunk and its branches",
+      "Coronary arteries",
+      "Renal arteries",
+      "Cerebral arteries"
+     ],
+     "a": 0,
+     "why": "It is a lower leg angiogram of the tibioperoneal trunk, anterior tibial, posterior tibial and peroneal arteries."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The lower leg angiogram labels the tibioperoneal ______.",
+     "a": [
+      "trunk"
+     ],
+     "sent": "The tibioperoneal ______.",
+     "why": "The tibioperoneal trunk divides into the tibial and peroneal arteries."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the large angiogram show and what do the four panels add?",
+     "model": "A lower leg angiogram of the tibioperoneal trunk, anterior tibial, posterior tibial and peroneal arteries; the four panels show the pelvis and aorta with the abdominal aorta and iliac arteries."
     }
    ]
   },
@@ -4040,6 +4102,37 @@ window.SLIDE_QUESTIONS = {
      ],
      "sent": "Obtain dedicated oblique or lateral projections when needed.",
      "why": "Dedicated oblique or lateral projections are obtained when needed."
+    }
+   ]
+  },
+  "19": {
+   "mcq": [
+    {
+     "q": "The angiogram on this slide is of the:",
+     "opts": [
+      "Foot",
+      "Hand",
+      "Knee",
+      "Pelvis"
+     ],
+     "a": 0,
+     "why": "It is an anteroposterior angiogram of the foot."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The dorsalis pedis artery is labelled, with the lateral and medial ______ arteries.",
+     "a": [
+      "plantar"
+     ],
+     "sent": "The lateral plantar artery and the medial plantar artery.",
+     "why": "Both plantar arteries are labelled."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the arteries labelled on this foot angiogram.",
+     "model": "Posterior tibial, anterior tibial, dorsalis pedis, lateral plantar and medial plantar arteries."
     }
    ]
   },
@@ -4360,6 +4453,37 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "33": {
+   "mcq": [
+    {
+     "q": "This run-off series images the:",
+     "opts": [
+      "Calf",
+      "Thigh",
+      "Foot",
+      "Pelvis"
+     ],
+     "a": 0,
+     "why": "It is the run-off series in the calf."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The series labels the anterior tibial artery, posterior tibial artery and the ______ artery.",
+     "a": [
+      "peroneal"
+     ],
+     "sent": "The anterior tibial artery, the posterior tibial artery and the ______ artery.",
+     "why": "The peroneal artery is the third vessel."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Which vessels are labelled in this below-knee series?",
+     "model": "The tibioperoneal trunk, anterior tibial, posterior tibial and peroneal arteries, with the popliteal artery in the left image."
+    }
+   ]
+  },
   "34": {
    "mcq": [
     {
@@ -4432,6 +4556,37 @@ window.SLIDE_QUESTIONS = {
      ],
      "sent": "The lateral projection is particularly useful for the distal tibial and pedal circulation.",
      "why": "The lateral projection is particularly useful for the distal tibial and pedal circulation."
+    }
+   ]
+  },
+  "38": {
+   "mcq": [
+    {
+     "q": "For the aortoiliac region the starting view is:",
+     "opts": [
+      "AP or PA",
+      "Lateral",
+      "Oblique",
+      "Caudal"
+     ],
+     "a": 0,
+     "why": "The table gives AP or PA as the starting view for aortoiliac imaging."
+    }
+   ],
+   "fill": [
+    {
+     "q": "For the common femoral region the starting view is ______.",
+     "a": [
+      "AP"
+     ],
+     "sent": "Common femoral: ______, with ipsilateral oblique if needed.",
+     "why": "AP is the starting view for the common femoral region."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Summarise the starting and additional views for the lower limb regions.",
+     "model": "Aortoiliac AP or PA with oblique added, common femoral AP with ipsilateral oblique if needed, superficial femoral AP with oblique if needed, and the same pattern continues for the remaining regions."
     }
    ]
   },
@@ -4617,161 +4772,6 @@ window.SLIDE_QUESTIONS = {
      "model": "Correct contrast; Correct syringe; Correct catheter"
     }
    ]
-  },
-  "6": {
-   "mcq": [
-    {
-     "q": "Which artery continues from the external iliac artery?",
-     "opts": [
-      "Femoral",
-      "Internal iliac",
-      "Popliteal",
-      "Peroneal"
-     ],
-     "a": 0,
-     "why": "The external iliac continues as the femoral artery."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The deep femoral artery and the ______ arteries are labelled.",
-     "a": [
-      "perforating"
-     ],
-     "sent": "Perforating branches and the deep femoral artery.",
-     "why": "Perforating branches arise from the deep femoral artery."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Name the arteries labelled on the right side of this drawing.",
-     "model": "Common iliac, internal iliac, external iliac, femoral circumflex, perforating branches, deep femoral, femoral and popliteal arteries."
-    }
-   ]
-  },
-  "7": {
-   "mcq": [
-    {
-     "q": "The large angiogram on the left is labelled with the:",
-     "opts": [
-      "Tibioperoneal trunk and its branches",
-      "Coronary arteries",
-      "Renal arteries",
-      "Cerebral arteries"
-     ],
-     "a": 0,
-     "why": "It is a lower leg angiogram of the tibioperoneal trunk, anterior tibial, posterior tibial and peroneal arteries."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The lower leg angiogram labels the tibioperoneal ______.",
-     "a": [
-      "trunk"
-     ],
-     "sent": "The tibioperoneal ______.",
-     "why": "The tibioperoneal trunk divides into the tibial and peroneal arteries."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What does the large angiogram show and what do the four panels add?",
-     "model": "A lower leg angiogram of the tibioperoneal trunk, anterior tibial, posterior tibial and peroneal arteries; the four panels show the pelvis and aorta with the abdominal aorta and iliac arteries."
-    }
-   ]
-  },
-  "19": {
-   "mcq": [
-    {
-     "q": "The angiogram on this slide is of the:",
-     "opts": [
-      "Foot",
-      "Hand",
-      "Knee",
-      "Pelvis"
-     ],
-     "a": 0,
-     "why": "It is an anteroposterior angiogram of the foot."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The dorsalis pedis artery is labelled, with the lateral and medial ______ arteries.",
-     "a": [
-      "plantar"
-     ],
-     "sent": "The lateral plantar artery and the medial plantar artery.",
-     "why": "Both plantar arteries are labelled."
-    }
-   ],
-   "essay": [
-    {
-     "q": "List the arteries labelled on this foot angiogram.",
-     "model": "Posterior tibial, anterior tibial, dorsalis pedis, lateral plantar and medial plantar arteries."
-    }
-   ]
-  },
-  "33": {
-   "mcq": [
-    {
-     "q": "This run-off series images the:",
-     "opts": [
-      "Calf",
-      "Thigh",
-      "Foot",
-      "Pelvis"
-     ],
-     "a": 0,
-     "why": "It is the run-off series in the calf."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The series labels the anterior tibial artery, posterior tibial artery and the ______ artery.",
-     "a": [
-      "peroneal"
-     ],
-     "sent": "The anterior tibial artery, the posterior tibial artery and the ______ artery.",
-     "why": "The peroneal artery is the third vessel."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Which vessels are labelled in this below-knee series?",
-     "model": "The tibioperoneal trunk, anterior tibial, posterior tibial and peroneal arteries, with the popliteal artery in the left image."
-    }
-   ]
-  },
-  "38": {
-   "mcq": [
-    {
-     "q": "For the aortoiliac region the starting view is:",
-     "opts": [
-      "AP or PA",
-      "Lateral",
-      "Oblique",
-      "Caudal"
-     ],
-     "a": 0,
-     "why": "The table gives AP or PA as the starting view for aortoiliac imaging."
-    }
-   ],
-   "fill": [
-    {
-     "q": "For the common femoral region the starting view is ______.",
-     "a": [
-      "AP"
-     ],
-     "sent": "Common femoral: ______, with ipsilateral oblique if needed.",
-     "why": "AP is the starting view for the common femoral region."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Summarise the starting and additional views for the lower limb regions.",
-     "model": "Aortoiliac AP or PA with oblique added, common femoral AP with ipsilateral oblique if needed, superficial femoral AP with oblique if needed, and the same pattern continues for the remaining regions."
-    }
-   ]
   }
  },
  "11": {
@@ -4818,6 +4818,37 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "List the indications for upper limb angiography.",
      "model": "Peripheral arterial occlusive disease; Upper limb ischemia; Arterial stenosis and thrombosis; Traumatic arterial injuries"
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "Which vessel arises from the brachiocephalic trunk?",
+     "opts": [
+      "The right subclavian artery",
+      "The left subclavian artery",
+      "The left common carotid artery",
+      "The right vertebral artery"
+     ],
+     "a": 0,
+     "why": "The brachiocephalic trunk gives the right subclavian and right common carotid."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The thyrocervical trunk and the ______ trunk are labelled.",
+     "a": [
+      "costocervical"
+     ],
+     "sent": "The thyrocervical trunk and the ______ trunk.",
+     "why": "The costocervical trunk is a branch of the subclavian."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the main arteries labelled on this drawing.",
+     "model": "Right and left common carotid, right and left vertebral, right and left subclavian, thyrocervical trunk, costocervical trunk, brachiocephalic trunk, internal thoracic and the aortic arch branches."
     }
    ]
   },
@@ -4869,6 +4900,37 @@ window.SLIDE_QUESTIONS = {
      ],
      "a": 0,
      "why": "Brachial: Terminates as radial + ulnar arteries."
+    }
+   ]
+  },
+  "9": {
+   "mcq": [
+    {
+     "q": "The division into radial and ulnar arteries happens at the:",
+     "opts": [
+      "Elbow",
+      "Wrist",
+      "Shoulder",
+      "Aortic arch"
+     ],
+     "a": 0,
+     "why": "The brachial artery divides at the elbow."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The angiogram labels the radial artery, the ulnar artery and the ______ artery.",
+     "a": [
+      "interosseous"
+     ],
+     "sent": "The radial artery, the interosseous artery and the ulnar artery.",
+     "why": "The interosseous artery is labelled."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does this right upper extremity angiogram show?",
+     "model": "The radial, interosseous, ulnar and brachial arteries with the elbow joint, showing the division at the elbow."
     }
    ]
   },
@@ -4974,6 +5036,68 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "14": {
+   "mcq": [
+    {
+     "q": "In femoral access the catheter enters through the:",
+     "opts": [
+      "Common femoral artery",
+      "Brachial artery",
+      "Radial artery",
+      "Subclavian artery"
+     ],
+     "a": 0,
+     "why": "The catheter enters through the common femoral artery."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The catheter passes through a vascular ______.",
+     "a": [
+      "sheath"
+     ],
+     "sent": "The catheter passes through a vascular ______.",
+     "why": "A vascular sheath is used at the access site."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the catheter route from the groin shown in the drawing.",
+     "model": "Entry through the common femoral artery, through a vascular sheath, up the aorta to the heart and aortic arch, with the brachial route shown as an alternative site."
+    }
+   ]
+  },
+  "15": {
+   "mcq": [
+    {
+     "q": "The pathway runs: aortic arch, subclavian, axillary, brachial, then:",
+     "opts": [
+      "Radial and ulnar",
+      "Femoral and popliteal",
+      "Carotid and vertebral",
+      "Renal arteries"
+     ],
+     "a": 0,
+     "why": "The order continues radial and ulnar."
+    }
+   ],
+   "fill": [
+    {
+     "q": "After the interosseous arteries come the palmar ______.",
+     "a": [
+      "arches"
+     ],
+     "sent": "Then interosseous, then palmar ______, then digital arteries.",
+     "why": "The palmar arches follow the interosseous arteries."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Write the full arterial pathway from the aortic arch to the digital arteries.",
+     "model": "Aortic arch, subclavian, axillary, brachial, radial and ulnar, interosseous, palmar arches, digital arteries."
+    }
+   ]
+  },
   "16": {
    "mcq": [
     {
@@ -5024,6 +5148,99 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "18": {
+   "mcq": [
+    {
+     "q": "In this labelling AB stands for the:",
+     "opts": [
+      "Brachial artery",
+      "Axillary artery",
+      "Anterior interosseous",
+      "Ulnar artery"
+     ],
+     "a": 0,
+     "why": "AB is the brachial artery."
+    }
+   ],
+   "fill": [
+    {
+     "q": "AIC stands for the anterior ______ artery.",
+     "a": [
+      "interosseous"
+     ],
+     "sent": "AIC stands for the anterior ______ artery.",
+     "why": "AIC is the anterior interosseous artery."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What do the two views of normal forearm angiography show?",
+     "model": "The brachial (AB), radial (AR), ulnar (AU) and anterior interosseous (AIC) arteries in two views that differ in how the vessels are displayed."
+    }
+   ]
+  },
+  "19": {
+   "mcq": [
+    {
+     "q": "The drawing pairs forearm anatomy with:",
+     "opts": [
+      "An angiogram",
+      "A CT scan",
+      "An ultrasound",
+      "A radiograph"
+     ],
+     "a": 0,
+     "why": "The drawing is paired with an angiogram."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The drawing labels the radial recurrent artery and the anterior and posterior ulnar ______ arteries.",
+     "a": [
+      "recurrent"
+     ],
+     "sent": "The anterior and posterior ulnar ______ arteries.",
+     "why": "The ulnar recurrent arteries are labelled."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Which recurrent arteries are shown in the drawing?",
+     "model": "The radial recurrent artery, the anterior and posterior ulnar recurrent arteries and the interosseous recurrent artery."
+    }
+   ]
+  },
+  "20": {
+   "mcq": [
+    {
+     "q": "The hand angiogram labels the:",
+     "opts": [
+      "Proper and common palmar digital arteries",
+      "Coronary arteries",
+      "Tibial arteries",
+      "Renal arteries"
+     ],
+     "a": 0,
+     "why": "It labels the palmar digital arteries and the palmar arches."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The angiogram labels the superficial palmar ______.",
+     "a": [
+      "arch"
+     ],
+     "sent": "The superficial palmar ______.",
+     "why": "The superficial palmar arch is labelled."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the main structures labelled on this hand angiogram.",
+     "model": "Proper palmar digital arteries, common palmar digital arteries, superficial palmar arch, deep palmar branch of the ulnar artery, ulnar artery, radial artery and the radial artery of the index finger."
+    }
+   ]
+  },
   "21": {
    "mcq": [
     {
@@ -5049,6 +5266,37 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "22": {
+   "mcq": [
+    {
+     "q": "The superficial palmar arch connects the:",
+     "opts": [
+      "Ulnar and radial arteries",
+      "Radial and interosseous arteries",
+      "Ulnar and brachial arteries",
+      "Digital arteries only"
+     ],
+     "a": 0,
+     "why": "The arch completes the connection between the ulnar and radial arteries."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Common digital arteries 2, 3 and ______ are labelled.",
+     "a": [
+      "4"
+     ],
+     "sent": "Common digital arteries 2, 3 and ______.",
+     "why": "Digital arteries 2, 3 and 4 are labelled."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does this hand DSA show about the palmar arch?",
+     "model": "The radial and ulnar arteries with the superficial palmar arch and common digital arteries 2, 3 and 4; the arch completes the connection between the ulnar and radial arteries."
+    }
+   ]
+  },
   "24": {
    "mcq": [
     {
@@ -5061,6 +5309,59 @@ window.SLIDE_QUESTIONS = {
      ],
      "a": 0,
      "why": "The lateral projection demonstrates vessel overlap and anatomical relationships."
+    }
+   ]
+  },
+  "27": {
+   "mcq": [
+    {
+     "q": "The labels on this repeated image are AB, AR, AU, AIC and:",
+     "opts": [
+      "ACNM",
+      "PDA",
+      "LAD",
+      "LCx"
+     ],
+     "a": 0,
+     "why": "ACNM is the fifth label on this image."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The image is repeated here as a ______ before the oblique views.",
+     "a": [
+      "reference"
+     ],
+     "sent": "Its repetition here is deliberate as a ______.",
+     "why": "The image serves as a reference."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Why is this image repeated on this slide?",
+     "model": "As a deliberate reference of normal forearm arteries, brachial, radial, ulnar and anterior interosseous, before moving to oblique and detailed views."
+    }
+   ]
+  },
+  "28": {
+   "mcq": [
+    {
+     "q": "This heading opens the section on:",
+     "opts": [
+      "Oblique projections",
+      "After-care",
+      "Digital arteries",
+      "Catheter routes"
+     ],
+     "a": 0,
+     "why": "The heading is oblique projections."
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "What does this heading signal?",
+     "model": "That after AP and lateral views, oblique views are needed to separate overlapping vessels, which the following slides show."
     }
    ]
   },
@@ -5111,6 +5412,37 @@ window.SLIDE_QUESTIONS = {
      ],
      "sent": "Fingers separated slightly to reduce superimposition.",
      "why": "The fingers are separated slightly to reduce superimposition."
+    }
+   ]
+  },
+  "31": {
+   "mcq": [
+    {
+     "q": "The letter beside this repeated hand image is:",
+     "opts": [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "a": 0,
+     "why": "The letter A stands beside the image."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The image is repeated for ______ before the technique slides.",
+     "a": [
+      "emphasis"
+     ],
+     "sent": "It is repeated here for ______.",
+     "why": "The repeat emphasises the anatomy."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is labelled on this hand image?",
+     "model": "The radial artery, the ulnar artery, the superficial palmar arch and the common digital arteries 2, 3 and 4."
     }
    ]
   },
@@ -5179,6 +5511,31 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "35": {
+   "mcq": [
+    {
+     "q": "What does the slide heading cover?",
+     "opts": [
+      "After-care following upper limb angiography",
+      "Technique of upper limb angiography",
+      "Complications of femoral puncture",
+      "Radiation dose in angiography"
+     ],
+     "a": 0,
+     "why": "Slide heading: A. After-care following upper limb angiography."
+    }
+   ],
+   "fill": [
+    {
+     "q": "A. After-care following upper limb ______",
+     "a": [
+      "angiography"
+     ],
+     "sent": "A. After-care following upper limb angiography",
+     "why": "From the slide heading."
+    }
+   ]
+  },
   "36": {
    "mcq": [
     {
@@ -5201,6 +5558,28 @@ window.SLIDE_QUESTIONS = {
      ],
      "sent": "Monitor vital signs and the patient's general condition.",
      "why": "Distal circulation is assessed and compared with the pre-procedure examination."
+    }
+   ]
+  },
+  "37": {
+   "mcq": [
+    {
+     "q": "Most upper limb complications start:",
+     "opts": [
+      "Locally at the access site",
+      "In the heart",
+      "In the kidney",
+      "In the brain"
+     ],
+     "a": 0,
+     "why": "Complications start locally as bleeding, swelling or bruising."
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "Why does monitoring the puncture site matter?",
+     "model": "Because most upper limb complications begin locally as bleeding, swelling or bruising at the access site before becoming a wider problem."
     }
    ]
   },
@@ -5266,6 +5645,37 @@ window.SLIDE_QUESTIONS = {
      ],
      "sent": "Skin temperature Warm Cold",
      "why": "A cold skin temperature is an abnormal finding."
+    }
+   ]
+  },
+  "41": {
+   "mcq": [
+    {
+     "q": "In the motor grading on this form, grade 1 means:",
+     "opts": [
+      "Intact",
+      "Reduced",
+      "Absent",
+      "Painful"
+     ],
+     "a": 0,
+     "why": "Motor grading is 1 intact, 2 reduced, 3 absent."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The anterior interosseous nerve is tested with the ______ sign.",
+     "a": [
+      "OK"
+     ],
+     "sent": "Testing the anterior interosseous nerve with an ______ sign.",
+     "why": "The OK sign tests the anterior interosseous nerve."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does this assessment form record?",
+     "model": "Motor, sensory and vascular status after catheterisation, with motor graded 1 intact, 2 reduced and 3 absent, testing the anterior interosseous nerve with the OK sign and the posterior interosseous nerve separately."
     }
    ]
   },
@@ -5343,6 +5753,37 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "What is arterial vasospasm?",
      "model": "Temporary narrowing caused by contraction of the arterial smooth muscle."
+    }
+   ]
+  },
+  "46": {
+   "mcq": [
+    {
+     "q": "In this figure, A shows:",
+     "opts": [
+      "Chronic radial artery occlusion",
+      "A normal radial artery",
+      "An aneurysm",
+      "A dissection"
+     ],
+     "a": 0,
+     "why": "A is chronic radial artery occlusion."
+    }
+   ],
+   "fill": [
+    {
+     "q": "B shows temporary occlusion of the ulnar artery by the ______.",
+     "a": [
+      "sheath"
+     ],
+     "sent": "B, temporary occlusion of the ulnar artery by the ______.",
+     "why": "The sheath temporarily occludes the ulnar artery."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What three findings are labelled in the forearm angiogram of Figure 2?",
+     "model": "A, chronic radial artery occlusion; B, temporary occlusion of the ulnar artery by the sheath; C, blood flow restored, alongside an illustration of arterial dissection."
     }
    ]
   },
@@ -5547,422 +5988,6 @@ window.SLIDE_QUESTIONS = {
      ],
      "sent": "C-arm is angled toward the patient's feet.",
      "why": "In the caudal projection the C-arm is angled toward the patient's feet."
-    }
-   ]
-  },
-  "4": {
-   "mcq": [
-    {
-     "q": "Which vessel arises from the brachiocephalic trunk?",
-     "opts": [
-      "The right subclavian artery",
-      "The left subclavian artery",
-      "The left common carotid artery",
-      "The right vertebral artery"
-     ],
-     "a": 0,
-     "why": "The brachiocephalic trunk gives the right subclavian and right common carotid."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The thyrocervical trunk and the ______ trunk are labelled.",
-     "a": [
-      "costocervical"
-     ],
-     "sent": "The thyrocervical trunk and the ______ trunk.",
-     "why": "The costocervical trunk is a branch of the subclavian."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Name the main arteries labelled on this drawing.",
-     "model": "Right and left common carotid, right and left vertebral, right and left subclavian, thyrocervical trunk, costocervical trunk, brachiocephalic trunk, internal thoracic and the aortic arch branches."
-    }
-   ]
-  },
-  "9": {
-   "mcq": [
-    {
-     "q": "The division into radial and ulnar arteries happens at the:",
-     "opts": [
-      "Elbow",
-      "Wrist",
-      "Shoulder",
-      "Aortic arch"
-     ],
-     "a": 0,
-     "why": "The brachial artery divides at the elbow."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The angiogram labels the radial artery, the ulnar artery and the ______ artery.",
-     "a": [
-      "interosseous"
-     ],
-     "sent": "The radial artery, the interosseous artery and the ulnar artery.",
-     "why": "The interosseous artery is labelled."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What does this right upper extremity angiogram show?",
-     "model": "The radial, interosseous, ulnar and brachial arteries with the elbow joint, showing the division at the elbow."
-    }
-   ]
-  },
-  "14": {
-   "mcq": [
-    {
-     "q": "In femoral access the catheter enters through the:",
-     "opts": [
-      "Common femoral artery",
-      "Brachial artery",
-      "Radial artery",
-      "Subclavian artery"
-     ],
-     "a": 0,
-     "why": "The catheter enters through the common femoral artery."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The catheter passes through a vascular ______.",
-     "a": [
-      "sheath"
-     ],
-     "sent": "The catheter passes through a vascular ______.",
-     "why": "A vascular sheath is used at the access site."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Describe the catheter route from the groin shown in the drawing.",
-     "model": "Entry through the common femoral artery, through a vascular sheath, up the aorta to the heart and aortic arch, with the brachial route shown as an alternative site."
-    }
-   ]
-  },
-  "15": {
-   "mcq": [
-    {
-     "q": "The pathway runs: aortic arch, subclavian, axillary, brachial, then:",
-     "opts": [
-      "Radial and ulnar",
-      "Femoral and popliteal",
-      "Carotid and vertebral",
-      "Renal arteries"
-     ],
-     "a": 0,
-     "why": "The order continues radial and ulnar."
-    }
-   ],
-   "fill": [
-    {
-     "q": "After the interosseous arteries come the palmar ______.",
-     "a": [
-      "arches"
-     ],
-     "sent": "Then interosseous, then palmar ______, then digital arteries.",
-     "why": "The palmar arches follow the interosseous arteries."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Write the full arterial pathway from the aortic arch to the digital arteries.",
-     "model": "Aortic arch, subclavian, axillary, brachial, radial and ulnar, interosseous, palmar arches, digital arteries."
-    }
-   ]
-  },
-  "18": {
-   "mcq": [
-    {
-     "q": "In this labelling AB stands for the:",
-     "opts": [
-      "Brachial artery",
-      "Axillary artery",
-      "Anterior interosseous",
-      "Ulnar artery"
-     ],
-     "a": 0,
-     "why": "AB is the brachial artery."
-    }
-   ],
-   "fill": [
-    {
-     "q": "AIC stands for the anterior ______ artery.",
-     "a": [
-      "interosseous"
-     ],
-     "sent": "AIC stands for the anterior ______ artery.",
-     "why": "AIC is the anterior interosseous artery."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What do the two views of normal forearm angiography show?",
-     "model": "The brachial (AB), radial (AR), ulnar (AU) and anterior interosseous (AIC) arteries in two views that differ in how the vessels are displayed."
-    }
-   ]
-  },
-  "19": {
-   "mcq": [
-    {
-     "q": "The drawing pairs forearm anatomy with:",
-     "opts": [
-      "An angiogram",
-      "A CT scan",
-      "An ultrasound",
-      "A radiograph"
-     ],
-     "a": 0,
-     "why": "The drawing is paired with an angiogram."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The drawing labels the radial recurrent artery and the anterior and posterior ulnar ______ arteries.",
-     "a": [
-      "recurrent"
-     ],
-     "sent": "The anterior and posterior ulnar ______ arteries.",
-     "why": "The ulnar recurrent arteries are labelled."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Which recurrent arteries are shown in the drawing?",
-     "model": "The radial recurrent artery, the anterior and posterior ulnar recurrent arteries and the interosseous recurrent artery."
-    }
-   ]
-  },
-  "20": {
-   "mcq": [
-    {
-     "q": "The hand angiogram labels the:",
-     "opts": [
-      "Proper and common palmar digital arteries",
-      "Coronary arteries",
-      "Tibial arteries",
-      "Renal arteries"
-     ],
-     "a": 0,
-     "why": "It labels the palmar digital arteries and the palmar arches."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The angiogram labels the superficial palmar ______.",
-     "a": [
-      "arch"
-     ],
-     "sent": "The superficial palmar ______.",
-     "why": "The superficial palmar arch is labelled."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Name the main structures labelled on this hand angiogram.",
-     "model": "Proper palmar digital arteries, common palmar digital arteries, superficial palmar arch, deep palmar branch of the ulnar artery, ulnar artery, radial artery and the radial artery of the index finger."
-    }
-   ]
-  },
-  "22": {
-   "mcq": [
-    {
-     "q": "The superficial palmar arch connects the:",
-     "opts": [
-      "Ulnar and radial arteries",
-      "Radial and interosseous arteries",
-      "Ulnar and brachial arteries",
-      "Digital arteries only"
-     ],
-     "a": 0,
-     "why": "The arch completes the connection between the ulnar and radial arteries."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Common digital arteries 2, 3 and ______ are labelled.",
-     "a": [
-      "4"
-     ],
-     "sent": "Common digital arteries 2, 3 and ______.",
-     "why": "Digital arteries 2, 3 and 4 are labelled."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What does this hand DSA show about the palmar arch?",
-     "model": "The radial and ulnar arteries with the superficial palmar arch and common digital arteries 2, 3 and 4; the arch completes the connection between the ulnar and radial arteries."
-    }
-   ]
-  },
-  "27": {
-   "mcq": [
-    {
-     "q": "The labels on this repeated image are AB, AR, AU, AIC and:",
-     "opts": [
-      "ACNM",
-      "PDA",
-      "LAD",
-      "LCx"
-     ],
-     "a": 0,
-     "why": "ACNM is the fifth label on this image."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The image is repeated here as a ______ before the oblique views.",
-     "a": [
-      "reference"
-     ],
-     "sent": "Its repetition here is deliberate as a ______.",
-     "why": "The image serves as a reference."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Why is this image repeated on this slide?",
-     "model": "As a deliberate reference of normal forearm arteries, brachial, radial, ulnar and anterior interosseous, before moving to oblique and detailed views."
-    }
-   ]
-  },
-  "28": {
-   "mcq": [
-    {
-     "q": "This heading opens the section on:",
-     "opts": [
-      "Oblique projections",
-      "After-care",
-      "Digital arteries",
-      "Catheter routes"
-     ],
-     "a": 0,
-     "why": "The heading is oblique projections."
-    }
-   ],
-   "fill": [],
-   "essay": [
-    {
-     "q": "What does this heading signal?",
-     "model": "That after AP and lateral views, oblique views are needed to separate overlapping vessels, which the following slides show."
-    }
-   ]
-  },
-  "31": {
-   "mcq": [
-    {
-     "q": "The letter beside this repeated hand image is:",
-     "opts": [
-      "A",
-      "B",
-      "C",
-      "D"
-     ],
-     "a": 0,
-     "why": "The letter A stands beside the image."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The image is repeated for ______ before the technique slides.",
-     "a": [
-      "emphasis"
-     ],
-     "sent": "It is repeated here for ______.",
-     "why": "The repeat emphasises the anatomy."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What is labelled on this hand image?",
-     "model": "The radial artery, the ulnar artery, the superficial palmar arch and the common digital arteries 2, 3 and 4."
-    }
-   ]
-  },
-  "37": {
-   "mcq": [
-    {
-     "q": "Most upper limb complications start:",
-     "opts": [
-      "Locally at the access site",
-      "In the heart",
-      "In the kidney",
-      "In the brain"
-     ],
-     "a": 0,
-     "why": "Complications start locally as bleeding, swelling or bruising."
-    }
-   ],
-   "fill": [],
-   "essay": [
-    {
-     "q": "Why does monitoring the puncture site matter?",
-     "model": "Because most upper limb complications begin locally as bleeding, swelling or bruising at the access site before becoming a wider problem."
-    }
-   ]
-  },
-  "41": {
-   "mcq": [
-    {
-     "q": "In the motor grading on this form, grade 1 means:",
-     "opts": [
-      "Intact",
-      "Reduced",
-      "Absent",
-      "Painful"
-     ],
-     "a": 0,
-     "why": "Motor grading is 1 intact, 2 reduced, 3 absent."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The anterior interosseous nerve is tested with the ______ sign.",
-     "a": [
-      "OK"
-     ],
-     "sent": "Testing the anterior interosseous nerve with an ______ sign.",
-     "why": "The OK sign tests the anterior interosseous nerve."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What does this assessment form record?",
-     "model": "Motor, sensory and vascular status after catheterisation, with motor graded 1 intact, 2 reduced and 3 absent, testing the anterior interosseous nerve with the OK sign and the posterior interosseous nerve separately."
-    }
-   ]
-  },
-  "46": {
-   "mcq": [
-    {
-     "q": "In this figure, A shows:",
-     "opts": [
-      "Chronic radial artery occlusion",
-      "A normal radial artery",
-      "An aneurysm",
-      "A dissection"
-     ],
-     "a": 0,
-     "why": "A is chronic radial artery occlusion."
-    }
-   ],
-   "fill": [
-    {
-     "q": "B shows temporary occlusion of the ulnar artery by the ______.",
-     "a": [
-      "sheath"
-     ],
-     "sent": "B, temporary occlusion of the ulnar artery by the ______.",
-     "why": "The sheath temporarily occludes the ulnar artery."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What three findings are labelled in the forearm angiogram of Figure 2?",
-     "model": "A, chronic radial artery occlusion; B, temporary occlusion of the ulnar artery by the sheath; C, blood flow restored, alongside an illustration of arterial dissection."
     }
    ]
   },
@@ -6422,6 +6447,37 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "16": {
+   "mcq": [
+    {
+     "q": "Reading a DSA image requires knowing the:",
+     "opts": [
+      "Phase you are in",
+      "Patient's age",
+      "Room temperature",
+      "Contrast brand"
+     ],
+     "a": 0,
+     "why": "You must know which phase you are in."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The three DSA phases are arterial, capillary and ______.",
+     "a": [
+      "venous"
+     ],
+     "sent": "The three DSA phases are arterial, capillary and ______.",
+     "why": "The venous phase is the third."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Why must the phase be known before reading a DSA image?",
+     "model": "Because each phase shows something different, and reading an image in the wrong phase makes normal findings look abnormal or hides a real abnormality."
+    }
+   ]
+  },
   "17": {
    "mcq": [
     {
@@ -6519,6 +6575,37 @@ window.SLIDE_QUESTIONS = {
      ],
      "sent": "Collateral circulation may be present.",
      "why": "Collateral circulation may be present with arterial occlusion."
+    }
+   ]
+  },
+  "21": {
+   "mcq": [
+    {
+     "q": "In panel B, what was placed inside the sac?",
+     "opts": [
+      "A coil",
+      "A stent",
+      "A balloon",
+      "A catheter tip"
+     ],
+     "a": 0,
+     "why": "Panel B shows a coil inside the sac."
+    }
+   ],
+   "fill": [
+    {
+     "q": "After coiling, contrast no longer enters the ______.",
+     "a": [
+      "sac"
+     ],
+     "sent": "After coiling, contrast no longer enters the ______.",
+     "why": "The coil excludes the sac from the circulation."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe what the four panels show in this aneurysm case.",
+     "model": "Panel A shows a contrast-filled sac with its feeding vessel marked, panel B shows a coil inside the sac with no contrast entering it, panel C shows the coil packed further, and panel D completes the series."
     }
    ]
   },
@@ -6656,68 +6743,6 @@ window.SLIDE_QUESTIONS = {
      ],
      "sent": "Monitor contrast volume and radiation dose",
      "why": "The checklist includes monitoring contrast volume and radiation dose."
-    }
-   ]
-  },
-  "16": {
-   "mcq": [
-    {
-     "q": "Reading a DSA image requires knowing the:",
-     "opts": [
-      "Phase you are in",
-      "Patient's age",
-      "Room temperature",
-      "Contrast brand"
-     ],
-     "a": 0,
-     "why": "You must know which phase you are in."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The three DSA phases are arterial, capillary and ______.",
-     "a": [
-      "venous"
-     ],
-     "sent": "The three DSA phases are arterial, capillary and ______.",
-     "why": "The venous phase is the third."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Why must the phase be known before reading a DSA image?",
-     "model": "Because each phase shows something different, and reading an image in the wrong phase makes normal findings look abnormal or hides a real abnormality."
-    }
-   ]
-  },
-  "21": {
-   "mcq": [
-    {
-     "q": "In panel B, what was placed inside the sac?",
-     "opts": [
-      "A coil",
-      "A stent",
-      "A balloon",
-      "A catheter tip"
-     ],
-     "a": 0,
-     "why": "Panel B shows a coil inside the sac."
-    }
-   ],
-   "fill": [
-    {
-     "q": "After coiling, contrast no longer enters the ______.",
-     "a": [
-      "sac"
-     ],
-     "sent": "After coiling, contrast no longer enters the ______.",
-     "why": "The coil excludes the sac from the circulation."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Describe what the four panels show in this aneurysm case.",
-     "model": "Panel A shows a contrast-filled sac with its feeding vessel marked, panel B shows a coil inside the sac with no contrast entering it, panel C shows the coil packed further, and panel D completes the series."
     }
    ]
   }

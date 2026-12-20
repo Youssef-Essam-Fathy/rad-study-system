@@ -1806,6 +1806,20 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "4": {
+   "essay": [
+    {
+     "q": "The slide heading is CT Imaging of the Kidney. Which organ does the heading name?",
+     "model": "CT Imaging of the Kidney — the kidney."
+    }
+   ],
+   "short": [
+    {
+     "q": "Which organ does the slide heading name?",
+     "a": "Kidney"
+    }
+   ]
+  },
   "5": {
    "essay": [
     {
