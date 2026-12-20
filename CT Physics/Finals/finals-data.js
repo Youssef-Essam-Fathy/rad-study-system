@@ -437,6 +437,280 @@ const FINALS ={
    "kickerAr": "المحاضرة ١"
   },
   {
+   "n": 4,
+   "status": "soon",
+   "titleAr": "نصف طبقة القيمة والـHVL",
+   "titleEn": "Half value layer and beam quality",
+   "source": "Lect_5_22.10.2025.pptx",
+   "rangeAr": "١٢ سلايد",
+   "rangeEn": "12 slides",
+   "summaryAr": "الـhalf value layer وتعريفها وعلاقتها بمعامل الامتصاص، والعلاقة بين الاختراق والسُمك بالـHVL، ومثال الرصاص، وطريقة قياس الـHVL، وجودة شعاع الأشعة والـeffective energy، والـfiltration، والاختراق مع الـscatter، وجدول قيم الاختراق.",
+   "summaryEn": "The half value layer with its definition and its relation to the attenuation coefficient, the relation between penetration and thickness in HVLs, the lead example, how HVL is measured, beam quality and effective energy, filtration, penetration with scatter, and the table of penetration values.",
+   "objectivesAr": [
+    "يعرّف الـHVL ويكتب علاقته بمعامل الامتصاص.",
+    "يحسب الاختراق من عدد الـHVL.",
+    "يحسب الـHVL في مثال الرصاص.",
+    "يشرح طريقة قياس الـHVL عمليًا.",
+    "يفرّق بين الـquality والـeffective energy ويشرح الـfiltration والـscatter."
+   ],
+   "objectivesEn": [
+    "Define HVL and write its relation to the attenuation coefficient.",
+    "Calculate penetration from the number of HVLs.",
+    "Work the lead example.",
+    "Explain how HVL is measured in practice.",
+    "Differentiate quality and effective energy and explain filtration and scatter."
+   ],
+   "slides": [
+    {
+     "n": 1,
+     "img": "Assets/ctp-hvl/page-01.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Basic principles of computed tomography physics",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 2,
+     "img": "Assets/ctp-hvl/page-02.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Half value layer",
+     "captionAr": "الـhalf value layer (HVL) هو أكتر كمية بنستخدمها لوصف قدرة الإشعاع على الاختراق، ولوصف اختراقه في مادة معينة. تعريفه: السُمك اللي بيخلي نصف الإشعاع يعدّي، وبيتقاس بوحدات مسافة (mm أو cm). وكل ما قدرة الاختراق تزيد، الـHVL يزيد. والعلاقة: HVL = 0.693 × الـaverage range = 0.693/µ، يعني الـHVL بيتناسب عكسيًا مع معامل الامتصاص (attenuation coefficient)، والرقم 0.693 هو الأس اللي بيدي اختراق 0.5 لأن e^−0.693 = 0.5.",
+     "captionEn": "The half value layer, HVL, is the most frequently used quantity for describing both the penetrating ability of a specific radiation and its penetration through a specific object. It is the thickness of material penetrated by one half of the radiation and is expressed in units of distance, mm or cm. Increasing the penetrating ability increases the HVL. The relationship is HVL = 0.693 times the average range = 0.693/µ, which shows that HVL is inversely proportional to the attenuation coefficient; 0.693 is the exponent that gives a penetration of 0.5 because e to the power -0.693 equals 0.5.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 3,
+     "img": "Assets/ctp-hvl/page-03.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Attenuation coefficient and HVL for aluminium",
+     "captionAr": "الرسم بيورّي العلاقة بين معامل الامتصاص والـHVL للألومنيوم: مع زيادة طاقة الفوتون، معامل الامتصاص (µ) بيقل بسرعة، وبالتالي قدرة الاختراق والـHVL بيزيدوا. يعني الاتنين بيتحركوا في اتجاهين متعاكسين، وده اللي بيخلي الشعاع الأعلى طاقة يعدّي أكتر.",
+     "captionEn": "The graph shows the relationship between the attenuation coefficient and HVL for aluminium: as photon energy increases, the attenuation coefficient falls rather rapidly, so the penetrating ability and the HVL increase. The two move in opposite directions, which is why a higher-energy beam penetrates more.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 4,
+     "img": "Assets/ctp-hvl/page-04.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Penetration and thickness in terms of HVL",
+     "captionAr": "لو الاختراق خلال سُمك HVL واحد = 0.5 (٥٠٪)، يبقى الاختراق خلال HVLين = 0.5 × 0.5 = 0.25 (٢٥٪). كل طبقة إضافية بسُمك HVL بتقلل عدد الفوتونات بمعامل 0.5، والعلاقة بين الاختراق (P) والسُمك اللي بيساوي n من الـHVL هي P = (0.5)^n.",
+     "captionEn": "If penetration through a thickness of one HVL is 0.5, that is 50 percent, then penetration through two HVLs is 0.5 times 0.5, or 25 percent. Each succeeding layer of one HVL reduces the number of photons by a factor of 0.5, and the relationship between penetration P and a thickness of n half value layers is P = (0.5)^n.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 5,
+     "img": "Assets/ctp-hvl/page-05.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Example: penetration through lead",
+     "captionAr": "مثال: فوتونات ٦٠ keV ليها HVL في الرصاص = 0.125 mm. عايزين الاختراق خلال shield رصاص سُمكه 0.5 mm. عند الطاقة دي، 0.5 mm = ٤ HVLs لأن n = السُمك ÷ HVL = 0.5 ÷ 0.125 = 4، ويبقى الاختراق P = (0.5)^4 = 0.0625، يعني حوالي ٦٪ بس. ومن ناحية تانية، عند طاقة معينة سُمك الـHVL بيتوقف على خصائص المادة والكثافة والعدد الذري.",
+     "captionEn": "An example: 60 keV photons have an HVL in lead of 0.125 mm, and the question is the penetration through a lead shield 0.5 mm thick. At this energy 0.5 mm is four HVLs, since n = thickness divided by HVL = 0.5 divided by 0.125 = 4, so the penetration is P = (0.5)^4 = 0.0625. On the other hand, for a given photon energy the thickness of one HVL depends on the characteristics of the material, its density and atomic number.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 6,
+     "img": "Assets/ctp-hvl/page-06.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Determining HVL values — set-up",
+     "captionAr": "الرسم بيورّي طريقة القياس: الـfilter فوق، وتحته الـabsorbers (ألواح الألومنيوم) اللي بتتغير، والـexposure meter تحت في مسار الشعاع. القياس بيبدأ من غير absorber، وبعدها بنضيف ألواح ونقيس تاني، والـHVL هو السُمك اللي بيقلل القراءة للنص.",
+     "captionEn": "The diagram shows the measurement set-up: the filter above, the absorbers beneath it in the beam, and the exposure meter below. Measurement starts with no absorber, then aluminium plates are added and the exposure is read again, and the HVL is the thickness that reduces the reading to half.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 7,
+     "img": "Assets/ctp-hvl/page-07.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Determining HVL values — steps",
+     "captionAr": "محتاجين حاجتين: جهاز يقيس الـradiation exposure، ومجموعة ألواح ألومنيوم بسُمك 0.5 mm و1 mm. والخطوات: (١) تحط الـexposure meter وتاخد قراءة، (٢) تضيف ألواح ألومنيوم بزيادات 0.5 أو 1 mm وتاخد قراءة كل مرة، (٣) تقسم كل قراءة على قراءة من غير absorber فتحصل على الاختراق لكل سُمك، (٤) ترسم قيم الاختراق مقابل سُمك الألومنيوم، (٥) السُمك اللي عنده اختراق 0.5 هو الـHVL ويسمى الـfirst HVL، والـsecond HVL هو السُمك الإضافي اللي بينزل بالاختراق لـ0.25 وهو عادة أكبر من الأول لأن الألواح الأولى بتشتغل كـfilter فبترفع الطاقة الفعالة والـHVL. وعمليًا الأفضل ترسم على مقياس لوغاريتمي عشان الخط يطلع مستقيم.",
+     "captionEn": "Two items are required: something that measures radiation exposure, and a set of aluminium absorbers with thicknesses of 0.5 mm and 1 mm. The steps are: position the exposure meter and take a reading; place aluminium absorbers in 0.5 or 1 mm increments and read the exposure each time; divide each reading by the exposure with no absorber to get the penetration for each thickness; plot penetration against absorber thickness; and take the thickness at a penetration of 0.5 as the HVL, called the first HVL, while the second HVL is the additional thickness needed to reduce penetration to 0.25. The second is generally larger because the first absorbers act as a filter, raising the equivalent energy and the HVL. In practice the values are plotted on a logarithmic scale so the graph is essentially a straight line.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 8,
+     "img": "Assets/ctp-hvl/page-08.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "X-ray beam quality and effective energy",
+     "captionAr": "الـquality بتشير لقدرة شعاع الأشعة على الاختراق، واللي بتعتمد على طاقة الفوتونات. والـeffective energy لأي spectrum هي طاقة شعاع أحادي الطاقة (mono-energetic) له نفس قدرة الاختراق (نفس الـHVL) بتاعة الـspectrum. والـeffective energy عادة قريبة من ٣٠٪ أو ٤٠٪ من الـpeak energy، والقيمة بالظبط بتعتمد على شكل الـspectrum، وعند نفس الـkV فيه عاملين بيغيروا الـspectrum: كمية الـfiltration في الشعاع، وشكل الـhigh voltage waveform اللي بيولد الأشعة.",
+     "captionEn": "Beam quality refers to the penetrating ability of an X-ray beam, which for a given material depends on the photon energy. The effective energy of an X-ray spectrum is the energy of a mono-energetic beam that has the same penetrating ability, the same HVL, as the spectrum. It is generally close to 30 or 40 percent of the peak energy, with the exact value depending on the shape of the spectrum; for a given kV, two factors that alter the spectrum are the amount of filtration and the high voltage waveform used to produce the X-rays.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 9,
+     "img": "Assets/ctp-hvl/page-09.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Filtration",
+     "captionAr": "الـfiltration هي إن الشعاع المختلط الطاقات لما يعدّي في مواد، الفوتونات المنخفضة الطاقة بتتمتص أكتر من العالية، فبيحصل selective attenuation حسب الطاقة. الاختراق في العضلة (soft tissue): الفوتونات أقل من 10 keV مفيش لها اختراق تقريبًا وكلها بتتمتص، لأن معامل الامتصاص عالي بسبب الـphotoelectric interactions. وفي المدى 10–25 keV الاختراق بيزيد بسرعة مع الطاقة، وبيستمر يزيد لحد حوالي 40 keV. والرسم بيقارن الاختراق في 1 cm عضلة و1 mm ألومنيوم.",
+     "captionEn": "Filtration is the selective attenuation of photons according to their energy as a beam made of different energies passes through material, so low-energy photons are removed more than high ones. For penetration through muscle, photons below 10 keV have virtually no penetration and are all attenuated, because the attenuation coefficient is high owing to photoelectric interactions; in the 10 to 25 keV range penetration increases rapidly with energy and continues to increase up to about 40 keV. The graph compares penetration through 1 cm of muscle and 1 mm of aluminium.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 10,
+     "img": "Assets/ctp-hvl/page-10.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Recommended minimum penetration for kV values",
+     "captionAr": "الجدول بيدي الحد الأدنى الموصى به للـHVL في الألومنيوم عند كل kV: عند 30 kV الحد الأدنى 0.3 mm، وعند 50 kV ‏1.2 mm، وعند 70 kV ‏1.5 mm، وعند 90 kV ‏2.5 mm، وعند 110 kV ‏3.0 mm. يعني كل ما الـkV يزيد، الحد الأدنى للـHVL يزيد، لأن الشعاع بيبقى أعلى طاقة وأقدر على الاختراق.",
+     "captionEn": "The table gives the recommended minimum HVL in aluminium for each kV: 0.3 mm at 30 kV, 1.2 mm at 50 kV, 1.5 mm at 70 kV, 2.5 mm at 90 kV and 3.0 mm at 110 kV. The minimum HVL rises with kV because a higher kV beam has higher energy and greater penetrating ability.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 11,
+     "img": "Assets/ctp-hvl/page-11.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Penetration with scatter",
+     "captionAr": "في الواقع الفوتونات اللي بتعدّي مش بس اللي هربت من الـphotoelectric والـCompton، لأن جزء من الإشعاع اللي الـCompton شاله من الشعاع الأساسي بيتشتت لقدام وبيبان كأنه اختراق زيادة. ده بيحصل بوضوح في أجزاء الجسم الكبيرة، ولما الـforward scatter يتجمع مع الجزء اللي عدّى من الشعاع الأساسي، الاختراق الفعلي Pe = P × S، حيث S هو الـscatter factor.",
+     "captionEn": "In reality the photons that penetrate are not only those that escaped photoelectric and Compton interactions, because some of the radiation removed from the primary beam by Compton interactions is scattered forwards and creates the appearance of increased penetration. This is seen clearly through the larger parts of the body, and when forward scatter combines with the penetrated primary beam the effective penetration is Pe = P times S, where S is the scatter factor.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 12,
+     "img": "Assets/ctp-hvl/page-12.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Penetration values",
+     "captionAr": "الخلاصة: كمية الإشعاع اللي بتعدّي في سُمك معين بتتحدد بطاقة الفوتونات وخصائص المادة (الكثافة والعدد الذري). والـHVL بيدي معلومة مفيدة عن اختراق إشعاع معين في مادة معينة، ولما تعرف الـHVL تقدر تحسب الاختراق في أي سُمك تاني. والجدول بيدي HVL لعدة مواد: الأنسجة 20.0 mm عند 30 keV و35.0 عند 60 و45.0 عند 120؛ والألومنيوم 2.3 و9.3 و16.6؛ والرصاص 0.02 و0.13 و0.15.",
+     "captionEn": "In summary, the amount of radiation penetrating a given thickness is determined by the energy of the individual photons and the characteristics of the material, its density and atomic number. HVL values give useful information about the penetration of a specific radiation in a specific material, and once the HVL is known the penetration through other thicknesses follows. The table gives HVL values for several materials: tissue 20.0 mm at 30 keV, 35.0 at 60 and 45.0 at 120; aluminium 2.3, 9.3 and 16.6; lead 0.02, 0.13 and 0.15.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    }
+   ],
+   "quiz": [
+    {
+     "q": "HVL is expressed in units of:",
+     "opts": [
+      "Distance (mm or cm)",
+      "Energy (keV)",
+      "Time (s)",
+      "Dose (mGy)"
+     ],
+     "a": 0,
+     "ex": "HVL is a thickness, expressed in mm or cm.",
+     "tag": "HVL"
+    },
+    {
+     "q": "HVL is related to the attenuation coefficient as:",
+     "opts": [
+      "HVL = 0.693/µ",
+      "HVL = µ/0.693",
+      "HVL = 0.5µ",
+      "HVL = µ + 0.693"
+     ],
+     "a": 0,
+     "ex": "The slide gives HVL = 0.693/µ.",
+     "tag": "HVL"
+    },
+    {
+     "q": "Penetration through 3 HVLs is:",
+     "opts": [
+      "12.5%",
+      "25%",
+      "50%",
+      "6.25%"
+     ],
+     "a": 0,
+     "ex": "P = (0.5)^3 = 0.125.",
+     "tag": "Penetration"
+    },
+    {
+     "q": "In the lead example the penetration was:",
+     "opts": [
+      "0.0625",
+      "0.5",
+      "0.25",
+      "0.125"
+     ],
+     "a": 0,
+     "ex": "P = (0.5)^4 = 0.0625.",
+     "tag": "Penetration"
+    },
+    {
+     "q": "The effective energy is generally close to:",
+     "opts": [
+      "30% or 40% of peak energy",
+      "Peak energy",
+      "10% of peak energy",
+      "70% of peak energy"
+     ],
+     "a": 0,
+     "ex": "The slide states 30 or 40 percent of peak energy.",
+     "tag": "Beam quality"
+    },
+    {
+     "q": "The minimum HVL for aluminium at 110 kV is:",
+     "opts": [
+      "3.0 mm",
+      "2.5 mm",
+      "1.5 mm",
+      "1.2 mm"
+     ],
+     "a": 0,
+     "ex": "The table gives 3.0 mm at 110 kV.",
+     "tag": "HVL"
+    },
+    {
+     "q": "The effective penetration with scatter is:",
+     "opts": [
+      "Pe = P x S",
+      "Pe = P / S",
+      "Pe = P + S",
+      "Pe = P - S"
+     ],
+     "a": 0,
+     "ex": "Pe = P x S, where S is the scatter factor.",
+     "tag": "Scatter"
+    },
+    {
+     "q": "Photons below 10 keV in soft tissue are:",
+     "opts": [
+      "Virtually all attenuated",
+      "Fully transmitted",
+      "Only scattered",
+      "Absorbed by bone only"
+     ],
+     "a": 0,
+     "ex": "There is virtually no penetration below 10 keV in tissue.",
+     "tag": "Filtration"
+    }
+   ],
+   "partLecture": 4,
+   "part": null,
+   "label": "4",
+   "kickerEn": "Lecture 4",
+   "kickerAr": "المحاضرة 4"
+  },
+  {
    "n": 6,
    "status": "ready",
    "titleAr": "المحاضرة ٦ — امتصاص الأشعة السينية",

@@ -1034,5 +1034,452 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   }
+ },
+ "4": {
+  "2": {
+   "mcq": [
+    {
+     "q": "HVL is the thickness of material penetrated by:",
+     "opts": [
+      "O",
+      "n",
+      "e",
+      " ",
+      "h",
+      "a",
+      "l",
+      "f",
+      " ",
+      "o",
+      "f",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "r",
+      "a",
+      "d",
+      "i",
+      "a",
+      "t",
+      "i",
+      "o",
+      "n"
+     ],
+     "a": "All of the radiation",
+     "why": "One tenth of the radiation"
+    }
+   ],
+   "fill": [
+    {
+     "q": "HVL = 0.693 X Average Range = ______/µ.",
+     "a": [
+      "0.693"
+     ],
+     "sent": "HVL = 0.693 X Average Range = ______/µ.",
+     "why": "The constant in the relation is 0.693."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Define HVL and give its relationship to the attenuation coefficient.",
+     "model": "HVL is the thickness of material penetrated by one half of the radiation, expressed in mm or cm; HVL = 0.693/µ, so it is inversely proportional to the attenuation coefficient."
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "As photon energy increases, the attenuation coefficient:",
+     "opts": [
+      "D",
+      "e",
+      "c",
+      "r",
+      "e",
+      "a",
+      "s",
+      "e",
+      "s",
+      " ",
+      "r",
+      "a",
+      "p",
+      "i",
+      "d",
+      "l",
+      "y"
+     ],
+     "a": "Increases rapidly",
+     "why": "Stays constant"
+    }
+   ],
+   "fill": [
+    {
+     "q": "The value of the attenuation coefficient decreases rather rapidly with increased photon ______.",
+     "a": [
+      "energy"
+     ],
+     "sent": "The value of the attenuation coefficient decreases rather rapidly with increased photon ______.",
+     "why": "Attenuation falls as photon energy rises."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the relationship shown in the graph between attenuation coefficient and HVL.",
+     "model": "They move in opposite directions: as photon energy rises the attenuation coefficient falls rapidly and the HVL, and therefore the penetrating ability, increases."
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "The penetration through two HVLs is:",
+     "opts": [
+      "2",
+      "5",
+      "%"
+     ],
+     "a": "50%",
+     "why": "75%"
+    }
+   ],
+   "fill": [
+    {
+     "q": "The relationship between penetration (P) and thickness of material that is n half value layers thick is P = ______.",
+     "a": [
+      "(0.5)n"
+     ],
+     "sent": "The relationship between penetration (P) and thickness of material that is n half value layers thick is P = ______.",
+     "why": "Penetration falls by half for each HVL."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the relationship between penetration and thickness in HVLs, with an example.",
+     "model": "P = (0.5)^n, so one HVL leaves 50 percent, two HVLs leave 25 percent, and each additional HVL halves the photons again."
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "In the example, 0.5 mm of lead at 60 keV equals how many HVLs?",
+     "opts": [
+      "4"
+     ],
+     "a": "2",
+     "why": "8"
+    }
+   ],
+   "fill": [
+    {
+     "q": "n = thickness / HVL = 0.5 / 0.125 = ______",
+     "a": [
+      "4"
+     ],
+     "sent": "n = thickness / HVL = 0.5 / 0.125 = ______",
+     "why": "Dividing 0.5 by 0.125 gives 4."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Work through the lead example on the slide.",
+     "model": "HVL in lead at 60 keV is 0.125 mm; 0.5 mm is n = 0.5/0.125 = 4 HVLs, so penetration is P = (0.5)^4 = 0.0625."
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "In the set-up shown, the exposure meter is placed:",
+     "opts": [
+      "B",
+      "e",
+      "l",
+      "o",
+      "w",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "a",
+      "b",
+      "s",
+      "o",
+      "r",
+      "b",
+      "e",
+      "r",
+      "s",
+      " ",
+      "i",
+      "n",
+      " ",
+      "t",
+      "h",
+      "e",
+      " ",
+      "b",
+      "e",
+      "a",
+      "m"
+     ],
+     "a": "Above the filter",
+     "why": "Beside the tube"
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "Describe the set-up used to measure HVL.",
+     "model": "A beam passes through a filter and a set of aluminium absorbers of varying thickness, with an exposure meter in the beam below them to record the exposure for each thickness."
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "The second HVL is the additional thickness required to reduce penetration to:",
+     "opts": [
+      "0",
+      ".",
+      "2",
+      "5"
+     ],
+     "a": "0.5",
+     "why": "0.75"
+    }
+   ],
+   "fill": [
+    {
+     "q": "The absorber thickness corresponding to a penetration value of ______ (50%) is the HVL.",
+     "a": [
+      "0.5"
+     ],
+     "sent": "The absorber thickness corresponding to a penetration value of ______ (50%) is the HVL.",
+     "why": "A penetration of 0.5 defines the first HVL."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the steps used to determine HVL values.",
+     "model": "Measure exposure with no absorber, add aluminium absorbers in 0.5 or 1 mm increments with a reading each time, divide each reading by the unattenuated reading to get penetration, plot penetration against thickness, and read the thickness at 50 percent penetration as the first HVL."
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "The effective energy of an X-ray spectrum is generally close to:",
+     "opts": [
+      "3",
+      "0",
+      "%",
+      " ",
+      "o",
+      "r",
+      " ",
+      "4",
+      "0",
+      "%",
+      " ",
+      "o",
+      "f",
+      " ",
+      "p",
+      "e",
+      "a",
+      "k",
+      " ",
+      "e",
+      "n",
+      "e",
+      "r",
+      "g",
+      "y"
+     ],
+     "a": "100% of peak energy",
+     "why": "10% of peak energy"
+    }
+   ],
+   "fill": [
+    {
+     "q": "The effective energy of an x-ray spectrum is the energy of a mono-energetic beam of photons that has the same penetrating ability (______) as the spectrum of photons.",
+     "a": [
+      "HVL"
+     ],
+     "sent": "The effective energy of an x-ray spectrum is the energy of a mono-energetic beam of photons that has the same penetrating ability (______) as the spectrum of photons.",
+     "why": "Effective energy matches the HVL of the spectrum."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Define beam quality and effective energy.",
+     "model": "Quality is the penetrating ability of the beam, which depends on photon energy; effective energy is the energy of a mono-energetic beam with the same HVL as the spectrum, usually 30 to 40 percent of peak energy."
+    }
+   ]
+  },
+  "9": {
+   "mcq": [
+    {
+     "q": "Photons with energies less than 10 keV in soft tissue:",
+     "opts": [
+      "A",
+      "r",
+      "e",
+      " ",
+      "v",
+      "i",
+      "r",
+      "t",
+      "u",
+      "a",
+      "l",
+      "l",
+      "y",
+      " ",
+      "a",
+      "l",
+      "l",
+      " ",
+      "a",
+      "t",
+      "t",
+      "e",
+      "n",
+      "u",
+      "a",
+      "t",
+      "e",
+      "d"
+     ],
+     "a": "Penetrate completely",
+     "why": "Are scattered only"
+    }
+   ],
+   "fill": [
+    {
+     "q": "The low penetration in tissue by photons of this energy is because of the high value for the ______ coefficient.",
+     "a": [
+      "attenuation"
+     ],
+     "sent": "The low penetration in tissue by photons of this energy is because of the high value for the ______ coefficient.",
+     "why": "A high attenuation coefficient explains the low penetration."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Explain filtration and the penetration of low-energy photons in tissue.",
+     "model": "Filtration is selective attenuation of photons by energy; below 10 keV photons are almost entirely attenuated in tissue because of the high attenuation coefficient from photoelectric interactions, and penetration rises rapidly between 10 and 25 keV."
+    }
+   ]
+  },
+  "10": {
+   "mcq": [
+    {
+     "q": "The recommended minimum HVL in aluminium at 90 kV is:",
+     "opts": [
+      "2",
+      ".",
+      "5",
+      " ",
+      "m",
+      "m"
+     ],
+     "a": "1.5 mm",
+     "why": "3.0 mm"
+    }
+   ],
+   "fill": [
+    {
+     "q": "At 70 KV the minimum penetration (HVL) for aluminum is ______ mm.",
+     "a": [
+      "1.5"
+     ],
+     "sent": "At 70 KV the minimum penetration (HVL) for aluminum is ______ mm.",
+     "why": "The table lists 1.5 mm at 70 kV."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the recommended minimum HVL values for the kV settings in the table.",
+     "model": "0.3 mm at 30 kV, 1.2 mm at 50 kV, 1.5 mm at 70 kV, 2.5 mm at 90 kV and 3.0 mm at 110 kV."
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "The effective penetration with scatter is given by:",
+     "opts": [
+      "P",
+      "e",
+      " ",
+      "=",
+      " ",
+      "P",
+      " ",
+      "x",
+      " ",
+      "S"
+     ],
+     "a": "Pe = P / S",
+     "why": "Pe = P + HVL"
+    }
+   ],
+   "fill": [
+    {
+     "q": "When significant forward-scattered radiation combines with the penetrated portion of the primary beam, the effective penetration, Pe, is given by: Pe=P x ______",
+     "a": [
+      "S"
+     ],
+     "sent": "Pe=P x ______",
+     "why": "S is the scatter factor."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Why does scatter change the measured penetration?",
+     "model": "Because forward-scattered radiation from Compton interactions adds to the penetrated primary beam and appears as increased penetration, so the effective penetration is Pe = P x S."
+    }
+   ]
+  },
+  "12": {
+   "mcq": [
+    {
+     "q": "The HVL of lead at 60 keV is:",
+     "opts": [
+      "0",
+      ".",
+      "1",
+      "3",
+      " ",
+      "m",
+      "m"
+     ],
+     "a": "0.02 mm",
+     "why": "0.15 mm"
+    }
+   ],
+   "fill": [
+    {
+     "q": "HVL Values for Certain Materials: Tissue at 30 keV is ______ mm.",
+     "a": [
+      "20.0"
+     ],
+     "sent": "HVL Values for Certain Materials: Tissue at 30 keV is ______ mm.",
+     "why": "The table lists 20.0 mm for tissue at 30 keV."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What determines penetration, and what does an HVL value let you calculate?",
+     "model": "Penetration depends on photon energy and the density and atomic number of the material; knowing the HVL allows the penetration through other thicknesses to be calculated, as in the table for tissue, aluminium and lead."
+    }
+   ]
+  }
  }
 };
