@@ -1,4 +1,5 @@
-/* Per-slide questions for the finals page. Every question and answer is taken from the slide text. */
+/* Per-slide questions for the finals page. Every question and answer is taken from the slide text.
+   Image-only slides, with no text on them, carry no questions. */
 window.SLIDE_QUESTIONS = {
  "1": {
   "2": {
@@ -345,99 +346,6 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "What is the rule for using fluoroscopy, and why?",
      "model": "Use fluoroscopy only when needed: Reducing unnecessary beam-on time is one of the most important radiation-protection measures."
-    }
-   ]
-  },
-  "9": {
-   "mcq": [
-    {
-     "q": "In the angiography room shown, the large monitor hangs:",
-     "opts": [
-      "In front of the team",
-      "Behind the patient",
-      "On the floor",
-      "Outside the room"
-     ],
-     "a": 0,
-     "why": "The monitor hangs in front of the team showing a vascular image."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The injector unit stands beside the table on a mobile ______.",
-     "a": [
-      "stand"
-     ],
-     "sent": "The injector unit stands beside the table on a mobile ______.",
-     "why": "The injector is on a mobile stand beside the table."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What does the image on this slide show, and what should it help you link?",
-     "model": "Two real angiography rooms: the C-arm around the table, the monitor in front of the team, the injector on a mobile stand and the draped patient, with the team in sterile clothing. It links the equipment names to their real appearance and shows who stands where."
-    }
-   ]
-  },
-  "10": {
-   "mcq": [
-    {
-     "q": "In this room the centre of the layout is the:",
-     "opts": [
-      "Table",
-      "Monitor",
-      "Workbench",
-      "Nursing station"
-     ],
-     "a": 0,
-     "why": "The table is the centre of the room and the C-arm rotates around it."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The floor carries markings and walking ______.",
-     "a": [
-      "routes"
-     ],
-     "sent": "The floor carries markings and walking ______.",
-     "why": "Floor markings define walking routes."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Why do floor markings matter in an angiography room?",
-     "model": "They define where each person stands and stop anyone moving in the path of the C-arm while it rotates, which prevents collisions, especially with oblique angulation."
-    }
-   ]
-  },
-  "11": {
-   "mcq": [
-    {
-     "q": "In the labelled layout, the anaesthesia station is at the:",
-     "opts": [
-      "Patient's head",
-      "Room entrance",
-      "Team's left",
-      "Foot of the table"
-     ],
-     "a": 0,
-     "why": "The diagram places the anaesthesia station at the patient's head."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The diagram shows a draped lead ______.",
-     "a": [
-      "screen"
-     ],
-     "sent": "The diagram shows a draped lead ______.",
-     "why": "A draped lead screen is part of the layout."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Describe the room layout drawn beside this procedure image.",
-     "model": "Anaesthesia station at the patient's head, saline flush for the sheath, surgical instrument table on the team's left, draped sterile field, draped lead screen, the interventional neuroradiologist at the working end, the technologist at the console and the patient on the table."
     }
    ]
   },
@@ -1286,68 +1194,6 @@ window.SLIDE_QUESTIONS = {
      "model": "Pulmonary arteries, left circumflex, left marginal artery (LMA), posterior descending artery (PDA), right coronary artery and pulmonary veins; the key is separating arteries from veins, since coronary arteries run in the atrioventricular and interventricular grooves."
     }
    ]
-  },
-  "6": {
-   "mcq": [
-    {
-     "q": "In this frame, LM stands for the:",
-     "opts": [
-      "Left main",
-      "Left marginal",
-      "Left circumflex",
-      "Left anterior descending"
-     ],
-     "a": 0,
-     "why": "LM is the left main."
-    }
-   ],
-   "fill": [
-    {
-     "q": "OM1, OM2 and OM3 label the ______ marginal branches.",
-     "a": [
-      "obtuse"
-     ],
-     "sent": "OM1, OM2 and OM3 label the ______ marginal branches.",
-     "why": "OM labels the obtuse marginal branches."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What does this angiogram frame show, and what does it demonstrate about projections?",
-     "model": "The left coronary artery labelled LM, LAD, LCx and OM1 to OM3, with a short left main dividing into two; it shows why more than one projection is needed so each branch is seen along its length without foreshortening."
-    }
-   ]
-  },
-  "11": {
-   "mcq": [
-    {
-     "q": "In the two rooms shown, the difference between them is:",
-     "opts": [
-      "Room set-up versus a case in progress",
-      "Two different hospitals",
-      "Coronary versus renal angiography",
-      "Adult versus paediatric"
-     ],
-     "a": 0,
-     "why": "One room is prepared and empty, the other is a case in progress."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The operator in the running case wears a lead ______.",
-     "a": [
-      "apron"
-     ],
-     "sent": "The operator in the running case wears a lead ______.",
-     "why": "Lead apron, thyroid shield and dosimeter are worn by the whole team."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What do the two photographs on this slide compare, and who wears radiation protection?",
-     "model": "A prepared room with an empty table versus a case in progress with the C-arm around the patient and a coronary angiogram on the monitor; the whole team wears lead apron, thyroid shield and dosimeter, not only the doctor."
-    }
-   ]
   }
  },
  "4": {
@@ -1608,68 +1454,6 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Why is the ECG trace shown with the angiogram?",
      "model": "Because it allows the frame at end-diastole to be chosen, where cardiac motion is least, which is the difference between a diagnostic frame and one blurred by motion."
-    }
-   ]
-  },
-  "8": {
-   "mcq": [
-    {
-     "q": "LAO cranial is the basic view for the:",
-     "opts": [
-      "Proximal and mid LAD",
-      "Ostial right coronary artery",
-      "Left main only",
-      "Distal circumflex only"
-     ],
-     "a": 0,
-     "why": "LAO cranial is the basic view for the proximal and mid LAD."
-    }
-   ],
-   "fill": [
-    {
-     "q": "In this view the LCx appears shorter and partly ______.",
-     "a": [
-      "overlapped"
-     ],
-     "sent": "In this view the LCx appears shorter and partly ______.",
-     "why": "The LCx is partly overlapped in LAO cranial."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What does the LAO cranial view show well and what does it hide?",
-     "model": "It shows the LAD along its length with diagonals and septals separated, making it the basic view for the proximal and mid LAD; the LCx appears shorter and partly overlapped, which is expected."
-    }
-   ]
-  },
-  "9": {
-   "mcq": [
-    {
-     "q": "Cranial angulation is what opens up the:",
-     "opts": [
-      "LAD along its length",
-      "Right coronary ostium",
-      "Left main",
-      "Coronary sinus"
-     ],
-     "a": 0,
-     "why": "Tilting toward the head opens the LAD along its length."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Combined with RAO, cranial shows the mid and distal LAD with the ______.",
-     "a": [
-      "diagonals"
-     ],
-     "sent": "Combined with RAO, cranial shows the mid and distal LAD with the ______.",
-     "why": "RAO cranial shows the mid and distal LAD with the diagonals."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Compare LAO cranial with RAO cranial.",
-     "model": "Both are cranial: with LAO, cranial shows the LAD, diagonals and septals; with RAO, cranial shows the mid and distal LAD with the diagonals. Each serves a different segment."
     }
    ]
   },
@@ -2075,37 +1859,6 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "9": {
-   "mcq": [
-    {
-     "q": "The image on the left is a:",
-     "opts": [
-      "DSA aortogram",
-      "Coronary angiogram",
-      "Cerebral angiogram",
-      "Venogram"
-     ],
-     "a": 0,
-     "why": "The left image is a DSA aortogram showing both renal arteries and kidneys."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Both kidneys are seen in the ______ phase.",
-     "a": [
-      "nephrographic"
-     ],
-     "sent": "Both kidneys are seen in the ______ phase.",
-     "why": "The kidneys are in the nephrographic phase."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Compare the two studies shown side by side.",
-     "model": "A DSA aortogram on the left with the aorta, both renal arteries, both kidneys in the nephrographic phase and an iliac artery, and a coronal MRA or CTA on the right with both renal arteries labelled."
-    }
-   ]
-  },
   "10": {
    "mcq": [
     {
@@ -2134,37 +1887,6 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "List the labelled branches on the selective renal angiogram.",
      "model": "Right adrenal artery, arcuate branch, interlobar branch, lobar branch, upper pole segmental artery, right main renal artery, ureteric branch, intralobar branch and the catheter."
-    }
-   ]
-  },
-  "15": {
-   "mcq": [
-    {
-     "q": "During the renal case the C-arm is:",
-     "opts": [
-      "Wrapped in sterile plastic",
-      "Left uncovered",
-      "Removed from the room",
-      "Covered with a lead sheet only"
-     ],
-     "a": 0,
-     "why": "The C-arm is wrapped in sterile plastic during the case."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The operator stands in sterile clothing and a lead ______.",
-     "a": [
-      "apron"
-     ],
-     "sent": "The operator stands in sterile clothing and a lead ______.",
-     "why": "A lead apron is worn over sterile clothing."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Describe what the two photos show.",
-     "model": "The room during a renal case: the operator in sterile clothing and lead apron at the table, the patient under blue drapes, the C-arm wrapped in sterile plastic and the monitor showing an image, with a second angle showing the C-arm overhead."
     }
    ]
   },
@@ -2199,99 +1921,6 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "17": {
-   "mcq": [
-    {
-     "q": "In the third and fourth frames the operator sees:",
-     "opts": [
-      "Blood flashback",
-      "Contrast in the aorta",
-      "A coil in the sac",
-      "The catheter in the renal artery"
-     ],
-     "a": 0,
-     "why": "Blood flashback appears before the sheath is secured."
-    }
-   ],
-   "fill": [
-    {
-     "q": "In the second frame the hand releases the ______ after entry.",
-     "a": [
-      "needle"
-     ],
-     "sent": "In the second frame the hand releases the ______ after entry.",
-     "why": "The needle is released after entry."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Describe the sequence of the puncture shown in the four frames.",
-     "model": "The needle and sheath are held at the access point with scissors, a swab and gauze beside them, the hand releases the needle after entry, then blood flashback appears and the sheath is secured."
-    }
-   ]
-  },
-  "18": {
-   "mcq": [
-    {
-     "q": "The operator beside the C-arm wears:",
-     "opts": [
-      "A sterile gown, mask, cap and lead glasses",
-      "Only a lead apron",
-      "Street clothes",
-      "A dosimeter only"
-     ],
-     "a": 0,
-     "why": "The caption lists sterile gown, mask, cap and lead glasses."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The patient lies with the face away from the ______ path.",
-     "a": [
-      "beam"
-     ],
-     "sent": "The patient lies with the face away from the ______ path.",
-     "why": "Keeping the face out of the beam path reduces dose."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What does this photo teach about the operator's stance?",
-     "model": "The operator stands beside the C-arm in a sterile gown, mask, cap and lead glasses, with the C-arm wrapped, the detector over the patient and the patient's face away from the beam path; the stance is deliberate, not casual."
-    }
-   ]
-  },
-  "19": {
-   "mcq": [
-    {
-     "q": "In this room the C-arm is:",
-     "opts": [
-      "Ceiling-mounted",
-      "Floor-mounted on a mobile stand",
-      "Handheld",
-      "Fixed in a separate room"
-     ],
-     "a": 0,
-     "why": "The C-arm is ceiling-mounted in this room."
-    }
-   ],
-   "fill": [
-    {
-     "q": "A bank of large monitors shows four or more ______.",
-     "a": [
-      "images"
-     ],
-     "sent": "A bank of large monitors shows four or more ______.",
-     "why": "The monitors show multiple images at once."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Describe the room as seen from a distance in this photo.",
-     "model": "A ceiling-mounted C-arm, the table across the middle, a bank of large monitors on the right showing four or more images, a control panel on the table, floor markings and cabinets behind."
-    }
-   ]
-  },
   "20": {
    "mcq": [
     {
@@ -2320,68 +1949,6 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "What do the three panels show?",
      "model": "The sheath taped to the skin at the femoral access site, the hands holding the sheath, and a labelled panel with the lead-glass screen, image intensifier, longer sheath, femoral access site and a distance of about 34 cm."
-    }
-   ]
-  },
-  "22": {
-   "mcq": [
-    {
-     "q": "The technologist in the control room stands in front of:",
-     "opts": [
-      "Several screens",
-      "The patient",
-      "The C-arm",
-      "The contrast injector only"
-     ],
-     "a": 0,
-     "why": "The technologist works in front of several screens."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The lead-glass window looks into the examination ______.",
-     "a": [
-      "room"
-     ],
-     "sent": "The lead-glass window looks into the examination ______.",
-     "why": "The window gives view into the examination room."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Describe the control room layout in this photo.",
-     "model": "The technologist in front of several screens with a lead-glass window into the examination room, and a desk carrying a worklist screen, two image screens, a system screen, a keyboard and a control tablet."
-    }
-   ]
-  },
-  "23": {
-   "mcq": [
-    {
-     "q": "The two screens in front of the technologist show:",
-     "opts": [
-      "An angiogram of contrast in the aorta and renal arteries",
-      "A CT of the brain",
-      "An ultrasound of the kidney",
-      "A plain radiograph of the chest"
-     ],
-     "a": 0,
-     "why": "The screens show an angiogram with contrast in the aorta and renal arteries."
-    }
-   ],
-   "fill": [
-    {
-     "q": "A control panel with buttons, joysticks and ______ sits in front of the technologist.",
-     "a": [
-      "meters"
-     ],
-     "sent": "A control panel with buttons, joysticks and ______.",
-     "why": "The panel has buttons, joysticks and meters."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What is the technologist doing at the console?",
-     "model": "Sitting at the console with two screens showing the angiogram of contrast in the aorta and renal arteries, a third screen for the system and lists, a control panel with buttons, joysticks and meters and a telephone beside it."
     }
    ]
   }
@@ -2677,285 +2244,6 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "2": {
-   "mcq": [
-    {
-     "q": "The study on this slide is:",
-     "opts": [
-      "A non-invasive MRA or CTA",
-      "A conventional angiogram",
-      "A DSA run",
-      "A fluoroscopic frame"
-     ],
-     "a": 0,
-     "why": "It is a non-invasive vascular study, MRA or CTA."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The study shows the aortic bifurcation into the ______ arteries.",
-     "a": [
-      "iliac"
-     ],
-     "sent": "The aortic bifurcation into the ______ arteries.",
-     "why": "The bifurcation into the iliac arteries is shown."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What does this non-invasive study show and why is it done first?",
-     "model": "An MRA or CTA in frontal view showing the aorta, both renal arteries, both kidneys with their branches and the aortic bifurcation; it is done before the invasive study to show how many renal arteries there are."
-    }
-   ]
-  },
-  "4": {
-   "mcq": [
-    {
-     "q": "This image is a DSA aortogram with a:",
-     "opts": [
-      "Circular field of view",
-      "Square field of view",
-      "Lateral projection",
-      "Oblique projection"
-     ],
-     "a": 0,
-     "why": "The aortogram has a circular field of view."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The kidneys are in the ______ phase.",
-     "a": [
-      "nephrographic"
-     ],
-     "sent": "Both kidneys in the ______ phase.",
-     "why": "The nephrographic phase is shown."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What does this nonselective aortic injection show?",
-     "model": "A DSA aortogram with a circular field of view showing the abdominal aorta, both renal arteries arising from the sides, both kidneys in the nephrographic phase and the iliac arteries below."
-    }
-   ]
-  },
-  "6": {
-   "mcq": [
-    {
-     "q": "In panel A the red arrow points to the:",
-     "opts": [
-      "Catheter tip at the level of the renal artery",
-      "Renal vein",
-      "Ureter",
-      "Iliac artery"
-     ],
-     "a": 0,
-     "why": "The arrow marks the catheter tip at the renal artery level."
-    }
-   ],
-   "fill": [
-    {
-     "q": "In panel B the catheter is curled inside the renal ______.",
-     "a": [
-      "artery"
-     ],
-     "sent": "The catheter curled inside the renal ______.",
-     "why": "The selective run shows the catheter inside the renal artery."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Describe the four panels of this renal procedure.",
-     "model": "Panel A is a fluoroscopic frame with the catheter in the aorta and the arrow at its tip, panel B a selective image with the catheter curled in the renal artery, panel C branch detail and panel D an aortogram."
-    }
-   ]
-  },
-  "8": {
-   "mcq": [
-    {
-     "q": "Compared with the earlier image, this one is taken:",
-     "opts": [
-      "Slightly later",
-      "Much earlier",
-      "In a different projection",
-      "Without contrast"
-     ],
-     "a": 0,
-     "why": "The timing is slightly later, so contrast reaches the fine branches."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The intrarenal branches are seen clearly on both ______.",
-     "a": [
-      "sides"
-     ],
-     "sent": "The intrarenal branches are seen clearly on both ______.",
-     "why": "Both sides are shown."
-    }
-   ],
-   "essay": [
-    {
-     "q": "How does this image differ from the earlier aortogram?",
-     "model": "It is taken slightly later, so contrast has reached the fine intrarenal branches and the nephrographic phase is more obvious on both sides, with the iliac arteries also shown."
-    }
-   ]
-  },
-  "10": {
-   "mcq": [
-    {
-     "q": "This aortogram is acquired:",
-     "opts": [
-      "Without subtraction",
-      "With DSA subtraction",
-      "With a lateral projection",
-      "After coiling"
-     ],
-     "a": 0,
-     "why": "It is a conventional film aortogram without subtraction."
-    }
-   ],
-   "fill": [
-    {
-     "q": "An L marker on the right indicates the ______.",
-     "a": [
-      "side"
-     ],
-     "sent": "An L marker on the right to indicate the ______.",
-     "why": "The marker shows which side is which."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What is the value of an aortogram without subtraction?",
-     "model": "It shows the appearance before digital processing, so a real vessel abnormality can be separated from an artefact introduced by subtraction."
-    }
-   ]
-  },
-  "12": {
-   "mcq": [
-    {
-     "q": "The ostium is the:",
-     "opts": [
-      "First short segment of the artery",
-      "Distal branch of the artery",
-      "Renal vein junction",
-      "Aortic bifurcation"
-     ],
-     "a": 0,
-     "why": "The ostium is the first short segment of the artery."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Panel B is a selective right renal angiogram with an arrow at the ______ itself.",
-     "a": [
-      "ostium"
-     ],
-     "sent": "An arrow at the ______ itself.",
-     "why": "The arrow marks the ostium."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What do the two panels show about the ostium?",
-     "model": "Panel A is an aortogram with arrows at both renal artery origins, showing the ostium as the first short segment; panel B is a selective right renal angiogram with the arrow on the ostium and the branches opacified."
-    }
-   ]
-  },
-  "14": {
-   "mcq": [
-    {
-     "q": "The yellow material at the ostium on the drawing is:",
-     "opts": [
-      "Calcified plaque",
-      "Contrast",
-      "Fat",
-      "Air"
-     ],
-     "a": 0,
-     "why": "The yellow material represents calcified plaque at the ostium."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The dashed lines represent the beam path in a 20 ______ projection.",
-     "a": [
-      "degree"
-     ],
-     "sent": "The dashed lines represent the beam path in a 20 ______ projection.",
-     "why": "The dashed lines are the beam path at 20 degrees."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Why does obliquity help in imaging the renal ostium?",
-     "model": "Because the aorta and the renal artery origin overlap in the frontal plane; rotating the beam, as the dashed lines show at 20 degrees, separates the ostium from the aortic wall and its calcified plaque."
-    }
-   ]
-  },
-  "16": {
-   "mcq": [
-    {
-     "q": "This image is a:",
-     "opts": [
-      "Subtracted selective renal arteriogram",
-      "Nonselective aortogram",
-      "Plain radiograph",
-      "CT scan"
-     ],
-     "a": 0,
-     "why": "It is a subtracted selective image of the renal artery."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The whole kidney is seen in the ______ phase within its outline.",
-     "a": [
-      "nephrographic"
-     ],
-     "sent": "The whole kidney in the ______ phase.",
-     "why": "The nephrographic phase outlines the kidney."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Why is this image the reference for the other views?",
-     "model": "Because it is a subtracted selective arteriogram showing the catheter tip in the artery, a long straight main renal artery, opacified intrarenal branches and the whole kidney in the nephrographic phase."
-    }
-   ]
-  },
-  "21": {
-   "mcq": [
-    {
-     "q": "The FemoStop device compresses the groin with:",
-     "opts": [
-      "A balloon",
-      "Manual pressure only",
-      "A clamp on the skin",
-      "A suture"
-     ],
-     "a": 0,
-     "why": "FemoStop compresses with a balloon instead of prolonged manual pressure."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Haemostasis at the access site is achieved by ______ on the puncture site.",
-     "a": [
-      "compression"
-     ],
-     "sent": "Compression on the access site with a securing device.",
-     "why": "Compression secures haemostasis."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Describe the methods of access-site haemostasis shown.",
-     "model": "Compression with a securing device, a hand pressing gauze on the wound, and a FemoStop device that compresses with a balloon instead of prolonged manual pressure, with the access needle shown at the site."
-    }
-   ]
-  },
   "22": {
    "mcq": [
     {
@@ -2984,37 +2272,6 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Name the six pulse sites shown and why they are recorded before the study.",
      "model": "Radial, brachial, femoral, popliteal, dorsalis pedis and posterior tibial; recording them before the study gives the baseline against which the post-procedure examination is compared."
-    }
-   ]
-  },
-  "23": {
-   "mcq": [
-    {
-     "q": "Checking distal pulses after the procedure reveals:",
-     "opts": [
-      "Reduced perfusion or arterial occlusion",
-      "Renal function",
-      "Contrast dose",
-      "Radiation dose"
-     ],
-     "a": 0,
-     "why": "Pulse checks reveal reduced perfusion or occlusion."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The nurse or technologist checks the pulses of the patient's ______ after the procedure.",
-     "a": [
-      "feet"
-     ],
-     "sent": "Checking the pulses of a patient's ______ after the procedure.",
-     "why": "Foot pulses are checked after the procedure."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Why are post-procedure pulse checks not a formality?",
-     "model": "Because they are the first examination that reveals reduced perfusion or arterial occlusion after haemostasis, so a complication is caught early."
     }
    ]
   }
@@ -3794,6 +3051,16 @@ window.SLIDE_QUESTIONS = {
      "q": "What is the main purpose of cerebral angiography?",
      "model": "Demonstrate intracranial and extracranial cerebral arteries."
     }
+   ],
+   "fill": [
+    {
+     "q": "The main purpose of coronary angiography is to assess the coronary arteries and detect narrowing or ______.",
+     "a": [
+      "occlusion"
+     ],
+     "sent": "detect narrowing or ______.",
+     "why": "Coronary angiography detects narrowing or occlusion."
+    }
    ]
   },
   "3": {
@@ -3814,6 +3081,16 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "What is the key anatomy for coronary angiography?",
      "model": "Left main, LAD, circumflex, and right coronary artery."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Before any of the three procedures, the technologist verifies patient identity, examination, indication and ______ status.",
+     "a": [
+      "consent"
+     ],
+     "sent": "Verify patient identity, examination, indication and ______ status.",
+     "why": "Consent status is verified before the procedure."
     }
    ]
   },
@@ -3836,6 +3113,16 @@ window.SLIDE_QUESTIONS = {
      "q": "List the pre-procedure checklist items.",
      "model": "Verify patient identity, examination, indication and consent status; Review renal function (eGFR/creatinine), previous contrast reactions and relevant laboratory results; Check bleeding risk, platelet count and coagulation tests when indicated; Confirm pregnancy status when relevant and follow radiation-protection procedures; Check fasting instructions, allergies, IV access and prescribed premedication; Review anticoagulants, antiplatelet medicines and other relevant medications with the clinical team; Remove metal objects from the imaging field and position the patient comfortably; Prepare the sterile tray, catheter, guidewire, contrast injector, pressure monitoring and emergency equipment; Confirm the C-arm, detector, table movement, DSA protocol and dose-monitoring systems are ready."
     }
+   ],
+   "fill": [
+    {
+     "q": "This slide is a section heading for conventional ______ angiography.",
+     "a": [
+      "cerebral"
+     ],
+     "sent": "conventional ______ angiography",
+     "why": "The section heading names conventional cerebral angiography."
+    }
    ]
   },
   "7": {
@@ -3856,6 +3143,16 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "List the indications for cerebral angiography.",
      "model": "Intracranial aneurysm and suspected aneurysmal vascular lesions; Arteriovenous malformation (AVM) and dural arteriovenous fistula; Intracranial arterial stenosis or occlusion; Selected cases of acute ischemic stroke requiring endovascular treatment; Assessment of cerebral collateral circulation and pre-/post-treatment vascular anatomy."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The vertebral arteries join to form the ______ artery.",
+     "a": [
+      "basilar"
+     ],
+     "sent": "The vertebral arteries join to form the ______ artery.",
+     "why": "The basilar artery is formed by the two vertebral arteries."
     }
    ]
   },
@@ -3878,6 +3175,16 @@ window.SLIDE_QUESTIONS = {
      "q": "What does the middle cerebral artery supply?",
      "model": "Supplies much of the lateral cerebral hemisphere."
     }
+   ],
+   "fill": [
+    {
+     "q": "The patient's head is secured in a head holder to prevent ______ during acquisition.",
+     "a": [
+      "motion"
+     ],
+     "sent": "The head secured in a head holder, which prevents ______ during acquisition.",
+     "why": "The head holder prevents motion."
+    }
    ]
   },
   "9": {
@@ -3898,6 +3205,16 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "What does the posterior cerebral artery supply?",
      "model": "Supplies much of the occipital lobe and parts of the temporal lobe."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The legend of this lateral view has ______ numbered structures.",
+     "a": [
+      "seventeen"
+     ],
+     "sent": "The legend has ______ numbered structures.",
+     "why": "Seventeen structures are numbered in the legend."
     }
    ]
   },
@@ -3920,6 +3237,16 @@ window.SLIDE_QUESTIONS = {
      "q": "What does the AP / frontal projection demonstrate?",
      "model": "Demonstrates the intracranial arterial tree and helps assess vessel symmetry, branching and midline relationships."
     }
+   ],
+   "fill": [
+    {
+     "q": "These two images are vertebral studies, a Towne view and a ______ view.",
+     "a": [
+      "lateral"
+     ],
+     "sent": "One a Towne vertebral view and one a ______ vertebral view.",
+     "why": "The second image is a lateral vertebral view."
+    }
    ]
   },
   "11": {
@@ -3940,6 +3267,16 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "On what does the exact angle depend?",
      "model": "The exact angle depends on the target vessel and lesion"
+    }
+   ],
+   "fill": [
+    {
+     "q": "The upper photo shows the cardiac catheterisation room with the C-arm around the ______.",
+     "a": [
+      "patient"
+     ],
+     "sent": "The C-arm around the ______.",
+     "why": "The C-arm is around the patient."
     }
    ]
   },
@@ -3962,6 +3299,16 @@ window.SLIDE_QUESTIONS = {
      "q": "What can obscure small aneurysms and distal branches in cerebral DSA?",
      "model": "In cerebral DSA, patient motion and poor mask subtraction can obscure small aneurysms and distal branches."
     }
+   ],
+   "fill": [
+    {
+     "q": "Persistent or severe angina despite medical ______ is an indication for coronary angiography.",
+     "a": [
+      "therapy"
+     ],
+     "sent": "Persistent or severe angina despite medical ______.",
+     "why": "Angina despite medical therapy is an indication."
+    }
    ]
   },
   "13": {
@@ -3982,6 +3329,16 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Which coronary indication is listed first?",
      "model": "Acute coronary syndrome, including selected patients with myocardial infarction."
+    }
+   ],
+   "fill": [
+    {
+     "q": "RAO caudal is commonly called the ______ view.",
+     "a": [
+      "spider"
+     ],
+     "sent": "RAO caudal, commonly called the ______ view.",
+     "why": "RAO caudal is the spider view."
     }
    ]
   },
@@ -4004,6 +3361,16 @@ window.SLIDE_QUESTIONS = {
      "q": "What is connected for monitoring during coronary angiography?",
      "model": "ECG leads, blood-pressure monitoring and oxygen-saturation monitoring should be connected."
     }
+   ],
+   "fill": [
+    {
+     "q": "The starting angle for RAO cranial is RAO 20 to 30 degrees with cranial 20 to ______ degrees.",
+     "a": [
+      "30"
+     ],
+     "sent": "RAO 20 to 30 degrees with cranial 20 to ______ degrees.",
+     "why": "Cranial 20 to 30 degrees is the starting range."
+    }
    ]
   },
   "15": {
@@ -4024,6 +3391,16 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "What is the LAO cranial view often useful for?",
      "model": "Often useful for the LAD, diagonal branches and septal branch separation."
+    }
+   ],
+   "fill": [
+    {
+     "q": "These angles are illustrative starting ranges, not mandatory ______.",
+     "a": [
+      "settings"
+     ],
+     "sent": "These angles are illustrative starting ranges, not mandatory ______.",
+     "why": "The angles are starting points, not fixed settings."
     }
    ]
   },
@@ -4046,6 +3423,16 @@ window.SLIDE_QUESTIONS = {
      "q": "What is the LAO view for the RCA frequently used to show?",
      "model": "Frequently used to show the RCA course and its branches."
     }
+   ],
+   "fill": [
+    {
+     "q": "The images must clearly show the ostia, proximal segments, major branches and ______ vessels.",
+     "a": [
+      "distal"
+     ],
+     "sent": "The ostia, proximal segments, major branches and ______ vessels.",
+     "why": "Distal vessels must be shown too."
+    }
    ]
   },
   "17": {
@@ -4066,6 +3453,16 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "What is step 1 of the coronary procedure workflow?",
      "model": "Prepare the cardiac catheterization lab and ECG/hemodynamic monitoring."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Drawing A shows the interlobular artery, the arcuate artery and the ______ segmental arteries.",
+     "a": [
+      "anterior"
+     ],
+     "sent": "The interlobular artery, the arcuate artery, the ______ segmental arteries.",
+     "why": "Anterior segmental arteries are labelled."
     }
    ]
   },
@@ -4088,6 +3485,16 @@ window.SLIDE_QUESTIONS = {
      "q": "What does the technologist tip recommend?",
      "model": "Coronary images must clearly show the ostia, proximal segments, major branches and distal vessels; Use appropriate collimation and frame rate, avoid unnecessary repeat runs, and follow the lab's contrast and radiation-dose protocols."
     }
+   ],
+   "fill": [
+    {
+     "q": "The main renal artery and the main renal ______ are labelled.",
+     "a": [
+      "vein"
+     ],
+     "sent": "The main renal artery, the main renal ______.",
+     "why": "The main renal vein is labelled."
+    }
    ]
   },
   "19": {
@@ -4108,6 +3515,16 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "List the renal angiography indications.",
      "model": "Suspected renal artery stenosis, including selected renovascular hypertension evaluations; Renal artery aneurysm or arteriovenous fistula; Renal vascular injury or active bleeding; Assessment of renal artery anatomy before selected interventions or surgery; Planning or performing angioplasty, stenting or embolization when clinically indicated."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Anatomical variants are common, including accessory renal arteries and early ______.",
+     "a": [
+      "branching"
+     ],
+     "sent": "Accessory renal arteries and early ______.",
+     "why": "Early branching is a common variant."
     }
    ]
   },
@@ -4130,6 +3547,16 @@ window.SLIDE_QUESTIONS = {
      "q": "What does the nephrographic phase demonstrate?",
      "model": "Demonstrates renal parenchymal enhancement after arterial filling."
     }
+   ],
+   "fill": [
+    {
+     "q": "The AP projection provides an overview of the abdominal aorta and the renal artery ______.",
+     "a": [
+      "origins"
+     ],
+     "sent": "An overview of the abdominal aorta, the renal artery ______.",
+     "why": "The AP view shows the renal artery origins."
+    }
    ]
   },
   "21": {
@@ -4150,6 +3577,16 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "What anatomical variants are common?",
      "model": "Anatomical variants are common, including accessory renal arteries and early branching."
+    }
+   ],
+   "fill": [
+    {
+     "q": "LAO or RAO rotation separates the renal artery origin from the ______.",
+     "a": [
+      "aorta"
+     ],
+     "sent": "Separate the renal artery origin from the ______.",
+     "why": "Rotation separates the origin from the aorta."
     }
    ]
   },
@@ -4172,6 +3609,16 @@ window.SLIDE_QUESTIONS = {
      "q": "What can the AP projection reveal?",
      "model": "It can reveal vessel asymmetry, ostial disease or accessory arteries."
     }
+   ],
+   "fill": [
+    {
+     "q": "The renal artery ostium may overlap the aorta on the ______ view.",
+     "a": [
+      "AP"
+     ],
+     "sent": "The renal artery ostium may overlap the aorta on the ______ view.",
+     "why": "On the AP view the ostium overlaps the aorta."
+    }
    ]
   },
   "23": {
@@ -4192,6 +3639,78 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "What is step 1 of the renal procedure workflow?",
      "model": "Review renal function, contrast history and the clinical question."
+    }
+   ],
+   "fill": [
+    {
+     "q": "After the procedure, confirm image completeness and document the required radiation and ______ information.",
+     "a": [
+      "contrast"
+     ],
+     "sent": "Document the required radiation and ______ information.",
+     "why": "Radiation and contrast information are documented."
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "On this lateral vertebral view, the artery formed by the union of the vertebral arteries is the:",
+     "opts": [
+      "Basilar artery",
+      "Posterior cerebral artery",
+      "Superior cerebellar artery",
+      "Ophthalmic artery"
+     ],
+     "a": 0,
+     "why": "The vertebral arteries join to form the basilar artery."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The posterior inferior cerebellar artery is a branch of the ______ artery.",
+     "a": [
+      "vertebral"
+     ],
+     "sent": "The vertebral artery, the posterior inferior cerebellar artery.",
+     "why": "The PICA arises from the vertebral artery."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Which vessels are labelled on this lateral vertebral angiogram?",
+     "model": "The vertebral artery, the posterior inferior cerebellar artery, the anterior inferior cerebellar artery, the superior cerebellar artery, the basilar artery, the posterior communicating artery and the posterior cerebral artery."
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "On this view of the base of the brain, the artery connecting the anterior and posterior circulations is the:",
+     "opts": [
+      "Posterior communicating artery",
+      "Middle cerebral artery",
+      "Anterior choroidal artery",
+      "Pontine artery"
+     ],
+     "a": 0,
+     "why": "The posterior communicating artery links the two circulations in the Circle of Willis."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The middle cerebral artery and the anterior choroidal artery are labelled, with the pontine and ______ arteries.",
+     "a": [
+      "labyrinthine"
+     ],
+     "sent": "The pontine arteries, the labyrinthine artery.",
+     "why": "The labyrinthine artery is labelled beside the pontine arteries."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the vessels labelled on this drawing of the base of the brain.",
+     "model": "Anterior communicating artery, middle cerebral artery, anterior choroidal artery, posterior cerebral artery, pontine arteries, labyrinthine artery, anterior spinal artery and the corresponding vessels of the other side."
     }
    ]
   }
@@ -5161,68 +4680,6 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "14": {
-   "mcq": [
-    {
-     "q": "The patient is positioned:",
-     "opts": [
-      "Supine with the legs centred and straight",
-      "Prone",
-      "Lateral decubitus",
-      "Sitting"
-     ],
-     "a": 0,
-     "why": "The patient lies supine, centred and straight."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The detector sits ______ the table.",
-     "a": [
-      "under"
-     ],
-     "sent": "The detector sits ______ the table.",
-     "why": "The detector is under the table."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What does this photograph show about patient positioning?",
-     "model": "The patient supine on the table with the C-arm around the pelvic and femoral region and the detector under the table, with the patient centred and straight so both legs are covered."
-    }
-   ]
-  },
-  "16": {
-   "mcq": [
-    {
-     "q": "The arm board arrangement shown is used for:",
-     "opts": [
-      "Radial artery access",
-      "Femoral access",
-      "Renal access",
-      "Cerebral access"
-     ],
-     "a": 0,
-     "why": "The extended arm on an arm board is the radial access arrangement."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The arm is extended to the side with the wrist exposed and ______.",
-     "a": [
-      "sterile"
-     ],
-     "sent": "The arm is extended to the side with the wrist exposed and ______.",
-     "why": "The wrist is exposed and sterile."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Describe the arm support shown and its purpose.",
-     "model": "The patient supine with the arm extended on an arm board, wrist exposed and sterile, used for radial artery access while the C-arm is directed at the pelvic region."
-    }
-   ]
-  },
   "19": {
    "mcq": [
     {
@@ -5282,37 +4739,6 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Which vessels are labelled in this below-knee series?",
      "model": "The tibioperoneal trunk, anterior tibial, posterior tibial and peroneal arteries, with the popliteal artery in the left image."
-    }
-   ]
-  },
-  "35": {
-   "mcq": [
-    {
-     "q": "The arterial anatomy of the foot is:",
-     "opts": [
-      "Variable",
-      "Fixed",
-      "Absent in most people",
-      "Identical on both sides"
-     ],
-     "a": 0,
-     "why": "The caption states the arterial anatomy of the foot is variable."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The anteroposterior angiogram demonstrates the ______ of the foot.",
-     "a": [
-      "arteries"
-     ],
-     "sent": "The anteroposterior angiogram demonstrates the ______ of the foot.",
-     "why": "The AP angiogram shows the foot arteries."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What does this drawing teach about foot anatomy?",
-     "model": "That the arterial anatomy of the foot is variable, which is why the anteroposterior angiogram is needed to demonstrate the actual vessels in each patient."
     }
    ]
   },
@@ -6155,37 +5581,6 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "8": {
-   "mcq": [
-    {
-     "q": "The left image labels the:",
-     "opts": [
-      "Axillary and brachial arteries",
-      "Radial and ulnar arteries",
-      "Palmar arches",
-      "Digital arteries"
-     ],
-     "a": 0,
-     "why": "The left image labels the axillary and brachial arteries with their branches."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The deep brachial artery and the ______ branches are labelled.",
-     "a": [
-      "muscular"
-     ],
-     "sent": "The deep brachial artery and the ______ branches.",
-     "why": "Muscular branches are labelled."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Which branches are labelled on the axillary and brachial angiograms?",
-     "model": "Axillary artery, subscapular, thoracic, posterior and anterior circumflex humeral, circumflex subscapular, deep brachial, nutrient humeral and muscular branches."
-    }
-   ]
-  },
   "9": {
    "mcq": [
     {
@@ -6403,99 +5798,6 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "23": {
-   "mcq": [
-    {
-     "q": "In the labels sa, ba, ra and ua, ra stands for the:",
-     "opts": [
-      "Radial artery",
-      "Renal artery",
-      "Right atrium",
-      "Recurrent artery"
-     ],
-     "a": 0,
-     "why": "ra is the radial artery."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The labels sa, ba, ra and ua stand for subclavian, brachial, radial and ______.",
-     "a": [
-      "ulnar"
-     ],
-     "sent": "sa, ba, ra, ua stand for subclavian, brachial, radial and ______.",
-     "why": "ua is the ulnar artery."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What do the four panels compare?",
-     "model": "Two angiographic images and two full digital angiograms of the upper limb, labelled subclavian, brachial, radial, ulnar and the corresponding veins."
-    }
-   ]
-  },
-  "25": {
-   "mcq": [
-    {
-     "q": "This image shows an arterial:",
-     "opts": [
-      "Loop",
-      "Aneurysm",
-      "Dissection",
-      "Occlusion"
-     ],
-     "a": 0,
-     "why": "A radial arterial loop is shown."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Anatomical variants such as loops and ______ exist in the forearm.",
-     "a": [
-      "tortuosity"
-     ],
-     "sent": "Anatomical variants such as loops and ______.",
-     "why": "Loops and tortuosity are named variants."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What does this image show and why does it matter?",
-     "model": "A radial artery loop with the anterior interosseous and ulnar arteries and the ulnar sheath; anatomical variants such as loops and tortuosity exist and affect catheter navigation."
-    }
-   ]
-  },
-  "26": {
-   "mcq": [
-    {
-     "q": "In these four panels, A and B are:",
-     "opts": [
-      "Frontal views",
-      "Lateral views",
-      "Oblique views",
-      "Subtracted views"
-     ],
-     "a": 0,
-     "why": "A and B are frontal views of the forearm."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Panel C shows the catheter or sheath clearly as two ______.",
-     "a": [
-      "lines"
-     ],
-     "sent": "C shows the catheter or sheath clearly as two ______.",
-     "why": "The sheath appears as two lines."
-    }
-   ],
-   "essay": [
-    {
-     "q": "How do the four forearm panels differ?",
-     "model": "A and B are frontal views, C shows the catheter or sheath as two clear lines, and D is a better opacified image."
-    }
-   ]
-  },
   "27": {
    "mcq": [
     {
@@ -6580,28 +5882,6 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "35": {
-   "mcq": [
-    {
-     "q": "This heading opens the part on:",
-     "opts": [
-      "After-care following the study",
-      "Oblique projections",
-      "Catheter routes",
-      "Hand anatomy"
-     ],
-     "a": 0,
-     "why": "The heading is after-care following upper limb angiography."
-    }
-   ],
-   "fill": [],
-   "essay": [
-    {
-     "q": "What does this section cover?",
-     "model": "Immediate post-procedure care, monitoring the puncture site and assessing distal circulation."
-    }
-   ]
-  },
   "37": {
    "mcq": [
     {
@@ -6652,37 +5932,6 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "What does this assessment form record?",
      "model": "Motor, sensory and vascular status after catheterisation, with motor graded 1 intact, 2 reduced and 3 absent, testing the anterior interosseous nerve with the OK sign and the posterior interosseous nerve separately."
-    }
-   ]
-  },
-  "43": {
-   "mcq": [
-    {
-     "q": "The photograph shows:",
-     "opts": [
-      "Extensive bruising along the forearm",
-      "A healed puncture site",
-      "An amputation",
-      "A skin graft"
-     ],
-     "a": 0,
-     "why": "Bruising and bluish discolouration along the forearm are shown."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The puncture or sheath site is covered with ______ at the wrist.",
-     "a": [
-      "gauze"
-     ],
-     "sent": "The puncture or sheath site covered with ______ at the wrist.",
-     "why": "Gauze covers the sheath site."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What does this photograph show after the procedure?",
-     "model": "Extensive bruising and bluish discolouration along the forearm with areas of skin colour change and the puncture or sheath site covered with gauze at the wrist."
     }
    ]
   },
