@@ -3091,6 +3091,434 @@ const FINALS ={
   {
    "n": 7,
    "status": "soon",
+   "titleAr": "تشريح الـtemporal bone والـpetrous بالـ CT",
+   "titleEn": "Cross sectional anatomy of the temporal bone (petrous)",
+   "source": "PNS/petrous.pdf — Dr. Mohamed Kamel",
+   "rangeAr": "٢٥ سلايد",
+   "rangeEn": "25 slides",
+   "summaryAr": "الـtemporal bone بأجزائه الخمسة (squamous, tympanic, petrous, mastoid, styloid)، وبعدها الـgroups of 3: الـEAC، والـmiddle ear (epitympanum, mesotympanum, hypotympanum) والـossicles، والـinner ear (cochlea, vestibule, semicircular canals) والأعصاب في الـIAC، وأخيرًا الـCT axial وcoronal بتاع الـpetrous bone.",
+   "summaryEn": "The five parts of the temporal bone, then the groups of three: the external canal; the middle ear with its three levels and the ossicles; the inner ear with the cochlea, vestibule and semicircular canals and the nerves of the internal auditory canal; finally the axial and coronal CT of the petrous bone.",
+   "objectivesAr": [
+    "يسمّي أجزاء الـtemporal bone الخمسة ووظيفة كل جزء.",
+    "يقسّم الـmiddle ear لـ٣ مستويات ويحدد حدود كل واحد.",
+    "يسمّي الـossicles والـinner ear ومحتويات الـIAC.",
+    "يقرأ الـaxial والـcoronal CT للـpetrous bone ويعرف الـlandmarks."
+   ],
+   "objectivesEn": [
+    "Name the five parts of the temporal bone and the job of each.",
+    "Divide the middle ear into its three levels with their boundaries.",
+    "Name the ossicles, the parts of the inner ear and the contents of the internal auditory canal.",
+    "Read the axial and coronal CT of the petrous bone and recognise the landmarks."
+   ],
+   "slides": [
+    {
+     "n": 1,
+     "img": "Assets/cta-petrous/page-01.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Cross sectional anatomy of the temporal bone — title slide",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 2,
+     "img": "Assets/cta-petrous/page-02.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-02.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-02-en.mp3",
+     "titleEn": "Temporal bone — five parts",
+     "captionAr": "الـtemporal bone بتتكوّن من ٥ أجزاء: الـsquamous، والـtympanic، والـpetrous، والـmastoid، والـstyloid. الترتيب ده هو اللي بنمشي عليه في المحاضرة، وكل جزء ليه وظيفته وموقعه، وعلى الـCT بندور على كل واحد فيهم.",
+     "captionEn": "The temporal bone consists of five parts: squamous, tympanic, petrous, mastoid and styloid. The lecture takes them one by one, and each has its own position and job, and on CT you look for each of them.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 3,
+     "img": "Assets/cta-petrous/page-03.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-03.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-03-en.mp3",
+     "titleEn": "Squamous part",
+     "captionAr": "الـsquamous part هي الجزء اللي بيكوّن الـlateral wall بتاعة الـmiddle cranial fossa، وشكلها رقيقة ومسطحة، وده اللي بيخليها تتشوف بسهولة على الـaxial CT كصفيحة عظمية على الجنب.",
+     "captionEn": "The squamous part forms the lateral wall of the middle cranial fossa. It is thin and flat, which makes it easy to see on axial CT as a bony plate on the side.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 4,
+     "img": "Assets/cta-petrous/page-04.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-04.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-04-en.mp3",
+     "titleEn": "Styloid part",
+     "captionAr": "الـstyloid part بروز spike-like نازل من الـinferior aspect بتاعة الـtemporal bone، وطويل ورقيق، وبيتشاف على الـcoronal والـsagittal أكتر من الـaxial.",
+     "captionEn": "The styloid part is a spike-like projection from the inferior aspect of the temporal bone. It is long and slender, and is easier to see on coronal and sagittal than on axial images.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 5,
+     "img": "Assets/cta-petrous/page-05.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-05.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-05-en.mp3",
+     "titleEn": "Tympanic part",
+     "captionAr": "الـtympanic part بتكوّن الجزء العظمي من الـexternal auditory canal (EAC)، وده اللي بيوصل بين برة الـear والـtympanic membrane.",
+     "captionEn": "The tympanic part forms the bony part of the external auditory canal, the passage that leads from outside to the tympanic membrane.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 6,
+     "img": "Assets/cta-petrous/page-06.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-06.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-06-en.mp3",
+     "titleEn": "Petrous part",
+     "captionAr": "الـpetrous part هي الجزء الإنسي على شكل pyramid، وبتفصل بين الـmiddle والـposterior cranial fossae، وجواها الـmiddle ear والـinner ear cavities. ودي أهم جزء في المحاضرة لأنه اللي فيه كل التفاصيل اللي بنشوفها على الـCT.",
+     "captionEn": "The petrous part is the pyramid-shaped medial part of the temporal bone. It separates the middle and posterior cranial fossae and contains the middle and inner ear cavities. It is the most important part for imaging because it holds the detail you look at on CT.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 7,
+     "img": "Assets/cta-petrous/page-07.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-07.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-07-en.mp3",
+     "titleEn": "Mastoid part",
+     "captionAr": "الـmastoid part فيه الـmastoid air cells، وده اللي بيخلي شكله على الـCT خلية خلية (aerated)، وبيتصل بالـmiddle ear، وده اللي بيخلي الـinfection توصل من الـmiddle ear للـmastoid.",
+     "captionEn": "The mastoid part contains the mastoid air cells, which give it its aerated, honeycombed look on CT. It communicates with the middle ear, which is how infection spreads from the middle ear into the mastoid.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 8,
+     "img": "Assets/cta-petrous/page-08.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-08.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-08-en.mp3",
+     "titleEn": "Inner ear — overview",
+     "captionAr": "الرسمة بتورّي الأذن من برة لجوه: الـouter ear والـear canal، وبعدها الـmiddle ear، وجوّه الـinner ear، ومعه الـfacial nerve والـvestibular nerve. الرسمة دي هي الخريطة اللي بنستخدمها بعد كده في كل مقطع.",
+     "captionEn": "The drawing runs from outside in: the outer ear and the ear canal, then the middle ear, then the inner ear, with the facial nerve and the vestibular nerve alongside. This drawing is the map used for every section that follows.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 9,
+     "img": "Assets/cta-petrous/page-09.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-09.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-09-en.mp3",
+     "titleEn": "Groups of 3 — the three regions",
+     "captionAr": "المحاضرة بتمشي بنظام groups of 3: مجموعة الـEAC، ومجموعة الـmiddle ear والـmastoid، ومجموعة الـinner ear (الـbony والـmembranous labyrinth). النظام ده بيسهّل الحفظ لأن كل منطقة ليها ٣ حاجات تتشوف.",
+     "captionEn": "The lecture is organised in groups of three: the external auditory canal, the middle ear with the mastoid, and the inner ear with its bony and membranous labyrinth. Grouping them this way makes each region easy to hold in mind on the images.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 10,
+     "img": "Assets/cta-petrous/page-10.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-10.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-10-en.mp3",
+     "titleEn": "Groups of 3 — middle ear",
+     "captionAr": "الـmiddle ear بيتقسم بالطول لـ٣ أجزاء: الـepitympanum (الـattic) من الـtegmen tympani للـscutum، والـmesotympanum من الـscutum للـtympanic annulus، والـhypotympanum من الـtympanic annulus للأرضية. التقسيم ده هو اللي بيخليك تحدد الـlevel في أي مقطع axial.",
+     "captionEn": "The middle ear is divided vertically into three: the epitympanum, or attic, from the tegmen tympani to the scutum; the mesotympanum from the scutum to the tympanic annulus; and the hypotympanum from the tympanic annulus to the floor. That division is what lets you name the level of any axial slice.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 11,
+     "img": "Assets/cta-petrous/page-11.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-11.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-11-en.mp3",
+     "titleEn": "Groups of 3 — ossicles",
+     "captionAr": "الـossicles ٣: الـmalleus والـincus والـstapes. على الـCT بتتعرف من شكلهم: الـmalleus والـincus في الـepitympanum وبعدين الـstapes في الـmesotympanum عند الـoval window.",
+     "captionEn": "There are three ossicles: the malleus, the incus and the stapes. On CT you identify them by their shape: malleus and incus sit in the epitympanum, and the stapes sits lower at the oval window in the mesotympanum.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 12,
+     "img": "Assets/cta-petrous/page-12.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-12.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-12-en.mp3",
+     "titleEn": "Groups of 3 — inner ear",
+     "captionAr": "الـinner ear ٣ أجزاء: الـcochlea والـvestibule والـsemicircular canals. الـosseous labyrinth هو الـotic capsule اللي حواليهم، وجواه الـmembranous labyrinth اللي فيه الـendolymph، ومعه الـvestibular والـcochlear nerves.",
+     "captionEn": "The inner ear has three parts: the cochlea, the vestibule and the semicircular canals. The osseous labyrinth is the otic capsule around them, and inside it lies the membranous labyrinth with the endolymph, alongside the vestibular and cochlear nerves.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 13,
+     "img": "Assets/cta-petrous/page-13.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-13.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-13-en.mp3",
+     "titleEn": "Group of 3 — semicircular canals",
+     "captionAr": "الـsemicircular canals ٣: الـlateral والـposterior والـsuperior. الـlateral هو اللي بيتشوف أسهل على الـaxial، والـsuperior والـposterior على الـcoronal، وده اللي بيخليك تعرف اتجاه المقطع من أول نظرة.",
+     "captionEn": "The semicircular canals are three: lateral, posterior and superior. The lateral canal is the easiest to see on axial images, while the superior and posterior are seen on coronal, which tells you the plane of the section at a glance.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 14,
+     "img": "Assets/cta-petrous/page-14.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-14.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-14-en.mp3",
+     "titleEn": "Group of 3 — nerves in the internal auditory canal",
+     "captionAr": "في الـinternal auditory canal بيمشي الـfacial nerve والـvestibular nerve والـcochlear nerve (الـauditory nerve). الـfacial لوحده قدام وفوق، والـvestibular ورا وفوق، والـcochlear قدام وتحت، وده اللي بيفرّقهم على الـCT.",
+     "captionEn": "The internal auditory canal carries the facial nerve, the vestibular nerve and the cochlear nerve. The facial nerve runs anteriorly and superiorly, the vestibular posteriorly and superiorly, and the cochlear anteriorly and inferiorly, and that is how they are told apart on CT.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 15,
+     "img": "Assets/cta-petrous/page-15.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-15.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-15-en.mp3",
+     "titleEn": "Inner ear — relations",
+     "captionAr": "السلايد دي بترجّعك للرسمة الكبيرة: الـinner ear في النص، وحواليه الـfacial nerve والـvestibular nerve والـauditory nerve، والـear canal قدام. الفكرة إن أي حاجة جوه الـpetrous لازم تعرف جارها إيه قبل ما تسميها.",
+     "captionEn": "This slide returns to the overview: the inner ear in the middle, with the facial nerve, vestibular nerve and auditory nerve around it, and the ear canal in front. The point is that anything inside the petrous bone is named by its neighbours as much as by its own shape.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 16,
+     "img": "Assets/cta-petrous/page-16.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT petrous bone",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 17,
+     "img": "Assets/cta-petrous/page-17.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Petrous bone on CT",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 18,
+     "img": "Assets/cta-petrous/page-18.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-18.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-18-en.mp3",
+     "titleEn": "Axial view — epitympanum",
+     "captionAr": "على الـaxial في مستوى الـepitympanum بتشوف الـvestibule والـfacial nerve، والـcochlea، والـmastoid air cells. المستوى ده فوق الـossicles، فلو شفت الـmalleus واقف يبقى نازل شوية لتحت.",
+     "captionEn": "On the axial epitympanum level you see the vestibule, the facial nerve, the cochlea and the mastoid air cells. This level sits above the ossicles, so if the malleus is standing there you are a slice lower.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 19,
+     "img": "Assets/cta-petrous/page-19.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-19.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-19-en.mp3",
+     "titleEn": "Axial view — labelled epitympanum",
+     "captionAr": "السلايد دي بتسمّي كل حاجة على نفس المقطع: الـsquamous temporal bone على الجنب، والـhead of malleus، والـshort process of incus، والـlateral semicircular canal، والـsigmoid sinus وplate، والـinternal auditory canal، والـvestibule، والـvestibular aqueduct، والـposterior semicircular canal، والـsuperior aspect of apical turn of cochlea. دي أهم سلايد في المحاضرة للـaxial.",
+     "captionEn": "This slide labels the same section completely: the squamous temporal bone laterally, the head of malleus, the short process of incus, the lateral semicircular canal, the sigmoid sinus and its plate, the internal auditory canal, the vestibule, the vestibular aqueduct, the posterior semicircular canal, and the superior aspect of the apical turn of the cochlea. It is the key axial slide of the lecture.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 20,
+     "img": "Assets/cta-petrous/page-20.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-20.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-20-en.mp3",
+     "titleEn": "Axial view — mesotympanum",
+     "captionAr": "في مستوى الـmesotympanum بتشوف الـneck of malleus والـoval window والـfacial nerve (tympanic segment) والـmastoid air cells، والـcochlea بـapical وmiddle turns والـmodiolus. ده المستوى اللي فيه الـossicular chain شغالة.",
+     "captionEn": "At the mesotympanum level you see the neck of malleus, the oval window, the tympanic segment of the facial nerve and the mastoid air cells, with the cochlea showing its apical and middle turns and the modiolus. This is the level where the ossicular chain works.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 21,
+     "img": "Assets/cta-petrous/page-21.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-21.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-21-en.mp3",
+     "titleEn": "Axial view — hypotympanum",
+     "captionAr": "في مستوى الـhypotympanum بتشوف الـsinus tympani والـfacial recess والـEustachian tube والـmastoid. المستوى ده تحت الـoval window، والـfacial recess هنا علامة مهمة للجراح.",
+     "captionEn": "At the hypotympanum level you see the sinus tympani, the facial recess, the Eustachian tube and the mastoid. This level lies below the oval window, and the facial recess here is an important surgical landmark.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 22,
+     "img": "Assets/cta-petrous/page-22.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-22.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-22-en.mp3",
+     "titleEn": "Coronal view",
+     "captionAr": "على الـcoronal بتشوف الـIAC في النص، والـSSCC (superior semicircular canal) والـLSCC (lateral) والـvestibule والـcochlea، والـfacial nerve (CN VII) نازل، والـjugular foramen تحت. الـcoronal هو اللي بيوريك العلاقة بين الـmiddle ear والـinner ear رأسياً.",
+     "captionEn": "On coronal you see the internal auditory canal in the middle, the superior and lateral semicircular canals, the vestibule and the cochlea, the facial nerve (CN VII) running down, and the jugular foramen below. Coronal is the plane that shows the vertical relation between middle and inner ear.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 23,
+     "img": "Assets/cta-petrous/page-23.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-23.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-23-en.mp3",
+     "titleEn": "Coronal view — middle ear detail",
+     "captionAr": "السلايد دي بتفصّل الـmiddle ear على الـcoronal: الـtympanic membrane والـscutum والـPrussak's space والـhypotympanum والـstapes. ومكتوب تحت إن قاعدة الـstapes بتتحرك جوه وخارج الـoval window، والاهتزازات بتتنقل بالـendolymph لهير خلايا الـorgan of Corti.",
+     "captionEn": "This slide details the middle ear on coronal: the tympanic membrane, the scutum, Prussak's space, the hypotympanum and the stapes. The caption explains that the base of the stapes rocks in and out of the oval window and the vibrations travel through the endolymph to the hair cells of the organ of Corti.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 24,
+     "img": "Assets/cta-petrous/page-24.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-24.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-24-en.mp3",
+     "titleEn": "Coronal view — facial nerve and hypotympanum",
+     "captionAr": "السلايد الأخيرة في الـcoronal بتورّي الـtympanic segment بتاع الـfacial nerve، والـtensor tympani، والـhypotympanum، والـsynchondroses. الفكرة إن الـfacial nerve بيمشي في مسار ثابت، وأي تغيّر فيه على الـCT معناه pathology.",
+     "captionEn": "The last coronal slide shows the tympanic segment of the facial nerve, the tensor tympani, the hypotympanum and the synchondroses. The point is that the facial nerve follows a fixed course, and any change in it on CT means pathology.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 25,
+     "img": "Assets/cta-petrous/page-25.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Thank you",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How many parts form the temporal bone?",
+     "opts": [
+      "5",
+      "3",
+      "4",
+      "6"
+     ],
+     "a": 0,
+     "ex": "Squamous, tympanic, petrous, mastoid, styloid.",
+     "tag": "Temporal bone"
+    },
+    {
+     "q": "Which part forms the bony part of the external auditory canal?",
+     "opts": [
+      "Tympanic",
+      "Squamous",
+      "Mastoid",
+      "Styloid"
+     ],
+     "a": 0,
+     "ex": "The tympanic part forms the bony EAC.",
+     "tag": "Temporal bone"
+    },
+    {
+     "q": "The epitympanum extends from the tegmen tympani to the:",
+     "opts": [
+      "Scutum",
+      "Tympanic annulus",
+      "Floor",
+      "Oval window"
+     ],
+     "a": 0,
+     "ex": "Epitympanum/attic: tegmen tympani to scutum.",
+     "tag": "Middle ear"
+    },
+    {
+     "q": "Which ossicle sits at the oval window?",
+     "opts": [
+      "Stapes",
+      "Malleus",
+      "Incus",
+      "None"
+     ],
+     "a": 0,
+     "ex": "The stapes sits at the oval window in the mesotympanum.",
+     "tag": "Ossicles"
+    },
+    {
+     "q": "Which semicircular canal is easiest to see on axial CT?",
+     "opts": [
+      "Lateral",
+      "Superior",
+      "Posterior",
+      "All equally"
+     ],
+     "a": 0,
+     "ex": "Lateral canal is seen on axial; superior and posterior on coronal.",
+     "tag": "Inner ear"
+    },
+    {
+     "q": "Which nerve is labelled in the anterior superior part of the IAC?",
+     "opts": [
+      "Facial",
+      "Cochlear",
+      "Vestibular",
+      "Trigeminal"
+     ],
+     "a": 0,
+     "ex": "Facial anteriorly and superiorly, vestibular posteriorly and superiorly.",
+     "tag": "IAC"
+    },
+    {
+     "q": "Prussak's space is seen on the coronal view of the:",
+     "opts": [
+      "Middle ear",
+      "Inner ear",
+      "Mastoid",
+      "External canal"
+     ],
+     "a": 0,
+     "ex": "It is labelled with the scutum and tympanic membrane.",
+     "tag": "Coronal"
+    },
+    {
+     "q": "The base of the stapes rocks in and out against the:",
+     "opts": [
+      "Oval window",
+      "Round window",
+      "Scutum",
+      "Tegmen"
+     ],
+     "a": 0,
+     "ex": "Vibrations pass via endolymph to the hair cells of the organ of Corti.",
+     "tag": "Hearing"
+    }
+   ],
+   "partLecture": 7,
+   "part": null,
+   "label": "7",
+   "kickerEn": "Lecture 7",
+   "kickerAr": "المحاضرة 7"
+  },
+  {
+   "n": 8,
+   "status": "soon",
    "titleAr": "تشريح العمود الفقري بالـ CT",
    "titleEn": "CT anatomy of the spine",
    "source": "4_5814317233196_9977869.pptx — Dr Ahmed Elsawaf",
@@ -3126,8 +3554,8 @@ const FINALS ={
     {
      "n": 2,
      "img": "Assets/cta-spine/page-02.jpg",
-     "audioAr": "Finals/lecture-07/audio/slide-02.mp3",
-     "audioEn": "Finals/lecture-07/audio/slide-02-en.mp3",
+     "audioAr": "Finals/lecture-08/audio/slide-02.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-02-en.mp3",
      "titleEn": "Lecture objectives",
      "captionAr": "السلايد دي بتقول هنخرج بإيه من المحاضرة: إننا نعرف الـkey bony structures بتاعة الـcervical والـthoracic والـlumbar spine على الـCT، ونفرّق بين الـtypical vertebrae والـunique vertebrae اللي هي C1 وC2 وC7 والـsacrum. يعني المحاضرة كلها ماشية بالترتيب ده: كل region لوحده، وبعدها الأربعة اللي شكلهم مختلف.",
      "captionEn": "The slide lists what you should be able to do by the end: identify the key bony structures of the cervical, thoracic and lumbar spine on CT, and differentiate typical vertebrae from the unique ones, C1, C2, C7 and the sacrum. The lecture follows that order, one region at a time, then the four vertebrae that break the pattern.",
@@ -3138,11 +3566,11 @@ const FINALS ={
     {
      "n": 3,
      "img": "Assets/cta-spine/page-03.jpg",
-     "audioAr": "Finals/lecture-07/audio/slide-03.mp3",
-     "audioEn": "Finals/lecture-07/audio/slide-03-en.mp3",
+     "audioAr": "Finals/lecture-08/audio/slide-03.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-03-en.mp3",
      "titleEn": "The basic vertebral anatomy",
-     "captionAr": "الشكل بيجمع حاجتين: رسمة لفقرة من فوق ومن الجنب، وجنبها مقطع CT axial لنفس الفقرة. الأجزاء اللي مكتوبة هي الـvertebral body قدام، والـpedicle اللي بيوصل الجسم بالـposterior elements، والـlamina اللي بتقفل الـvertebral foramen من ورا، والـtransverse process على الجنب، والـspinous process ورا، والـsuperior وinferior articular processes اللي بيعملوا الـarticular facets. في مقطع الـCT نفس الأجزاء بتتشاف بالترتيب ده، والـforamen في النص.",
-     "captionEn": "The figure pairs a drawn vertebra, seen from above and from the side, with an axial CT section of the same vertebra. The labels name the vertebral body in front, the pedicle joining the body to the posterior elements, the lamina closing the vertebral foramen behind, the transverse process laterally, the spinous process posteriorly, and the superior and inferior articular processes that make the articular facets. On the CT section the same parts appear in the same order, with the foramen in the middle.",
+     "captionAr": "الشكل بيجمع حاجتين: رسمة لفقرة من فوق ومن الجنب، وجنبها مقطع CT axial لنفس الفقرة. الأجزاء اللي مكتوبة هي الـvertebral body قدام، والـpedicle اللي بيوصل الجسم بالـposterior elements، والـlamina اللي بتقفل الـvertebral foramen من ورا، والـtransverse process على الجنب، والـspinous process ورا، والـsuperior وinferior articular processes اللي بيعملوا الـarticular facets. في مقطع الـCT نفس الأجزاء بتتشاف بالترتيب ده، والـforamen في النص. الدكتور في المحاضرة سمّى الـpedicle محور الارتكاز وقال إنه أقوى جزء في الفقرة وبيتكسر بصعوبة بالغة، وفي الحوادث باقي أجزاء الفقرة بتتكسر إلا هو.",
+     "captionEn": "The figure pairs a drawn vertebra, seen from above and from the side, with an axial CT section of the same vertebra. The labels name the vertebral body in front, the pedicle joining the body to the posterior elements, the lamina closing the vertebral foramen behind, the transverse process laterally, the spinous process posteriorly, and the superior and inferior articular processes that make the articular facets. On the CT section the same parts appear in the same order, with the foramen in the middle. In the lecture the pedicle was called the pivot of the vertebra: it is the strongest part and fractures with great difficulty, so in trauma the rest of the vertebra breaks before the pedicle does.",
      "durAr": 0,
      "durEn": 0,
      "titleOnly": false
@@ -3150,11 +3578,11 @@ const FINALS ={
     {
      "n": 4,
      "img": "Assets/cta-spine/page-04.jpg",
-     "audioAr": "Finals/lecture-07/audio/slide-04.mp3",
-     "audioEn": "Finals/lecture-07/audio/slide-04-en.mp3",
+     "audioAr": "Finals/lecture-08/audio/slide-04.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-04-en.mp3",
      "titleEn": "Key structures",
-     "captionAr": "السلايد دي بتعرّف كل جزء بجملة: الـvertebral body هو الجزء الأمامي اللي بيشيل الوزن، والـpedicles هم short stalks بيوصلوا الجسم بالـposterior elements، والـlamina ألواح بتعمل الـposterior arch للـvertebral foramen، والـspinous process هو البروز اللي ورا واللي بيتحس باليد، والـtransverse processes بروزات على الجنب، والـarticular processes/facets superior وinferior وبيكوّنوا الـfacet joints، وأخيرًا الـspinal canal.",
-     "captionEn": "The slide defines each part in one line: the vertebral body is the anterior, weight-bearing portion; the pedicles are the short stalks connecting the body to the posterior elements; the lamina are the plates forming the posterior arch of the vertebral foramen; the spinous process is the posterior projection you can feel; the transverse processes are the lateral projections; the articular processes and facets are superior and inferior and form the facet joints; and finally the spinal canal.",
+     "captionAr": "السلايد دي بتعرّف كل جزء بجملة: الـvertebral body هو الجزء الأمامي اللي بيشيل الوزن، والـpedicles هم short stalks بيوصلوا الجسم بالـposterior elements، والـlamina ألواح بتعمل الـposterior arch للـvertebral foramen، والـspinous process هو البروز اللي ورا واللي بيتحس باليد، والـtransverse processes بروزات على الجنب، والـarticular processes/facets superior وinferior وبيكوّنوا الـfacet joints، وأخيرًا الـspinal canal. وضّح كذلك إن الـpedicle هو اللي بيبدأ منه كل الـprocesses: الـsuperior والـinferior articular والـtransverse والـlamina والـspinous.",
+     "captionEn": "The slide defines each part in one line: the vertebral body is the anterior, weight-bearing portion; the pedicles are the short stalks connecting the body to the posterior elements; the lamina are the plates forming the posterior arch of the vertebral foramen; the spinous process is the posterior projection you can feel; the transverse processes are the lateral projections; the articular processes and facets are superior and inferior and form the facet joints; and finally the spinal canal. The lecture also made the point that every process takes origin from the pedicle: the superior and inferior articular, the transverse, and the lamina with the spinous process.",
      "durAr": 0,
      "durEn": 0,
      "titleOnly": false
@@ -3162,8 +3590,8 @@ const FINALS ={
     {
      "n": 5,
      "img": "Assets/cta-spine/page-05.jpg",
-     "audioAr": "Finals/lecture-07/audio/slide-05.mp3",
-     "audioEn": "Finals/lecture-07/audio/slide-05-en.mp3",
+     "audioAr": "Finals/lecture-08/audio/slide-05.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-05-en.mp3",
      "titleEn": "The spinal column",
      "captionAr": "الصورة بتقسّم العمود الفقري بالأرقام: ٧ فقرات cervical، و١٢ thoracic، و٥ lumbar، والـsacrum ٥ فقرات ملتحمة، والـcoccyx ٤ ملتحمة. الرقم ده هو الأساس اللي أي counting على الـCT بيتقارن بيه.",
      "captionEn": "The figure counts the column out: seven cervical vertebrae, twelve thoracic, five lumbar, then a sacrum of five fused vertebrae and a coccyx of four fused ones. Those numbers are the reference you count against on any CT.",
@@ -3174,8 +3602,8 @@ const FINALS ={
     {
      "n": 6,
      "img": "Assets/cta-spine/page-06.jpg",
-     "audioAr": "Finals/lecture-07/audio/slide-06.mp3",
-     "audioEn": "Finals/lecture-07/audio/slide-06-en.mp3",
+     "audioAr": "Finals/lecture-08/audio/slide-06.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-06-en.mp3",
      "titleEn": "Regions of the spine",
      "captionAr": "كل region وليه شكله ووظيفته: الـcervical من C1 لـC7 فيه lordosis وحركة عالية، والـthoracic من T1 لـT12 فيه kyphosis وبيتصل بالـribs، والـlumbar من L1 لـL5 فيه lordosis وأجسام كبيرة للوزن. والـsacrum (٥ ملتحمة) والـcoccyx بيكوّنوا الجزء الخلفي من الـpelvis.",
      "captionEn": "Each region has its own shape and job: the cervical spine, C1 to C7, has lordosis and high mobility; the thoracic, T1 to T12, has kyphosis and articulates with the ribs; the lumbar, L1 to L5, has lordosis and large bodies for weight-bearing. The sacrum, five fused vertebrae, and the coccyx form the posterior pelvis.",
@@ -3186,8 +3614,8 @@ const FINALS ={
     {
      "n": 7,
      "img": "Assets/cta-spine/page-07.jpg",
-     "audioAr": "Finals/lecture-07/audio/slide-07.mp3",
-     "audioEn": "Finals/lecture-07/audio/slide-07-en.mp3",
+     "audioAr": "Finals/lecture-08/audio/slide-07.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-07-en.mp3",
      "titleEn": "The cervical spine — unique features",
      "captionAr": "الرسمتين بيوضحوا الفقرة العنقية: الـspinous process فيها bifid، والـvertebral foramen، والـpedicle، والـsuperior articular process، والـtransverse process، والـtransverse foramen اللي جوه الـtransverse process، والـbody، وgroove for spinal nerve. أهم حاجة إن الـtransverse foramen ده اللي بيعدّي فيه الـvertebral artery.",
      "captionEn": "The two drawings show the cervical vertebra: a bifid spinous process, the vertebral foramen, the pedicle, the superior articular process, the transverse process, the transverse foramen inside the transverse process, the body, and the groove for the spinal nerve. The important one is the transverse foramen, the canal the vertebral artery runs through.",
@@ -3198,8 +3626,8 @@ const FINALS ={
     {
      "n": 8,
      "img": "Assets/cta-spine/page-08.jpg",
-     "audioAr": "Finals/lecture-07/audio/slide-08.mp3",
-     "audioEn": "Finals/lecture-07/audio/slide-08-en.mp3",
+     "audioAr": "Finals/lecture-08/audio/slide-08.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-08-en.mp3",
      "titleEn": "CT cervical spine",
      "captionAr": "على الـCT الـaxial بتشوف الفقرة العنقية من فوق: الـtransverse process، والـpedicle، والـlamina، والـspinous process. وجنبها إعادة بناء sagittal بتورّي الـanterior arch والـodontoid والـspinous process والـskull، ودي اللي بتخليك تتابع المستوى على طول العمود.",
      "captionEn": "On the axial CT you see the cervical vertebra from above: the transverse process, the pedicle, the lamina and the spinous process. Beside it a sagittal reconstruction runs down the spine and shows the anterior arch, the odontoid, the spinous process and the skull, which is how you follow a level along the column.",
@@ -3210,11 +3638,11 @@ const FINALS ={
     {
      "n": 9,
      "img": "Assets/cta-spine/page-09.jpg",
-     "audioAr": "Finals/lecture-07/audio/slide-09.mp3",
-     "audioEn": "Finals/lecture-07/audio/slide-09-en.mp3",
+     "audioAr": "Finals/lecture-08/audio/slide-09.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-09-en.mp3",
      "titleEn": "Cervical spine — key points",
-     "captionAr": "أهم نقط الـcervical: هي أصغر وأكتر فقرات متحركة. الـtransverse foramina فتحات في الـtransverse processes بيعدّي فيها الـvertebral arteries، وده اللي بيخلي أي إصابة فيها خطيرة لأنها بتعرّض الشريان. والـbifid spinous processes موجودة من C2 لـC6.",
-     "captionEn": "The key points for the cervical spine: it is the smallest and most mobile part of the column. The transverse foramina are holes in the transverse processes for the vertebral arteries, which is why injury here is dangerous, the artery is at risk. Bifid spinous processes are seen from C2 to C6.",
+     "captionAr": "أهم نقط الـcervical: هي أصغر وأكتر فقرات متحركة. الـtransverse foramina فتحات في الـtransverse processes بيعدّي فيها الـvertebral arteries، وده اللي بيخلي أي إصابة فيها خطيرة لأنها بتعرّض الشريان. والـbifid spinous processes موجودة من C2 لـC6. الدكتور لخّص الفرق في تلات حاجات: حجم صغير، وspinous process مقسوم (bifid)، وtransverse foramen جواه شريان. وقال إنه في الحادثة مش الخوف من كسر الفقرة نفسه قد الخوف من كسر الـtransverse process لأنه ممكن يقطع الـvertebral artery.",
+     "captionEn": "The key points for the cervical spine: it is the smallest and most mobile part of the column. The transverse foramina are holes in the transverse processes for the vertebral arteries, which is why injury here is dangerous, the artery is at risk. Bifid spinous processes are seen from C2 to C6. The lecture summed the cervical differences up as three things: small size, a bifid spinous process, and a transverse foramen carrying an artery. In trauma the fear is less the vertebral fracture itself than a broken transverse process cutting the vertebral artery.",
      "durAr": 0,
      "durEn": 0,
      "titleOnly": false
@@ -3222,8 +3650,8 @@ const FINALS ={
     {
      "n": 10,
      "img": "Assets/cta-spine/page-10.jpg",
-     "audioAr": "Finals/lecture-07/audio/slide-10.mp3",
-     "audioEn": "Finals/lecture-07/audio/slide-10-en.mp3",
+     "audioAr": "Finals/lecture-08/audio/slide-10.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-10-en.mp3",
      "titleEn": "Atlas and axis (atlantoaxial joint)",
      "captionAr": "السلايد دي مدخل للـC1 والـC2: الـatlas فوق من غير جسم، والـaxis تحته وطالع منه الـdens. الرسمة على اليمين بتورّي المفصل بينهم من فوق، والـdens هو المحور اللي الـC1 بيلف عليه.",
      "captionEn": "This slide introduces C1 and C2: the atlas above with no body, and the axis below with the dens pointing up into it. The drawing on the right shows the joint from above, with the dens acting as the pivot the atlas rotates around.",
@@ -3234,11 +3662,11 @@ const FINALS ={
     {
      "n": 11,
      "img": "Assets/cta-spine/page-11.jpg",
-     "audioAr": "Finals/lecture-07/audio/slide-11.mp3",
-     "audioEn": "Finals/lecture-07/audio/slide-11-en.mp3",
+     "audioAr": "Finals/lecture-08/audio/slide-11.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-11-en.mp3",
      "titleEn": "Atlas (C1) and axis (C2)",
-     "captionAr": "الرسمة بتفصّل الاتنين: الـC1 فيه anterior arch وposterior arch ولateral mass، وعليه الـsuperior articular facet، وgroove for vertebral artery على الـposterior arch. والـC2 فيه الـodontoid process (dens) اللي طالع لفوق، والـsuperior articular facet، والـtransverse foramen، والـbifid spinous process.",
-     "captionEn": "The drawing separates the two: C1 has an anterior arch, a posterior arch and a lateral mass, carries the superior articular facet, and has the groove for the vertebral artery on its posterior arch. C2 carries the odontoid process, the dens, pointing up, with the superior articular facet, the transverse foramen and a bifid spinous process.",
+     "captionAr": "الرسمة بتفصّل الاتنين: الـC1 فيه anterior arch وposterior arch ولateral mass، وعليه الـsuperior articular facet، وgroove for vertebral artery على الـposterior arch. والـC2 فيه الـodontoid process (dens) اللي طالع لفوق، والـsuperior articular facet، والـtransverse foramen، والـbifid spinous process. وفي المحاضرة اتقال إن الـatlantoaxial joint هو اللي بيعمل حركة الرأس يمين وشمال، وإن الـlateral masses بتاعة الـatlas هي اللي شايلة الـskull، وإن أي كسر أو خلع في المفصل ده خطر على الحياة.",
+     "captionEn": "The drawing separates the two: C1 has an anterior arch, a posterior arch and a lateral mass, carries the superior articular facet, and has the groove for the vertebral artery on its posterior arch. C2 carries the odontoid process, the dens, pointing up, with the superior articular facet, the transverse foramen and a bifid spinous process. The lecture added that the atlantoaxial joint produces the side-to-side rotation of the head, that the lateral masses of the atlas carry the skull, and that any fracture or dislocation at this joint is life-threatening.",
      "durAr": 0,
      "durEn": 0,
      "titleOnly": false
@@ -3246,8 +3674,8 @@ const FINALS ={
     {
      "n": 12,
      "img": "Assets/cta-spine/page-12.jpg",
-     "audioAr": "Finals/lecture-07/audio/slide-12.mp3",
-     "audioEn": "Finals/lecture-07/audio/slide-12-en.mp3",
+     "audioAr": "Finals/lecture-08/audio/slide-12.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-12-en.mp3",
      "titleEn": "Superior view of the axis",
      "captionAr": "دي صورة الـaxis من فوق ومعاها رسم توضيحي: الـdens في النص، والـsuperior articular facet على الجنبين، والـtransverse process والـtransverse foramen، والـlamina والـspinous process ورا. الصورة بتبيّن إن الـdens جزء من جسم الـC2 نفسه ومش فقرة منفصلة.",
      "captionEn": "This is the axis from above with a matching drawing: the dens in the middle, the superior articular facets on either side, the transverse process and transverse foramen, and the lamina and spinous process behind. The picture makes the point that the dens is part of the C2 body itself, not a separate vertebra.",
@@ -3270,11 +3698,11 @@ const FINALS ={
     {
      "n": 14,
      "img": "Assets/cta-spine/page-14.jpg",
-     "audioAr": "Finals/lecture-07/audio/slide-14.mp3",
-     "audioEn": "Finals/lecture-07/audio/slide-14-en.mp3",
+     "audioAr": "Finals/lecture-08/audio/slide-14.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-14-en.mp3",
      "titleEn": "Atlas and axis — key points",
-     "captionAr": "أهم نقط الـC1 والـC2: الـatlas من غير جسم، عنده anterior وposterior arch بس، والـlateral masses بتتمفصل مع الـoccipital condyles بتاعة الجمجمة. والـaxis عنده الـdens اللي شغال كـpivot للـC1. والنصيحة المهمة: وصلة C1-C2 مكان شائع للإصابة، فلازم تتضمنها في أي trauma scan.",
-     "captionEn": "The key points: the atlas has no body, only an anterior and a posterior arch, and its lateral masses articulate with the occipital condyles of the skull. The axis carries the dens, which acts as a pivot for C1. The practical tip: the C1-C2 junction is a common site of injury, so it must be included in trauma scans.",
+     "captionAr": "أهم نقط الـC1 والـC2: الـatlas من غير جسم، عنده anterior وposterior arch بس، والـlateral masses بتتمفصل مع الـoccipital condyles بتاعة الجمجمة. والـaxis عنده الـdens اللي شغال كـpivot للـC1. والنصيحة المهمة: وصلة C1-C2 مكان شائع للإصابة، فلازم تتضمنها في أي trauma scan. ونقطة مهمة من المحاضرة: المسافة بين الـatlas والـdens بتتقاس بالمليمترات، ولو وصلت ٣ مم بتبقى حرجة لأن المفصل اتفك والمريض محتاج عملية، لأن الفقرة ممكن تضغط على الـspinal cord أو الـbrainstem.",
+     "captionEn": "The key points: the atlas has no body, only an anterior and a posterior arch, and its lateral masses articulate with the occipital condyles of the skull. The axis carries the dens, which acts as a pivot for C1. The practical tip: the C1-C2 junction is a common site of injury, so it must be included in trauma scans. An important point from the lecture: the gap between the atlas and the dens is measured in millimetres, and if it reaches 3 mm it is critical, the joint has failed, the patient needs surgery, because the vertebra can compress the spinal cord or the brainstem.",
      "durAr": 0,
      "durEn": 0,
      "titleOnly": false
@@ -3282,8 +3710,8 @@ const FINALS ={
     {
      "n": 15,
      "img": "Assets/cta-spine/page-15.jpg",
-     "audioAr": "Finals/lecture-07/audio/slide-15.mp3",
-     "audioEn": "Finals/lecture-07/audio/slide-15-en.mp3",
+     "audioAr": "Finals/lecture-08/audio/slide-15.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-15-en.mp3",
      "titleEn": "The thoracic spine — rib articulations",
      "captionAr": "الرسمة والـCT بيوضحوا حاجتين: الـcostovertebral joint بين رأس الـrib والـdemi-facet على جسم الفقرة، والـcostotransverse joint بين tubercle الـrib والـtransverse process. الاتنين هما اللي بيثبّتوا الضلع على الفقرة.",
      "captionEn": "The drawing and the CT show two joints: the costovertebral joint between the head of the rib and the demifacet on the vertebral body, and the costotransverse joint between the rib tubercle and the transverse process. Together they anchor the rib to the vertebra.",
@@ -3294,8 +3722,8 @@ const FINALS ={
     {
      "n": 16,
      "img": "Assets/cta-spine/page-16.jpg",
-     "audioAr": "Finals/lecture-07/audio/slide-16.mp3",
-     "audioEn": "Finals/lecture-07/audio/slide-16-en.mp3",
+     "audioAr": "Finals/lecture-08/audio/slide-16.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-16-en.mp3",
      "titleEn": "Thoracic spine — key points",
      "captionAr": "أهم نقط الـthoracic: الـdemi-facets على أجسام الفقرات عشان رؤوس الـribs، والـcostotransverse facets على الـtransverse processes عشان tubercles الـribs، والـspinous processes طويلة ورقيقة ومائلة لتحت، وده اللي بيدي الـthoracic شكله المميز على الـsagittal.",
      "captionEn": "The key points: demifacets on the vertebral bodies for the heads of the ribs, costotransverse facets on the transverse processes for the rib tubercles, and long, slender, inferiorly sloping spinous processes, which give the thoracic spine its characteristic look on sagittal images.",
@@ -3318,11 +3746,11 @@ const FINALS ={
     {
      "n": 18,
      "img": "Assets/cta-spine/page-18.jpg",
-     "audioAr": "Finals/lecture-07/audio/slide-18.mp3",
-     "audioEn": "Finals/lecture-07/audio/slide-18-en.mp3",
+     "audioAr": "Finals/lecture-08/audio/slide-18.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-18-en.mp3",
      "titleEn": "Lumbar spine — key points",
-     "captionAr": "أهم نقط الـlumbar: أجسام كبيرة على شكل kidney للوزن، وpedicles وlaminae قصيرة وتخينة، وspinous processes ضخمة وغير حادة. الـfacet joints هنا معظمها في الـsagittal plane وده اللي بيسمح بالـflexion والـextension. والنصيحة: الـconus medullaris بينتهي عادةً عند L1-L2، واللي تحته nerve roots الـcauda equina.",
-     "captionEn": "The key points: large kidney-shaped bodies for weight-bearing, short thick pedicles and laminae, and massive blunt spinous processes. The facet joints here sit mostly in the sagittal plane, which allows flexion and extension. The tip: the conus medullaris usually ends at L1-L2, and below that are the nerve roots of the cauda equina.",
+     "captionAr": "أهم نقط الـlumbar: أجسام كبيرة على شكل kidney للوزن، وpedicles وlaminae قصيرة وتخينة، وspinous processes ضخمة وغير حادة. الـfacet joints هنا معظمها في الـsagittal plane وده اللي بيسمح بالـflexion والـextension. والنصيحة: الـconus medullaris بينتهي عادةً عند L1-L2، واللي تحته nerve roots الـcauda equina. وفي المحاضرة اتقال إن الـlumbar هو الـtypical vertebra بالظبط، بس أكبر نسخة منه: أكبر body، وأطول transverse processes، وأكبر articular processes، وأقوى facet joints، وده اللي بيدي العمود ثباته. وأي خلع أو كسر في الـfacet joint (مثلاً كسر في الـpars) بيخلي الفقرتين يفكّوا من بعض، والمريض بيشتكي من طرقعة ووجع شديد مع أي حركة.",
+     "captionEn": "The key points: large kidney-shaped bodies for weight-bearing, short thick pedicles and laminae, and massive blunt spinous processes. The facet joints here sit mostly in the sagittal plane, which allows flexion and extension. The tip: the conus medullaris usually ends at L1-L2, and below that are the nerve roots of the cauda equina. The lecture stressed that the lumbar vertebra is exactly the typical vertebra, only the largest version of it: biggest body, longest transverse processes, largest articular processes and strongest facet joints, which is where the stability of the column comes from. A dislocation or fracture at the facet joint, a pars fracture for example, lets the two vertebrae come apart, and the patient reports clicking and severe pain with movement.",
      "durAr": 0,
      "durEn": 0,
      "titleOnly": false
@@ -3330,8 +3758,8 @@ const FINALS ={
     {
      "n": 19,
      "img": "Assets/cta-spine/page-19.jpg",
-     "audioAr": "Finals/lecture-07/audio/slide-19.mp3",
-     "audioEn": "Finals/lecture-07/audio/slide-19-en.mp3",
+     "audioAr": "Finals/lecture-08/audio/slide-19.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-19-en.mp3",
      "titleEn": "The sacrum and coccyx",
      "captionAr": "الرسمة والـCT بيورّوا الـsacrum من قدام: جسم أول فقرة عجزية، والـtransverse ridges اللي هي أماكن التحام الفقرات، والـsacral foramina، والـsacral ala، والـcoccyx في الآخر.",
      "captionEn": "The drawing and the CT show the sacrum from the front: the body of the first sacral vertebra, the transverse ridges marking where the vertebrae fused, the sacral foramina, the sacral ala and the coccyx at the end.",
@@ -3342,11 +3770,11 @@ const FINALS ={
     {
      "n": 20,
      "img": "Assets/cta-spine/page-20.jpg",
-     "audioAr": "Finals/lecture-07/audio/slide-20.mp3",
-     "audioEn": "Finals/lecture-07/audio/slide-20-en.mp3",
+     "audioAr": "Finals/lecture-08/audio/slide-20.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-20-en.mp3",
      "titleEn": "Sacrum and coccyx — key points",
-     "captionAr": "أهم النقط: الـsacrum ٥ فقرات ملتحمة، والـsacral foramina بتمر فيها الـanterior والـposterior sacral nerves، والـsacral ala هي الأجنحة اللي بتتمفصل مع الـilium في الـsacroiliac joints. والـcoccyx من ٣ لـ٥ فقرات ضامرة ملتحمة.",
-     "captionEn": "The key points: the sacrum is five fused vertebrae, the sacral foramina transmit the anterior and posterior sacral nerves, and the sacral ala are the wings that articulate with the ilium at the sacroiliac joints. The coccyx is three to five fused rudimentary vertebrae.",
+     "captionAr": "أهم النقط: الـsacrum ٥ فقرات ملتحمة، والـsacral foramina بتمر فيها الـanterior والـposterior sacral nerves، والـsacral ala هي الأجنحة اللي بتتمفصل مع الـilium في الـsacroiliac joints. والـcoccyx من ٣ لـ٥ فقرات ضامرة ملتحمة. الدكتور وصف الـsacrum كمجموعة فقرات لزقت في بعض (حوالي ٥) وعملت عظمة واحدة، والـsacral foramina بتطلع منها الأعصاب يمين وشمال، والـala هي الجناح اللي بيتقابل مع الـilium في الـsacroiliac joint.",
+     "captionEn": "The key points: the sacrum is five fused vertebrae, the sacral foramina transmit the anterior and posterior sacral nerves, and the sacral ala are the wings that articulate with the ilium at the sacroiliac joints. The coccyx is three to five fused rudimentary vertebrae. The lecture described the sacrum as a group of fused vertebrae, about five, forming one bone, with the sacral foramina letting the sacral nerves out on both sides, and the ala as the wing meeting the ilium at the sacroiliac joint.",
      "durAr": 0,
      "durEn": 0,
      "titleOnly": false
@@ -3354,8 +3782,8 @@ const FINALS ={
     {
      "n": 21,
      "img": "Assets/cta-spine/page-21.jpg",
-     "audioAr": "Finals/lecture-07/audio/slide-21.mp3",
-     "audioEn": "Finals/lecture-07/audio/slide-21-en.mp3",
+     "audioAr": "Finals/lecture-08/audio/slide-21.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-21-en.mp3",
      "titleEn": "The spinal canal and neural foramina",
      "captionAr": "السلايد بتورّي الـspinal canal على الـaxial والـsagittal: الـcanal هو الحلقة اللي في النص والـlamina بتقفلها من ورا، والـneural foramina هي الفتحات اللي بين كل فقرتين واللي بيخرج منها الـnerve root.",
      "captionEn": "The slide shows the spinal canal on axial and sagittal images: the canal is the ring in the middle closed behind by the lamina, and the neural foramina are the openings between adjacent vertebrae through which the nerve roots leave.",
@@ -3378,11 +3806,11 @@ const FINALS ={
     {
      "n": 23,
      "img": "Assets/cta-spine/page-23.jpg",
-     "audioAr": "Finals/lecture-07/audio/slide-23.mp3",
-     "audioEn": "Finals/lecture-07/audio/slide-23-en.mp3",
+     "audioAr": "Finals/lecture-08/audio/slide-23.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-23-en.mp3",
      "titleEn": "Spinal canal and neural foramina — key points",
-     "captionAr": "الـspinal canal حلقة عظمية بتتكوّن من الـvertebral foramen لكل فقرة، وجواها الـspinal cord والـnerve roots والـmeninges والـfat والأوعية. والـneural (intervertebral) foramina هي الشبابيك اللي بيخرج منها الـnerve root، وحدودها: الـpedicles فوق وتحت، والـvertebral body أو الـdisc قدام، والـfacet joint ورا.",
-     "captionEn": "The spinal canal is the bony ring formed by the vertebral foramen of each vertebra, and it holds the spinal cord, nerve roots, meninges, fat and vessels. The neural foramina are the windows the nerve roots exit through, bordered by the pedicles above and below, the vertebral body or disc in front, and the facet joint behind.",
+     "captionAr": "الـspinal canal حلقة عظمية بتتكوّن من الـvertebral foramen لكل فقرة، وجواها الـspinal cord والـnerve roots والـmeninges والـfat والأوعية. والـneural (intervertebral) foramina هي الشبابيك اللي بيخرج منها الـnerve root، وحدودها: الـpedicles فوق وتحت، والـvertebral body أو الـdisc قدام، والـfacet joint ورا. وأهم نقطة عملية من المحاضرة: الـX-ray بيورّي شكل الفقرات والـalignment، لكن الـCT بيتعمل أصلاً عشان الاتنين دول: الـspinal canal والـneural foramina. والـcanal بيتقاس على الـsagittal، حوالي ١٢ مم عند L4 طبيعي، ولو نزل عن ١٣ مم بيبقى ضيق بسيط، وتحت ١٠ مم بيبقى ضيق شديد ومحتاج توسيع جراحي.",
+     "captionEn": "The spinal canal is the bony ring formed by the vertebral foramen of each vertebra, and it holds the spinal cord, nerve roots, meninges, fat and vessels. The neural foramina are the windows the nerve roots exit through, bordered by the pedicles above and below, the vertebral body or disc in front, and the facet joint behind. The practical point from the lecture: plain X-ray shows the shape and alignment of the vertebrae, but CT is done specifically for these two structures, the spinal canal and the neural foramina. The canal is measured on sagittal, around 12 mm at L4 is normal, below 13 mm is mild narrowing, and under 10 mm is severe stenosis that needs surgical widening.",
      "durAr": 0,
      "durEn": 0,
      "titleOnly": false
@@ -3390,8 +3818,8 @@ const FINALS ={
     {
      "n": 24,
      "img": "Assets/cta-spine/page-24.jpg",
-     "audioAr": "Finals/lecture-07/audio/slide-24.mp3",
-     "audioEn": "Finals/lecture-07/audio/slide-24-en.mp3",
+     "audioAr": "Finals/lecture-08/audio/slide-24.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-24-en.mp3",
      "titleEn": "The facet (zygapophyseal) joints",
      "captionAr": "الصورتين بيوضحوا الـfacet joint على الـaxial والـsagittal: هو المفصل بين الـinferior articular process للفقرة اللي فوق والـsuperior articular process للفقرة اللي تحت، وبيتشاف كـline على الـsagittal.",
      "captionEn": "The two images show the facet joint on axial and sagittal: it is the joint between the inferior articular process of the vertebra above and the superior articular process of the vertebra below, and on sagittal it is seen as a line.",
@@ -3402,11 +3830,11 @@ const FINALS ={
     {
      "n": 25,
      "img": "Assets/cta-spine/page-25.jpg",
-     "audioAr": "Finals/lecture-07/audio/slide-25.mp3",
-     "audioEn": "Finals/lecture-07/audio/slide-25-en.mp3",
+     "audioAr": "Finals/lecture-08/audio/slide-25.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-25-en.mp3",
      "titleEn": "Facet joints — key points",
-     "captionAr": "الـfacet joints هي synovial joints بين الـinferior articular process لفقرة والـsuperior articular process للفقرة اللي تحتها، ولأنها synovial فبتقدر تعمل arthritis وتتسبب في وجع وتضيق في الـforamen.",
-     "captionEn": "The facet joints are synovial joints between the inferior articular process of one vertebra and the superior articular process of the vertebra below. Being synovial, they can develop arthritis, which causes pain and narrowing of the foramen.",
+     "captionAr": "الـfacet joints هي synovial joints بين الـinferior articular process لفقرة والـsuperior articular process للفقرة اللي تحتها، ولأنها synovial فبتقدر تعمل arthritis وتتسبب في وجع وتضيق في الـforamen. والمحاضرة ربطت الـfacet joint بالـneural foramen: أي خشونة أو osteophytes أو كسر في الـpars بيضيّق الـforamen اللي بيخرج منه الـnerve root، وده اللي بيفسّر وجع العصب.",
+     "captionEn": "The facet joints are synovial joints between the inferior articular process of one vertebra and the superior articular process of the vertebra below. Being synovial, they can develop arthritis, which causes pain and narrowing of the foramen. The lecture linked the facet joint to the neural foramen: osteoarthritis, osteophytes or a pars fracture narrow the foramen the nerve root exits through, which explains the nerve pain.",
      "durAr": 0,
      "durEn": 0,
      "titleOnly": false
@@ -3414,8 +3842,8 @@ const FINALS ={
     {
      "n": 26,
      "img": "Assets/cta-spine/page-26.jpg",
-     "audioAr": "Finals/lecture-07/audio/slide-26.mp3",
-     "audioEn": "Finals/lecture-07/audio/slide-26-en.mp3",
+     "audioAr": "Finals/lecture-08/audio/slide-26.mp3",
+     "audioEn": "Finals/lecture-08/audio/slide-26-en.mp3",
      "titleEn": "Summary and key takeaways",
      "captionAr": "الملخص: العمود الفقري مقطعي ومنظّم، وكل region ليه اختلافاته. إتقان الـbony anatomy (body, pedicles, lamina, facets, processes) حاجة مش قابلة للتفاوض، وفهم الـspinal canal والـneural foramina هو مفتاح إنك تشوف الـpathology.",
      "captionEn": "The summary: the spine is a complex, segmented structure with regional variations. Mastery of the bony anatomy, body, pedicles, lamina, facets and processes, is non-negotiable, and understanding the spinal canal and neural foramina is the key to recognising pathology.",
@@ -3534,11 +3962,11 @@ const FINALS ={
      "tag": "C1-C2"
     }
    ],
-   "partLecture": 7,
+   "partLecture": 8,
    "part": null,
-   "label": "7",
-   "kickerEn": "Lecture 7",
-   "kickerAr": "المحاضرة 7"
+   "label": "8",
+   "kickerEn": "Lecture 8",
+   "kickerAr": "المحاضرة 8"
   }
  ]
 };

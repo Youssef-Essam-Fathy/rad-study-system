@@ -5055,7 +5055,7 @@ window.SLIDE_QUESTIONS ={
    ]
   }
  },
- "7": {
+ "8": {
   "2": {
    "mcq": [
     {
@@ -5743,6 +5743,664 @@ window.SLIDE_QUESTIONS ={
     {
      "q": "Write the summary and key takeaways of the lecture.",
      "model": "The spine is a complex, segmented structure with regional variations. Mastery of bony anatomy (body, pedicles, lamina, facets, processes) is non-negotiable. Understanding the spinal canal and neural foramina is key to recognizing pathology."
+    }
+   ]
+  }
+ },
+ "7": {
+  "2": {
+   "mcq": [
+    {
+     "q": "How many parts make up the temporal bone, according to the slide?",
+     "opts": [
+      "5",
+      "3",
+      "4",
+      "6"
+     ],
+     "a": 0,
+     "why": "Slide: Consists of 5 Parts."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Consists of 5 Parts: 1.Squamous. 2.Tympanic. 3.Petrous. 4.______. 5.Styloid.",
+     "a": [
+      "Mastoid",
+      "mastoid"
+     ],
+     "sent": "3.Petrous. 4,Mastoid. 5.Styloid.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the five parts of the temporal bone.",
+     "model": "Squamous, tympanic, petrous, mastoid, styloid."
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "The squamous part of the temporal bone forms:",
+     "opts": [
+      "The lateral wall of the middle cranial fossa",
+      "The bony part of the external auditory canal",
+      "The mastoid air cells",
+      "A spike-like projection"
+     ],
+     "a": 0,
+     "why": "Slide: Lateral wall of the middle cranial fossa."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Lateral wall of the ______ cranial fossa",
+     "a": [
+      "middle"
+     ],
+     "sent": "Lateral wall of the middle cranial fossa",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the squamous part form?",
+     "model": "The lateral wall of the middle cranial fossa."
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "The styloid part is described on the slide as:",
+     "opts": [
+      "A spike-like projection from the inferior aspect of the temporal bone",
+      "The bony part of the external auditory canal",
+      "The lateral wall of the middle cranial fossa",
+      "A pyramid-shaped medial part"
+     ],
+     "a": 0,
+     "why": "Slide: A spike-like projection from the inferior aspect of the temporal bone."
+    }
+   ],
+   "fill": [
+    {
+     "q": "A ______-like projection from the inferior aspect of the temporal bone",
+     "a": [
+      "spike"
+     ],
+     "sent": "A spike-like projection from the inferior aspect of the temporal bone",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the styloid part as on the slide.",
+     "model": "A spike-like projection from the inferior aspect of the temporal bone."
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "The tympanic part forms:",
+     "opts": [
+      "The bony part of the external auditory canal",
+      "The lateral wall of the middle cranial fossa",
+      "The mastoid air cells",
+      "The inner ear cavity"
+     ],
+     "a": 0,
+     "why": "Slide: Forms the bony part of external auditory canal."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Forms the bony part of external auditory ______",
+     "a": [
+      "canal"
+     ],
+     "sent": "Forms the bony part of external auditory canal",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the tympanic part form?",
+     "model": "The bony part of the external auditory canal."
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "The petrous part is described on the slide as:",
+     "opts": [
+      "Pyramid-shaped, medial part of the temporal bone",
+      "Flat, lateral part",
+      "Spike-like projection",
+      "Aerated part"
+     ],
+     "a": 0,
+     "why": "Slide: Pyramid-shaped, medial part of the temporal bone."
+    }
+   ],
+   "fill": [
+    {
+     "q": "It contains middle and inner ear ______",
+     "a": [
+      "cavities"
+     ],
+     "sent": "It contains middle and inner ear cavities",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the petrous part and its contents.",
+     "model": "Pyramid-shaped, medial part of the temporal bone; separates the middle and posterior cranial fossae; contains middle and inner ear cavities."
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "The mastoid part of the temporal bone contains:",
+     "opts": [
+      "Mastoid air cells",
+      "The cochlea",
+      "The tympanic membrane",
+      "The styloid process"
+     ],
+     "a": 0,
+     "why": "Slide: Contains mastoid air cells."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Contains mastoid air ______",
+     "a": [
+      "cells"
+     ],
+     "sent": "Contains mastoid air cells",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the mastoid part contain?",
+     "model": "Mastoid air cells."
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "Which nerves are labelled on the inner ear overview drawing?",
+     "opts": [
+      "Vestibular nerve and facial nerve",
+      "Malleus and incus",
+      "Stapes and oval window",
+      "Sigmoid sinus"
+     ],
+     "a": 0,
+     "why": "The drawing labels the vestibular and facial nerves."
+    }
+   ],
+   "fill": [
+    {
+     "q": "______ nerve",
+     "a": [
+      "Vestibular",
+      "vestibular"
+     ],
+     "sent": "Vestibular nerve",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the labelled structures on the overview drawing of the ear.",
+     "model": "Inner ear, vestibular nerve, facial nerve, ear canal, outer ear."
+    }
+   ]
+  },
+  "9": {
+   "mcq": [
+    {
+     "q": "Which is the second of the three groups on the slide?",
+     "opts": [
+      "Middle ear-mastoid",
+      "EAC",
+      "Inner ear bony and membranous labyrinth",
+      "Ossicles"
+     ],
+     "a": 0,
+     "why": "Slide: 1.EAC, 2.Middle ear-mastoid, 3.Inner ear bony and membranous labyrinth."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Groups of 3: 1.EAC 2.Middle ear-______ 3.Inner ear bony and membranous labyrinth",
+     "a": [
+      "mastoid"
+     ],
+     "sent": "2.Middle ear-mastoid",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Write the three groups listed on the slide.",
+     "model": "EAC; Middle ear-mastoid; Inner ear bony and membranous labyrinth."
+    }
+   ]
+  },
+  "10": {
+   "mcq": [
+    {
+     "q": "The epitympanum (attic) extends from the:",
+     "opts": [
+      "Tegmen tympani to scutum",
+      "Scutum to tympanic annulus",
+      "Tympanic annulus to floor",
+      "Oval window to round window"
+     ],
+     "a": 0,
+     "why": "Slide: Epitympanum/Attic — Tegmen tympani to scutum."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Hypotympanum: Tympanic annulus to ______",
+     "a": [
+      "floor"
+     ],
+     "sent": "Hypotympanum: Tympanic annulus to floor",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the three parts of the middle ear with their boundaries.",
+     "model": "Epitympanum/attic: tegmen tympani to scutum; mesotympanum: scutum to tympanic annulus; hypotympanum: tympanic annulus to floor."
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "How many ossicles are shown on the slide?",
+     "opts": [
+      "3",
+      "2",
+      "4",
+      "5"
+     ],
+     "a": 0,
+     "why": "Slide: 3 Ossicles — Malleus, Incus, Stapes."
+    }
+   ],
+   "fill": [
+    {
+     "q": "3 Ossicles: Malleus, Incus, ______",
+     "a": [
+      "Stapes",
+      "stapes"
+     ],
+     "sent": "3 Ossicles: Malleus, Incus, Stapes",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the three ossicles.",
+     "model": "Malleus, incus, stapes."
+    }
+   ]
+  },
+  "12": {
+   "mcq": [
+    {
+     "q": "Which structures make up the inner ear on the slide?",
+     "opts": [
+      "Cochlea, vestibule and semicircular canals",
+      "Malleus, incus and stapes",
+      "Epitympanum, mesotympanum and hypotympanum",
+      "EAC, middle ear and mastoid"
+     ],
+     "a": 0,
+     "why": "Slide: Cochlea, vestibule, semicircular canals."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Osseous labyrinth = otic ______",
+     "a": [
+      "capsule"
+     ],
+     "sent": "Osseous labyrinth = otic capsule",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the parts of the inner ear and the two labyrinths.",
+     "model": "Cochlea, vestibule and semicircular canals; osseous labyrinth (otic capsule) and membranous labyrinth."
+    }
+   ]
+  },
+  "13": {
+   "mcq": [
+    {
+     "q": "Which three semicircular canals are listed on the slide?",
+     "opts": [
+      "Lateral, posterior, superior",
+      "Lateral, medial, inferior",
+      "Anterior, posterior, inferior",
+      "Superior, middle, inferior"
+     ],
+     "a": 0,
+     "why": "Slide: Lateral. Posterior. Superior."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Group of 3 — semicircular canals: Lateral, Posterior, ______",
+     "a": [
+      "Superior",
+      "superior"
+     ],
+     "sent": "Lateral. Posterior. Superior.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the three semicircular canals.",
+     "model": "Lateral, posterior, superior."
+    }
+   ]
+  },
+  "14": {
+   "mcq": [
+    {
+     "q": "Which nerves are listed in the internal auditory canal on the slide?",
+     "opts": [
+      "Facial, vestibular, cochlear",
+      "Facial, trigeminal, cochlear",
+      "Vestibular, cochlear, hypoglossal",
+      "Facial, vestibular, glossopharyngeal"
+     ],
+     "a": 0,
+     "why": "Slide: Facial nerve, Vestibular, Cochlear (Auditory nerve)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Group of 3 — IAC nerves: ______ nerve, Vestibular nerve, Auditory nerve",
+     "a": [
+      "Facial",
+      "facial"
+     ],
+     "sent": "Group of 3- IAC nerves: Vestibular nerve, Facial nerve, Auditory nerve",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the three nerves listed in the internal auditory canal.",
+     "model": "Facial nerve, vestibular nerve, auditory (cochlear) nerve."
+    }
+   ]
+  },
+  "15": {
+   "mcq": [
+    {
+     "q": "Which nerve is labelled beside the ear canal on the overview drawing?",
+     "opts": [
+      "Facial nerve",
+      "Cochlear nerve",
+      "Trigeminal nerve",
+      "Optic nerve"
+     ],
+     "a": 0,
+     "why": "The drawing labels the facial nerve."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Auditory ______",
+     "a": [
+      "nerve"
+     ],
+     "sent": "Auditory nerve",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the structures labelled around the inner ear on the slide.",
+     "model": "Inner ear, vestibular nerve, facial nerve, auditory nerve, ear canal, outer ear."
+    }
+   ]
+  },
+  "18": {
+   "mcq": [
+    {
+     "q": "Which level of the middle ear is shown on this axial view?",
+     "opts": [
+      "Epitympanum",
+      "Mesotympanum",
+      "Hypotympanum",
+      "Coronal view"
+     ],
+     "a": 0,
+     "why": "The slide is labelled axial view (epitympanum)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Axial view (______)",
+     "a": [
+      "epitympanum"
+     ],
+     "sent": "Axial view (epitympanum)",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the axial epitympanum view show?",
+     "model": "The epitympanum level on axial CT with the structures of that level labelled."
+    }
+   ]
+  },
+  "19": {
+   "mcq": [
+    {
+     "q": "Which structure is labelled beside the head of malleus on the labelled axial slide?",
+     "opts": [
+      "Short process of incus",
+      "Sigmoid sinus",
+      "Vestibular aqueduct",
+      "Posterior semicircular canal"
+     ],
+     "a": 0,
+     "why": "Slide labels the short process of incus next to the head of malleus."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Lateral ______ canal",
+     "a": [
+      "semicircular"
+     ],
+     "sent": "Lateral semicircular canal",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the structures labelled on the axial epitympanum slide.",
+     "model": "Squamous temporal bone, head of malleus, short process of incus, lateral semicircular canal, sigmoid sinus and plate, internal auditory canal, vestibule, vestibular aqueduct, posterior semicircular canal, superior aspect of apical turn of cochlea."
+    }
+   ]
+  },
+  "20": {
+   "mcq": [
+    {
+     "q": "Which part of the malleus is labelled at the mesotympanum level?",
+     "opts": [
+      "Neck of malleus",
+      "Head of malleus",
+      "Handle of malleus",
+      "Short process"
+     ],
+     "a": 0,
+     "why": "Slide: Neck of malleus."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Oval ______",
+     "a": [
+      "window"
+     ],
+     "sent": "Oval window",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the structures labelled on the axial mesotympanum slide.",
+     "model": "Apical turn of cochlea, neck of malleus, middle turn of cochlea, modiolus, oval window, mastoid air cells, tympanic segment of facial nerve."
+    }
+   ]
+  },
+  "21": {
+   "mcq": [
+    {
+     "q": "Which structure is labelled in the hypotympanum view besides the sinus tympani?",
+     "opts": [
+      "Facial recess",
+      "Oval window",
+      "Modiolus",
+      "Head of malleus"
+     ],
+     "a": 0,
+     "why": "Slide: Sinus tympani, Facial recess."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Eustachian ______",
+     "a": [
+      "tube"
+     ],
+     "sent": "Eustachian tube",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the structures labelled on the axial hypotympanum slide.",
+     "model": "Sinus tympani, facial recess, Eustachian tube, mastoid."
+    }
+   ]
+  },
+  "22": {
+   "mcq": [
+    {
+     "q": "Which abbreviation is used on the coronal slide for the superior semicircular canal?",
+     "opts": [
+      "SSCC",
+      "LSCC",
+      "IAC",
+      "JF"
+     ],
+     "a": 0,
+     "why": "Slide labels SSCC and LSCC."
+    }
+   ],
+   "fill": [
+    {
+     "q": "CN ______",
+     "a": [
+      "VII"
+     ],
+     "sent": "CN VII",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the labels on the coronal view of the petrous bone.",
+     "model": "SSCC, LSCC, vestibule, cochlea, internal auditory canal, jugular foramen, CN VII."
+    }
+   ]
+  },
+  "23": {
+   "mcq": [
+    {
+     "q": "According to the caption, the base of the stapes rocks in and out of the:",
+     "opts": [
+      "Oval window",
+      "Round window",
+      "Internal auditory canal",
+      "Eustachian tube"
+     ],
+     "a": 0,
+     "why": "Caption: The base of the stapes rocks in and out against the oval window."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Prussak's ______",
+     "a": [
+      "space"
+     ],
+     "sent": "Prussak's space",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the caption under the coronal slide say about hearing?",
+     "model": "The base of the stapes rocks in and out against the oval window; the vibrations are transmitted via the endolymph to the hair cells of the organ of Corti."
+    }
+   ]
+  },
+  "24": {
+   "mcq": [
+    {
+     "q": "Which structure is labelled in the coronal view of the facial nerve course?",
+     "opts": [
+      "Tympanic segment of facial nerve",
+      "Head of malleus",
+      "Sigmoid sinus",
+      "Modiolus"
+     ],
+     "a": 0,
+     "why": "Slide labels the tympanic segment of the facial nerve."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Tensor ______",
+     "a": [
+      "tympani"
+     ],
+     "sent": "Tensor tympani",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the structures labelled on the last coronal slide.",
+     "model": "Tympanic segment of facial nerve, tensor tympani, hypotympanum, synchondroses."
     }
    ]
   }
