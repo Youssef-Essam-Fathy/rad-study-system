@@ -1061,34 +1061,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "HVL is the thickness of material penetrated by:",
      "opts": [
-      "O",
-      "n",
-      "e",
-      " ",
-      "h",
-      "a",
-      "l",
-      "f",
-      " ",
-      "o",
-      "f",
-      " ",
-      "t",
-      "h",
-      "e",
-      " ",
-      "r",
-      "a",
-      "d",
-      "i",
-      "a",
-      "t",
-      "i",
-      "o",
-      "n"
+      "One half of the radiation",
+      "All of the radiation",
+      "One tenth of the radiation",
+      "One quarter of the radiation"
      ],
-     "a": "All of the radiation",
-     "why": "One tenth of the radiation"
+     "a": 0,
+     "why": "The slide defines HVL as the thickness penetrated by one half of the radiation."
     }
    ],
    "fill": [
@@ -1113,26 +1092,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "As photon energy increases, the attenuation coefficient:",
      "opts": [
-      "D",
-      "e",
-      "c",
-      "r",
-      "e",
-      "a",
-      "s",
-      "e",
-      "s",
-      " ",
-      "r",
-      "a",
-      "p",
-      "i",
-      "d",
-      "l",
-      "y"
+      "Decreases rapidly",
+      "Increases rapidly",
+      "Stays constant",
+      "Becomes zero"
      ],
-     "a": "Increases rapidly",
-     "why": "Stays constant"
+     "a": 0,
+     "why": "The slide states the attenuation coefficient decreases rather rapidly with increased photon energy."
     }
    ],
    "fill": [
@@ -1157,12 +1123,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The penetration through two HVLs is:",
      "opts": [
-      "2",
-      "5",
-      "%"
+      "25%",
+      "50%",
+      "75%",
+      "12.5%"
      ],
-     "a": "50%",
-     "why": "75%"
+     "a": 0,
+     "why": "Penetration through two HVLs is 0.5 x 0.5 = 0.25, or 25 percent."
     }
    ],
    "fill": [
@@ -1187,10 +1154,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "In the example, 0.5 mm of lead at 60 keV equals how many HVLs?",
      "opts": [
-      "4"
+      "4",
+      "2",
+      "8",
+      "0.5"
      ],
-     "a": "2",
-     "why": "8"
+     "a": 0,
+     "why": "n = 0.5 / 0.125 = 4 HVLs."
     }
    ],
    "fill": [
@@ -1215,40 +1185,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "In the set-up shown, the exposure meter is placed:",
      "opts": [
-      "B",
-      "e",
-      "l",
-      "o",
-      "w",
-      " ",
-      "t",
-      "h",
-      "e",
-      " ",
-      "a",
-      "b",
-      "s",
-      "o",
-      "r",
-      "b",
-      "e",
-      "r",
-      "s",
-      " ",
-      "i",
-      "n",
-      " ",
-      "t",
-      "h",
-      "e",
-      " ",
-      "b",
-      "e",
-      "a",
-      "m"
+      "Below the absorbers in the beam",
+      "Above the filter",
+      "Beside the tube",
+      "Behind the detector"
      ],
-     "a": "Above the filter",
-     "why": "Beside the tube"
+     "a": 0,
+     "why": "The diagram places the exposure meter in the beam below the absorbers."
     }
    ],
    "fill": [],
@@ -1264,13 +1207,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The second HVL is the additional thickness required to reduce penetration to:",
      "opts": [
-      "0",
-      ".",
-      "2",
-      "5"
+      "0.25",
+      "0.5",
+      "0.75",
+      "0.1"
      ],
-     "a": "0.5",
-     "why": "0.75"
+     "a": 0,
+     "why": "The slide states the second HVL reduces penetration to 0.25."
     }
    ],
    "fill": [
@@ -1295,34 +1238,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The effective energy of an X-ray spectrum is generally close to:",
      "opts": [
-      "3",
-      "0",
-      "%",
-      " ",
-      "o",
-      "r",
-      " ",
-      "4",
-      "0",
-      "%",
-      " ",
-      "o",
-      "f",
-      " ",
-      "p",
-      "e",
-      "a",
-      "k",
-      " ",
-      "e",
-      "n",
-      "e",
-      "r",
-      "g",
-      "y"
+      "30% or 40% of peak energy",
+      "100% of peak energy",
+      "10% of peak energy",
+      "60% of peak energy"
      ],
-     "a": "100% of peak energy",
-     "why": "10% of peak energy"
+     "a": 0,
+     "why": "The slide states the effective energy is generally close to 30 or 40 percent of peak energy."
     }
    ],
    "fill": [
@@ -1347,37 +1269,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Photons with energies less than 10 keV in soft tissue:",
      "opts": [
-      "A",
-      "r",
-      "e",
-      " ",
-      "v",
-      "i",
-      "r",
-      "t",
-      "u",
-      "a",
-      "l",
-      "l",
-      "y",
-      " ",
-      "a",
-      "l",
-      "l",
-      " ",
-      "a",
-      "t",
-      "t",
-      "e",
-      "n",
-      "u",
-      "a",
-      "t",
-      "e",
-      "d"
+      "Are virtually all attenuated",
+      "Penetrate completely",
+      "Are scattered only",
+      "Do not exist"
      ],
-     "a": "Penetrate completely",
-     "why": "Are scattered only"
+     "a": 0,
+     "why": "The slide states there is virtually no penetration below 10 keV, all photons being attenuated."
     }
    ],
    "fill": [
@@ -1402,15 +1300,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The recommended minimum HVL in aluminium at 90 kV is:",
      "opts": [
-      "2",
-      ".",
-      "5",
-      " ",
-      "m",
-      "m"
+      "2.5 mm",
+      "1.5 mm",
+      "3.0 mm",
+      "1.2 mm"
      ],
-     "a": "1.5 mm",
-     "why": "3.0 mm"
+     "a": 0,
+     "why": "The table gives 2.5 mm at 90 kV."
     }
    ],
    "fill": [
@@ -1435,19 +1331,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The effective penetration with scatter is given by:",
      "opts": [
-      "P",
-      "e",
-      " ",
-      "=",
-      " ",
-      "P",
-      " ",
-      "x",
-      " ",
-      "S"
+      "Pe = P x S",
+      "Pe = P / S",
+      "Pe = P + HVL",
+      "Pe = (0.5)n"
      ],
-     "a": "Pe = P / S",
-     "why": "Pe = P + HVL"
+     "a": 0,
+     "why": "The slide gives Pe = P x S with S the scatter factor."
     }
    ],
    "fill": [
@@ -1472,16 +1362,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The HVL of lead at 60 keV is:",
      "opts": [
-      "0",
-      ".",
-      "1",
-      "3",
-      " ",
-      "m",
-      "m"
+      "0.13 mm",
+      "0.02 mm",
+      "0.15 mm",
+      "9.3 mm"
      ],
-     "a": "0.02 mm",
-     "why": "0.15 mm"
+     "a": 0,
+     "why": "The table gives 0.13 mm for lead at 60 keV."
     }
    ],
    "fill": [

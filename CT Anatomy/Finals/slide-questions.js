@@ -41,17 +41,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The scientist shown on this slide is:",
      "opts": [
-      "R",
-      "o",
-      "e",
-      "n",
-      "t",
-      "g",
-      "e",
-      "n"
+      "Roentgen",
+      "Hounsfield",
+      "Bloch",
+      "Purcell"
      ],
-     "a": "Hounsfield",
-     "why": "Bloch"
+     "a": 0,
+     "why": "The slide is titled Roentgen and shows his portrait with a hand radiograph."
     }
    ],
    "fill": [],
@@ -67,15 +63,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The first X-ray photograph was of:",
      "opts": [
-      "A",
-      " ",
-      "h",
-      "a",
-      "n",
-      "d"
+      "A hand",
+      "A chest",
+      "A skull",
+      "A foot"
      ],
-     "a": "A chest",
-     "why": "A skull"
+     "a": 0,
+     "why": "The slide shows the first X-ray photograph, of a hand with a ring on it."
     }
    ],
    "fill": [],
@@ -91,25 +85,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The machine shown on this slide is:",
      "opts": [
-      "A",
-      "n",
-      " ",
-      "X",
-      "-",
-      "r",
-      "a",
-      "y",
-      " ",
-      "m",
-      "a",
-      "c",
-      "h",
-      "i",
-      "n",
-      "e"
+      "An X-ray machine",
+      "A CT scanner",
+      "An MRI scanner",
+      "An ultrasound machine"
      ],
-     "a": "A CT scanner",
-     "why": "An MRI scanner"
+     "a": 0,
+     "why": "The slide is titled X-ray machine and shows a table with a tube above it."
     }
    ],
    "fill": [],
@@ -125,27 +107,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Which of the following is a disadvantage of X-ray?",
      "opts": [
-      "R",
-      "a",
-      "d",
-      "i",
-      "a",
-      "t",
-      "i",
-      "o",
-      "n",
-      " ",
-      "e",
-      "x",
-      "p",
-      "o",
-      "s",
-      "u",
-      "r",
-      "e"
+      "Radiation exposure",
+      "High cost",
+      "Long examination time",
+      "Poor availability"
      ],
-     "a": "High cost",
-     "why": "Long examination time"
+     "a": 0,
+     "why": "The slide lists radiation exposure among the disadvantages."
     }
    ],
    "fill": [
@@ -170,35 +138,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "In an antero-posterior view the X-ray beam passes:",
      "opts": [
-      "F",
-      "r",
-      "o",
-      "m",
-      " ",
-      "a",
-      "n",
-      "t",
-      "e",
-      "r",
-      "i",
-      "o",
-      "r",
-      " ",
-      "t",
-      "o",
-      " ",
-      "p",
-      "o",
-      "s",
-      "t",
-      "e",
-      "r",
-      "i",
-      "o",
-      "r"
+      "From anterior to posterior",
+      "From posterior to anterior",
+      "From side to side",
+      "Along the long axis of the bone"
      ],
-     "a": "From posterior to anterior",
-     "why": "From side to side"
+     "a": 0,
+     "why": "Antero-posterior means the beam travels from anterior to posterior."
     }
    ],
    "fill": [],
@@ -214,22 +160,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "A lateral view is obtained with the beam entering:",
      "opts": [
-      "F",
-      "r",
-      "o",
-      "m",
-      " ",
-      "t",
-      "h",
-      "e",
-      " ",
-      "s",
-      "i",
-      "d",
-      "e"
+      "From the side",
+      "From anterior to posterior",
+      "From posterior to anterior",
+      "From above"
      ],
-     "a": "From anterior to posterior",
-     "why": "From posterior to anterior"
+     "a": 0,
+     "why": "The lateral view is taken with the beam passing from side to side."
     }
    ],
    "fill": [],
@@ -245,62 +182,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The oblique view is useful because it:",
      "opts": [
-      "S",
-      "e",
-      "p",
-      "a",
-      "r",
-      "a",
-      "t",
-      "e",
-      "s",
-      " ",
-      "s",
-      "t",
-      "r",
-      "u",
-      "c",
-      "t",
-      "u",
-      "r",
-      "e",
-      "s",
-      " ",
-      "t",
-      "h",
-      "a",
-      "t",
-      " ",
-      "o",
-      "v",
-      "e",
-      "r",
-      "l",
-      "a",
-      "p",
-      " ",
-      "o",
-      "n",
-      " ",
-      "t",
-      "h",
-      "e",
-      " ",
-      "f",
-      "r",
-      "o",
-      "n",
-      "t",
-      "a",
-      "l",
-      " ",
-      "v",
-      "i",
-      "e",
-      "w"
+      "Separates structures that overlap on the frontal view",
+      "Shows only soft tissue",
+      "Needs no positioning",
+      "Uses no radiation"
      ],
-     "a": "Shows only soft tissue",
-     "why": "Needs no positioning"
+     "a": 0,
+     "why": "Rotating the part throws overlapping structures apart."
     }
    ],
    "fill": [],
@@ -316,30 +204,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The dynamic study on this slide shows the cervical spine in:",
      "opts": [
-      "F",
-      "l",
-      "e",
-      "x",
-      "i",
-      "o",
-      "n",
-      " ",
-      "a",
-      "n",
-      "d",
-      " ",
-      "e",
-      "x",
-      "t",
-      "e",
-      "n",
-      "s",
-      "i",
-      "o",
-      "n"
+      "Flexion and extension",
+      "Inspiration and expiration",
+      "Supine and erect",
+      "Left and right rotation"
      ],
-     "a": "Inspiration and expiration",
-     "why": "Supine and erect"
+     "a": 0,
+     "why": "The images are labelled flexion and extension."
     }
    ],
    "fill": [],
@@ -355,19 +226,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The CT attenuation unit is named after:",
      "opts": [
-      "H",
-      "o",
-      "u",
-      "n",
-      "s",
-      "f",
-      "i",
-      "e",
-      "l",
-      "d"
+      "Hounsfield",
+      "Roentgen",
+      "Bloch",
+      "Purcell"
      ],
-     "a": "Roentgen",
-     "why": "Bloch"
+     "a": 0,
+     "why": "The slide shows Hounsfield, whose name the Hounsfield unit carries."
     }
    ],
    "fill": [],
@@ -383,15 +248,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The circular part of the CT scanner that the patient passes through is the:",
      "opts": [
-      "G",
-      "a",
-      "n",
-      "t",
-      "r",
-      "y"
+      "Gantry",
+      "Collimator",
+      "Cassette",
+      "Transducer"
      ],
-     "a": "Collimator",
-     "why": "Cassette"
+     "a": 0,
+     "why": "The gantry is the ring containing the tube and detectors."
     }
    ],
    "fill": [],
@@ -407,62 +270,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "CT is described as particularly accurate in:",
      "opts": [
-      "A",
-      "r",
-      "e",
-      "a",
-      "s",
-      " ",
-      "o",
-      "f",
-      " ",
-      "c",
-      "o",
-      "m",
-      "p",
-      "l",
-      "e",
-      "x",
-      " ",
-      "a",
-      "n",
-      "a",
-      "t",
-      "o",
-      "m",
-      "y",
-      " ",
-      "s",
-      "u",
-      "c",
-      "h",
-      " ",
-      "a",
-      "s",
-      " ",
-      "t",
-      "h",
-      "e",
-      " ",
-      "s",
-      "p",
-      "i",
-      "n",
-      "e",
-      " ",
-      "a",
-      "n",
-      "d",
-      " ",
-      "p",
-      "e",
-      "l",
-      "v",
-      "i",
-      "s"
+      "Areas of complex anatomy such as the spine and pelvis",
+      "Superficial soft tissue only",
+      "The eye only",
+      "The breast only"
      ],
-     "a": "Superficial soft tissue only",
-     "why": "The eye only"
+     "a": 0,
+     "why": "The slide states CT is accurate especially in areas of complex anatomy such as spine and pelvis."
     }
    ],
    "fill": [
@@ -487,16 +301,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The plane that divides the body into anterior and posterior parts is the:",
      "opts": [
-      "C",
-      "o",
-      "r",
-      "o",
-      "n",
-      "a",
-      "l"
+      "Coronal",
+      "Sagittal",
+      "Axial",
+      "Oblique"
      ],
-     "a": "Sagittal",
-     "why": "Axial"
+     "a": 0,
+     "why": "The coronal plane extends through the body dividing it into anterior and posterior parts."
     }
    ],
    "fill": [],
@@ -512,14 +323,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The basic plane of a CT acquisition is:",
      "opts": [
-      "A",
-      "x",
-      "i",
-      "a",
-      "l"
+      "Axial",
+      "Coronal",
+      "Sagittal",
+      "Oblique"
      ],
-     "a": "Coronal",
-     "why": "Sagittal"
+     "a": 0,
+     "why": "The axial plane divides the body into superior and inferior portions and is the plane of the rotating gantry."
     }
    ],
    "fill": [],
@@ -535,19 +345,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Coronal images are reconstructed from:",
      "opts": [
-      "A",
-      "x",
-      "i",
-      "a",
-      "l",
-      " ",
-      "d",
-      "a",
-      "t",
-      "a"
+      "Axial data",
+      "Sagittal data only",
+      "Plain radiographs",
+      "Ultrasound"
      ],
-     "a": "Sagittal data only",
-     "why": "Plain radiographs"
+     "a": 0,
+     "why": "Coronal and sagittal reformats are built from the axial acquisition."
     }
    ],
    "fill": [],
@@ -563,29 +367,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The sagittal plane divides the body into:",
      "opts": [
-      "R",
-      "i",
-      "g",
-      "h",
-      "t",
-      " ",
-      "a",
-      "n",
-      "d",
-      " ",
-      "l",
-      "e",
-      "f",
-      "t",
-      " ",
-      "s",
-      "i",
-      "d",
-      "e",
-      "s"
+      "Right and left sides",
+      "Anterior and posterior parts",
+      "Superior and inferior portions",
+      "Proximal and distal parts"
      ],
-     "a": "Anterior and posterior parts",
-     "why": "Superior and inferior portions"
+     "a": 0,
+     "why": "The sagittal plane extends along the long axis dividing the body into right and left sides."
     }
    ],
    "fill": [],
@@ -601,32 +389,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "3D CT images are built from:",
      "opts": [
-      "T",
-      "h",
-      "e",
-      " ",
-      "s",
-      "a",
-      "m",
-      "e",
-      " ",
-      "a",
-      "x",
-      "i",
-      "a",
-      "l",
-      " ",
-      "d",
-      "a",
-      "t",
-      "a",
-      " ",
-      "s",
-      "e",
-      "t"
+      "The same axial data set",
+      "A separate radiograph",
+      "An ultrasound scan",
+      "A nuclear scan"
      ],
-     "a": "A separate radiograph",
-     "why": "An ultrasound scan"
+     "a": 0,
+     "why": "Volume rendering uses the axial CT data."
     }
    ],
    "fill": [],
@@ -642,13 +411,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Bloch and Purcell won the Nobel Prize in:",
      "opts": [
-      "1",
-      "9",
-      "5",
-      "2"
+      "1952",
+      "1972",
+      "1895",
+      "1901"
      ],
-     "a": "1972",
-     "why": "1895"
+     "a": 0,
+     "why": "The slide states NMR Nobel Prize 1952."
     }
    ],
    "fill": [],
@@ -664,30 +433,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The MRI scanner on this slide is of which type?",
      "opts": [
-      "A",
-      " ",
-      "c",
-      "l",
-      "o",
-      "s",
-      "e",
-      "d",
-      "-",
-      "b",
-      "o",
-      "r",
-      "e",
-      " ",
-      "s",
-      "c",
-      "a",
-      "n",
-      "n",
-      "e",
-      "r"
+      "A closed-bore scanner",
+      "An open scanner",
+      "A mobile radiograph unit",
+      "A CT gantry"
      ],
-     "a": "An open scanner",
-     "why": "A mobile radiograph unit"
+     "a": 0,
+     "why": "The image shows a closed-bore MRI unit."
     }
    ],
    "fill": [],
@@ -703,36 +455,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Which of the following is a contraindication to MRI?",
      "opts": [
-      "I",
-      "n",
-      "t",
-      "r",
-      "a",
-      "c",
-      "r",
-      "a",
-      "n",
-      "i",
-      "a",
-      "l",
-      " ",
-      "a",
-      "n",
-      "e",
-      "u",
-      "r",
-      "y",
-      "s",
-      "m",
-      " ",
-      "c",
-      "l",
-      "i",
-      "p",
-      "s"
+      "Intracranial aneurysm clips",
+      "A healed fracture",
+      "Hypertension",
+      "Obesity"
      ],
-     "a": "A healed fracture",
-     "why": "Hypertension"
+     "a": 0,
+     "why": "The slide lists intracranial aneurysm clips among the contraindications."
     }
    ],
    "fill": [
@@ -757,16 +486,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The image on this slide is an MRI in which plane?",
      "opts": [
-      "C",
-      "o",
-      "r",
-      "o",
-      "n",
-      "a",
-      "l"
+      "Coronal",
+      "Axial",
+      "Sagittal",
+      "Oblique"
      ],
-     "a": "Axial",
-     "why": "Sagittal"
+     "a": 0,
+     "why": "The image is a coronal section of the pelvis."
     }
    ],
    "fill": [],
@@ -782,14 +508,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The part of the ultrasound machine that contacts the patient is the:",
      "opts": [
-      "P",
-      "r",
-      "o",
-      "b",
-      "e"
+      "Probe",
+      "Gantry",
+      "Tube",
+      "Cassette"
      ],
-     "a": "Gantry",
-     "why": "Tube"
+     "a": 0,
+     "why": "The probe transmits and receives the ultrasound waves."
     }
    ],
    "fill": [],
@@ -805,42 +530,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The main disadvantage of ultrasound listed on this slide is:",
      "opts": [
-      "I",
-      "t",
-      " ",
-      "n",
-      "e",
-      "e",
-      "d",
-      "s",
-      " ",
-      "h",
-      "i",
-      "g",
-      "h",
-      " ",
-      "o",
-      "p",
-      "e",
-      "r",
-      "a",
-      "t",
-      "o",
-      "r",
-      " ",
-      "e",
-      "x",
-      "p",
-      "e",
-      "r",
-      "i",
-      "e",
-      "n",
-      "c",
-      "e"
+      "It needs high operator experience",
+      "It uses ionising radiation",
+      "It is very slow",
+      "It cannot show fluid"
      ],
-     "a": "It uses ionising radiation",
-     "why": "It is very slow"
+     "a": 0,
+     "why": "The slide lists high operator experience as the disadvantage."
     }
    ],
    "fill": [
@@ -865,26 +561,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "On ultrasound, fluid such as a joint effusion appears:",
      "opts": [
-      "D",
-      "a",
-      "r",
-      "k",
-      " ",
-      "a",
-      "n",
-      "d",
-      " ",
-      "a",
-      "n",
-      "e",
-      "c",
-      "h",
-      "o",
-      "i",
-      "c"
+      "Dark and anechoic",
+      "Bright white with shadowing",
+      "Green",
+      "The same as bone"
      ],
-     "a": "Bright white with shadowing",
-     "why": "Green"
+     "a": 0,
+     "why": "Fluid is anechoic, so it appears dark on ultrasound."
     }
    ],
    "fill": [],
@@ -900,14 +583,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Which plane divides the body into superior and inferior portions?",
      "opts": [
-      "A",
-      "x",
-      "i",
-      "a",
-      "l"
+      "Axial",
+      "Coronal",
+      "Sagittal",
+      "Transverse oblique"
      ],
-     "a": "Coronal",
-     "why": "Sagittal"
+     "a": 0,
+     "why": "The axial plane extends across the axis dividing the body into superior and inferior portions."
     }
    ],
    "fill": [
@@ -932,35 +614,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "An axial image of the chest shows the body as if it were:",
      "opts": [
-      "S",
-      "l",
-      "i",
-      "c",
-      "e",
-      "d",
-      " ",
-      "a",
-      "c",
-      "r",
-      "o",
-      "s",
-      "s",
-      " ",
-      "t",
-      "r",
-      "a",
-      "n",
-      "s",
-      "v",
-      "e",
-      "r",
-      "s",
-      "e",
-      "l",
-      "y"
+      "Sliced across transversely",
+      "Cut into front and back halves",
+      "Cut into left and right halves",
+      "Opened along its long axis"
      ],
-     "a": "Cut into front and back halves",
-     "why": "Cut into left and right halves"
+     "a": 0,
+     "why": "The axial plane cuts across the body into superior and inferior portions."
     }
    ],
    "fill": [],
@@ -976,29 +636,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "A coronal CT image resembles which other examination in its orientation?",
      "opts": [
-      "A",
-      " ",
-      "f",
-      "r",
-      "o",
-      "n",
-      "t",
-      "a",
-      "l",
-      " ",
-      "r",
-      "a",
-      "d",
-      "i",
-      "o",
-      "g",
-      "r",
-      "a",
-      "p",
-      "h"
+      "A frontal radiograph",
+      "A lateral radiograph",
+      "An ultrasound scan",
+      "A sagittal image"
      ],
-     "a": "A lateral radiograph",
-     "why": "An ultrasound scan"
+     "a": 0,
+     "why": "The coronal plane gives a frontal view like a plain radiograph."
     }
    ],
    "fill": [],
@@ -1014,57 +658,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Sagittal CT is especially useful in the spine because it:",
      "opts": [
-      "S",
-      "h",
-      "o",
-      "w",
-      "s",
-      " ",
-      "t",
-      "h",
-      "e",
-      " ",
-      "v",
-      "e",
-      "r",
-      "t",
-      "e",
-      "b",
-      "r",
-      "a",
-      "l",
-      " ",
-      "b",
-      "o",
-      "d",
-      "i",
-      "e",
-      "s",
-      " ",
-      "a",
-      "n",
-      "d",
-      " ",
-      "c",
-      "a",
-      "n",
-      "a",
-      "l",
-      " ",
-      "i",
-      "n",
-      " ",
-      "o",
-      "n",
-      "e",
-      " ",
-      "l",
-      "i",
-      "n",
-      "e"
+      "Shows the vertebral bodies and canal in one line",
+      "Shows only soft tissue",
+      "Removes all radiation",
+      "Replaces MRI"
      ],
-     "a": "Shows only soft tissue",
-     "why": "Removes all radiation"
+     "a": 0,
+     "why": "The sagittal plane displays the spine from anterior to posterior in one line."
     }
    ],
    "fill": [],
@@ -1080,10 +680,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "On the Hounsfield scale, water is:",
      "opts": [
-      "0"
+      "0",
+      "1,000",
+      "-1,000",
+      "500"
      ],
-     "a": "1,000",
-     "why": "-1,000"
+     "a": 0,
+     "why": "The slide states water is 0 on the Hounsfield scale."
     }
    ],
    "fill": [
@@ -1108,12 +711,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "On a CT image, the structure with the lowest Hounsfield value is:",
      "opts": [
-      "A",
-      "i",
-      "r"
+      "Air",
+      "Fat",
+      "Fluid",
+      "Bone"
      ],
-     "a": "Fat",
-     "why": "Fluid"
+     "a": 0,
+     "why": "Air is -1,000 on the Hounsfield scale, the lowest of the four."
     }
    ],
    "fill": [],
@@ -1129,65 +733,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "CT windowing adjusts:",
      "opts": [
-      "B",
-      "r",
-      "i",
-      "g",
-      "h",
-      "t",
-      "n",
-      "e",
-      "s",
-      "s",
-      " ",
-      "a",
-      "n",
-      "d",
-      " ",
-      "c",
-      "o",
-      "n",
-      "t",
-      "r",
-      "a",
-      "s",
-      "t",
-      " ",
-      "b",
-      "y",
-      " ",
-      "m",
-      "a",
-      "n",
-      "i",
-      "p",
-      "u",
-      "l",
-      "a",
-      "t",
-      "i",
-      "n",
-      "g",
-      " ",
-      "g",
-      "r",
-      "e",
-      "y",
-      "s",
-      "c",
-      "a",
-      "l",
-      "e",
-      " ",
-      "v",
-      "a",
-      "l",
-      "u",
-      "e",
-      "s"
+      "Brightness and contrast by manipulating greyscale values",
+      "The radiation dose",
+      "The scan speed",
+      "The slice thickness"
      ],
-     "a": "The radiation dose",
-     "why": "The scan speed"
+     "a": 0,
+     "why": "The slide defines windowing as adjusting brightness and contrast by manipulating greyscale values."
     }
    ],
    "fill": [
@@ -1212,20 +764,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The window used to display lung parenchyma is the:",
      "opts": [
-      "L",
-      "u",
-      "n",
-      "g",
-      " ",
-      "w",
-      "i",
-      "n",
-      "d",
-      "o",
-      "w"
+      "Lung window",
+      "Bone window",
+      "Brain window",
+      "Mediastinum window"
      ],
-     "a": "Bone window",
-     "why": "Brain window"
+     "a": 0,
+     "why": "The slide labels this setting the lung window and shows lung detail."
     }
    ],
    "fill": [],
@@ -1241,43 +786,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The mediastinum window is used to assess:",
      "opts": [
-      "T",
-      "h",
-      "e",
-      " ",
-      "h",
-      "e",
-      "a",
-      "r",
-      "t",
-      ",",
-      " ",
-      "v",
-      "e",
-      "s",
-      "s",
-      "e",
-      "l",
-      "s",
-      " ",
-      "a",
-      "n",
-      "d",
-      " ",
-      "m",
-      "e",
-      "d",
-      "i",
-      "a",
-      "s",
-      "t",
-      "i",
-      "n",
-      "u",
-      "m"
+      "The heart, vessels and mediastinum",
+      "Lung parenchyma only",
+      "Bone trabeculae",
+      "Air in the bowel"
      ],
-     "a": "Lung parenchyma only",
-     "why": "Bone trabeculae"
+     "a": 0,
+     "why": "Soft tissue structures of the mediastinum are displayed on this window."
     }
    ],
    "fill": [],
@@ -1293,34 +808,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The bone window is used to assess:",
      "opts": [
-      "F",
-      "r",
-      "a",
-      "c",
-      "t",
-      "u",
-      "r",
-      "e",
-      "s",
-      " ",
-      "a",
-      "n",
-      "d",
-      " ",
-      "b",
-      "o",
-      "n",
-      "e",
-      " ",
-      "d",
-      "e",
-      "t",
-      "a",
-      "i",
-      "l"
+      "Fractures and bone detail",
+      "Lung nodules",
+      "Brain infarcts",
+      "Bowel gas"
      ],
-     "a": "Lung nodules",
-     "why": "Brain infarcts"
+     "a": 0,
+     "why": "Wide window settings display bone detail and fractures."
     }
    ],
    "fill": [],
@@ -1336,21 +830,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The window that separates grey matter, white matter and CSF is the:",
      "opts": [
-      "B",
-      "r",
-      "a",
-      "i",
-      "n",
-      " ",
-      "w",
-      "i",
-      "n",
-      "d",
-      "o",
-      "w"
+      "Brain window",
+      "Lung window",
+      "Bone window",
+      "Mediastinum window"
      ],
-     "a": "Lung window",
-     "why": "Bone window"
+     "a": 0,
+     "why": "The brain window is set around brain density to show these differences."
     }
    ],
    "fill": [],
@@ -4537,35 +4023,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "According to the slide, you cannot recognise the abnormal until you:",
      "opts": [
-      "I",
-      "n",
-      "t",
-      "i",
-      "m",
-      "a",
-      "t",
-      "e",
-      "l",
-      "y",
-      " ",
-      "k",
-      "n",
-      "o",
-      "w",
-      " ",
-      "t",
-      "h",
-      "e",
-      " ",
-      "n",
-      "o",
-      "r",
-      "m",
-      "a",
-      "l"
+      "Intimately know the normal",
+      "Learn the differential diagnosis",
+      "Memorise the segments",
+      "See a radiograph"
      ],
-     "a": "Learn the differential diagnosis",
-     "why": "Memorise the segments"
+     "a": 0,
+     "why": "The slide states you cannot recognise the abnormal until you intimately know the normal."
     }
    ],
    "fill": [
@@ -4590,22 +4054,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Which structure is checked last in the search pattern?",
      "opts": [
-      "U",
-      "p",
-      "p",
-      "e",
-      "r",
-      " ",
-      "a",
-      "b",
-      "d",
-      "o",
-      "m",
-      "e",
-      "n"
+      "Upper abdomen",
+      "Trachea",
+      "Hila",
+      "Pleura"
      ],
-     "a": "Trachea",
-     "why": "Hila"
+     "a": 0,
+     "why": "The pattern ends with the upper abdomen, liver, spleen and adrenals."
     }
    ],
    "fill": [
@@ -4630,26 +4085,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The airways section runs from the trachea to the:",
      "opts": [
-      "S",
-      "e",
-      "g",
-      "m",
-      "e",
-      "n",
-      "t",
-      "a",
-      "l",
-      " ",
-      "b",
-      "r",
-      "o",
-      "n",
-      "c",
-      "h",
-      "i"
+      "Segmental bronchi",
+      "Alveoli",
+      "Pleura",
+      "Pulmonary veins"
      ],
-     "a": "Alveoli",
-     "why": "Pleura"
+     "a": 0,
+     "why": "The slide title states from trachea to segmental bronchi."
     }
    ],
    "fill": [],
@@ -4665,61 +4107,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "On axial CT the trachea appears as:",
      "opts": [
-      "A",
-      "n",
-      " ",
-      "a",
-      "i",
-      "r",
-      "-",
-      "f",
-      "i",
-      "l",
-      "l",
-      "e",
-      "d",
-      " ",
-      "r",
-      "i",
-      "n",
-      "g",
-      " ",
-      "w",
-      "i",
-      "t",
-      "h",
-      " ",
-      "C",
-      "-",
-      "s",
-      "h",
-      "a",
-      "p",
-      "e",
-      "d",
-      " ",
-      "c",
-      "a",
-      "r",
-      "t",
-      "i",
-      "l",
-      "a",
-      "g",
-      "i",
-      "n",
-      "o",
-      "u",
-      "s",
-      " ",
-      "r",
-      "i",
-      "n",
-      "g",
-      "s"
+      "An air-filled ring with C-shaped cartilaginous rings",
+      "A solid soft tissue mass",
+      "A cluster of vessels",
+      "A fluid-filled cavity"
      ],
-     "a": "A solid soft tissue mass",
-     "why": "A cluster of vessels"
+     "a": 0,
+     "why": "The slide describes the trachea as C-shaped cartilaginous rings."
     }
    ],
    "fill": [],
@@ -4735,65 +4129,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The carina is:",
      "opts": [
-      "T",
-      "h",
-      "e",
-      " ",
-      "r",
-      "i",
-      "d",
-      "g",
-      "e",
-      " ",
-      "s",
-      "e",
-      "p",
-      "a",
-      "r",
-      "a",
-      "t",
-      "i",
-      "n",
-      "g",
-      " ",
-      "t",
-      "h",
-      "e",
-      " ",
-      "r",
-      "i",
-      "g",
-      "h",
-      "t",
-      " ",
-      "a",
-      "n",
-      "d",
-      " ",
-      "l",
-      "e",
-      "f",
-      "t",
-      " ",
-      "m",
-      "a",
-      "i",
-      "n",
-      "s",
-      "t",
-      "e",
-      "m",
-      " ",
-      "b",
-      "r",
-      "o",
-      "n",
-      "c",
-      "h",
-      "i"
+      "The ridge separating the right and left mainstem bronchi",
+      "The first segmental bronchus",
+      "A lymph node station",
+      "The tracheal cartilage"
      ],
-     "a": "The first segmental bronchus",
-     "why": "A lymph node station"
+     "a": 0,
+     "why": "The slide defines the carina as the ridge separating the two mainstem bronchi."
     }
    ],
    "fill": [],
@@ -4809,41 +4151,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Foreign bodies tend to pass into the right main bronchus because it is:",
      "opts": [
-      "W",
-      "i",
-      "d",
-      "e",
-      "r",
-      ",",
-      " ",
-      "s",
-      "h",
-      "o",
-      "r",
-      "t",
-      "e",
-      "r",
-      " ",
-      "a",
-      "n",
-      "d",
-      " ",
-      "m",
-      "o",
-      "r",
-      "e",
-      " ",
-      "v",
-      "e",
-      "r",
-      "t",
-      "i",
-      "c",
-      "a",
-      "l"
+      "Wider, shorter and more vertical",
+      "Narrower and longer",
+      "More horizontal",
+      "Cartilaginous"
      ],
-     "a": "Narrower and longer",
-     "why": "More horizontal"
+     "a": 0,
+     "why": "The slide states the right mainstem bronchus is wider, shorter and more vertical, which is why foreign bodies go right."
     }
    ],
    "fill": [
@@ -4868,23 +4182,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "If an airway is dilated with a small accompanying artery, think:",
      "opts": [
-      "B",
-      "r",
-      "o",
-      "n",
-      "c",
-      "h",
-      "i",
-      "e",
-      "c",
-      "t",
-      "a",
-      "s",
-      "i",
-      "s"
+      "Bronchiectasis",
+      "Pulmonary embolism",
+      "Pneumothorax",
+      "Pleural effusion"
      ],
-     "a": "Pulmonary embolism",
-     "why": "Pneumothorax"
+     "a": 0,
+     "why": "The slide states this combination suggests bronchiectasis."
     }
    ],
    "fill": [
@@ -4909,27 +4213,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Pulmonary arteries carry:",
      "opts": [
-      "D",
-      "e",
-      "o",
-      "x",
-      "y",
-      "g",
-      "e",
-      "n",
-      "a",
-      "t",
-      "e",
-      "d",
-      " ",
-      "b",
-      "l",
-      "o",
-      "o",
-      "d"
+      "Deoxygenated blood",
+      "Oxygenated blood",
+      "Lymph",
+      "Air"
      ],
-     "a": "Oxygenated blood",
-     "why": "Lymph"
+     "a": 0,
+     "why": "The slide states pulmonary arteries carry deoxygenated blood."
     }
    ],
    "fill": [],
@@ -4945,48 +4235,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Pulmonary arteries on CT are identified because they:",
      "opts": [
-      "F",
-      "o",
-      "l",
-      "l",
-      "o",
-      "w",
-      " ",
-      "t",
-      "h",
-      "e",
-      " ",
-      "b",
-      "r",
-      "o",
-      "n",
-      "c",
-      "h",
-      "i",
-      " ",
-      "a",
-      "n",
-      "d",
-      " ",
-      "b",
-      "r",
-      "a",
-      "n",
-      "c",
-      "h",
-      " ",
-      "w",
-      "i",
-      "t",
-      "h",
-      " ",
-      "t",
-      "h",
-      "e",
-      "m"
+      "Follow the bronchi and branch with them",
+      "Run in the septa",
+      "Drain into the left atrium",
+      "Cross between segments"
      ],
-     "a": "Run in the septa",
-     "why": "Drain into the left atrium"
+     "a": 0,
+     "why": "The slide states the arteries follow the bronchi and branch together."
     }
    ],
    "fill": [],
@@ -5002,20 +4257,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Pulmonary veins drain into the:",
      "opts": [
-      "L",
-      "e",
-      "f",
-      "t",
-      " ",
-      "a",
-      "t",
-      "r",
-      "i",
-      "u",
-      "m"
+      "Left atrium",
+      "Right atrium",
+      "Right ventricle",
+      "Aorta"
      ],
-     "a": "Right atrium",
-     "why": "Right ventricle"
+     "a": 0,
+     "why": "The slide states the veins run between segments towards the left atrium."
     }
    ],
    "fill": [],
@@ -5031,47 +4279,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The pulmonary trunk divides into:",
      "opts": [
-      "R",
-      "i",
-      "g",
-      "h",
-      "t",
-      " ",
-      "a",
-      "n",
-      "d",
-      " ",
-      "l",
-      "e",
-      "f",
-      "t",
-      " ",
-      "m",
-      "a",
-      "i",
-      "n",
-      " ",
-      "p",
-      "u",
-      "l",
-      "m",
-      "o",
-      "n",
-      "a",
-      "r",
-      "y",
-      " ",
-      "a",
-      "r",
-      "t",
-      "e",
-      "r",
-      "i",
-      "e",
-      "s"
+      "Right and left main pulmonary arteries",
+      "Four pulmonary veins",
+      "Two bronchi",
+      "Lobar veins"
      ],
-     "a": "Four pulmonary veins",
-     "why": "Two bronchi"
+     "a": 0,
+     "why": "The slide shows the trunk dividing into the right and left main pulmonary arteries."
     }
    ],
    "fill": [],
@@ -5087,13 +4301,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "How many pulmonary veins are there?",
      "opts": [
-      "F",
-      "o",
-      "u",
-      "r"
+      "Four",
+      "Two",
+      "Three",
+      "Six"
      ],
-     "a": "Two",
-     "why": "Three"
+     "a": 0,
+     "why": "The slide lists four pulmonary veins, two right and two left."
     }
    ],
    "fill": [
@@ -5118,16 +4332,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Pulmonary arteries branch together with the:",
      "opts": [
-      "B",
-      "r",
-      "o",
-      "n",
-      "c",
-      "h",
-      "i"
+      "Bronchi",
+      "Pulmonary veins",
+      "Pleura",
+      "Lymphatics"
      ],
-     "a": "Pulmonary veins",
-     "why": "Pleura"
+     "a": 0,
+     "why": "The slide states the arteries follow the bronchi and branch together."
     }
    ],
    "fill": [
@@ -5152,49 +4363,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Pulmonary veins run:",
      "opts": [
-      "B",
-      "e",
-      "t",
-      "w",
-      "e",
-      "e",
-      "n",
-      " ",
-      "s",
-      "e",
-      "g",
-      "m",
-      "e",
-      "n",
-      "t",
-      "s",
-      " ",
-      "t",
-      "o",
-      "w",
-      "a",
-      "r",
-      "d",
-      "s",
-      " ",
-      "t",
-      "h",
-      "e",
-      " ",
-      "l",
-      "e",
-      "f",
-      "t",
-      " ",
-      "a",
-      "t",
-      "r",
-      "i",
-      "u",
-      "m"
+      "Between segments towards the left atrium",
+      "Alongside the bronchi",
+      "Inside the bronchi",
+      "Into the right ventricle"
      ],
-     "a": "Alongside the bronchi",
-     "why": "Inside the bronchi"
+     "a": 0,
+     "why": "The slide states they run between segments towards the left atrium."
     }
    ],
    "fill": [
@@ -5219,17 +4394,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The lobes of the lung are separated by:",
      "opts": [
-      "F",
-      "i",
-      "s",
-      "s",
-      "u",
-      "r",
-      "e",
-      "s"
+      "Fissures",
+      "Bronchi",
+      "Veins",
+      "Pleura only"
      ],
-     "a": "Bronchi",
-     "why": "Veins"
+     "a": 0,
+     "why": "The slide title and content place fissures as the separators of the lobes."
     }
    ],
    "fill": [],
@@ -5245,12 +4416,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The left lung has how many lobes?",
      "opts": [
-      "T",
-      "w",
-      "o"
+      "Two",
+      "Three",
+      "Four",
+      "One"
      ],
-     "a": "Three",
-     "why": "Four"
+     "a": 0,
+     "why": "The diagram shows the left lung with upper and lower lobes only."
     }
    ],
    "fill": [
@@ -5275,40 +4447,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "On CT the fissures appear as:",
      "opts": [
-      "T",
-      "h",
-      "i",
-      "n",
-      " ",
-      "l",
-      "i",
-      "n",
-      "e",
-      "s",
-      " ",
-      "s",
-      "e",
-      "p",
-      "a",
-      "r",
-      "a",
-      "t",
-      "i",
-      "n",
-      "g",
-      " ",
-      "t",
-      "h",
-      "e",
-      " ",
-      "l",
-      "o",
-      "b",
-      "e",
-      "s"
+      "Thin lines separating the lobes",
+      "Thick bands of soft tissue",
+      "Air-filled tubes",
+      "Vessels"
      ],
-     "a": "Thick bands of soft tissue",
-     "why": "Air-filled tubes"
+     "a": 0,
+     "why": "Fissures are seen as thin lines that separate the lobes."
     }
    ],
    "fill": [],
@@ -5324,33 +4469,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "One air (trachea) corresponds to:",
      "opts": [
-      "O",
-      "n",
-      "e",
-      " ",
-      "l",
-      "o",
-      "b",
-      "e",
-      ",",
-      " ",
-      "t",
-      "h",
-      "e",
-      " ",
-      "u",
-      "p",
-      "p",
-      "e",
-      "r",
-      " ",
-      "l",
-      "o",
-      "b",
-      "e"
+      "One lobe, the upper lobe",
+      "Two lobes",
+      "Three lobes",
+      "No lobe"
      ],
-     "a": "Two lobes",
-     "why": "Three lobes"
+     "a": 0,
+     "why": "The slide states one air, the trachea, means one lobe, the upper lobe."
     }
    ],
    "fill": [],
@@ -5366,35 +4491,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Two air (two bronchi) correspond to:",
      "opts": [
-      "T",
-      "w",
-      "o",
-      " ",
-      "l",
-      "o",
-      "b",
-      "e",
-      "s",
-      ",",
-      " ",
-      "u",
-      "p",
-      "p",
-      "e",
-      "r",
-      " ",
-      "a",
-      "n",
-      "d",
-      " ",
-      "l",
-      "o",
-      "w",
-      "e",
-      "r"
+      "Two lobes, upper and lower",
+      "One lobe",
+      "Three lobes",
+      "The middle lobe only"
      ],
-     "a": "One lobe",
-     "why": "Three lobes"
+     "a": 0,
+     "why": "The slide states two air, two bronchi, mean two lobes, upper and lower."
     }
    ],
    "fill": [
@@ -5419,16 +4522,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "At heart level, the lobe seen on the left is the:",
      "opts": [
-      "L",
-      "i",
-      "n",
-      "g",
-      "u",
-      "l",
-      "a"
+      "Lingula",
+      "Middle lobe",
+      "Lower lobe",
+      "Apical segment"
      ],
-     "a": "Middle lobe",
-     "why": "Lower lobe"
+     "a": 0,
+     "why": "The slide places the middle lobe on the right and the lingula on the left at heart level."
     }
    ],
    "fill": [],
@@ -5444,31 +4544,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The minor (horizontal) fissure is found:",
      "opts": [
-      "O",
-      "n",
-      " ",
-      "t",
-      "h",
-      "e",
-      " ",
-      "r",
-      "i",
-      "g",
-      "h",
-      "t",
-      " ",
-      "s",
-      "i",
-      "d",
-      "e",
-      " ",
-      "o",
-      "n",
-      "l",
-      "y"
+      "On the right side only",
+      "On the left side only",
+      "On both sides",
+      "In the lower lobe"
      ],
-     "a": "On the left side only",
-     "why": "On both sides"
+     "a": 0,
+     "why": "The slide states the minor fissure is right side only."
     }
    ],
    "fill": [
@@ -5495,27 +4577,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "In the diagram, the middle lobe segments are:",
      "opts": [
-      "L",
-      "a",
-      "t",
-      "e",
-      "r",
-      "a",
-      "l",
-      " ",
-      "a",
-      "n",
-      "d",
-      " ",
-      "m",
-      "e",
-      "d",
-      "i",
-      "a",
-      "l"
+      "Lateral and medial",
+      "Apical and posterior",
+      "Superior and medial basal",
+      "Anterior basal and lateral basal"
      ],
-     "a": "Apical and posterior",
-     "why": "Superior and medial basal"
+     "a": 0,
+     "why": "The diagram labels the middle lobe as lateral and medial."
     }
    ],
    "fill": [
@@ -5540,13 +4608,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The right lower lobe has how many segments?",
      "opts": [
-      "F",
-      "i",
-      "v",
-      "e"
+      "Five",
+      "Three",
+      "Two",
+      "Four"
      ],
-     "a": "Three",
-     "why": "Two"
+     "a": 0,
+     "why": "The slide lists five RLL segments."
     }
    ],
    "fill": [
@@ -5571,21 +4639,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The mediastinum is approached by dividing it into:",
      "opts": [
-      "C",
-      "o",
-      "m",
-      "p",
-      "a",
-      "r",
-      "t",
-      "m",
-      "e",
-      "n",
-      "t",
-      "s"
+      "Compartments",
+      "Segments",
+      "Lobes",
+      "Fissures"
      ],
-     "a": "Segments",
-     "why": "Lobes"
+     "a": 0,
+     "why": "The slide title states the compartmental approach."
     }
    ],
    "fill": [],
@@ -5601,29 +4661,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The compartment lying anteriorly behind the sternum is the:",
      "opts": [
-      "A",
-      "n",
-      "t",
-      "e",
-      "r",
-      "i",
-      "o",
-      "r",
-      " ",
-      "m",
-      "e",
-      "d",
-      "i",
-      "a",
-      "s",
-      "t",
-      "i",
-      "n",
-      "u",
-      "m"
+      "Anterior mediastinum",
+      "Middle mediastinum",
+      "Posterior mediastinum",
+      "Superior mediastinum"
      ],
-     "a": "Middle mediastinum",
-     "why": "Posterior mediastinum"
+     "a": 0,
+     "why": "The diagram places the anterior mediastinum behind the sternum."
     }
    ],
    "fill": [],
@@ -5639,17 +4683,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The image on this slide is a CT of the chest in which plane?",
      "opts": [
-      "S",
-      "a",
-      "g",
-      "i",
-      "t",
-      "t",
-      "a",
-      "l"
+      "Sagittal",
+      "Axial",
+      "Coronal",
+      "Oblique"
      ],
-     "a": "Axial",
-     "why": "Coronal"
+     "a": 0,
+     "why": "The slide shows a sagittal chest CT."
     }
    ],
    "fill": [],
@@ -5665,17 +4705,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The thymus lies in which mediastinal compartment?",
      "opts": [
-      "A",
-      "n",
-      "t",
-      "e",
-      "r",
-      "i",
-      "o",
-      "r"
+      "Anterior",
+      "Superior",
+      "Middle",
+      "Posterior"
      ],
-     "a": "Superior",
-     "why": "Middle"
+     "a": 0,
+     "why": "The slide places the thymus, lymph nodes and fat in the anterior mediastinum."
     }
    ],
    "fill": [
@@ -5700,27 +4736,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Localising a mass to a compartment narrows the differential to about:",
      "opts": [
-      "F",
-      "i",
-      "v",
-      "e",
-      " ",
-      "p",
-      "o",
-      "s",
-      "s",
-      "i",
-      "b",
-      "i",
-      "l",
-      "i",
-      "t",
-      "i",
-      "e",
-      "s"
+      "Five possibilities",
+      "Fifty possibilities",
+      "Two possibilities",
+      "None"
      ],
-     "a": "Fifty possibilities",
-     "why": "Two possibilities"
+     "a": 0,
+     "why": "The slide states it narrows the differential from 50 possibilities to about 5."
     }
    ],
    "fill": [
@@ -5745,38 +4767,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The hilum contains the:",
      "opts": [
-      "P",
-      "u",
-      "l",
-      "m",
-      "o",
-      "n",
-      "a",
-      "r",
-      "y",
-      " ",
-      "v",
-      "e",
-      "s",
-      "s",
-      "e",
-      "l",
-      "s",
-      " ",
-      "a",
-      "n",
-      "d",
-      " ",
-      "b",
-      "r",
-      "o",
-      "n",
-      "c",
-      "h",
-      "i"
+      "Pulmonary vessels and bronchi",
+      "Only lymph nodes",
+      "Only the pleura",
+      "The thymus"
      ],
-     "a": "Only lymph nodes",
-     "why": "Only the pleura"
+     "a": 0,
+     "why": "The hilum is the entry for the pulmonary vessels and bronchi."
     }
    ],
    "fill": [],
@@ -5792,31 +4789,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "From anterior to posterior, the order of structures at the hilum is:",
      "opts": [
-      "V",
-      "e",
-      "i",
-      "n",
-      ",",
-      " ",
-      "a",
-      "r",
-      "t",
-      "e",
-      "r",
-      "y",
-      ",",
-      " ",
-      "b",
-      "r",
-      "o",
-      "n",
-      "c",
-      "h",
-      "u",
-      "s"
+      "Vein, artery, bronchus",
+      "Bronchus, artery, vein",
+      "Artery, vein, bronchus",
+      "Vein, bronchus, artery"
      ],
-     "a": "Bronchus, artery, vein",
-     "why": "Artery, vein, bronchus"
+     "a": 0,
+     "why": "The slide states V-A-B, vein, artery, bronchus from anterior to posterior."
     }
    ],
    "fill": [
@@ -5841,24 +4820,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Which vessel is labelled anteriorly in the mediastinum on this slice?",
      "opts": [
-      "A",
-      "s",
-      "c",
-      "e",
-      "n",
-      "d",
-      "i",
-      "n",
-      "g",
-      " ",
-      "a",
-      "o",
-      "r",
-      "t",
-      "a"
+      "Ascending aorta",
+      "Descending aorta",
+      "Azygos vein",
+      "Oesophagus"
      ],
-     "a": "Descending aorta",
-     "why": "Azygos vein"
+     "a": 0,
+     "why": "The ascending aorta lies anteriorly in the middle mediastinum."
     }
    ],
    "fill": [],
@@ -5874,35 +4842,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The basic unit of the lung parenchyma is the:",
      "opts": [
-      "S",
-      "e",
-      "c",
-      "o",
-      "n",
-      "d",
-      "a",
-      "r",
-      "y",
-      " ",
-      "p",
-      "u",
-      "l",
-      "m",
-      "o",
-      "n",
-      "a",
-      "r",
-      "y",
-      " ",
-      "l",
-      "o",
-      "b",
-      "u",
-      "l",
-      "e"
+      "Secondary pulmonary lobule",
+      "Alveolus",
+      "Segmental bronchus",
+      "Pleural space"
      ],
-     "a": "Alveolus",
-     "why": "Segmental bronchus"
+     "a": 0,
+     "why": "The slide names the secondary pulmonary lobule as the unit."
     }
    ],
    "fill": [],
@@ -5918,35 +4864,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "In image (b) the outlined structure is a:",
      "opts": [
-      "S",
-      "e",
-      "c",
-      "o",
-      "n",
-      "d",
-      "a",
-      "r",
-      "y",
-      " ",
-      "p",
-      "u",
-      "l",
-      "m",
-      "o",
-      "n",
-      "a",
-      "r",
-      "y",
-      " ",
-      "l",
-      "o",
-      "b",
-      "u",
-      "l",
-      "e"
+      "Secondary pulmonary lobule",
+      "Pulmonary vein",
+      "Bronchus",
+      "Pleural plaque"
      ],
-     "a": "Pulmonary vein",
-     "why": "Bronchus"
+     "a": 0,
+     "why": "The lobule is outlined in yellow on the second image."
     }
    ],
    "fill": [],
@@ -5962,44 +4886,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "The centre of the secondary pulmonary lobule contains the:",
      "opts": [
-      "C",
-      "e",
-      "n",
-      "t",
-      "r",
-      "i",
-      "l",
-      "o",
-      "b",
-      "u",
-      "l",
-      "a",
-      "r",
-      " ",
-      "a",
-      "r",
-      "t",
-      "e",
-      "r",
-      "y",
-      " ",
-      "a",
-      "n",
-      "d",
-      " ",
-      "b",
-      "r",
-      "o",
-      "n",
-      "c",
-      "h",
-      "i",
-      "o",
-      "l",
-      "e"
+      "Centrilobular artery and bronchiole",
+      "Lymphatics and septa",
+      "Pleura",
+      "Pulmonary vein only"
      ],
-     "a": "Lymphatics and septa",
-     "why": "Pleura"
+     "a": 0,
+     "why": "The slide places the centrilobular artery and bronchiole in the centre."
     }
    ],
    "fill": [
@@ -6024,39 +4917,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "HRCT is used to display:",
      "opts": [
-      "T",
-      "h",
-      "e",
-      " ",
-      "s",
-      "e",
-      "c",
-      "o",
-      "n",
-      "d",
-      "a",
-      "r",
-      "y",
-      " ",
-      "p",
-      "u",
-      "l",
-      "m",
-      "o",
-      "n",
-      "a",
-      "r",
-      "y",
-      " ",
-      "l",
-      "o",
-      "b",
-      "u",
-      "l",
-      "e"
+      "The secondary pulmonary lobule",
+      "The mediastinal compartments",
+      "The hila",
+      "The pleura only"
      ],
-     "a": "The mediastinal compartments",
-     "why": "The hila"
+     "a": 0,
+     "why": "The slide defines HRCT through the smallest unit of lung, the secondary lobule."
     }
    ],
    "fill": [
@@ -6081,35 +4948,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Which organs of the upper abdomen must not be missed at the end of a CT chest?",
      "opts": [
-      "L",
-      "i",
-      "v",
-      "e",
-      "r",
-      ",",
-      " ",
-      "s",
-      "p",
-      "l",
-      "e",
-      "e",
-      "n",
-      " ",
-      "a",
-      "n",
-      "d",
-      " ",
-      "a",
-      "d",
-      "r",
-      "e",
-      "n",
-      "a",
-      "l",
-      "s"
+      "Liver, spleen and adrenals",
+      "Kidneys and bladder",
+      "Pancreas and bowel",
+      "Stomach only"
      ],
-     "a": "Kidneys and bladder",
-     "why": "Pancreas and bowel"
+     "a": 0,
+     "why": "The slide names the liver, spleen and adrenals."
     }
    ],
    "fill": [
@@ -6134,30 +4979,13 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "According to the summary, what prevents errors?",
      "opts": [
-      "A",
-      " ",
-      "s",
-      "y",
-      "s",
-      "t",
-      "e",
-      "m",
-      "a",
-      "t",
-      "i",
-      "c",
-      " ",
-      "a",
-      "p",
-      "p",
-      "r",
-      "o",
-      "a",
-      "c",
-      "h"
+      "A systematic approach",
+      "Memorising the differentials",
+      "Reading fast",
+      "Skipping the upper abdomen"
      ],
-     "a": "Memorising the differentials",
-     "why": "Reading fast"
+     "a": 0,
+     "why": "The slide states a systematic approach prevents errors."
     }
    ],
    "fill": [
