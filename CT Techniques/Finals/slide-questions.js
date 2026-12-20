@@ -2622,5 +2622,301 @@ window.SLIDE_QUESTIONS ={
     }
    ]
   }
+ },
+ "8": {
+  "3": {
+   "essay": [
+    {
+     "q": "Mention the main components of a CT scanner shown on the slide.",
+     "model": "Gantry, patient table, data acquisition system and operating console."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: the four main components are the gantry, the patient table, the data acquisition system and the ______ console.",
+     "a": "operating"
+    }
+   ]
+  },
+  "4": {
+   "essay": [
+    {
+     "q": "Mention what the gantry assembly is made up of and what it contains.",
+     "model": "It is made up of all the equipment related to the patient, including the patient support, the positioning couch, the mechanical supports and the scanner housing; it also contains the x-ray tube and the detectors."
+    }
+   ],
+   "short": [
+    {
+     "q": "Define the largest of the CT scanner systems.",
+     "a": "The gantry assembly"
+    }
+   ]
+  },
+  "5": {
+   "essay": [
+    {
+     "q": "Mention the parts of the data acquisition system and what happens to the signal.",
+     "model": "The detector detects the intensity as current; the current is converted into voltage; the analog integrator removes spikes; the analog signal is converted into digital form; the signal can then be processed and reconstructed in the computer."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: the current is converted into ______.",
+     "a": "voltage"
+    }
+   ]
+  },
+  "6": {
+   "essay": [
+    {
+     "q": "Mention what the operating console allows the technologist to control and what radiation quantity means.",
+     "model": "It allows control of the x-ray tube current and voltage so that the useful x-ray beam is of proper quantity and quality; radiation quantity refers to the number of x-rays or the intensity of the x-ray beam, expressed in milliroentgens or milliroentgens/milliampere-second; it provides control of line compensation, kVp, mA and exposure time, with meters for monitoring them."
+    }
+   ],
+   "short": [
+    {
+     "q": "Define radiation quantity as stated on the slide.",
+     "a": "The number of x-rays or the intensity of the x-ray beam"
+    }
+   ]
+  },
+  "7": {
+   "essay": [
+    {
+     "q": "Mention the gantry parts numbered on the slide.",
+     "model": "1 gantry aperture 720 mm diameter, 2 microphone, 3 sagittal laser alignment light, 4 patient guide lights, 5 x-ray exposure indicator light, 6 emergency stop buttons, 7 gantry control panels, 8 external laser alignment lights, 9 patient couch, 10 ECG gating monitor."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: the gantry aperture diameter is ______ mm.",
+     "a": "720"
+    }
+   ]
+  },
+  "10": {
+   "essay": [
+    {
+     "q": "Mention the types of CT chest listed on the slide.",
+     "model": "Routine CT chest without or with contrast; high resolution CT chest without or with contrast; special forms of CT chest, inspiratory or expiratory; pulmonary angiography."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: a special form of CT chest is performed in inspiration or ______.",
+     "a": "expiration"
+    }
+   ]
+  },
+  "11": {
+   "essay": [
+    {
+     "q": "Mention the common uses of routine CT chest on the slide.",
+     "model": "Examine abnormalities found on conventional chest x-rays; help diagnose causes of cough, shortness of breath, chest pain or fever; detect and evaluate the extent of chest tumours or metastases; assess tumour response to treatment; help plan radiation therapy; evaluate injury to the chest including heart, vessels, lungs, ribs and spine; evaluate abnormalities found on fetal ultrasound."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: chest CT helps plan ______ therapy.",
+     "a": "radiation"
+    }
+   ]
+  },
+  "12": {
+   "essay": [
+    {
+     "q": "Mention the patient preparation points on the slide.",
+     "model": "The patient should wear comfortable loose-fitting clothing, may be given a gown, and metal objects including jewellery, eyeglasses, dentures and hairpins should be removed before the exam."
+    }
+   ],
+   "short": [
+    {
+     "q": "Define the clothing the patient should wear to the exam.",
+     "a": "Comfortable, loose-fitting clothing"
+    }
+   ]
+  },
+  "13": {
+   "essay": [
+    {
+     "q": "Mention the further preparation points on the slide.",
+     "model": "Remove dentures and removable dental work; women should remove clothing containing metal; the patient should not eat or drink for a few hours beforehand if contrast will be used; ask about all medications and allergies; a known contrast allergy is referred to the doctor who may prescribe medication, usually a steroid."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: a known allergy to contrast is referred to the doctor who may prescribe a ______ to reduce the risk of reaction.",
+     "a": "steroid"
+    }
+   ]
+  },
+  "14": {
+   "essay": [
+    {
+     "q": "Mention the history questions and the pregnancy point on the slide.",
+     "model": "Ask about recent illnesses or other medical conditions and a history of heart disease, asthma, diabetes, kidney disease or thyroid problems, since these may increase the risk of an unusual adverse effect; women should always inform the physician and the technologist if there is any possibility of pregnancy."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: women should always inform their physician and the CT technologist if there is any possibility that they may be ______.",
+     "a": "pregnant"
+    }
+   ]
+  },
+  "15": {
+   "essay": [
+    {
+     "q": "Mention the most important requirement before CT chest with contrast.",
+     "model": "A recent laboratory investigation of renal function tests."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: the most important point in CT chest with contrast is a recent lab investigation for ______ function tests.",
+     "a": "renal"
+    }
+   ]
+  },
+  "16": {
+   "essay": [
+    {
+     "q": "Mention how the procedure is performed and the point about motion.",
+     "model": "The technologist positions the patient on the examination table, usually lying flat on the back; straps and pillows maintain position and stillness; many scanners are fast enough that children need no sedation, though sedation may be needed for those who cannot hold still; motion causes blurring and degrades the examination."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: motion will cause ______ of the images.",
+     "a": "blurring"
+    }
+   ]
+  },
+  "18": {
+   "essay": [
+    {
+     "q": "Mention when feet first is preferred in CT chest.",
+     "model": "In the case of CT chest and abdomen with contrast when an arterial phase is needed for the abdominal examination."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: in most cases the patient is scanned ______ first.",
+     "a": "head"
+    }
+   ]
+  },
+  "21": {
+   "essay": [
+    {
+     "q": "Mention the patient positioning for CT chest.",
+     "model": "Supine, head first, arms raised and placed behind the head out of the scan plane; positioning aided by transaxial, coronal and sagittal alignment lights; the median sagittal plane is perpendicular and the coronal plane parallel to the table top; the scan plane is perpendicular to the long axis of the body so the coronal alignment light is at the mid-axillary line; the patient is moved in until the reference point is about 1 inch below the chin."
+    }
+   ],
+   "short": [
+    {
+     "q": "Define where the scan reference point is placed.",
+     "a": "About 1 inch below the level of the chin"
+    }
+   ]
+  },
+  "22": {
+   "essay": [
+    {
+     "q": "Mention the imaging procedure described on the slide.",
+     "model": "An AP scan projection radiograph covering at least C7 to the level of the adrenals; from it, 10 mm contiguous sections through the lung fields and upper abdomen from the lung apices to just below the costophrenic angles; scans acquired during arrested respiration; in suspected bronchial carcinoma scanning continues through the adrenal glands to check for metastases."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: scans are acquired during ______ respiration.",
+     "a": "arrested"
+    }
+   ]
+  },
+  "25": {
+   "essay": [
+    {
+     "q": "Mention the scan parameters listed on the slide.",
+     "model": "Position supine, head or feet first, from the level of the chin; scout AP from top of chest through kidneys; helical with single breath hold, craniocaudal; pitch 1.5, 10 mm per rotation, 0.6 s per rotation; 120 kVp with AUTO mA 100-150 kV; slice thickness and spacing 5 mm x 5 mm."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: the scan type and direction is ______ with single breath hold.",
+     "a": "helical"
+    }
+   ]
+  },
+  "26": {
+   "essay": [
+    {
+     "q": "Mention the contrast amount, injection rate and scan delay on the slide.",
+     "model": "100 ml non-ionic monomer 300 mgI at 2-3 ml/sec; scan delay starts when both the ascending and descending aorta are lit up, using bolus tracking or a fixed delay; the scanned phase is the venous phase with the entire mediastinum bright."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: the scanned phase is the ______ phase.",
+     "a": "venous"
+    }
+   ]
+  },
+  "28": {
+   "essay": [
+    {
+     "q": "Mention the reconstruction settings on the slide.",
+     "model": "Standard 5x5 at w400 L40; lung 5x5 or 5x10 at w1700 L-500; soft 5x7.5 for 3D, MPR and MIP; post processing with average coronals and sagittals."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: the lung reconstruction uses window width 1700 and level ______.",
+     "a": "-500"
+    }
+   ]
+  },
+  "29": {
+   "essay": [
+    {
+     "q": "Mention the filming steps described on the slide.",
+     "model": "A 5x6 layout is chosen; the scanogram, the scanogram with dotted scan lines and the non-contrast standard images are sent to the filming window; information-less images are cut according to the pathology; images are maximally zoomed to the edges of each box and centred; contrast enhanced images and then lung window images are loaded the same way."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: a ______ layout is chosen for filming.",
+     "a": "5x6"
+    }
+   ]
+  },
+  "30": {
+   "essay": [
+    {
+     "q": "Mention how the MPR coronal and sagittal images are obtained and filmed.",
+     "model": "Thin slice contrast enhanced images are loaded in the MPR window; coronal images are obtained by prescribing scan lines from anterior to posterior lung and about 12 are sent to the filming window; scan lines are rotated and sagittal images obtained from right to left with about 12 sent; then 24 MPR images are printed in 4x6 format."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: about ______ coronal images are sent to the filming window.",
+     "a": "12"
+    }
+   ]
+  },
+  "37": {
+   "essay": [
+    {
+     "q": "Mention the limitations of CT scanning of the chest on the slide.",
+     "model": "A very large person may not fit into the opening of a conventional scanner or may be over the weight limit, usually 450 pounds, for the moving table; MRI may be better than CT for some soft-tissue abnormalities; motion from breathing or body movement may blur the images."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: the weight limit for the moving table is usually ______ pounds.",
+     "a": "450"
+    }
+   ]
+  }
  }
 };
