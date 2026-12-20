@@ -2918,5 +2918,301 @@ window.SLIDE_QUESTIONS ={
     }
    ]
   }
+ },
+ "9": {
+  "2": {
+   "essay": [
+    {
+     "q": "Mention the indications of CT neck on the slide.",
+     "model": "Dysphagia; salivary glands pathology; sore throat and other inflammatory conditions; upper neck swelling; change of voice; baseline and follow up; foreign body in the neck or upper airway; trauma."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: change of ______ is one of the indications.",
+     "a": "voice"
+    }
+   ]
+  },
+  "3": {
+   "essay": [
+    {
+     "q": "Mention the advantages and the main drawbacks of CT on the slide.",
+     "model": "Advantages: better contrast resolution, multi-planar imaging, no bone artifact, vascular imaging, calcifications and bone erosions. The main drawbacks are the contrast material with its side effects, and nephrotoxicity."
+    }
+   ],
+   "short": [
+    {
+     "q": "Define the main drawbacks of CT stated on the slide.",
+     "a": "The contrast material with its associated side effects, and nephrotoxicity"
+    }
+   ]
+  },
+  "4": {
+   "essay": [
+    {
+     "q": "Mention the procedure and patient preparation points on the slide.",
+     "model": "Discuss the procedure with the patient; loose clothes or a gown; remove objects in the way of the scan such as hairpins and collars; ask about allergic history; supine for axial cuts then prone in the coronal series; insert the IV set carefully; calculate and prepare the contrast dose; infection control parameters; data entry; image processing; image printing."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: the patient lies supine in axial cuts, then ______ in the coronal series.",
+     "a": "prone"
+    }
+   ]
+  },
+  "5": {
+   "essay": [
+    {
+     "q": "Mention the routine neck positioning and scan orientation on the slide.",
+     "model": "Head first, supine with arms by the sides of the trunk and hands tucked under the hips; a head rest can restrict neck movement; topogram lateral at the level of the forehead; helical with single breath-hold; cranio-caudal from the base of the skull to the arch of the aorta; the cranio-caudal orientation reduces artifacts at the thoracic inlet from beam hardening by contrast."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: the starting location is the base of the skull and the end location is the arch of the ______.",
+     "a": "aorta"
+    }
+   ]
+  },
+  "6": {
+   "essay": [
+    {
+     "q": "Mention the FOV, gantry tilt and contrast parameters on the slide.",
+     "model": "FOV just fitting the ROI; gantry tilt to make the scanning plane parallel to the hard palate or perpendicular to the plane of the larynx; intravenous monophasic contrast 80-100 ml at 2-3 ml/sec with a scan delay of 30-40 seconds."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: the scan delay is ______ seconds.",
+     "a": "30-40"
+    }
+   ]
+  },
+  "7": {
+   "essay": [
+    {
+     "q": "Mention the reconstruction parameters on the slide.",
+     "model": "Slice thickness 3-5 mm and slice interval 1.5-2.5 mm; medium smooth algorithm for soft tissue and sharp for cartilage, bone and lung parenchyma; 3D reconstructions, MPR and MIP."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: the reconstruction algorithm for soft tissue is medium ______.",
+     "a": "smooth"
+    }
+   ]
+  },
+  "8": {
+   "essay": [
+    {
+     "q": "Mention the upper neck scanning technique on the slide.",
+     "model": "3-5 mm slice thickness, axial and coronal cuts and contrast injection; axial cuts from the inferior border of the mandible to the skull base with the angle parallel to the mandible; coronal cuts angled perpendicular to the hard palate."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: the coronal cuts are angled perpendicular to the ______ palate.",
+     "a": "hard"
+    }
+   ]
+  },
+  "9": {
+   "essay": [
+    {
+     "q": "Mention the scan coverage and scan plane on the slide.",
+     "model": "Coverage from the floor of the sella to the thoracic inlet; the scan plane is axial at 0 degrees, with coronal images as well."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: the scan coverage is from the floor of the sella to the ______ inlet.",
+     "a": "thoracic"
+    }
+   ]
+  },
+  "11": {
+   "essay": [
+    {
+     "q": "Mention why CT is the imaging modality of choice for neck scanning.",
+     "model": "Faster image acquisition; multiplanar reconstruction; three-dimensional image reconstruction; rapid scanning helps avoid respiratory artifacts; improved overall image quality and resolution."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: rapid scanning helps to avoid ______ artifacts.",
+     "a": "respiratory"
+    }
+   ]
+  },
+  "12": {
+   "essay": [
+    {
+     "q": "Mention the standard examination technique described on the slide.",
+     "model": "Supine position with the neck hyperextended; instruct the patient to resist swallowing or coughing; after a lateral scout view, axial slices from the base of the tongue to the upper chest; intravenous contrast with an automated power injector; images during quiet breathing; a complete data set in less than 20 seconds with overlapping slices; overlapping reconstruction intervals of 2 mm preferred for the larynx, with coronal or sagittal reconstructions and 3D volume reconstructions or virtual endoscopy depending on software."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: overlapping reconstruction intervals of ______ mm are preferred to evaluate the larynx in high detail.",
+     "a": "2"
+    }
+   ]
+  },
+  "13": {
+   "essay": [
+    {
+     "q": "Mention the parts of the pharynx and their boundaries on the slide.",
+     "model": "The pharynx is about 12.5 cm long, posterior to the nasal cavity, mouth and larynx; the nasopharynx is posterior to the bony nasal septum, nasal cavities and soft palate; the oropharynx extends from the soft palate to the epiglottis; the laryngopharynx or hypopharynx extends from the epiglottis to the lower border of the larynx at C6 and continues as the esophagus, with the trachea anterior to it."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: the pharynx is about ______ cm long.",
+     "a": "12.5"
+    }
+   ]
+  },
+  "14": {
+   "essay": [
+    {
+     "q": "Mention the anatomy and levels of the larynx on the slide.",
+     "model": "The larynx is a cage-like cartilaginous structure in the anterior neck below the hyoid bone; it is the organ of voice, with sounds made as air passes between the vocal cords; the upper margin is at about C3 and the lower margin at C6 where it junctions with the trachea; its framework is cartilages connected by ligaments and moved by numerous muscles."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: the lower margin of the larynx is at the level of ______.",
+     "a": "C6"
+    }
+   ]
+  },
+  "17": {
+   "essay": [
+    {
+     "q": "Mention the indications for CT sella and for CT petrous temporal bones.",
+     "model": "CT sella: suspected pituitary adenoma in a patient who cannot undergo MRI. CT petrous temporal bones: conductive hearing loss, chronic otitis media, mastoiditis, cholesteatoma, congenital hearing loss and cochlear implants."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: CT sella is indicated for suspected pituitary adenoma in a patient who cannot undergo ______.",
+     "a": "MRI"
+    }
+   ]
+  },
+  "18": {
+   "essay": [
+    {
+     "q": "Mention the patient preparation points on the slide.",
+     "model": "Explain the procedure for the individual scan on entering the scan room; explain the need for the head rest and any immobilising straps and pads; ensure the patient is comfortable, using knee supports and pillows if necessary; show apprehensive patients around the scanner, which helps particularly with children."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: knee supports and pillows are used if necessary to ensure the patient is ______.",
+     "a": "comfortable"
+    }
+   ]
+  },
+  "19": {
+   "essay": [
+    {
+     "q": "Mention the further preparation and safety checks on the slide.",
+     "model": "Women in the child-bearing period are asked about pregnancy; explain and consent from 16 years up or their parents; previous films and notes; premedication for a non-cooperative patient with a painful procedure; if contrast is used, fasting 4 hours for children and 6 hours for adults, and serum creatinine."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: fasting is ______ hours for adults when contrast is used.",
+     "a": "6"
+    }
+   ]
+  },
+  "20": {
+   "essay": [
+    {
+     "q": "Mention the pituitary fossa scan positioning on the slide.",
+     "model": "Patient supine with the head in a head rest, scanner gantry parallel to the radiographic baseline, head in the centre of the scan field; scanogram is a lateral scan projection radiograph, and a frontal scan projection radiograph on some machines."
+    }
+   ],
+   "short": [
+    {
+     "q": "Define the gantry position for the pituitary fossa scan.",
+     "a": "Parallel to the radiographic baseline (RBL)"
+    }
+   ]
+  },
+  "22": {
+   "essay": [
+    {
+     "q": "Mention how pituitary fossa lesions should be imaged on the slide.",
+     "model": "Best examined by MR imaging; if CT is used, coronal images are essential; direct coronal imaging is the best method, but thin slice axial images with post processing to the coronal plane can be satisfactory; thin slices allow a sagittal reformat; contrast medium is used."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: if CT is to be used for pituitary fossa lesions, ______ images are essential.",
+     "a": "coronal"
+    }
+   ]
+  },
+  "23": {
+   "essay": [
+    {
+     "q": "Mention the pituitary fossa scan parameters on the slide.",
+     "model": "Prone with the head in a head rest, chin extended and elevated on small positioning pads; lateral scan projection radiograph; start at the anterior clinoid processes/planum sphenoidale; end at the posterior clinoid process/dorsum sellae; gantry angle 90 degrees to the floor of the pituitary fossa; 1 mm slice thickness; 1 mm table increment; 120 kV; 320 mAs; detail algorithm; 25 cm scan field of view; 17 cm display field of view; window width 400."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: the slice thickness for the pituitary fossa scan is ______ mm.",
+     "a": "1"
+    }
+   ]
+  },
+  "24": {
+   "essay": [
+    {
+     "q": "Mention the axial petrous temporal bones scan parameters on the slide.",
+     "model": "Supine in a head rest; start at the skull base; end at the superior margin of the petrous temporal bone; gantry angle 30 degrees cranial to the infraorbital meatal line; 1 mm slice thickness; 1 mm table increment; 140 kV; 300 mAs (150 mA, 2 sec scan time); bone algorithm; 25 cm scan field of view."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: the gantry angle is 30 degrees cranial to the ______ line.",
+     "a": "infraorbital meatal"
+    }
+   ]
+  },
+  "25": {
+   "essay": [
+    {
+     "q": "Mention the coronal petrous temporal bones scan parameters on the slide.",
+     "model": "Prone with the head extended; start at the anterior margin of the petrous temporal bone; end at the posterior margin; gantry angle 90 degrees to the skull base of the middle cranial fossa; 1 mm slice thickness; 1 mm table increment; 140 kV; 300 mAs; bone algorithm; 25 cm scan field of view."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: for the coronal petrous scan the patient is ______ with the head extended.",
+     "a": "prone"
+    }
+   ]
+  },
+  "27": {
+   "essay": [
+    {
+     "q": "Mention the post processing techniques listed on the slide.",
+     "model": "Acquired data are gathered into a single volume set and reconstructed; then MPR (multi-planar reconstruction), CPR (curved-planar reconstruction), MIP (maximum intensity projection), MinIP (minimum intensity projection) and CT rendering with surface rendering (SR) and volume rendering (VR)."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: MIP stands for maximum ______ projection.",
+     "a": "intensity"
+    }
+   ]
+  }
  }
 };
