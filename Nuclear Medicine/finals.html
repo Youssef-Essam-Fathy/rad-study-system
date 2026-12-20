@@ -495,7 +495,8 @@ function renderLecture(){
   applyRate();
   AUD.addEventListener('timeupdate',paintTime);
   AUD.addEventListener('loadedmetadata',paintTime);
-  AUD.addEventListener('ended',()=>{if($('#autoNext').checked)go(cur.slide+1,true);else paintTime()});
+  AUD.addEventListener('ended',()=>{if($('#autoNext').checked){go(cur.slide+1,true);}else{try{AUD.currentTime=0}catch(e){}paintTime();}});
+  AUD.addEventListener('play',paintTime);AUD.addEventListener('pause',paintTime);
 }
 
 const AUD=new Audio();
@@ -508,7 +509,10 @@ function applyRate(){
   document.querySelectorAll('.speed-btn').forEach(b=>b.classList.toggle('active',Math.abs(parseFloat(b.dataset.rate)-rate)<0.001));
 }
 function setRate(r){if(RATES.indexOf(r)<0)return;rate=r;try{localStorage.setItem(RATE_KEY,String(r))}catch(e){}applyRate();paintTime()}
-function togglePlay(){if(AUD.paused)AUD.play().catch(()=>{});else AUD.pause()}
+function togglePlay(){
+  if(AUD.ended||(AUD.duration&&AUD.currentTime>=AUD.duration-0.3)){try{AUD.currentTime=0}catch(e){}}
+  if(AUD.paused)AUD.play().catch(()=>{});else AUD.pause();
+}
 function paintTime(){
   const d=AUD.duration||0,c=AUD.currentTime||0;
   $('#trackFill').style.width=d?(c/d*100)+'%':'0%';
