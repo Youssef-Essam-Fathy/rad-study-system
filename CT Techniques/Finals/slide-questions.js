@@ -3214,5 +3214,273 @@ window.SLIDE_QUESTIONS ={
     }
    ]
   }
+ },
+ "10": {
+  "3": {
+   "essay": [
+    {
+     "q": "Mention the types of chest CT shown on the slide.",
+     "model": "Standard, high resolution, low dose and CT angio."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: the four types are standard, high resolution, low dose and CT ______.",
+     "a": "angio"
+    }
+   ]
+  },
+  "4": {
+   "essay": [
+    {
+     "q": "Define HRCT and mention its goal as stated on the slide.",
+     "model": "HRCT is the use of thin section CT images, 0.625 to 2 mm slice thickness, often with a high-spatial-frequency reconstruction algorithm; the goal is to detect, characterize and determine the extent of diseases that involve the lung parenchyma and airways."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: HRCT slice thickness ranges from 0.625 to ______ mm.",
+     "a": "2"
+    }
+   ]
+  },
+  "5": {
+   "essay": [
+    {
+     "q": "Mention the differences between HRCT and standard CT on the slide.",
+     "model": "Narrow x-ray beam collimation of 1-1.3 mm versus conventional 3-10 mm; cross sections further apart at 10 mm; high definition images of lung parenchyma including vessels, airspaces and airway; no contrast, unlike standard CT."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: HRCT uses no ______.",
+     "a": "contrast"
+    }
+   ]
+  },
+  "6": {
+   "essay": [
+    {
+     "q": "Mention the indications of HRCT on the slide.",
+     "model": "Hemoptysis; diffusely abnormal CXR; normal CXR with abnormal PFTs; baseline for patients with diffuse lung disease; solitary pulmonary nodules; reversible versus non-reversible fibrotic lung disease; lung biopsy guide; follow up of known lung disease; assess treatment response."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: HRCT can act as a guide for lung ______.",
+     "a": "biopsy"
+    }
+   ]
+  },
+  "7": {
+   "essay": [
+    {
+     "q": "Mention the parameters listed for HRCT on the slide.",
+     "model": "Slice thickness, kV, mAs, scan time, FOV, interslice gap and filming."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: the interslice ______ is one of the HRCT parameters.",
+     "a": "gap"
+    }
+   ]
+  },
+  "8": {
+   "essay": [
+    {
+     "q": "Mention the effect of slice thickness on resolution on the slide.",
+     "model": "Thicker slices are prone to volume averaging and reduce the ability to resolve smaller structures; thin slices are better for delineation of bronchi, wall thickness and diameter."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: thicker slices are prone to volume ______.",
+     "a": "averaging"
+    }
+   ]
+  },
+  "10": {
+   "essay": [
+    {
+     "q": "Mention the kV used in HRCT on the slide.",
+     "model": "Standard 110-133 depending on the scanner, as low as possible; a higher possible kV is used in obese patients."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: in obese patients a higher possible ______ is used.",
+     "a": "kV"
+    }
+   ]
+  },
+  "11": {
+   "essay": [
+    {
+     "q": "Mention the mAs range used in HRCT on the slide.",
+     "model": "150-350, with doses as low as 40 having been used to give reasonable images."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: doses as low as ______ have been used to give reasonable images.",
+     "a": "40"
+    }
+   ]
+  },
+  "13": {
+   "essay": [
+    {
+     "q": "Mention the scan time used in HRCT and why.",
+     "model": "As low as possible, 1-2 seconds, to minimise respiration."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: scan time is 1-2 seconds to minimise ______.",
+     "a": "respiration"
+    }
+   ]
+  },
+  "14": {
+   "essay": [
+    {
+     "q": "Mention the field of view used in HRCT and its purpose.",
+     "model": "The field of view is minimized so as to minimize the size of each pixel."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: minimizing the FOV minimizes the size of each ______.",
+     "a": "pixel"
+    }
+   ]
+  },
+  "16": {
+   "essay": [
+    {
+     "q": "Mention the filming settings for HRCT on the slide.",
+     "model": "Filming should be at wide window levels, with standard widths of 1600 and levels of -600; wider windows reduce contrast and narrower windows obscure details."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: the standard window width is ______.",
+     "a": "1600"
+    }
+   ]
+  },
+  "19": {
+   "essay": [
+    {
+     "q": "Mention the inspiratory and expiratory scans on the slide.",
+     "model": "Routine HRCT is obtained in suspended full inspiration, which optimizes contrast between normal structures, abnormalities and normal aerated lung parenchyma and reduces transient atelectasis that may mimic or obscure significant abnormalities; the expiratory scan is valuable in obstructive lung disease or airway abnormality."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: routine HRCT is obtained in suspended full ______.",
+     "a": "inspiration"
+    }
+   ]
+  },
+  "21": {
+   "essay": [
+    {
+     "q": "Mention the technique of spaced axial scans and its dose effect.",
+     "model": "Obtained at 1 cm intervals from lung apices to bases, sampling lung anatomy; the findings at the scanned levels are assumed representative of the whole lungs; results in a low radiation dose because the individual scans are widely placed."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: spaced axial scans are obtained at ______ cm intervals from lung apices to bases.",
+     "a": "1"
+    }
+   ]
+  },
+  "22": {
+   "essay": [
+    {
+     "q": "Mention multidetector helical HRCT and its advantages on the slide.",
+     "model": "Multiple images are acquired due to the multiple detector arrays; advantages are shorter acquisition times and retrospective creation of thinner and thicker sections from the same raw data; acquisition is so short that whole-lung HRCT can be performed in one breath-hold."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: whole-lung HRCT can be performed in one ______-hold.",
+     "a": "breath"
+    }
+   ]
+  },
+  "23": {
+   "essay": [
+    {
+     "q": "Mention the comparison between HRCT and MD-HRCT on the slide.",
+     "model": "Studies show the image quality of axial HRCT with multidetector CT equals conventional single-detector CT; spaced axial HRCT gives a lower radiation dose than MD-HRCT; increased table speed may increase volume-averaging artifact and indistinctness of subtle abnormalities; MDCT provides better reconstruction in the Z axis."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: MDCT provides better reconstruction in the ______ axis.",
+     "a": "Z"
+    }
+   ]
+  },
+  "24": {
+   "essay": [
+    {
+     "q": "Mention the radiation doses listed on the slide.",
+     "model": "Annual background radiation about 2.5 mSv; chest radiograph 0.05 mSv; spaced axial HRCT at 10 mm space 0.7 mSv, 14 times an x-ray; at 20 mm space 0.35 mSv, 7 times; low dose spaced axial HRCT 0.02 mSv; MD-HRCT 4-7 mSv, 60-80 times; combining HRCT at 20 mm intervals with a low mAs scan of 40 mAs gives radiation comparable to a conventional x-ray."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: the annual background radiation is about ______ mSv.",
+     "a": "2.5"
+    }
+   ]
+  },
+  "25": {
+   "essay": [
+    {
+     "q": "Mention the artifacts described on the slide.",
+     "model": "Streak artifacts radiate from the edges of sharply marginated high contrast structures such as bronchial walls, ribs or vertebral bodies; motion artifacts include respiratory motion, which can mask disease and simulate bronchiectasis, and cardiac motion especially in relation to the lingula, which can mask or simulate disease."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: respiratory motion can mask disease and simulate ______.",
+     "a": "bronchiectasis"
+    }
+   ]
+  },
+  "27": {
+   "essay": [
+    {
+     "q": "Mention the advantages and disadvantage of MDCT on the slide.",
+     "model": "Advantages: viewing of contiguous slices for better delineation of lung abnormality, complete imaging of the lung and thorax, reconstruction of scan data in any plane using MIPs, and diagnosis of other lung abnormalities. Disadvantage: greater radiation dose, delivering 3-5 times greater radiation."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: MDCT delivers 3-5 times greater ______ dose.",
+     "a": "radiation"
+    }
+   ]
+  },
+  "28": {
+   "essay": [
+    {
+     "q": "Mention the visualisation techniques for 3D images listed on the slide.",
+     "model": "Multi-planar reconstruction, sliding-thin-slab maximum intensity projection, volume or surface rendering, projection imaging, virtual endoscopic rendering and curved-section reformatting."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: virtual ______ rendering is one of the visualisation techniques.",
+     "a": "endoscopic"
+    }
+   ]
+  }
  }
 };
