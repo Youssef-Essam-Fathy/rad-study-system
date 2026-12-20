@@ -4434,5 +4434,472 @@ window.SLIDE_QUESTIONS ={
     }
    ]
   }
+ },
+ "9": {
+  "3": {
+   "mcq": [
+    {
+     "q": "Myocardial perfusion imaging evaluates:",
+     "opts": [
+      "The relative distribution of blood flow to the myocardium at stress and rest",
+      "Coronary artery calcification",
+      "Myocardial wall thickness only",
+      "Valvular function"
+     ],
+     "a": 0,
+     "why": "Slide: evaluates the relative distribution of blood flow to the myocardium at stress and rest."
+    }
+   ],
+   "fill": [
+    {
+     "q": "A perfusion tracer is injected intravenously and taken up by viable myocardial cells in proportion to regional delivery and tracer-specific ______.",
+     "a": [
+      "extraction"
+     ],
+     "sent": "in proportion to regional delivery and tracer-specific extraction",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "With what systems are the images acquired?",
+     "a": "A gamma camera (SPECT) or a PET system"
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "A defect present during stress but improving or resolving at rest is called:",
+     "opts": [
+      "Reversible",
+      "Fixed",
+      "Artifactual",
+      "Persistent"
+     ],
+     "a": 0,
+     "why": "Slide: is generally called reversible and may indicate inducible ischemia."
+    }
+   ],
+   "fill": [
+    {
+     "q": "A defect persisting at stress and rest is ______.",
+     "a": [
+      "fixed"
+     ],
+     "sent": "A defect persisting at stress and rest is fixed",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "What are the possible causes of a fixed defect?",
+     "a": "Scar/infarction, attenuation artifact or other causes"
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "Which is listed as a clinical indication of MPI?",
+     "opts": [
+      "Assessment of myocardial viability in selected patients",
+      "Screening of asymptomatic children",
+      "Assessment of renal function",
+      "Detection of thyroid nodules"
+     ],
+     "a": 0,
+     "why": "Slide: Assessment of myocardial viability in selected patients."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Evaluation after ______ when clinically indicated.",
+     "a": [
+      "revascularization"
+     ],
+     "sent": "Evaluation after revascularization when clinically indicated",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "List the clinical indications of MPI on the slide.",
+     "a": "Evaluation of suspected or known coronary artery disease with assessment of ischemia and risk; evaluation after revascularization when clinically indicated; assessment of myocardial viability in selected patients; investigation of symptoms when the clinical team considers MPI appropriate"
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "Thallium-201 is produced by cyclotron and has a half-life of:",
+     "opts": [
+      "72.91 hours",
+      "6 hours",
+      "13 hours",
+      "110 minutes"
+     ],
+     "a": 0,
+     "why": "Slide: half-life 72.91 hours."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Thallium-201 is a ______ analogue transported into viable myocardial cells.",
+     "a": [
+      "potassium"
+     ],
+     "sent": "A potassium analogue transported into viable myocardial cells",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "Where does Tc-99m sestamibi localise mainly?",
+     "a": "In mitochondria of viable myocardial cells"
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "Which of these is a typical study component on the slide?",
+     "opts": [
+      "Two day protocols",
+      "Single 24-hour delayed imaging only",
+      "Rest only",
+      "Stress only after 48 hours"
+     ],
+     "a": 0,
+     "why": "Slide: Typical study components: Stress only, Rest - stress, Stress - rest, Two day protocols."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The sequence and activity depend on the clinical question, camera sensitivity, body habitus, tracer, local protocol and radiation-optimization ______.",
+     "a": [
+      "strategy"
+     ],
+     "sent": "radiation-optimization strategy",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "When may rest imaging be omitted in stress-first imaging?",
+     "a": "When stress images are normal and the supervising physician approves"
+    }
+   ]
+  },
+  "9": {
+   "mcq": [
+    {
+     "q": "In the stress-rest protocol, the tracer is injected approximately:",
+     "opts": [
+      "1 minute before the patient stops exercising",
+      "30 minutes before exercise",
+      "At the end of the rest part",
+      "4 hours after exercise"
+     ],
+     "a": 0,
+     "why": "Slide: injected through a vein approximately 1 minute before patient stop exercising."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Patient will be asked to stay in the department and not to exercise for ______ hours before the rest part.",
+     "a": [
+      "4"
+     ],
+     "sent": "not to exercise for 4 hours",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "What is given if the patient cannot walk on the treadmill?",
+     "a": "Dobutamine, to accelerate the heart and simulate exercise"
+    }
+   ]
+  },
+  "10": {
+   "mcq": [
+    {
+     "q": "Exercise stress is usually performed with:",
+     "opts": [
+      "Treadmill or bicycle exercise",
+      "Adenosine infusion",
+      "Regadenoson injection",
+      "Dobutamine only"
+     ],
+     "a": 0,
+     "why": "Slide: Usually treadmill or bicycle exercise."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Tracer injection is coordinated with the stress team at the prescribed endpoint; ______ is critical.",
+     "a": [
+      "timing"
+     ],
+     "sent": "timing is critical",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "What does the technologist document during exercise stress?",
+     "a": "Workload, duration, symptoms, heart rate, blood pressure and ECG observations"
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "Which of these is a vasodilator used for stress?",
+     "opts": [
+      "Regadenoson",
+      "Dobutamine",
+      "Atropine",
+      "Adenosine triphosphate only"
+     ],
+     "a": 0,
+     "why": "Slide: Adenosine, dipyridamole or regadenoson."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Caffeine and methylxanthines can ______ the response.",
+     "a": [
+      "blunt"
+     ],
+     "sent": "can blunt the response",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "When is dobutamine stress used and what monitoring does it require?",
+     "a": "In selected patients when exercise or vasodilator stress is unsuitable; it requires close ECG and blood-pressure monitoring and physician-supervised dose escalation"
+    }
+   ]
+  },
+  "12": {
+   "mcq": [
+    {
+     "q": "Before vasodilator stress the patient is instructed about:",
+     "opts": [
+      "Caffeine-containing drinks, foods and methylxanthine-containing medicines",
+      "Only alcohol intake",
+      "Only salt intake",
+      "Only fluid restriction"
+     ],
+     "a": 0,
+     "why": "Slide: instructions about caffeine-containing drinks/foods ... and methylxanthine-containing medicines."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Verify pregnancy/breastfeeding status according to local ______.",
+     "a": [
+      "policy"
+     ],
+     "sent": "according to local policy",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "Which points of the clinical history are reviewed before the study?",
+     "a": "Prior coronary interventions, relevant medications, allergies, mobility, diabetes, asthma/bronchospasm, seizure history, conduction disease and ability to exercise"
+    }
+   ]
+  },
+  "13": {
+   "mcq": [
+    {
+     "q": "Medication withholding must be:",
+     "opts": [
+      "Authorized by the physician",
+      "Decided by the technologist",
+      "Routine for every drug",
+      "Based on a universal interval"
+     ],
+     "a": 0,
+     "why": "Slide: Medication withholding must be authorized by the physician."
+    }
+   ],
+   "fill": [
+    {
+     "q": "On arrival: record baseline pulse, blood pressure, symptoms and ______.",
+     "a": [
+      "ECG"
+     ],
+     "sent": "record baseline pulse, blood pressure, symptoms and ECG",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "What must be ensured on arrival besides the baseline observations and IV line?",
+     "a": "Explain the procedure and possible transient symptoms; remove interfering metal where appropriate; and ensure emergency equipment and trained staff are available"
+    }
+   ]
+  },
+  "14": {
+   "mcq": [
+    {
+     "q": "Which item is listed for equipment and room readiness?",
+     "opts": [
+      "Dose calibrator",
+      "Ultrasound probe",
+      "Spirometer",
+      "Ophthalmoscope"
+     ],
+     "a": 0,
+     "why": "Slide: Dose calibrator; shielded syringe and vial handling equipment."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Perform daily system quality control and energy peaking/uniformity checks according to the manufacturer and ______ schedule.",
+     "a": [
+      "department"
+     ],
+     "sent": "according to the manufacturer and department schedule",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "What is verified about the radiopharmaceutical before the study?",
+     "a": "Identity, activity, calibration time, patient label and expiry/quality-control status"
+    }
+   ]
+  },
+  "15": {
+   "mcq": [
+    {
+     "q": "Thallium-201 acts similarly to:",
+     "opts": [
+      "Potassium",
+      "Sodium",
+      "Iodine",
+      "Calcium"
+     ],
+     "a": 0,
+     "why": "Slide: acts similarly to potassium and enters healthy heart cells via active transport."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The tracer washes out of normal tissue ______ than from areas with reduced blood flow.",
+     "a": [
+      "faster"
+     ],
+     "sent": "washes out of normal tissue faster than from areas with reduced blood flow",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "What is thallium-201 redistribution used to evaluate?",
+     "a": "Blood flow (perfusion) and tissue viability in the myocardium"
+    }
+   ]
+  },
+  "16": {
+   "mcq": [
+    {
+     "q": "On early scans after thallium-201, areas with reduced flow appear as:",
+     "opts": [
+      "A perfusion defect",
+      "Increased uptake",
+      "Normal uptake",
+      "No change in uptake"
+     ],
+     "a": 0,
+     "why": "Slide: creating a perfusion defect on early scans."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Over the next 3 to 4 hours (and sometimes up to ______ hours), thallium-201 clears more slowly from under-perfused regions.",
+     "a": [
+      "24"
+     ],
+     "sent": "sometimes up to 24 hours",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "Why does a perfusion defect appear on the early thallium-201 images?",
+     "a": "Because areas with narrowed arteries or reduced flow take up less tracer"
+    }
+   ]
+  },
+  "17": {
+   "mcq": [
+    {
+     "q": "ALARA means using:",
+     "opts": [
+      "The lowest activity that produces diagnostic quality under the validated protocol",
+      "The highest activity the camera allows",
+      "A fixed activity for every patient",
+      "Activity based only on body weight"
+     ],
+     "a": 0,
+     "why": "Slide: use the lowest activity that produces diagnostic quality under the validated protocol."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Use time, distance and ______ for occupational protection.",
+     "a": [
+      "shielding"
+     ],
+     "sent": "Use time, distance and shielding",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "Which symptoms must be recognised and promptly reported during stress testing?",
+     "a": "Chest pain, severe dyspnea, syncope, significant hypotension or hypertension, serious arrhythmia, bronchospasm, seizure or other concerning symptoms"
+    }
+   ]
+  },
+  "18": {
+   "mcq": [
+    {
+     "q": "Stopping or modifying the test is done:",
+     "opts": [
+      "Only under the stress physician's direction and emergency protocol",
+      "By the technologist alone",
+      "Whenever the patient asks",
+      "Automatically at 30 minutes"
+     ],
+     "a": 0,
+     "why": "Slide: Stop/modify testing only under the stress physician's direction and emergency protocol."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Encourage fluids and frequent ______ when clinically appropriate.",
+     "a": [
+      "voiding"
+     ],
+     "sent": "Encourage fluids and frequent voiding",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "What advice is given after the examination?",
+     "a": "Radiation-safety advice according to the radiopharmaceutical and the administered activity, plus breastfeeding/pregnancy policy and local regulations"
+    }
+   ]
+  }
  }
 };
