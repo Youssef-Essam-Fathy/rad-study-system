@@ -2612,37 +2612,6 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "21": {
-   "mcq": [
-    {
-     "q": "This section of the lecture covers sterilization together with which other topic?",
-     "opts": [
-      "Disinfection",
-      "Radiation protection",
-      "Waste transport",
-      "Hand hygiene"
-     ],
-     "a": 0,
-     "why": "Slide heading: Steralization & disinfection."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Steralization & ______",
-     "a": [
-      "disinfection"
-     ],
-     "sent": "Steralization & disinfection",
-     "why": "From the slide heading."
-    }
-   ],
-   "essay": [
-    {
-     "q": "State the two topics named in the slide heading.",
-     "model": "Steralization & disinfection"
-    }
-   ]
-  },
   "22": {
    "mcq": [
     {
@@ -2671,37 +2640,6 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Define disinfectant and antiseptic as the slide does, and state the difference.",
      "model": "Disinfectant: chemical substance to be used to disinfect (Inanimate) surface.; Antiseptic: Chemical substance can be used to disinfect (animate) surface."
-    }
-   ]
-  },
-  "23": {
-   "mcq": [
-    {
-     "q": "According to the slide heading, this section presents the ______ of disinfection.",
-     "opts": [
-      "Levels",
-      "Steps of waste transport",
-      "Types of sterilization",
-      "Methods of hand hygiene"
-     ],
-     "a": 0,
-     "why": "Slide heading: Levels of disinfection."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Levels of ______",
-     "a": [
-      "disinfection"
-     ],
-     "sent": "Levels of disinfection",
-     "why": "From the slide heading."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What does this slide heading announce?",
-     "model": "Levels of disinfection"
     }
    ]
   },
@@ -2826,37 +2764,6 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "List the groups in the chart from most resistant to least, with one example each.",
      "model": "Bacterial spores (e.g. Bacillus subtilis, Clostridium difficile); Mycobacteria (e.g. Mycobacterium tuberculosis); Small non-lipid, non-enveloped viruses (e.g. Norovirus, Rhinovirus, HPV); Fungi (e.g. Cryptococcus neoformans); Vegetative bacteria (e.g. Staphylococcus aureus, Escherichia coli); Lipid, enveloped viruses (e.g. SARS-CoV-2, Influenza virus A)"
-    }
-   ]
-  },
-  "28": {
-   "mcq": [
-    {
-     "q": "Which classification does the slide heading name?",
-     "opts": [
-      "Spaudling classification",
-      "Spaulding wound score",
-      "Sterilization index",
-      "Spalding tumor grading"
-     ],
-     "a": 0,
-     "why": "Slide heading: Spaudling classification."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Spaudling ______",
-     "a": [
-      "classification"
-     ],
-     "sent": "Spaudling classification",
-     "why": "From the slide heading."
-    }
-   ],
-   "essay": [
-    {
-     "q": "State the classification named in the slide heading.",
-     "model": "Spaudling classification"
     }
    ]
   },

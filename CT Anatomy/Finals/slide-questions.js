@@ -33,28 +33,6 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "3": {
-   "mcq": [
-    {
-     "q": "Which imaging modality does this slide name?",
-     "opts": [
-      "X-ray",
-      "Computed tomography",
-      "Magnetic resonance imaging",
-      "Ultrasound"
-     ],
-     "a": 0,
-     "why": "Slide heading: X-RAY."
-    }
-   ],
-   "fill": [],
-   "essay": [
-    {
-     "q": "Which modality is named in the slide heading?",
-     "model": "X-RAY"
-    }
-   ]
-  },
   "4": {
    "mcq": [
     {
@@ -237,39 +215,6 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "What is a dynamic study and what does it demonstrate here?",
      "model": "Repeated images of the same part in different positions, here cervical spine flexion and extension, demonstrating instability that a static image would miss."
-    }
-   ]
-  },
-  "12": {
-   "mcq": [
-    {
-     "q": "Which modality does this slide heading name?",
-     "opts": [
-      "Computed tomography (CT)",
-      "Magnetic resonance imaging (MRI)",
-      "Ultrasound (US)",
-      "X-ray"
-     ],
-     "a": 0,
-     "why": "Slide heading: COMPUTED TOMOGRAPHY (CT)."
-    }
-   ],
-   "fill": [
-    {
-     "q": "COMPUTED ______ (CT)",
-     "a": [
-      "TOMOGRAPHY",
-      "tomography",
-      "Tomography"
-     ],
-     "sent": "COMPUTED TOMOGRAPHY (CT)",
-     "why": "From the slide heading."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Write the full name given in the slide heading.",
-     "model": "COMPUTED TOMOGRAPHY (CT)"
     }
    ]
   },
@@ -458,39 +403,6 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "21": {
-   "mcq": [
-    {
-     "q": "Which modality does this slide heading name?",
-     "opts": [
-      "Magnetic resonance imaging (MRI)",
-      "Computed tomography (CT)",
-      "Ultrasound (US)",
-      "X-ray"
-     ],
-     "a": 0,
-     "why": "Slide heading: MAGNETIC RESONANCE IMAGING (MRI)."
-    }
-   ],
-   "fill": [
-    {
-     "q": "MAGNETIC RESONANCE ______ (MRI)",
-     "a": [
-      "IMAGING",
-      "imaging",
-      "Imaging"
-     ],
-     "sent": "MAGNETIC RESONANCE IMAGING (MRI)",
-     "why": "From the slide heading."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Write the full name given in the slide heading.",
-     "model": "MAGNETIC RESONANCE IMAGING (MRI)"
-    }
-   ]
-  },
   "22": {
    "mcq": [
     {
@@ -585,38 +497,6 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Which muscles are labelled on this MRI and what does the image demonstrate?",
      "model": "Iliacus, psoas major, adductor longus and gracilis; it demonstrates the soft tissue detail MRI provides in the pelvis."
-    }
-   ]
-  },
-  "26": {
-   "mcq": [
-    {
-     "q": "Which modality does this slide heading name?",
-     "opts": [
-      "Ultrasound (US)",
-      "X-ray",
-      "Computed tomography (CT)",
-      "Magnetic resonance imaging (MRI)"
-     ],
-     "a": 0,
-     "why": "Slide heading: ULTRASOUND (US)."
-    }
-   ],
-   "fill": [
-    {
-     "q": "ULTRASOUND (______)",
-     "a": [
-      "US",
-      "us"
-     ],
-     "sent": "ULTRASOUND (US)",
-     "why": "From the slide heading."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Which modality is named in the slide heading?",
-     "model": "ULTRASOUND (US)"
     }
    ]
   },
@@ -2697,38 +2577,6 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "12": {
-   "mcq": [
-    {
-     "q": "What does the slide heading name?",
-     "opts": [
-      "CROSS SECTIONAL ANATOMY",
-      "Surface anatomy",
-      "Applied physiology",
-      "Radiographic positioning"
-     ],
-     "a": 0,
-     "why": "Slide heading: CROSS SECTIONAL ANATOMY."
-    }
-   ],
-   "fill": [
-    {
-     "q": "CROSS SECTIONAL ______",
-     "a": [
-      "ANATOMY",
-      "anatomy"
-     ],
-     "sent": "CROSS SECTIONAL ANATOMY",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What does the slide heading name?",
-     "model": "CROSS SECTIONAL ANATOMY"
-    }
-   ]
-  },
   "13": {
    "mcq": [
     {
@@ -3318,37 +3166,6 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "32": {
-   "mcq": [
-    {
-     "q": "What does the slide heading name?",
-     "opts": [
-      "Intraorbital contents",
-      "Intracranial contents",
-      "Orbital bones",
-      "Paranasal sinuses"
-     ],
-     "a": 0,
-     "why": "Slide heading: Intraorbital contents."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Intraorbital ______",
-     "a": [
-      "contents"
-     ],
-     "sent": "Intraorbital contents",
-     "why": "From the slide heading."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What does the slide heading name?",
-     "model": "Intraorbital contents"
-    }
-   ]
-  },
   "33": {
    "mcq": [
     {
@@ -3470,38 +3287,6 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Describe what this slide shows.",
      "model": "three reformatted images of the same orbit in axial, coronal and sagittal planes, colour coded and without labels"
-    }
-   ]
-  },
-  "37": {
-   "mcq": [
-    {
-     "q": "Which anatomy does the slide heading name?",
-     "opts": [
-      "CT Orbit Anatomy",
-      "CT Brain Anatomy",
-      "CT Sinus Anatomy",
-      "CT Temporal Bone Anatomy"
-     ],
-     "a": 0,
-     "why": "Slide heading: CT Orbit Anatomy."
-    }
-   ],
-   "fill": [
-    {
-     "q": "CT Orbit ______",
-     "a": [
-      "Anatomy",
-      "anatomy"
-     ],
-     "sent": "CT Orbit Anatomy",
-     "why": "From the slide heading."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What does the slide heading name?",
-     "model": "CT Orbit Anatomy"
     }
    ]
   },

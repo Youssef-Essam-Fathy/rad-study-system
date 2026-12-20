@@ -872,37 +872,6 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "9": {
-   "mcq": [
-    {
-     "q": "Which study does the slide heading name?",
-     "opts": [
-      "Bone scintigraphy",
-      "Thyroid scintigraphy",
-      "Renal scintigraphy",
-      "Lung scan"
-     ],
-     "a": 0,
-     "why": "Slide heading: Normal Appearances of bone scintigraphy."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Normal Appearances of bone ______",
-     "a": [
-      "scintigraphy"
-     ],
-     "sent": "Normal Appearances of bone scintigraphy",
-     "why": "From the slide heading."
-    }
-   ],
-   "short": [
-    {
-     "q": "Which study does the slide heading name?",
-     "a": "Bone scintigraphy"
-    }
-   ]
-  },
   "10": {
    "mcq": [
     {
@@ -2003,38 +1972,6 @@ window.SLIDE_QUESTIONS = {
   }
  },
  "4": {
-  "2": {
-   "mcq": [
-    {
-     "q": "Which scan does the slide heading name?",
-     "opts": [
-      "Normal Thyroid Scintigraphy",
-      "Bone scintigraphy",
-      "Renal scintigraphy",
-      "Parathyroid scintigraphy"
-     ],
-     "a": 0,
-     "why": "Slide heading: Normal Thyroid Scintigraphy."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Normal Thyroid ______",
-     "a": [
-      "Scintigraphy",
-      "scintigraphy"
-     ],
-     "sent": "Normal Thyroid Scintigraphy",
-     "why": "From the slide heading."
-    }
-   ],
-   "short": [
-    {
-     "q": "Which scan does the slide heading name?",
-     "a": "Normal Thyroid Scintigraphy"
-    }
-   ]
-  },
   "3": {
    "mcq": [
     {
@@ -2094,38 +2031,6 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Name the useful anatomical landmarks for thyroid scintigraphy.",
      "model": "Thyroid cartilage, cricoid cartilage, sternal notch, salivary glands, and an external or radioactive marker to correlate a palpable abnormality."
-    }
-   ]
-  },
-  "5": {
-   "mcq": [
-    {
-     "q": "What does the slide heading list?",
-     "opts": [
-      "Indications for Thyroid Scintigraphy",
-      "Technique of Thyroid Scintigraphy",
-      "Complications of Thyroid Scintigraphy",
-      "Radiopharmaceutical doses"
-     ],
-     "a": 0,
-     "why": "Slide heading: Indications for Thyroid Scintigraphy."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Indications for Thyroid ______",
-     "a": [
-      "Scintigraphy",
-      "scintigraphy"
-     ],
-     "sent": "Indications for Thyroid Scintigraphy",
-     "why": "From the slide heading."
-    }
-   ],
-   "short": [
-    {
-     "q": "What does the slide heading list?",
-     "a": "Indications for Thyroid Scintigraphy"
     }
    ]
   },
@@ -2439,38 +2344,6 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "16": {
-   "mcq": [
-    {
-     "q": "Which condition does this section heading name?",
-     "opts": [
-      "Ectopic Thyroid Tissue",
-      "Thyroiditis",
-      "Congenital conditions",
-      "Post-treatment monitoring"
-     ],
-     "a": 0,
-     "why": "Slide heading: 3. Ectopic Thyroid Tissue."
-    }
-   ],
-   "fill": [
-    {
-     "q": "3. Ectopic Thyroid ______",
-     "a": [
-      "Tissue",
-      "tissue"
-     ],
-     "sent": "3. Ectopic Thyroid Tissue",
-     "why": "From the slide heading."
-    }
-   ],
-   "short": [
-    {
-     "q": "Which condition does the slide heading name?",
-     "a": "Ectopic Thyroid Tissue"
-    }
-   ]
-  },
   "17": {
    "mcq": [
     {
@@ -2626,28 +2499,6 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "22": {
-   "mcq": [
-    {
-     "q": "Which condition does this section heading name?",
-     "opts": [
-      "Thyroiditis",
-      "Ectopic Thyroid Tissue",
-      "Pediatric and congenital conditions",
-      "Post-treatment monitoring"
-     ],
-     "a": 0,
-     "why": "Slide heading: 4. Thyroiditis."
-    }
-   ],
-   "fill": [],
-   "short": [
-    {
-     "q": "Which condition does the slide heading name?",
-     "a": "Thyroiditis"
-    }
-   ]
-  },
   "23": {
    "mcq": [
     {
@@ -2676,38 +2527,6 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Describe the scintigraphic findings of thyroiditis.",
      "model": "Absent uptake in the expected position of the thyroid with relatively prominent salivary gland uptake, the decreased gland uptake being suggestive of thyroiditis."
-    }
-   ]
-  },
-  "24": {
-   "mcq": [
-    {
-     "q": "What does this section heading name?",
-     "opts": [
-      "Evaluating Pediatric and Congenital Conditions",
-      "Post-Treatment or Surgical Monitoring",
-      "Ectopic Thyroid Tissue",
-      "Thyroiditis"
-     ],
-     "a": 0,
-     "why": "Slide heading: 5. Evaluating Pediatric and Congenital Conditions."
-    }
-   ],
-   "fill": [
-    {
-     "q": "5. Evaluating Pediatric and Congenital ______",
-     "a": [
-      "Conditions",
-      "conditions"
-     ],
-     "sent": "5. Evaluating Pediatric and Congenital Conditions",
-     "why": "From the slide heading."
-    }
-   ],
-   "short": [
-    {
-     "q": "What does the slide heading name?",
-     "a": "Evaluating Pediatric and Congenital Conditions"
     }
    ]
   },
@@ -2770,38 +2589,6 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Describe the findings that suggest thyroid agenesis.",
      "model": "With a sternal notch marker in place, no isotope uptake is seen in the cervical region or tongue base, which most likely represents thyroid gland agenesis."
-    }
-   ]
-  },
-  "27": {
-   "mcq": [
-    {
-     "q": "What does this section heading name?",
-     "opts": [
-      "Post-Treatment or Surgical Monitoring",
-      "Evaluating Pediatric and Congenital Conditions",
-      "Ectopic Thyroid Tissue",
-      "Thyroiditis"
-     ],
-     "a": 0,
-     "why": "Slide heading: 6. Post-Treatment or Surgical Monitoring."
-    }
-   ],
-   "fill": [
-    {
-     "q": "6. Post-Treatment or Surgical ______",
-     "a": [
-      "Monitoring",
-      "monitoring"
-     ],
-     "sent": "6. Post-Treatment or Surgical Monitoring",
-     "why": "From the slide heading."
-    }
-   ],
-   "short": [
-    {
-     "q": "What does the slide heading name?",
-     "a": "Post-Treatment or Surgical Monitoring"
     }
    ]
   },

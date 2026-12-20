@@ -5511,31 +5511,6 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "35": {
-   "mcq": [
-    {
-     "q": "What does the slide heading cover?",
-     "opts": [
-      "After-care following upper limb angiography",
-      "Technique of upper limb angiography",
-      "Complications of femoral puncture",
-      "Radiation dose in angiography"
-     ],
-     "a": 0,
-     "why": "Slide heading: A. After-care following upper limb angiography."
-    }
-   ],
-   "fill": [
-    {
-     "q": "A. After-care following upper limb ______",
-     "a": [
-      "angiography"
-     ],
-     "sent": "A. After-care following upper limb angiography",
-     "why": "From the slide heading."
-    }
-   ]
-  },
   "36": {
    "mcq": [
     {
