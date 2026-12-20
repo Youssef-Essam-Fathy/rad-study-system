@@ -2171,17 +2171,285 @@ window.SLIDE_QUESTIONS ={
    ]
   }
  },
+ "6": {
+  "2": {
+   "essay": [
+    {
+     "q": "Mention why CT might still be used for spinal imaging although MR is the modality of choice.",
+     "model": "Because there are many reasons why CT might still be used, not least for those patients who cannot tolerate the narrow tunnel of the magnet."
+    }
+   ],
+   "short": [
+    {
+     "q": "Define the imaging modality of choice for the majority of spinal conditions.",
+     "a": "Magnetic resonance (MR)"
+    }
+   ]
+  },
+  "3": {
+   "essay": [
+    {
+     "q": "Mention the two requirements for which CT is essential in the spine.",
+     "model": "Bone imaging of fractures in spinal trauma, and visualisation of foraminal stenosis, particularly in the cervical region."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: CT is essential for visualisation of ______ stenosis, particularly in the cervical region.",
+     "a": "foraminal"
+    }
+   ]
+  },
+  "4": {
+   "essay": [
+    {
+     "q": "Mention the commonest reasons for imaging the lumbar spine.",
+     "model": "Lumbar disc disease, spinal stenosis and trauma."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: the three commonest reasons are lumbar disc disease, spinal stenosis and ______.",
+     "a": "trauma"
+    }
+   ]
+  },
+  "5": {
+   "essay": [
+    {
+     "q": "Mention the preparation of the patient for a lumbar spine CT.",
+     "model": "Allow the patient with back pain to move onto the couch in whatever way is most comfortable; assure the MRI-incompatible patient that the CT scanner has a wide aperture and is not tunnel-like; position the claustrophobic patient comfortably."
+    }
+   ],
+   "short": [
+    {
+     "q": "Define the position in which a patient with back pain should get onto the scanner couch.",
+     "a": "In whatever way is most comfortable for them"
+    }
+   ]
+  },
+  "6": {
+   "essay": [
+    {
+     "q": "Mention the positioning of the patient for a lumbar spine CT.",
+     "model": "Supine with the knees flexed over an appropriately angled wedge positioning pad or pillows; arms lifted above the head and rested backwards onto a pillow, or kept comfortably by the side if that is not possible."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: the patient lies ______ with the knees flexed.",
+     "a": "supine"
+    }
+   ]
+  },
+  "7": {
+   "essay": [
+    {
+     "q": "Mention the scanning protocol for lumbar disc disease.",
+     "model": "Scan L3/4, L4/5 and L5/S1; use the lateral scan projection radiograph to plan gantry angles and positions parallel to each disc space, covering the whole intervertebral foramen; take one cut at each level."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: the levels scanned for lumbar disc disease are ______.",
+     "a": "L3/4, L4/5 and L5/S1"
+    }
+   ]
+  },
+  "8": {
+   "essay": [
+    {
+     "q": "Mention the scan parameters for the lumbar disc protocol.",
+     "model": "AP and lateral scan projection radiographs, length 35 cm, zero to symphysis pubis with the scan commencing 35 cm superior, 120 kV, and the mAs given in the table."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: the length of the scan projection radiograph is ______ cm.",
+     "a": "35"
+    }
+   ]
+  },
+  "10": {
+   "essay": [
+    {
+     "q": "Mention what is done if the clinical information indicates disc lesions at a higher level.",
+     "model": "Those levels should be scanned in detail; the scan projection radiographs can be imaged on a large format as a substitute for additional plain radiographs."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: higher levels indicated clinically should be scanned in ______.",
+     "a": "detail"
+    }
+   ]
+  },
+  "11": {
+   "essay": [
+    {
+     "q": "Mention why CT is used in cervical disc disease despite MRI.",
+     "model": "Because of the lack of signal from bone on MRI, it is often very difficult to assess the degree of encroachment on cervical nerve roots from osteophyte formation within the intervertebral foramen."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: the encroachment is caused by ______ formation within the intervertebral foramen.",
+     "a": "osteophyte"
+    }
+   ]
+  },
+  "12": {
+   "essay": [
+    {
+     "q": "Mention the preparation for a cervical spine CT.",
+     "model": "Explain the procedure and emphasise the need to keep completely still; breath holding is not necessary but very gentle breathing is required; fasting for 6 h if contrast is to be given."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: fasting for ______ hours is required if contrast is to be given.",
+     "a": "6"
+    }
+   ]
+  },
+  "13": {
+   "essay": [
+    {
+     "q": "Mention the positioning for a cervical spine CT.",
+     "model": "The head is positioned in a radiolucent anatomical pad on the couch top with the arms relaxed by the sides; traction straps can keep the shoulders lowered and relaxed for the lower cervical spine."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: traction straps are used to keep the ______ lowered and relaxed.",
+     "a": "shoulders"
+    }
+   ]
+  },
+  "14": {
+   "essay": [
+    {
+     "q": "Mention the choice of axial scan thickness and gantry angle in the cervical spine.",
+     "model": "A 3 mm thickness is usual if more than three vertebrae are to be studied; the gantry angle is selected to suit the angle of the disc spaces."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: a 3 mm thickness is usual if more than ______ vertebrae are to be studied.",
+     "a": "three"
+    }
+   ]
+  },
+  "15": {
+   "essay": [
+    {
+     "q": "Mention the scanning protocol parameters for the cervical spine.",
+     "model": "Lateral scan projection radiograph, length 25 cm, zero 5 cm above the orbitomeatal baseline, 120 kV, 40-80 mA, helical axial scans with 1-3 mm slice thickness, table pitch and standard algorithm."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: zero is set 5 cm above the ______ baseline.",
+     "a": "orbitomeatal"
+    }
+   ]
+  },
+  "18": {
+   "essay": [
+    {
+     "q": "Mention the axial technique used for spine trauma.",
+     "model": "Continuous volume acquisition (helical or spiral) scanning with low mAs, as only bone detail is required, and a standard algorithm to acquire the data as it produces better 3D reconstructions."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: low ______ are used because only bone detail is required.",
+     "a": "mAs"
+    }
+   ]
+  },
+  "19": {
+   "essay": [
+    {
+     "q": "Mention the parameters for the thoracic and lumbar spine on the slide.",
+     "model": "5 mm slice thickness, table pitch 1 up to 1.5, standard algorithm, 120 kV, 160-320 mAs, scan field of view 35-48 cm, display field of view 18 cm, window width 1000-1500 and window level 150-300, with post processing."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: the display field of view is ______ cm.",
+     "a": "18"
+    }
+   ]
+  },
+  "20": {
+   "essay": [
+    {
+     "q": "Mention the three technique elements listed for spinal trauma.",
+     "model": "Rapid helical scanning, multiplanar reconstructions and 3D post processing."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: spinal trauma uses rapid ______ scanning.",
+     "a": "helical"
+    }
+   ]
+  },
+  "21": {
+   "essay": [
+    {
+     "q": "Mention when CT myelography is performed.",
+     "model": "Its performance is extremely rare where there is an MR unit."
+    }
+   ],
+   "short": [
+    {
+     "q": "Define the current place of CT myelography where an MR unit exists.",
+     "a": "Extremely rare"
+    }
+   ]
+  },
+  "22": {
+   "essay": [
+    {
+     "q": "Mention the technique of cervical CT myelography.",
+     "model": "Contrast is introduced to the cervical region via a lumbar puncture with the use of table tilt, then very narrow section CT axial images are needed to demonstrate the cervical nerve root pockets; the patient is transferred afterwards."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: contrast is introduced to the cervical region via a ______ puncture.",
+     "a": "lumbar"
+    }
+   ]
+  },
+  "23": {
+   "essay": [
+    {
+     "q": "Mention the parameters for cervical CT myelography.",
+     "model": "Lateral scan projection radiograph, length 25 cm, zero 5 cm above the orbitomeatal baseline, 120 kV, 40-80 mAs, helical axial scans with 1-3 mm slice thickness, table pitch 1-1.5, standard algorithm and 200 mAs per slice."
+    }
+   ],
+   "short": [
+    {
+     "q": "Complete: the mAs per slice in cervical CT myelography is ______.",
+     "a": "200"
+    }
+   ]
+  }
+ },
  "7": {
   "2": {
    "essay": [
     {
-     "q": "Describe the gross morphology of the liver as on the slide.",
+     "q": "Mention the gross morphology of the liver.",
      "model": "The largest organ in the abdomen, occupying most of the right upper quadrant; it varies considerably among individuals in size and configuration; superiorly, laterally and anteriorly it is bordered by and conforms to the undersurface of the diaphragm."
     }
    ],
    "short": [
     {
-     "q": "Which organ borders the liver superiorly, laterally and anteriorly?",
+     "q": "Define the position of the liver in the abdomen.",
      "a": "The diaphragm"
     }
    ]
@@ -2189,13 +2457,13 @@ window.SLIDE_QUESTIONS ={
   "3": {
    "essay": [
     {
-     "q": "List the borders of the liver.",
+     "q": "Mention the borders of the liver.",
      "model": "Medially the stomach, duodenum and transverse colon; inferiorly the hepatic flexure of the colon; posteriorly the right kidney; the superior portion of the right adrenal gland borders the medial aspect of the posterosuperior right part."
     }
    ],
    "short": [
     {
-     "q": "Which kidney borders the liver posteriorly?",
+     "q": "Complete: the liver is bordered posteriorly by the ______.",
      "a": "The right kidney"
     }
    ]
@@ -2203,13 +2471,13 @@ window.SLIDE_QUESTIONS ={
   "4": {
    "essay": [
     {
-     "q": "How are the right and left lobes of the liver divided?",
+     "q": "Describe how the right and left lobes of the liver are divided.",
      "model": "By a vertical plane passing from the gallbladder fossa inferiorly to the middle hepatic vein superiorly."
     }
    ],
    "short": [
     {
-     "q": "Which vein marks the superior end of the plane dividing the liver lobes?",
+     "q": "Complete: the dividing plane runs from the gallbladder fossa to the ______.",
      "a": "The middle hepatic vein"
     }
    ]
@@ -2217,13 +2485,13 @@ window.SLIDE_QUESTIONS ={
   "6": {
    "essay": [
     {
-     "q": "Name the four segments of the right lobe and their positions.",
+     "q": "Mention the four segments of the right lobe with their positions.",
      "model": "Anterior segments: superior segment VIII and inferior segment V. Posterior segments: superior segment VII and inferior segment VI."
     }
    ],
    "short": [
     {
-     "q": "Which segment is the inferior anterior segment of the right lobe?",
+     "q": "Complete: the inferior anterior segment of the right lobe is segment ______.",
      "a": "Segment V"
     }
    ]
@@ -2231,13 +2499,13 @@ window.SLIDE_QUESTIONS ={
   "7": {
    "essay": [
     {
-     "q": "What are the afferent vessels of the liver and where do they enter?",
+     "q": "Define the afferent vessels of the liver and mention where they enter.",
      "model": "The hepatic arteries and portal veins; they enter at the hilum (porta hepatis) and branch in a recognisable pattern in the parenchyma, accompanied by bile duct branches to form the portal triad."
     }
    ],
    "short": [
     {
-     "q": "What do the afferent vessels form together with the bile ducts?",
+     "q": "Complete: the afferent vessels and bile ducts form the ______.",
      "a": "The portal triad"
     }
    ]
@@ -2245,13 +2513,13 @@ window.SLIDE_QUESTIONS ={
   "8": {
    "essay": [
     {
-     "q": "Describe the portal vein and hepatic veins as on the slide.",
+     "q": "Mention the course of the portal vein at the porta hepatis and the drainage of the hepatic veins.",
      "model": "At the porta hepatis the portal vein divides into right and left branches running alongside the right and left hepatic arteries and bile ducts. The hepatic veins are the efferent vessels; they run separately and drain directly into the IVC."
     }
    ],
    "short": [
     {
-     "q": "Into which vessel do the hepatic veins drain?",
+     "q": "Complete: the hepatic veins drain directly into the ______.",
      "a": "The IVC"
     }
    ]
@@ -2259,13 +2527,13 @@ window.SLIDE_QUESTIONS ={
   "10": {
    "essay": [
     {
-     "q": "What are the two techniques of liver CT named on the slide?",
+     "q": "Mention the technique options for CT of the liver.",
      "model": "Monophasic and biphasic."
     }
    ],
    "short": [
     {
-     "q": "Which two technique options are listed for CT of the liver?",
+     "q": "Complete: the two technique options are ______ and ______.",
      "a": "Monophasic and biphasic"
     }
    ]
@@ -2273,13 +2541,13 @@ window.SLIDE_QUESTIONS ={
   "11": {
    "essay": [
     {
-     "q": "When is CT of the liver without contrast useful?",
+     "q": "Mention the indications for CT of the liver without contrast.",
      "model": "It is not routinely obtained but may be useful in selected cases: calcifications, haemorrhage and iron."
     }
    ],
    "short": [
     {
-     "q": "Is non-contrast CT of the liver routinely obtained?",
+     "q": "Define: is non-contrast CT of the liver routinely obtained?",
      "a": "No"
     }
    ]
@@ -2287,13 +2555,13 @@ window.SLIDE_QUESTIONS ={
   "12": {
    "essay": [
     {
-     "q": "Differentiate single-phase from multiphase hepatic CT.",
+     "q": "Mention the difference between single-phase and multiphase hepatic CT.",
      "model": "Single-phase is the portovenous phase, where the parenchyma is hyperattenuated and lesions are detected. Multiphase imaging is useful for indications such as detection of hypervascular liver lesions."
     }
    ],
    "short": [
     {
-     "q": "Which phase is the single-phase liver CT?",
+     "q": "Complete: the single-phase liver CT is the ______ phase.",
      "a": "The portovenous phase"
     }
    ]
@@ -2301,13 +2569,13 @@ window.SLIDE_QUESTIONS ={
   "13": {
    "essay": [
     {
-     "q": "What is the main objective of the triphasic liver CT and what parameters are used?",
+     "q": "Mention the main objective of the triphasic liver CT and the parameters used.",
      "model": "To obtain a timed hepatic arterial phase and portal venous phase accurately, each in a single breath-hold; 0.75 mm collimation and table speed of 12 mm give adequate coverage in a single breath-hold."
     }
    ],
    "short": [
     {
-     "q": "What collimation is used for triphasic liver CT on the slide?",
+     "q": "Complete: the collimation used for triphasic liver CT is ______ mm.",
      "a": "0.75 mm"
     }
    ]
@@ -2315,13 +2583,13 @@ window.SLIDE_QUESTIONS ={
   "14": {
    "essay": [
     {
-     "q": "Describe the contrast volume, rate and scan delays for triphasic liver CT.",
+     "q": "Mention the contrast volume, injection rate and scan delays for triphasic liver CT.",
      "model": "120 to 150 mL (2 mL/kg) of nonionic contrast injected intravenously with a power injector at 3 mL per second; scan delay about 35 seconds for HAP and 70 seconds for PVP; delay can instead be timed by test dose or bolus tracking."
     }
    ],
    "short": [
     {
-     "q": "What is the scan delay for the portal venous phase?",
+     "q": "Complete: the scan delay for the portal venous phase is about ______ seconds.",
      "a": "About 70 seconds"
     }
    ]
@@ -2329,13 +2597,13 @@ window.SLIDE_QUESTIONS ={
   "15": {
    "essay": [
     {
-     "q": "When are dual-phase and triple-phase liver scans indicated?",
+     "q": "Mention when dual-phase and triple-phase liver scans are indicated.",
      "model": "Routine liver imaging is in the PVP; dual-phase (HAP and PVP) is indicated in cirrhosis and hypervascular metastases; triple-phase (arterial, portal vein inflow and PVP) has recently been suggested."
     }
    ],
    "short": [
     {
-     "q": "In which phase is routine liver imaging performed?",
+     "q": "Complete: routine liver imaging is performed in the ______ phase.",
      "a": "The portal venous phase (PVP)"
     }
    ]
@@ -2343,13 +2611,13 @@ window.SLIDE_QUESTIONS ={
   "18": {
    "essay": [
     {
-     "q": "Describe the practical liver lesion protocol on the slide.",
+     "q": "Mention the practical protocol for liver lesion characterisation.",
      "model": "150 mL contrast at 5 mL per second with liver delays of 35 seconds, 70 seconds and 10 minutes; if the whole abdomen is also wanted, scan it during the same study."
     }
    ],
    "short": [
     {
-     "q": "What are the three liver delays given on the slide?",
+     "q": "Complete: the three liver delays are ______, ______ and ______.",
      "a": "35 seconds, 70 seconds and 10 minutes"
     }
    ]

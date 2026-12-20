@@ -2127,6 +2127,337 @@ const FINALS ={
    "kickerAr": "المحاضرة 5"
   },
   {
+   "titleAr": "تقنية تصوير العمود الفقري بالـ CT",
+   "titleEn": "CT technique — spine",
+   "source": "CT technique-Spine for print.pdf — Dr. Hayam Abdelmonsif",
+   "rangeAr": "٢٥ سلايد",
+   "rangeEn": "25 slides",
+   "summaryAr": "ليه بنستخدم الـCT في العمود الفقري وامتى يكون ضروري، وتصوير الـlumbar spine (التحضير، الـpositioning، وبروتوكول الـdisc disease بالـparameters)، والـcervical spine (التحضير والـpositioning والبروتوكول)، وتقنية الـspine trauma، والـCT myelography.",
+   "summaryEn": "Why and when CT is used in the spine; imaging the lumbar spine (preparation, positioning and the disc disease protocol with its parameters); the cervical spine (preparation, positioning and protocol); the technique for spine trauma; and CT myelography.",
+   "objectivesAr": [
+    "يحدد امتى الـCT ضروري في العمود الفقري.",
+    "يجهّز ويضع المريض صح في الـlumbar والـcervical.",
+    "يكتب بروتوكول الـlumbar disc disease بالـparameters.",
+    "يشرح تقنية الـtrauma والـCT myelography."
+   ],
+   "objectivesEn": [
+    "State when CT is essential in the spine.",
+    "Prepare and position the patient for lumbar and cervical studies.",
+    "Write the lumbar disc disease protocol with its parameters.",
+    "Explain the trauma technique and CT myelography."
+   ],
+   "n": 6,
+   "status": "soon",
+   "slides": [
+    {
+     "n": 1,
+     "img": "Assets/ctt-spine/page-01.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT technique — spine — title slide",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 2,
+     "img": "Assets/ctt-spine/page-02.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-02.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-02-en.mp3",
+     "titleEn": "Introduction — why CT",
+     "captionAr": "الموداليتي الأساسية لمعظم أمراض العمود الفقري هي الـMR، لكن في أسباب كتير تخليك تستخدم الـCT: أهمها المريض اللي ما يقدرش يستحمل الـtunnel الضيق بتاع الـMR، وفيه حالات تانية كتير غير كده.",
+     "captionEn": "The imaging modality of choice for most spinal conditions is MR, but there are many reasons CT is still used, not least patients who cannot tolerate the narrow tunnel of the magnet.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 3,
+     "img": "Assets/ctt-spine/page-03.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-03.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-03-en.mp3",
+     "titleEn": "When CT is essential",
+     "captionAr": "الـCT بيبقى ضروري لما المطلوب هو: تصوير العظام في كسور الـspinal trauma، وتقييم الـforaminal stenosis وخصوصًا في الـcervical region، لأن الـMR ما بيدي إشارة من العظم.",
+     "captionEn": "CT is essential when the requirement is bone imaging of fractures in spinal trauma, and visualisation of foraminal stenosis, particularly in the cervical region.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 4,
+     "img": "Assets/ctt-spine/page-04.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-04.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-04-en.mp3",
+     "titleEn": "Lumbar spine — indications",
+     "captionAr": "أشهر أسباب تصوير الـlumbar spine: الـlumbar disc disease، والـspinal stenosis، والـtrauma. التلاتة دول هم اللي بيحددوا البروتوكول اللي هتمشي عليه.",
+     "captionEn": "The commonest reasons for imaging the lumbar spine are lumbar disc disease, spinal stenosis and trauma. Those three set which protocol you follow.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 5,
+     "img": "Assets/ctt-spine/page-05.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-05.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-05-en.mp3",
+     "titleEn": "Lumbar spine — preparation",
+     "captionAr": "في التحضير: سيب مريض الـback pain يتحرك على الـcouch بالطريقة اللي تريحه، وطمّن المريض اللي مش مناسب للـMRI إن الـCT واسع ومش tunnel، وحاول تضبط الـclaustrophobic في وضع مريح. الراحة هنا جزء من جودة الفحص.",
+     "captionEn": "For preparation, let the patient with back pain move onto the couch in whatever way is most comfortable, reassure the MRI-incompatible patient that the CT aperture is wide and not tunnel-like, and position the claustrophobic patient comfortably. Comfort here is part of scan quality.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 6,
+     "img": "Assets/ctt-spine/page-06.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-06.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-06-en.mp3",
+     "titleEn": "Lumbar spine — positioning",
+     "captionAr": "الـpositioning: المريض مستلقي supine والـknees مثنية على wedge أو pillows بزاوية مناسبة، والدراعين مرفوعة فوق الراس ومستندة على pillow. لو ما يقدرش يرفعهم، بيفضلوا على الجنب أو في وضع مريح — الهدف إنك تفتح الـdisc spaces.",
+     "captionEn": "Positioning: the patient lies supine with the knees flexed over an appropriately angled wedge or pillows, and the arms lifted above the head resting backwards on a pillow. If the arms cannot go above the head they stay by the side in a comfortable position, the aim being to open the disc spaces.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 7,
+     "img": "Assets/ctt-spine/page-07.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-07.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-07-en.mp3",
+     "titleEn": "Lumbar disc disease — protocol planning",
+     "captionAr": "لبروتوكول الـlumbar disc disease بتصوّر L3/4 وL4/5 وL5/S1، وبستخدم الـlateral scan projection radiograph عشان تخطّط زوايا الـgantry ومواضع المسح بحيث تكون موازية لكل disc space ومغطية الـintervertebral foramen كله، وتاخد cut واحد على كل مستوى.",
+     "captionEn": "For the lumbar disc protocol you scan L3/4, L4/5 and L5/S1. Use the lateral scan projection radiograph to plan the gantry angles and scan positions parallel to each disc space and covering the whole intervertebral foramen, taking one cut at each level.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 8,
+     "img": "Assets/ctt-spine/page-08.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-08.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-08-en.mp3",
+     "titleEn": "Lumbar disc disease — parameters",
+     "captionAr": "السلايد دي بتفصّل الـparameters: scan projection radiographs AP وlateral، والـlength ٣٥ سم، والـscan من الصفر (symphysis pubis) ويبدأ ٣٥ سم فوق، و120 kV، والـmAs حسب الجدول. الأرقام دي هي اللي بتتكتب في البروتوكول.",
+     "captionEn": "This slide details the parameters: AP and lateral scan projection radiographs, a length of 35 cm, zero to symphysis pubis with the scan commencing 35 cm superior, 120 kV and the mAs from the table. These are the numbers that go into the protocol.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 9,
+     "img": "Assets/ctt-spine/page-09.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Spine CT",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 10,
+     "img": "Assets/ctt-spine/page-10.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-10.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-10-en.mp3",
+     "titleEn": "Additional levels",
+     "captionAr": "لو الـclinical information بتقول إن فيه disc lesions في مستوى أعلى من المستويات المعتادة، لازم تصوّر المستويات دي بالتفصيل. والـscan projection radiographs ممكن تتعرض على large format وتستخدم بدل plain radiographs إضافية.",
+     "captionEn": "If the clinical information indicates disc lesions higher than the levels usually scanned, those levels must be scanned in detail. The scan projection radiographs can be displayed on a large format and used in place of additional plain radiographs.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 11,
+     "img": "Assets/ctt-spine/page-11.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-11.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-11-en.mp3",
+     "titleEn": "Cervical spine — why CT",
+     "captionAr": "في الـcervical disc disease الـMRI هو الأساس، لكن لأنه ما بيدي إشارة من العظم، صعب جدًا تقيّم درجة انضغاط الـnerve roots من الـosteophytes جوه الـintervertebral foramen — وهنا بييجي دور الـCT.",
+     "captionEn": "In cervical disc disease MRI is always used, but because it gives no signal from bone it is often very difficult to judge how far osteophytes in the intervertebral foramen encroach on the nerve roots. That is where CT comes in.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 12,
+     "img": "Assets/ctt-spine/page-12.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-12.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-12-en.mp3",
+     "titleEn": "Cervical spine — preparation",
+     "captionAr": "التحضير في الـcervical: تشرح للمريض الإجراء وتأكد على أهمية إنه يفضل ثابت تمامًا، والـbreath holding مش مطلوب لكن لازم تنفس هادي جدًا، والصيام ٦ ساعات لو فيه contrast.",
+     "captionEn": "Preparation for the cervical spine: explain the procedure and emphasise the need to keep completely still, breath holding is not necessary but very gentle breathing is required, and fasting for 6 hours if contrast is to be given.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 13,
+     "img": "Assets/ctt-spine/page-13.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-13.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-13-en.mp3",
+     "titleEn": "Cervical spine — positioning",
+     "captionAr": "الـpositioning: راس المريض على radiolucent anatomical pad على الـcouch، والدراعين مرتاحة على الجنب. ولو بتصوّر الـlower cervical، ممكن تستخدم traction straps عشان تنزّل الـshoulders وتخليها مرتاحة.",
+     "captionEn": "Positioning: the head rests in a radiolucent anatomical pad on the couch top with the arms relaxed by the sides. If the lower cervical spine is being imaged, traction straps can keep the shoulders lowered and relaxed.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 14,
+     "img": "Assets/ctt-spine/page-14.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-14.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-14-en.mp3",
+     "titleEn": "Cervical spine — scanning protocol",
+     "captionAr": "اختيار الـslice thickness بيعتمد على المساحة المطلوبة: ٣ مم هو المعتاد لو هتدرس أكتر من ٣ فقرات. والـgantry angle بيتختار مناسب لزاوية الـdisc spaces في الـcervical.",
+     "captionEn": "The choice of axial slice thickness depends on the area to be covered: 3 mm is usual if more than three vertebrae are to be studied, and the gantry angle is chosen to suit the angle of the cervical disc spaces.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 15,
+     "img": "Assets/ctt-spine/page-15.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-15.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-15-en.mp3",
+     "titleEn": "Cervical spine — parameters",
+     "captionAr": "الـparameters للـcervical: scan projection lateral، والـlength ٢٥ سم، والصفر ٥ سم فوق الـorbitomeatal baseline، و120 kV، و40-80 mA، والـaxial helical بslice thickness ١-٣ مم وtable pitch، والـalgorithm standard.",
+     "captionEn": "The cervical parameters: a lateral scan projection radiograph, length 25 cm, zero 5 cm above the orbitomeatal baseline, 120 kV, 40-80 mA, and helical axial scans with 1-3 mm slice thickness, table pitch and standard algorithm.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 16,
+     "img": "Assets/ctt-spine/page-16.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Cervical spine CT",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 17,
+     "img": "Assets/ctt-spine/page-17.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Cervical spine CT",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 18,
+     "img": "Assets/ctt-spine/page-18.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-18.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-18-en.mp3",
+     "titleEn": "Spine trauma — axial technique",
+     "captionAr": "في الـtrauma الـaxial scans بيتعملوا بـcontinuous volume acquisition (helical/spiral) وبـlow mAs لأن المطلوب هو تفاصيل العظم بس، والـstandard algorithm بيدي 3D reconstructions أحسن.",
+     "captionEn": "In trauma the axial images are acquired as a continuous volume, helical or spiral, with low mAs because only bone detail is required, and a standard algorithm gives better 3D reconstructions.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 19,
+     "img": "Assets/ctt-spine/page-19.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-19.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-19-en.mp3",
+     "titleEn": "Thoracic and lumbar spine — parameters",
+     "captionAr": "جدول الـthoracic والـlumbar: slice thickness ٥ مم، وtable pitch ١ (لحد ١.٥)، وalgorithm standard، و120 kV، و160-320 mAs، وscan FOV 35-48 سم، وdisplay FOV ١٨ سم، وwindow width 1000-1500 وlevel 150-300، وبعدها الـpost processing.",
+     "captionEn": "The thoracic and lumbar table: 5 mm slice thickness, table pitch 1 up to 1.5, standard algorithm, 120 kV, 160-320 mAs, scan field of view 35-48 cm, display field of view 18 cm, window width 1000-1500 and level 150-300, followed by post processing.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 20,
+     "img": "Assets/ctt-spine/page-20.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-20.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-20-en.mp3",
+     "titleEn": "Spinal trauma — technique",
+     "captionAr": "في الـspinal trauma بتحتاج rapid helical scanning، وبعدها multiplanar reconstructions، وبعدها 3D post processing — التلاتة دول هما اللي بيخلوك تشوف الكسر والـalignment من أي اتجاه.",
+     "captionEn": "Spinal trauma calls for rapid helical scanning, then multiplanar reconstructions, then 3D post processing. Together they let you see the fracture and the alignment from any plane.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 21,
+     "img": "Assets/ctt-spine/page-21.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-21.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-21-en.mp3",
+     "titleEn": "CT myelography",
+     "captionAr": "الـCT myelography بقى نادر جدًا في وجود الـMR، لكن لسه بيتعمل لما الـMR ما ينفعش أو مش متاح.",
+     "captionEn": "CT myelography is extremely rare where an MR unit exists, but it is still done when MRI is unsuitable or unavailable.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 22,
+     "img": "Assets/ctt-spine/page-22.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-22.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-22-en.mp3",
+     "titleEn": "Cervical CT myelography",
+     "captionAr": "في الـcervical CT myelography: بعد إدخال الـcontrast في الـcervical region عن طريق lumbar puncture واستخدام table tilt، بتحتاج axial images رقيقة جدًا عشان تبيّن الـcervical nerve root pockets بدقة، وبعدها المريض بيتنقل.",
+     "captionEn": "In cervical CT myelography, after contrast is introduced to the cervical region via a lumbar puncture with table tilt, very narrow section axial images are needed to demonstrate the cervical nerve root pockets accurately, and the patient is then transferred.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 23,
+     "img": "Assets/ctt-spine/page-23.jpg",
+     "audioAr": "Finals/lecture-06/audio/slide-23.mp3",
+     "audioEn": "Finals/lecture-06/audio/slide-23-en.mp3",
+     "titleEn": "Cervical CT myelography — parameters",
+     "captionAr": "الـparameters للـcervical myelography: scan projection lateral، والـlength ٢٥ سم، والصفر ٥ سم فوق الـorbitomeatal baseline، و120 kV، و40-80 mAs، والـaxial helical بslice thickness ١-٣ مم وpitch ١-١.٥، و200 mAs per slice.",
+     "captionEn": "The cervical myelography parameters: lateral scan projection radiograph, length 25 cm, zero 5 cm above the orbitomeatal baseline, 120 kV, 40-80 mAs, helical axial scans with 1-3 mm thickness, pitch 1 to 1.5 and 200 mAs per slice.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 24,
+     "img": "Assets/ctt-spine/page-24.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT myelography",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 25,
+     "img": "Assets/ctt-spine/page-25.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Spine CT",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    }
+   ],
+   "quiz": [],
+   "partLecture": 6,
+   "part": null,
+   "label": "6",
+   "kickerEn": "Lecture 6",
+   "kickerAr": "المحاضرة 6"
+  },
+  {
    "n": 7,
    "status": "soon",
    "titleAr": "تصوير الكبد بالـ CT",
@@ -2378,104 +2709,7 @@ const FINALS ={
      "titleOnly": false
     }
    ],
-   "quiz": [
-    {
-     "q": "The right and left lobes of the liver are divided by a plane from the gallbladder fossa to the:",
-     "opts": [
-      "Middle hepatic vein",
-      "Right hepatic vein",
-      "Portal vein",
-      "IVC"
-     ],
-     "a": 0,
-     "ex": "The MHV plane divides the lobes.",
-     "tag": "Segments"
-    },
-    {
-     "q": "How many segments are in the right lobe?",
-     "opts": [
-      "Four",
-      "Two",
-      "Six",
-      "Eight"
-     ],
-     "a": 0,
-     "ex": "Two anterior and two posterior.",
-     "tag": "Segments"
-    },
-    {
-     "q": "The efferent vessels of the liver are the:",
-     "opts": [
-      "Hepatic veins",
-      "Portal veins",
-      "Hepatic arteries",
-      "Bile ducts"
-     ],
-     "a": 0,
-     "ex": "Hepatic veins drain into the IVC.",
-     "tag": "Vessels"
-    },
-    {
-     "q": "Scan delay for the hepatic arterial phase is about:",
-     "opts": [
-      "35 seconds",
-      "70 seconds",
-      "10 minutes",
-      "5 seconds"
-     ],
-     "a": 0,
-     "ex": "HAP about 35 s, PVP about 70 s.",
-     "tag": "Technique"
-    },
-    {
-     "q": "Contrast is injected at a rate of:",
-     "opts": [
-      "3 mL per second",
-      "1 mL per second",
-      "5 mL per second",
-      "10 mL per second"
-     ],
-     "a": 0,
-     "ex": "Power injector at 3 mL/s.",
-     "tag": "Technique"
-    },
-    {
-     "q": "Routine liver imaging is performed in the:",
-     "opts": [
-      "Portal venous phase",
-      "Arterial phase",
-      "Non-contrast phase",
-      "Delayed phase"
-     ],
-     "a": 0,
-     "ex": "Routine in PVP.",
-     "tag": "Technique"
-    },
-    {
-     "q": "Dual-phase scanning is indicated in:",
-     "opts": [
-      "Cirrhosis and hypervascular metastases",
-      "Trauma only",
-      "Children only",
-      "Renal failure"
-     ],
-     "a": 0,
-     "ex": "Cirrhosis and hypervascular metastases.",
-     "tag": "Technique"
-    },
-    {
-     "q": "Non-contrast liver CT is useful in selected cases such as:",
-     "opts": [
-      "Calcifications and haemorrhage",
-      "Cirrhosis staging",
-      "Vascular mapping",
-      "Biliary obstruction"
-     ],
-     "a": 0,
-     "ex": "Calcifications, haemorrhage, iron.",
-     "tag": "Technique"
-    }
-   ],
+   "quiz": [],
    "partLecture": 7,
    "part": null,
    "label": "7",
