@@ -1,6 +1,6 @@
 /* Per-slide questions for the finals page. Every question and answer is taken from the slide text.
    Slides that are an image only, with no text on them, carry no questions. */
-window.SLIDE_QUESTIONS = {
+window.SLIDE_QUESTIONS ={
  "1": {
   "2": {
    "essay": [
@@ -2167,6 +2167,190 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "What does contrast outside the collecting system on a delayed scan mean?",
      "model": "A tear of the collecting system (urine/contrast leak)."
+    }
+   ]
+  }
+ },
+ "7": {
+  "2": {
+   "essay": [
+    {
+     "q": "Describe the gross morphology of the liver as on the slide.",
+     "model": "The largest organ in the abdomen, occupying most of the right upper quadrant; it varies considerably among individuals in size and configuration; superiorly, laterally and anteriorly it is bordered by and conforms to the undersurface of the diaphragm."
+    }
+   ],
+   "short": [
+    {
+     "q": "Which organ borders the liver superiorly, laterally and anteriorly?",
+     "a": "The diaphragm"
+    }
+   ]
+  },
+  "3": {
+   "essay": [
+    {
+     "q": "List the borders of the liver.",
+     "model": "Medially the stomach, duodenum and transverse colon; inferiorly the hepatic flexure of the colon; posteriorly the right kidney; the superior portion of the right adrenal gland borders the medial aspect of the posterosuperior right part."
+    }
+   ],
+   "short": [
+    {
+     "q": "Which kidney borders the liver posteriorly?",
+     "a": "The right kidney"
+    }
+   ]
+  },
+  "4": {
+   "essay": [
+    {
+     "q": "How are the right and left lobes of the liver divided?",
+     "model": "By a vertical plane passing from the gallbladder fossa inferiorly to the middle hepatic vein superiorly."
+    }
+   ],
+   "short": [
+    {
+     "q": "Which vein marks the superior end of the plane dividing the liver lobes?",
+     "a": "The middle hepatic vein"
+    }
+   ]
+  },
+  "6": {
+   "essay": [
+    {
+     "q": "Name the four segments of the right lobe and their positions.",
+     "model": "Anterior segments: superior segment VIII and inferior segment V. Posterior segments: superior segment VII and inferior segment VI."
+    }
+   ],
+   "short": [
+    {
+     "q": "Which segment is the inferior anterior segment of the right lobe?",
+     "a": "Segment V"
+    }
+   ]
+  },
+  "7": {
+   "essay": [
+    {
+     "q": "What are the afferent vessels of the liver and where do they enter?",
+     "model": "The hepatic arteries and portal veins; they enter at the hilum (porta hepatis) and branch in a recognisable pattern in the parenchyma, accompanied by bile duct branches to form the portal triad."
+    }
+   ],
+   "short": [
+    {
+     "q": "What do the afferent vessels form together with the bile ducts?",
+     "a": "The portal triad"
+    }
+   ]
+  },
+  "8": {
+   "essay": [
+    {
+     "q": "Describe the portal vein and hepatic veins as on the slide.",
+     "model": "At the porta hepatis the portal vein divides into right and left branches running alongside the right and left hepatic arteries and bile ducts. The hepatic veins are the efferent vessels; they run separately and drain directly into the IVC."
+    }
+   ],
+   "short": [
+    {
+     "q": "Into which vessel do the hepatic veins drain?",
+     "a": "The IVC"
+    }
+   ]
+  },
+  "10": {
+   "essay": [
+    {
+     "q": "What are the two techniques of liver CT named on the slide?",
+     "model": "Monophasic and biphasic."
+    }
+   ],
+   "short": [
+    {
+     "q": "Which two technique options are listed for CT of the liver?",
+     "a": "Monophasic and biphasic"
+    }
+   ]
+  },
+  "11": {
+   "essay": [
+    {
+     "q": "When is CT of the liver without contrast useful?",
+     "model": "It is not routinely obtained but may be useful in selected cases: calcifications, haemorrhage and iron."
+    }
+   ],
+   "short": [
+    {
+     "q": "Is non-contrast CT of the liver routinely obtained?",
+     "a": "No"
+    }
+   ]
+  },
+  "12": {
+   "essay": [
+    {
+     "q": "Differentiate single-phase from multiphase hepatic CT.",
+     "model": "Single-phase is the portovenous phase, where the parenchyma is hyperattenuated and lesions are detected. Multiphase imaging is useful for indications such as detection of hypervascular liver lesions."
+    }
+   ],
+   "short": [
+    {
+     "q": "Which phase is the single-phase liver CT?",
+     "a": "The portovenous phase"
+    }
+   ]
+  },
+  "13": {
+   "essay": [
+    {
+     "q": "What is the main objective of the triphasic liver CT and what parameters are used?",
+     "model": "To obtain a timed hepatic arterial phase and portal venous phase accurately, each in a single breath-hold; 0.75 mm collimation and table speed of 12 mm give adequate coverage in a single breath-hold."
+    }
+   ],
+   "short": [
+    {
+     "q": "What collimation is used for triphasic liver CT on the slide?",
+     "a": "0.75 mm"
+    }
+   ]
+  },
+  "14": {
+   "essay": [
+    {
+     "q": "Describe the contrast volume, rate and scan delays for triphasic liver CT.",
+     "model": "120 to 150 mL (2 mL/kg) of nonionic contrast injected intravenously with a power injector at 3 mL per second; scan delay about 35 seconds for HAP and 70 seconds for PVP; delay can instead be timed by test dose or bolus tracking."
+    }
+   ],
+   "short": [
+    {
+     "q": "What is the scan delay for the portal venous phase?",
+     "a": "About 70 seconds"
+    }
+   ]
+  },
+  "15": {
+   "essay": [
+    {
+     "q": "When are dual-phase and triple-phase liver scans indicated?",
+     "model": "Routine liver imaging is in the PVP; dual-phase (HAP and PVP) is indicated in cirrhosis and hypervascular metastases; triple-phase (arterial, portal vein inflow and PVP) has recently been suggested."
+    }
+   ],
+   "short": [
+    {
+     "q": "In which phase is routine liver imaging performed?",
+     "a": "The portal venous phase (PVP)"
+    }
+   ]
+  },
+  "18": {
+   "essay": [
+    {
+     "q": "Describe the practical liver lesion protocol on the slide.",
+     "model": "150 mL contrast at 5 mL per second with liver delays of 35 seconds, 70 seconds and 10 minutes; if the whole abdomen is also wanted, scan it during the same study."
+    }
+   ],
+   "short": [
+    {
+     "q": "What are the three liver delays given on the slide?",
+     "a": "35 seconds, 70 seconds and 10 minutes"
     }
    ]
   }

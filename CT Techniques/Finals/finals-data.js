@@ -2125,6 +2125,362 @@ const FINALS ={
    "label": "05",
    "kickerEn": "Lecture 5",
    "kickerAr": "المحاضرة 5"
+  },
+  {
+   "n": 7,
+   "status": "soon",
+   "titleAr": "تصوير الكبد بالـ CT",
+   "titleEn": "CT of the liver",
+   "source": "CT-of-the-liver grade 3.pdf — Dr. Rabab Yasin",
+   "rangeAr": "١٩ سلايد",
+   "rangeEn": "19 slides",
+   "summaryAr": "تشريح الكبد الإجمالي وحدوده والـsegments، والأوعية الـafferent (hepatic arteries وportal veins) والـefferent (hepatic veins)، وبعدها تقنيات التصوير: بدون contrast، والـmonophasic والـbiphasic، والـtriphasic بمواعيده وكمية الـcontrast، وأخيرًا بروتوكول توصيف الـliver lesions.",
+   "summaryEn": "Gross liver anatomy, its borders and segments; the afferent vessels (hepatic arteries and portal veins) and the efferent hepatic veins; then the imaging techniques, non-contrast, monophasic, biphasic and triphasic with their timing and contrast volume; and finally the protocol for characterising liver lesions.",
+   "objectivesAr": [
+    "يوصف شكل الكبد وحدوده وsegments.",
+    "يفرّق بين الـafferent والـefferent vessels على الـCT.",
+    "يختار الـphase المناسب ويضبط الـdelays.",
+    "يشرح بروتوكول توصيف الـliver lesion."
+   ],
+   "objectivesEn": [
+    "Describe the liver's morphology, borders and segments.",
+    "Differentiate afferent from efferent vessels on CT.",
+    "Choose the right phase and set the delays.",
+    "Explain the liver lesion characterisation protocol."
+   ],
+   "slides": [
+    {
+     "n": 1,
+     "img": "Assets/ctt-liver/page-01.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT of the liver — title slide",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 2,
+     "img": "Assets/ctt-liver/page-02.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-02.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-02-en.mp3",
+     "titleEn": "Gross morphology",
+     "captionAr": "الـliver أكبر عضو في البطن، وبياخد معظم الـRUQ، وحجمه وشكله بيتفاوتوا من شخص لآخر. من فوق ومن الجنب ومن قدام هو ملزوق في الـundersurface بتاعة الـdiaphragm وبيمشي على شكلها.",
+     "captionEn": "The liver is the largest organ in the abdomen, occupying most of the right upper quadrant, and it varies considerably in size and configuration between people. Superiorly, laterally and anteriorly it is bordered by, and conforms to, the undersurface of the diaphragm.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 3,
+     "img": "Assets/ctt-liver/page-03.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-03.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-03-en.mp3",
+     "titleEn": "Borders of the liver",
+     "captionAr": "حدود الـliver: من ناحية الـmedial الـstomach والـduodenum والـtransverse colon، ومن تحت الـhepatic flexure بتاع الـcolon، ومن ورا الـright kidney، والجزء العلوي من الـright adrenal بيحد الـmedial aspect للجزء الـposterior superior على اليمين.",
+     "captionEn": "The borders: medially the stomach, duodenum and transverse colon; inferiorly the hepatic flexure of the colon; posteriorly the right kidney; and the superior portion of the right adrenal gland borders the medial aspect of the posterosuperior right part.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 4,
+     "img": "Assets/ctt-liver/page-04.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-04.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-04-en.mp3",
+     "titleEn": "Segmental anatomy",
+     "captionAr": "التقسيم الأساسي: الـright والـleft lobes بيتقسموا بمستوى رأسي واحد بيمشي من الـgallbladder fossa تحت للـmiddle hepatic vein فوق. الـplane ده هو نفس فكرة الـMHV اللي في محاضرة التشريح، وده اللي بيحوّل التشريح لـsegments.",
+     "captionEn": "The basic division: the right and left lobes are divided by a vertical plane running from the gallbladder fossa below to the middle hepatic vein above. That is the same MHV plane used in the anatomy lecture, and it is what turns anatomy into segments.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 5,
+     "img": "Assets/ctt-liver/page-05.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Liver CT — image 5",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 6,
+     "img": "Assets/ctt-liver/page-06.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-06.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-06-en.mp3",
+     "titleEn": "Right lobe segments",
+     "captionAr": "الـright lobe بيتقسم لـ٤ segments: اتنين anterior واتنين posterior. الـanterior هما superior (segment VIII) وinferior (segment V)، والـposterior هما superior (segment VII) وinferior (segment VI). يعني الرقم بيتحدد من anterior/posterior ومن فوق/تحت.",
+     "captionEn": "The right lobe is divided into four segments, two anterior and two posterior: the anterior are superior, segment VIII, and inferior, segment V; the posterior are superior, segment VII, and inferior, segment VI. The number follows anterior versus posterior and upper versus lower.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 7,
+     "img": "Assets/ctt-liver/page-07.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-07.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-07-en.mp3",
+     "titleEn": "Vascular anatomy — afferent vessels",
+     "captionAr": "الـafferent vessels للـliver هي الـhepatic arteries والـportal veins، وبيخشّوا من الـhilum (porta hepatis) وبيتفرّعوا بشكل معروف جوه الـparenchyma، ومعاهم فروع الـbile ducts وبيعملوا الـportal triad. النظام ده هو أساس الـsegmental anatomy.",
+     "captionEn": "The afferent vessels are the hepatic arteries and the portal veins. They enter at the hilum, the porta hepatis, and branch in a recognisable pattern inside the parenchyma, accompanied by the corresponding bile duct branches to form the portal triad. That system is the basis of segmental anatomy.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 8,
+     "img": "Assets/ctt-liver/page-08.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-08.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-08-en.mp3",
+     "titleEn": "Portal vein and hepatic veins",
+     "captionAr": "عند الـporta hepatis الـportal vein بيتقسم لفرعين right وleft، وبيمشوا جنب الـhepatic arteries والـbile ducts. أما الـefferent vessels فهي الـhepatic veins، وبتمشي لوحدها منفصلة عن الـafferent vessels وبتصرف مباشرة في الـIVC — وده اللي بيفرّقهم على الـCT.",
+     "captionEn": "At the porta hepatis the portal vein divides into right and left branches that run alongside the right and left hepatic arteries and bile ducts. The efferent vessels are the hepatic veins: they run separately from the afferent vessels and drain directly into the IVC, which is how they are told apart on CT.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 9,
+     "img": "Assets/ctt-liver/page-09.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Liver CT — image 9",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 10,
+     "img": "Assets/ctt-liver/page-10.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-10.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-10-en.mp3",
+     "titleEn": "CT of the liver — indications and technique",
+     "captionAr": "السلايد دي بتفتح جزء التصوير: الـindications، والـtechnique اللي بتتقسم لـmonophasic وbiphasic. اختيار الـtechnique هو اللي بيحدد إذا كنت هتشوف الـlesion ولا لأ.",
+     "captionEn": "This slide opens the imaging part: the indications, and the technique, which is divided into monophasic and biphasic. Choosing the technique is what decides whether the lesion is seen at all.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 11,
+     "img": "Assets/ctt-liver/page-11.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-11.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-11-en.mp3",
+     "titleEn": "CT without contrast",
+     "captionAr": "الـCT بدون contrast مش روتيني للـliver، لكن بيستفاد منه في حالات مختارة: الـcalcifications، والـhemorrhage، وبعض الحالات التانية زي الـiron. يعني هو مش أساس الفحص لكن بيضيف لما تحتاجه.",
+     "captionEn": "CT without contrast is not routinely obtained for the liver, but it is useful in selected cases: calcifications, haemorrhage and, for example, iron. So it is not the basis of the study but adds when you need it.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 12,
+     "img": "Assets/ctt-liver/page-12.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-12.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-12-en.mp3",
+     "titleEn": "Single-phase and multiphase CT",
+     "captionAr": "الـsingle-phase هو الـport-venous phase، وفيها الـparenchyma بيبقى hyperattenuated والـlesion بتتكشف. والـmultiphase بتفيد في حالات معينة، أهمها اكتشاف الـhypervascular liver lesions.",
+     "captionEn": "The single-phase study is the portovenous phase, in which the parenchyma is hyperattenuated and lesions are detected. The multiphase study is useful in specific indications, above all detecting hypervascular liver lesions.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 13,
+     "img": "Assets/ctt-liver/page-13.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-13.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-13-en.mp3",
+     "titleEn": "Triphasic CT examination",
+     "captionAr": "الهدف في الـtriphasic إنك تجيب الـhepatic arterial phase (HAP) والـportal venous phase (PVP) بدقة، كل واحدة في breath-hold واحد. وبالنسبة للـliver الـcollimation ٠.٧٥ مم وtable speed ١٢ مم بيدّوا تغطية كافية في breath-hold واحد.",
+     "captionEn": "The aim of the triphasic study is to acquire the hepatic arterial phase and the portal venous phase accurately, each in a single breath-hold. For the liver, 0.75 mm collimation with a table speed of 12 mm gives adequate coverage in one breath-hold.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 14,
+     "img": "Assets/ctt-liver/page-14.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-14.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-14-en.mp3",
+     "titleEn": "Contrast injection and delays",
+     "captionAr": "الـcontrast عادة ١٢٠-١٥٠ مل (٢ مل/كجم) nonionic، بيتحقن بـpower injector بمعدل ٣ مل/ثانية. والـscan delay حوالي ٣٥ ثانية للـHAP و٧٠ ثانية للـPVP، وبدل التوقيت الثابت ممكن تحدد الـdelay بـtest dose أو bolus tracking.",
+     "captionEn": "Contrast is typically 120 to 150 mL, 2 mL/kg, of nonionic medium injected with a power injector at 3 mL per second. The scan delay is about 35 seconds for the HAP and 70 seconds for the PVP, and instead of a fixed delay you can time it with a test dose or bolus tracking.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 15,
+     "img": "Assets/ctt-liver/page-15.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-15.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-15-en.mp3",
+     "titleEn": "When to use dual and triple phase",
+     "captionAr": "التصوير الروتيني للـliver بيتم في الـPVP. والـdual-phase (HAP + PVP) بيتعمل في الـcirrhosis والـhypervascular metastases. والـtriple-phase (arterial + portal vein inflow + PVP) اقترحوه بعد كده لبعض الحالات.",
+     "captionEn": "Routine liver imaging is done in the PVP. Dual-phase scanning, HAP and PVP, is indicated in cirrhosis and hypervascular metastases. Triple-phase scanning, arterial, portal vein inflow and PVP, has been suggested more recently for selected cases.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 16,
+     "img": "Assets/ctt-liver/page-16.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Liver CT — image 16",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 17,
+     "img": "Assets/ctt-liver/page-17.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Liver CT — image 17",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 18,
+     "img": "Assets/ctt-liver/page-18.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-18.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-18-en.mp3",
+     "titleEn": "Liver lesion characterization — protocol",
+     "captionAr": "السلايد دي بروتوكول عملي: ١٥٠ مل contrast بمعدل ٥ مل/ثانية، وdelays للـliver ٣٥ ثانية و٧٠ ثانية و١٠ دقايق، ولو عايز تصوّر البطن كله كمان بتعمله في نفس الـscan. الـdelays المتعددة هي اللي بتفرّق الـlesion عن الـparenchyma.",
+     "captionEn": "This is a practical protocol: 150 mL of contrast at 5 mL per second, with liver delays of 35 seconds, 70 seconds and 10 minutes, and if the whole abdomen is needed it is scanned in the same run. The multiple delays are what separate the lesion from the parenchyma.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 19,
+     "img": "Assets/ctt-liver/page-19.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Liver CT",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The right and left lobes of the liver are divided by a plane from the gallbladder fossa to the:",
+     "opts": [
+      "Middle hepatic vein",
+      "Right hepatic vein",
+      "Portal vein",
+      "IVC"
+     ],
+     "a": 0,
+     "ex": "The MHV plane divides the lobes.",
+     "tag": "Segments"
+    },
+    {
+     "q": "How many segments are in the right lobe?",
+     "opts": [
+      "Four",
+      "Two",
+      "Six",
+      "Eight"
+     ],
+     "a": 0,
+     "ex": "Two anterior and two posterior.",
+     "tag": "Segments"
+    },
+    {
+     "q": "The efferent vessels of the liver are the:",
+     "opts": [
+      "Hepatic veins",
+      "Portal veins",
+      "Hepatic arteries",
+      "Bile ducts"
+     ],
+     "a": 0,
+     "ex": "Hepatic veins drain into the IVC.",
+     "tag": "Vessels"
+    },
+    {
+     "q": "Scan delay for the hepatic arterial phase is about:",
+     "opts": [
+      "35 seconds",
+      "70 seconds",
+      "10 minutes",
+      "5 seconds"
+     ],
+     "a": 0,
+     "ex": "HAP about 35 s, PVP about 70 s.",
+     "tag": "Technique"
+    },
+    {
+     "q": "Contrast is injected at a rate of:",
+     "opts": [
+      "3 mL per second",
+      "1 mL per second",
+      "5 mL per second",
+      "10 mL per second"
+     ],
+     "a": 0,
+     "ex": "Power injector at 3 mL/s.",
+     "tag": "Technique"
+    },
+    {
+     "q": "Routine liver imaging is performed in the:",
+     "opts": [
+      "Portal venous phase",
+      "Arterial phase",
+      "Non-contrast phase",
+      "Delayed phase"
+     ],
+     "a": 0,
+     "ex": "Routine in PVP.",
+     "tag": "Technique"
+    },
+    {
+     "q": "Dual-phase scanning is indicated in:",
+     "opts": [
+      "Cirrhosis and hypervascular metastases",
+      "Trauma only",
+      "Children only",
+      "Renal failure"
+     ],
+     "a": 0,
+     "ex": "Cirrhosis and hypervascular metastases.",
+     "tag": "Technique"
+    },
+    {
+     "q": "Non-contrast liver CT is useful in selected cases such as:",
+     "opts": [
+      "Calcifications and haemorrhage",
+      "Cirrhosis staging",
+      "Vascular mapping",
+      "Biliary obstruction"
+     ],
+     "a": 0,
+     "ex": "Calcifications, haemorrhage, iron.",
+     "tag": "Technique"
+    }
+   ],
+   "partLecture": 7,
+   "part": null,
+   "label": "7",
+   "kickerEn": "Lecture 7",
+   "kickerAr": "المحاضرة 7"
   }
  ]
 };
