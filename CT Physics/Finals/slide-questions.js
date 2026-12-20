@@ -657,380 +657,400 @@ window.SLIDE_QUESTIONS = {
    ]
   }
  },
- "6": {
-  "2": {
+ "2": {
+  "1": {
    "mcq": [
     {
-     "q": "The dark and light areas on a radiograph image represent:",
+     "q": "The total energy acquired by an electron in the accelerating field equals:",
      "opts": [
-      "the intensity of X-Rays that reach the detector plate",
-      "the temperature of the tissue",
-      "the thickness of the detector",
-      "the tube voltage only"
+      "kVp times the unit of charge",
+      "mA times time",
+      "kVp divided by mA",
+      "The focal spot size"
      ],
      "a": 0,
-     "why": "The dark and light areas on a radiograph image represent the intensity of X-Rays that reach the detector plate."
+     "why": "The slide states the energy equals the product of kVp and the unit of charge, in keV."
     }
    ],
    "fill": [
     {
-     "q": "Because different tissues attenuate X-rays by different amounts, this is what produces image ______, which enables us to distinguish structures inside the body.",
+     "q": "Typically, this focal spot has dimensions of about ______ mm.",
      "a": [
-      "contrast"
+      "1"
      ],
-     "sent": "Because different tissues attenuate X-rays by different amounts, this is what produces image contrast, which enables us to distinguish structures inside the body.",
-     "why": "The last sentence on the slide."
+     "sent": "Typically, this focal spot has dimensions of about ______ mm.",
+     "why": "The focal spot is about 1 mm across."
     }
    ],
    "essay": [
     {
-     "q": "Why is X-ray absorption important, according to the slide?",
-     "model": "X-ray absorption (or attenuation) allows us to use X-Rays to produce images. The dark and light areas on a radiograph image represent the intensity of X-Rays that reach the detector plate. They indicate the level of attenuation caused by the tissues between the source and detector. Because different tissues attenuate X-rays by different amounts, this is what produces image contrast, which enables us to distinguish structures inside the body."
+     "q": "Describe how X-rays are produced in the tube, with the quantities involved.",
+     "model": "A heated filament releases electrons by thermionic emission, an electric field accelerates them to the anode, the energy gained is kVp times the unit of charge in keV, charge per unit time is mA, voltage times current is power, the focal spot is about 1 mm, most energy becomes heat and less than 1 percent becomes X-rays by Bremsstrahlung and characteristic production."
+    }
+   ]
+  },
+  "2": {
+   "mcq": [
+    {
+     "q": "The tube window is usually made from:",
+     "opts": [
+      "Beryllium",
+      "Lead",
+      "Copper",
+      "Tungsten"
+     ],
+     "a": 0,
+     "why": "The slide states the tube window is usually made from beryllium, not glass."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The filament (also acts as cathode) boils off electrons by ______ emission.",
+     "a": [
+      "thermionic"
+     ],
+     "sent": "The filament (also acts as cathode) boils off electrons by ______ emission.",
+     "why": "Thermionic emission releases the electrons."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the two principal elements of the X-ray tube and the additional components.",
+     "model": "Filament as cathode and target as anode; plus expansion bellows, tube envelope, tube housing, cooling dielectric oil, rotor, induction stator and a beryllium tube window."
     }
    ]
   },
   "3": {
    "mcq": [
     {
-     "q": "Simple (Rayleigh) scattering affects photons in the range of:",
+     "q": "Characteristic radiation energy depends on:",
      "opts": [
-      "one to 20 keV",
-      "30 keV to 5 MeV",
-      "less than 100 keV",
-      "over 1.022 MeV"
+      "The anode material",
+      "The tube voltage only",
+      "The filament current",
+      "The exposure time"
      ],
      "a": 0,
-     "why": "Simple scattering affects low-energy photons in the range of one to 20 kiloelectronvolts (keV)."
+     "why": "The slide states the energy depends on the anode material, not the tube voltage."
     }
    ],
    "fill": [
     {
-     "q": "The four types consist of two scattering and two ______ X-ray absorptions.",
+     "q": "For tungsten: Ek – El (aka Kα) = ______ keV",
      "a": [
-      "absorbing"
+      "59.3"
      ],
-     "sent": "The four types consist of two scattering and two absorbing X-ray absorptions.",
-     "why": "The second sentence on the slide."
+     "sent": "For tungsten: Ek – El (aka Kα) = ______ keV",
+     "why": "Tungsten K alpha is 59.3 keV."
     }
    ],
    "essay": [
     {
-     "q": "Describe simple (Rayleigh) scattering as the slide presents it.",
-     "model": "Simple scattering affects low-energy photons in the range of one to 20 keV. These photons do not have sufficient energy to displace an electron when colliding with atoms. The oscillating electric field of an X-ray photon interacts with an atom in the tissue, which induces a force between them. This force alters the trajectory of the photon and causes scattering. it is deflected from its path and scattered with no change in momentum; minor contribution to the attenuation coefficient"
+     "q": "Describe the steps of characteristic radiation production and the tungsten values.",
+     "model": "An incoming electron knocks out a K or L shell electron, a higher shell electron drops into the vacancy, and the energy difference is emitted as an X-ray photon; for tungsten K alpha is 59.3 keV and K beta 67.6 keV."
     }
    ]
   },
   "4": {
    "mcq": [
     {
-     "q": "Compton scattering occurs with photons of energy between:",
+     "q": "What percentage of X-rays is emitted via Bremsstrahlung?",
      "opts": [
-      "30 keV and five MeV",
-      "1 and 20 keV",
-      "less than 100 keV",
-      "over 1.022 MeV"
+      "80%",
+      "20%",
+      "50%",
+      "99%"
      ],
      "a": 0,
-     "why": "Compton scattering occurs when an X-ray photon with energy between 30 keV and five MeV (megaelectronvolts) collides with an electron of a tissue atom."
+     "why": "The slide states 80 percent of X-rays are emitted via Bremsstrahlung."
     }
    ],
    "fill": [
     {
-     "q": "This mechanism produces both a free electron and a scattered, lower-energy X-ray ______.",
+     "q": "______% of x-rays are emitted via Bremsstrahlung.",
      "a": [
-      "photon"
+      "80"
      ],
-     "sent": "This mechanism produces both a free electron and a scattered, lower-energy X-ray photon.",
-     "why": "The last sentence on the slide."
+     "sent": "______% of x-rays are emitted via Bremsstrahlung.",
+     "why": "Eighty percent come from Bremsstrahlung."
     }
    ],
    "essay": [
     {
-     "q": "What does Compton scattering produce, and over what energy range?",
-     "model": "30 keV and five MeV; produces both a free electron and a scattered, lower-energy X-ray photon"
+     "q": "Explain the Bremsstrahlung process.",
+     "model": "An electron approaches the nucleus, is diverted by its electric field, and the energy lost is emitted as a photon; this gives a spectrum of energies and accounts for 80 percent of X-rays, with the electron usually losing energy in several steps."
     }
    ]
   },
   "5": {
    "mcq": [
     {
-     "q": "The photoelectric effect affects photons with energies:",
+     "q": "The large filament is used when:",
      "opts": [
-      "less than 100 keV",
-      "between 1 and 20 keV",
-      "over 1.022 MeV",
-      "between 30 keV and 5 MeV"
+      "Short high intensity exposures are needed",
+      "Fine resolution is needed",
+      "Movement is a problem",
+      "Low dose is needed"
      ],
      "a": 0,
-     "why": "The photoelectric effect affects photons with energies less than 100 keV."
+     "why": "The slide states the big filament is used for short high intensity presentations."
     }
    ],
    "fill": [
     {
-     "q": "This creates an ionized atom in a higher energy state, which returns to its ground state by emitting X-ray(s) with a wavelength characteristic of the atom ______.",
+     "q": "There are usually two types of anode: fixed and ______.",
      "a": [
-      "type"
+      "rotating"
      ],
-     "sent": "This creates an ionized atom in a higher energy state, which returns to its ground state by emitting X-ray(s) with a wavelength characteristic of the atom type.",
-     "why": "The sentence about the ionized atom on the slide."
+     "sent": "There are usually two types of anode: fixed and ______.",
+     "why": "Rotating anodes spread the heat over a larger area."
     }
    ],
    "essay": [
     {
-     "q": "Describe the photoelectric effect absorption as the slide explains it.",
-     "model": "The photoelectric effect allows an atom to absorb an incident photon to eject an electron and emit a new X-ray photon. The photoelectric effect affects photons with energies less than 100 keV. energy is transferred to an electron that is ejected from the atom. This creates an ionized atom in a higher energy state, which returns to its ground state by emitting X-ray(s) with a wavelength characteristic of the atom type."
+     "q": "Compare the two filaments and the two anode types.",
+     "model": "The large filament suits short high-intensity exposures and the small one fine resolution or longer exposures; a fixed anode is tungsten in copper with low heat capacity, while a rotating anode spreads heat over a wider area and allows higher intensity."
     }
    ]
   },
   "6": {
    "mcq": [
     {
-     "q": "Pair production produces two photons of:",
+     "q": "X-rays travel:",
      "opts": [
-      "511 keV",
-      "59.3 keV",
-      "1.022 MeV each",
-      "100 keV"
+      "Straight at the speed of light",
+      "In curves around objects",
+      "Only in a vacuum",
+      "At the speed of sound"
      ],
      "a": 0,
-     "why": "emit two 511keV photons"
+     "why": "The slide states X-rays travel straight at light speed."
     }
    ],
    "fill": [
     {
-     "q": "This mechanism affects very high-energy photons over ______.",
+     "q": "X-rays are electrically ______; they have no interference or variation.",
      "a": [
-      "1.022MeV",
-      "1.022 MeV"
+      "neutral"
      ],
-     "sent": "This mechanism affects very high-energy photons over 1.022MeV.",
-     "why": "The energy threshold on the slide."
+     "sent": "X-rays are electrically ______; they have no interference or variation.",
+     "why": "X-rays carry no charge."
     }
    ],
    "essay": [
     {
-     "q": "Explain pair production and why it is the dominant mechanism at high energies.",
-     "model": "Pair production absorbs a high-energy photon to produce an electron-positron pair and subsequently emit two 511keV photons; affects very high-energy photons over 1.022MeV; The effect of pair production absorption grows as the photon energy increases, meaning it is the dominant mechanism at high energies."
+     "q": "List the properties of X-rays given on the slide.",
+     "model": "Electrically neutral, travel straight at light speed, cause biological and chemical effects through ionisation, occupy many wavelengths, cannot be detected by the human body, produce images on film and fluorescence in crystals, and emit secondary and scattered radiation."
+    }
+   ]
+  }
+ },
+ "3": {
+  "2": {
+   "mcq": [
+    {
+     "q": "In X-ray detection, the high energy of the quantum is converted into:",
+     "opts": [
+      "Lower energy forms such as optical photons or electron-hole pairs",
+      "Higher energy gamma rays",
+      "Heat only",
+      "Magnetic fields"
+     ],
+     "a": 0,
+     "why": "The slide describes down-conversion into optical photons or electron-hole pairs."
+    }
+   ],
+   "fill": [
+    {
+     "q": "In this down-conversion, many secondary quanta are generated, typically ______ per primary quanta.",
+     "a": [
+      "thousands"
+     ],
+     "sent": "In this down-conversion, many secondary quanta are generated, typically ______ per primary quanta.",
+     "why": "Thousands of secondary quanta per primary quantum."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the chain of X-ray detection from the quantum to the digital number.",
+     "model": "The quantum energy is down-converted in phosphors, scintillating ceramics or pressurised xenon into optical photons or electron-hole pairs, the detector produces a current or voltage, amplifiers condition it, and an analogue-to-digital converter produces a digital number."
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "Penetration is the inverse of:",
+     "opts": [
+      "Attenuation",
+      "Scatter",
+      "Detector gain",
+      "Filtration"
+     ],
+     "a": 0,
+     "why": "The slide states penetration is the inverse of attenuation."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The amount of penetration depends on the energy of the individual photons and the atomic number, density, and ______ of the object.",
+     "a": [
+      "thickness"
+     ],
+     "sent": "The amount of penetration depends on the energy of the individual photons and the atomic number, density, and ______ of the object.",
+     "why": "Thickness is the third property of the object."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Why are X- and gamma rays useful in medical imaging and what determines penetration?",
+     "model": "Because of their penetrating ability, with penetration the fraction passing through the object and the inverse of attenuation; it depends on photon energy and on the atomic number, density and thickness of the object."
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "In the diagram, the part of the beam removed from the primary beam is the:",
+     "opts": [
+      "Attenuated part",
+      "Penetrated part",
+      "Transmitted part",
+      "Detected part"
+     ],
+     "a": 0,
+     "why": "The diagram labels attenuation as the part removed from the beam."
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "Using the diagram, explain what determines how much of the beam penetrates an object.",
+     "model": "Part of the beam is attenuated and part penetrates, and the proportion depends on the thickness, density and atomic number of the object for the given photon energy."
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "Increasing photon energy generally:",
+     "opts": [
+      "Decreases attenuation and increases penetration",
+      "Increases attenuation and decreases penetration",
+      "Has no effect on attenuation",
+      "Only affects scatter"
+     ],
+     "a": 0,
+     "why": "The slide states increasing energy decreases the probability of interactions and increases penetration."
+    }
+   ],
+   "fill": [
+    {
+     "q": "As a rule, high-energy photons are more ______ than low-energy photons.",
+     "a": [
+      "penetrating"
+     ],
+     "sent": "As a rule, high-energy photons are more ______ than low-energy photons.",
+     "why": "Higher energy means more penetration."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Summarise the three notes on photon interactions.",
+     "model": "Interaction probability, especially photoelectric, depends on energy; higher energy lowers attenuation and raises penetration; high-energy photons are more penetrating than low-energy ones."
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "Photon range is the distance travelled before the photon is:",
+     "opts": [
+      "Absorbed or scattered",
+      "Detected",
+      "Reflected",
+      "Accelerated"
+     ],
+     "a": 0,
+     "why": "The slide defines range as the distance before absorption or scattering."
+    }
+   ],
+   "fill": [
+    {
+     "q": "In fact, there is no way to predict the range of a specific ______.",
+     "a": [
+      "photon"
+     ],
+     "sent": "In fact, there is no way to predict the range of a specific ______.",
+     "why": "Individual photon ranges cannot be predicted."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Define photon range and state what cannot be predicted.",
+     "model": "It is the distance an individual photon travels before being absorbed or scattered; photons of the same energy still have different ranges, and the range of a specific photon cannot be predicted."
     }
    ]
   },
   "7": {
    "mcq": [
     {
-     "q": "For which mechanism does mu vary as Z cubed?",
+     "q": "The relationship between the number of photons reaching a point and the thickness is:",
      "opts": [
-      "Photoelectric effect",
-      "Simple scatter",
-      "Compton scattering",
-      "Pair production"
+      "Exponential",
+      "Linear",
+      "Constant",
+      "Quadratic"
      ],
      "a": 0,
-     "why": "The table gives Photoelectric effect ∝ Z3."
+     "why": "The slide states the relationship is exponential."
     }
    ],
    "fill": [
     {
-     "q": "Compton scattering 0.5-5.0MeV — Slowly falls as E increases — ______",
+     "q": "The relationship between the number of photons reaching a specific point and the thickness of the material to that point is ______.",
      "a": [
-      "Independent"
+      "exponential"
      ],
-     "sent": "Compton scattering 0.5-5.0MeV Slowly falls as E increases Independent",
-     "why": "The last column of the Compton row on the slide."
+     "sent": "The relationship between the number of photons reaching a specific point and the thickness of the material to that point is ______.",
+     "why": "Photon numbers fall exponentially with thickness."
     }
    ],
    "essay": [
     {
-     "q": "Give the photon energy range for each of the four attenuation mechanisms, from the table.",
-     "model": "Simple scatter 1-20keV; Photoelectric effect < 100keV; Compton scattering 0.5-5.0MeV; Pair production > 1.022MeV"
+     "q": "Describe the exponential relationship shown on the slide.",
+     "model": "As thickness increases the number of photons penetrating falls exponentially, as illustrated by the graph of 1000 photons with an attenuation coefficient of 0.1 per cm."
     }
    ]
   },
   "8": {
    "mcq": [
     {
-     "q": "In the formula I = I0 e^(−μx), μ is:",
+     "q": "The average photon range equals:",
      "opts": [
-      "the linear attenuation coefficient for the photon energy",
-      "the tissue thickness",
-      "the initial intensity of the photons",
-      "the transmitted intensity"
+      "The reciprocal of the attenuation coefficient",
+      "The attenuation coefficient",
+      "Twice the HVL",
+      "The thickness of the object"
      ],
      "a": 0,
-     "why": "μ is the linear attenuation coefficient for the photon energy."
+     "why": "The slide states average range = 1/attenuation coefficient."
     }
    ],
    "fill": [
     {
-     "q": "The SI unit of attenuation coefficients is ______.",
+     "q": "Very few photons travel a distance exactly equal to the ______ range.",
      "a": [
-      "m-1",
-      "m⁻¹"
+      "average"
      ],
-     "sent": "The SI unit of attenuation coefficients is m-1.",
-     "why": "The unit given on the slide."
+     "sent": "Very few photons travel a distance exactly equal to the ______ range.",
+     "why": "Few photons travel exactly the average range."
     }
    ],
    "essay": [
     {
-     "q": "Write the formula on the slide and define each term.",
-     "model": "I = I0 e−μx; I0 is the initial intensity of the photons, x is the tissue thickness (distance travelled), and μ is the linear attenuation coefficient for the photon energy."
-    }
-   ]
-  }
- },
- "7": {
-  "2": {
-   "mcq": [
-    {
-     "q": "How long did the first generation method take to scan a slice?",
-     "opts": [
-      "5 minutes per slice",
-      "5-90 seconds per slice",
-      "0.3 seconds per slice",
-      "50-250 milliseconds"
-     ],
-     "a": 0,
-     "why": "This method took 5 minutes per slice to scan"
-    }
-   ],
-   "fill": [
-    {
-     "q": "First generation — Translate-Rotate — 1.The x-ray beam is picked-up by a single ______.",
-     "a": [
-      "detector"
-     ],
-     "sent": "1.The x-ray beam is picked-up by a single detector.",
-     "why": "Step 1 of the first generation on the slide."
-    }
-   ],
-   "essay": [
-    {
-     "q": "List the five steps of the first generation scanner and its scan time.",
-     "model": "1.The x-ray beam is picked-up by a single detector. 2.The x-ray source and detector then move together (translate) 3.The two then rotate together to image a different angle 4.This is repeated until a single slice is scanned 5.The two then move down the patient to start imaging a different slice; 5 minutes per slice"
-    }
-   ]
-  },
-  "3": {
-   "mcq": [
-    {
-     "q": "How many detectors does the second generation use in a row?",
-     "opts": [
-      "up to 30 detectors",
-      "a single detector",
-      "a complete fixed ring",
-      "two detectors"
-     ],
-     "a": 0,
-     "why": "1.The x-ray beam is picked-up by a row of up to 30 detectors."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Second generation — This method took 5-90 seconds per ______",
-     "a": [
-      "slice"
-     ],
-     "sent": "This method took 5-90 seconds per slice",
-     "why": "The scan time line for the second generation."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What is the difference between the first and second generation on these two slides?",
-     "model": "First generation: a single detector and 5 minutes per slice; Second generation: a row of up to 30 detectors and 5-90 seconds per slice"
-    }
-   ]
-  },
-  "4": {
-   "mcq": [
-    {
-     "q": "How long does the third generation take to image a single slice?",
-     "opts": [
-      "about 0.3 seconds",
-      "5 minutes",
-      "5-90 seconds",
-      "50-250 milliseconds"
-     ],
-     "a": 0,
-     "why": "This is the most commonly used method today and takes about 0.3 seconds to image a single slice"
-    }
-   ],
-   "fill": [
-    {
-     "q": "Alternatively, the detector array is continually moved down the patient as it rotates (______ scanning)",
-     "a": [
-      "spiral"
-     ],
-     "sent": "Alternatively, the detector array is continually moved down the patient as it rotates (spiral scanning)",
-     "why": "The alternative scanning mode on the slide."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Describe the third generation and the two scanning modes it names.",
-     "model": "Rotate-Rotate: 1. The x-ray beam hits a row of detectors wide enough to image the whole slice 2. The two then rotate together to image a different angle 3. This is repeated until a single slice is scanned then the array is moved to a different slice (axial scanning). Alternatively, the detector array is continually moved down the patient as it rotates (spiral scanning)"
-    }
-   ]
-  },
-  "5": {
-   "mcq": [
-    {
-     "q": "In the fourth generation, the detectors are:",
-     "opts": [
-      "a fixed complete ring",
-      "a single detector",
-      "a row of up to 30 detectors",
-      "underneath the patient only"
-     ],
-     "a": 0,
-     "why": "1.There is a fixed complete ring of detectors"
-    }
-   ],
-   "fill": [
-    {
-     "q": "Fourth generation — Rotate-fixed — This is not commonly used ______.",
-     "a": [
-      "today"
-     ],
-     "sent": "This is not commonly used today.",
-     "why": "The note about the fourth generation on the slide."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Describe the fourth generation and whether it is used today.",
-     "model": "Rotate-fixed: 1.There is a fixed complete ring of detectors 2.The x-ray source rotates around to capture a slice 3.Both then move down the patient to begin imaging a different slice; This is not commonly used today."
-    }
-   ]
-  },
-  "6": {
-   "mcq": [
-    {
-     "q": "What is the scanning speed of the fifth generation?",
-     "opts": [
-      "50-250 milliseconds",
-      "0.3 seconds",
-      "5-90 seconds",
-      "5 minutes"
-     ],
-     "a": 0,
-     "why": "Fast scanning of 50-250 milliseconds."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Mainly used for certain ______ imaging.",
-     "a": [
-      "cardiac"
-     ],
-     "sent": "Mainly used for certain cardiac imaging.",
-     "why": "The last bullet on the slide."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Describe the fifth generation scanner and what it is mainly used for.",
-     "model": "An electron beam is deflected by an electromagnetic field onto a fixed array of tungsten anode target underneath the patient.; The electromagnetic field sweeps the electron beam across the target creating hundreds of x-ray beams firing through the patient to the detector above the patient.; Fast scanning of 50-250 milliseconds.; Mainly used for certain cardiac imaging."
+     "q": "Define average range and give its relation to the attenuation coefficient.",
+     "model": "The average distance travelled by the photons before interacting; it is inversely related to the attenuation rate and equals the reciprocal of the attenuation coefficient, 1/µ."
     }
    ]
   }
@@ -1482,400 +1502,380 @@ window.SLIDE_QUESTIONS = {
    ]
   }
  },
- "2": {
-  "1": {
-   "mcq": [
-    {
-     "q": "The total energy acquired by an electron in the accelerating field equals:",
-     "opts": [
-      "kVp times the unit of charge",
-      "mA times time",
-      "kVp divided by mA",
-      "The focal spot size"
-     ],
-     "a": 0,
-     "why": "The slide states the energy equals the product of kVp and the unit of charge, in keV."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Typically, this focal spot has dimensions of about ______ mm.",
-     "a": [
-      "1"
-     ],
-     "sent": "Typically, this focal spot has dimensions of about ______ mm.",
-     "why": "The focal spot is about 1 mm across."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Describe how X-rays are produced in the tube, with the quantities involved.",
-     "model": "A heated filament releases electrons by thermionic emission, an electric field accelerates them to the anode, the energy gained is kVp times the unit of charge in keV, charge per unit time is mA, voltage times current is power, the focal spot is about 1 mm, most energy becomes heat and less than 1 percent becomes X-rays by Bremsstrahlung and characteristic production."
-    }
-   ]
-  },
+ "5": {
   "2": {
    "mcq": [
     {
-     "q": "The tube window is usually made from:",
+     "q": "The dark and light areas on a radiograph image represent:",
      "opts": [
-      "Beryllium",
-      "Lead",
-      "Copper",
-      "Tungsten"
+      "the intensity of X-Rays that reach the detector plate",
+      "the temperature of the tissue",
+      "the thickness of the detector",
+      "the tube voltage only"
      ],
      "a": 0,
-     "why": "The slide states the tube window is usually made from beryllium, not glass."
+     "why": "The dark and light areas on a radiograph image represent the intensity of X-Rays that reach the detector plate."
     }
    ],
    "fill": [
     {
-     "q": "The filament (also acts as cathode) boils off electrons by ______ emission.",
+     "q": "Because different tissues attenuate X-rays by different amounts, this is what produces image ______, which enables us to distinguish structures inside the body.",
      "a": [
-      "thermionic"
+      "contrast"
      ],
-     "sent": "The filament (also acts as cathode) boils off electrons by ______ emission.",
-     "why": "Thermionic emission releases the electrons."
+     "sent": "Because different tissues attenuate X-rays by different amounts, this is what produces image contrast, which enables us to distinguish structures inside the body.",
+     "why": "The last sentence on the slide."
     }
    ],
    "essay": [
     {
-     "q": "Name the two principal elements of the X-ray tube and the additional components.",
-     "model": "Filament as cathode and target as anode; plus expansion bellows, tube envelope, tube housing, cooling dielectric oil, rotor, induction stator and a beryllium tube window."
+     "q": "Why is X-ray absorption important, according to the slide?",
+     "model": "X-ray absorption (or attenuation) allows us to use X-Rays to produce images. The dark and light areas on a radiograph image represent the intensity of X-Rays that reach the detector plate. They indicate the level of attenuation caused by the tissues between the source and detector. Because different tissues attenuate X-rays by different amounts, this is what produces image contrast, which enables us to distinguish structures inside the body."
     }
    ]
   },
   "3": {
    "mcq": [
     {
-     "q": "Characteristic radiation energy depends on:",
+     "q": "Simple (Rayleigh) scattering affects photons in the range of:",
      "opts": [
-      "The anode material",
-      "The tube voltage only",
-      "The filament current",
-      "The exposure time"
+      "one to 20 keV",
+      "30 keV to 5 MeV",
+      "less than 100 keV",
+      "over 1.022 MeV"
      ],
      "a": 0,
-     "why": "The slide states the energy depends on the anode material, not the tube voltage."
+     "why": "Simple scattering affects low-energy photons in the range of one to 20 kiloelectronvolts (keV)."
     }
    ],
    "fill": [
     {
-     "q": "For tungsten: Ek – El (aka Kα) = ______ keV",
+     "q": "The four types consist of two scattering and two ______ X-ray absorptions.",
      "a": [
-      "59.3"
+      "absorbing"
      ],
-     "sent": "For tungsten: Ek – El (aka Kα) = ______ keV",
-     "why": "Tungsten K alpha is 59.3 keV."
+     "sent": "The four types consist of two scattering and two absorbing X-ray absorptions.",
+     "why": "The second sentence on the slide."
     }
    ],
    "essay": [
     {
-     "q": "Describe the steps of characteristic radiation production and the tungsten values.",
-     "model": "An incoming electron knocks out a K or L shell electron, a higher shell electron drops into the vacancy, and the energy difference is emitted as an X-ray photon; for tungsten K alpha is 59.3 keV and K beta 67.6 keV."
+     "q": "Describe simple (Rayleigh) scattering as the slide presents it.",
+     "model": "Simple scattering affects low-energy photons in the range of one to 20 keV. These photons do not have sufficient energy to displace an electron when colliding with atoms. The oscillating electric field of an X-ray photon interacts with an atom in the tissue, which induces a force between them. This force alters the trajectory of the photon and causes scattering. it is deflected from its path and scattered with no change in momentum; minor contribution to the attenuation coefficient"
     }
    ]
   },
   "4": {
    "mcq": [
     {
-     "q": "What percentage of X-rays is emitted via Bremsstrahlung?",
+     "q": "Compton scattering occurs with photons of energy between:",
      "opts": [
-      "80%",
-      "20%",
-      "50%",
-      "99%"
+      "30 keV and five MeV",
+      "1 and 20 keV",
+      "less than 100 keV",
+      "over 1.022 MeV"
      ],
      "a": 0,
-     "why": "The slide states 80 percent of X-rays are emitted via Bremsstrahlung."
+     "why": "Compton scattering occurs when an X-ray photon with energy between 30 keV and five MeV (megaelectronvolts) collides with an electron of a tissue atom."
     }
    ],
    "fill": [
     {
-     "q": "______% of x-rays are emitted via Bremsstrahlung.",
-     "a": [
-      "80"
-     ],
-     "sent": "______% of x-rays are emitted via Bremsstrahlung.",
-     "why": "Eighty percent come from Bremsstrahlung."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Explain the Bremsstrahlung process.",
-     "model": "An electron approaches the nucleus, is diverted by its electric field, and the energy lost is emitted as a photon; this gives a spectrum of energies and accounts for 80 percent of X-rays, with the electron usually losing energy in several steps."
-    }
-   ]
-  },
-  "5": {
-   "mcq": [
-    {
-     "q": "The large filament is used when:",
-     "opts": [
-      "Short high intensity exposures are needed",
-      "Fine resolution is needed",
-      "Movement is a problem",
-      "Low dose is needed"
-     ],
-     "a": 0,
-     "why": "The slide states the big filament is used for short high intensity presentations."
-    }
-   ],
-   "fill": [
-    {
-     "q": "There are usually two types of anode: fixed and ______.",
-     "a": [
-      "rotating"
-     ],
-     "sent": "There are usually two types of anode: fixed and ______.",
-     "why": "Rotating anodes spread the heat over a larger area."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Compare the two filaments and the two anode types.",
-     "model": "The large filament suits short high-intensity exposures and the small one fine resolution or longer exposures; a fixed anode is tungsten in copper with low heat capacity, while a rotating anode spreads heat over a wider area and allows higher intensity."
-    }
-   ]
-  },
-  "6": {
-   "mcq": [
-    {
-     "q": "X-rays travel:",
-     "opts": [
-      "Straight at the speed of light",
-      "In curves around objects",
-      "Only in a vacuum",
-      "At the speed of sound"
-     ],
-     "a": 0,
-     "why": "The slide states X-rays travel straight at light speed."
-    }
-   ],
-   "fill": [
-    {
-     "q": "X-rays are electrically ______; they have no interference or variation.",
-     "a": [
-      "neutral"
-     ],
-     "sent": "X-rays are electrically ______; they have no interference or variation.",
-     "why": "X-rays carry no charge."
-    }
-   ],
-   "essay": [
-    {
-     "q": "List the properties of X-rays given on the slide.",
-     "model": "Electrically neutral, travel straight at light speed, cause biological and chemical effects through ionisation, occupy many wavelengths, cannot be detected by the human body, produce images on film and fluorescence in crystals, and emit secondary and scattered radiation."
-    }
-   ]
-  }
- },
- "3": {
-  "2": {
-   "mcq": [
-    {
-     "q": "In X-ray detection, the high energy of the quantum is converted into:",
-     "opts": [
-      "Lower energy forms such as optical photons or electron-hole pairs",
-      "Higher energy gamma rays",
-      "Heat only",
-      "Magnetic fields"
-     ],
-     "a": 0,
-     "why": "The slide describes down-conversion into optical photons or electron-hole pairs."
-    }
-   ],
-   "fill": [
-    {
-     "q": "In this down-conversion, many secondary quanta are generated, typically ______ per primary quanta.",
-     "a": [
-      "thousands"
-     ],
-     "sent": "In this down-conversion, many secondary quanta are generated, typically ______ per primary quanta.",
-     "why": "Thousands of secondary quanta per primary quantum."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Describe the chain of X-ray detection from the quantum to the digital number.",
-     "model": "The quantum energy is down-converted in phosphors, scintillating ceramics or pressurised xenon into optical photons or electron-hole pairs, the detector produces a current or voltage, amplifiers condition it, and an analogue-to-digital converter produces a digital number."
-    }
-   ]
-  },
-  "3": {
-   "mcq": [
-    {
-     "q": "Penetration is the inverse of:",
-     "opts": [
-      "Attenuation",
-      "Scatter",
-      "Detector gain",
-      "Filtration"
-     ],
-     "a": 0,
-     "why": "The slide states penetration is the inverse of attenuation."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The amount of penetration depends on the energy of the individual photons and the atomic number, density, and ______ of the object.",
-     "a": [
-      "thickness"
-     ],
-     "sent": "The amount of penetration depends on the energy of the individual photons and the atomic number, density, and ______ of the object.",
-     "why": "Thickness is the third property of the object."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Why are X- and gamma rays useful in medical imaging and what determines penetration?",
-     "model": "Because of their penetrating ability, with penetration the fraction passing through the object and the inverse of attenuation; it depends on photon energy and on the atomic number, density and thickness of the object."
-    }
-   ]
-  },
-  "4": {
-   "mcq": [
-    {
-     "q": "In the diagram, the part of the beam removed from the primary beam is the:",
-     "opts": [
-      "Attenuated part",
-      "Penetrated part",
-      "Transmitted part",
-      "Detected part"
-     ],
-     "a": 0,
-     "why": "The diagram labels attenuation as the part removed from the beam."
-    }
-   ],
-   "fill": [],
-   "essay": [
-    {
-     "q": "Using the diagram, explain what determines how much of the beam penetrates an object.",
-     "model": "Part of the beam is attenuated and part penetrates, and the proportion depends on the thickness, density and atomic number of the object for the given photon energy."
-    }
-   ]
-  },
-  "5": {
-   "mcq": [
-    {
-     "q": "Increasing photon energy generally:",
-     "opts": [
-      "Decreases attenuation and increases penetration",
-      "Increases attenuation and decreases penetration",
-      "Has no effect on attenuation",
-      "Only affects scatter"
-     ],
-     "a": 0,
-     "why": "The slide states increasing energy decreases the probability of interactions and increases penetration."
-    }
-   ],
-   "fill": [
-    {
-     "q": "As a rule, high-energy photons are more ______ than low-energy photons.",
-     "a": [
-      "penetrating"
-     ],
-     "sent": "As a rule, high-energy photons are more ______ than low-energy photons.",
-     "why": "Higher energy means more penetration."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Summarise the three notes on photon interactions.",
-     "model": "Interaction probability, especially photoelectric, depends on energy; higher energy lowers attenuation and raises penetration; high-energy photons are more penetrating than low-energy ones."
-    }
-   ]
-  },
-  "6": {
-   "mcq": [
-    {
-     "q": "Photon range is the distance travelled before the photon is:",
-     "opts": [
-      "Absorbed or scattered",
-      "Detected",
-      "Reflected",
-      "Accelerated"
-     ],
-     "a": 0,
-     "why": "The slide defines range as the distance before absorption or scattering."
-    }
-   ],
-   "fill": [
-    {
-     "q": "In fact, there is no way to predict the range of a specific ______.",
+     "q": "This mechanism produces both a free electron and a scattered, lower-energy X-ray ______.",
      "a": [
       "photon"
      ],
-     "sent": "In fact, there is no way to predict the range of a specific ______.",
-     "why": "Individual photon ranges cannot be predicted."
+     "sent": "This mechanism produces both a free electron and a scattered, lower-energy X-ray photon.",
+     "why": "The last sentence on the slide."
     }
    ],
    "essay": [
     {
-     "q": "Define photon range and state what cannot be predicted.",
-     "model": "It is the distance an individual photon travels before being absorbed or scattered; photons of the same energy still have different ranges, and the range of a specific photon cannot be predicted."
+     "q": "What does Compton scattering produce, and over what energy range?",
+     "model": "30 keV and five MeV; produces both a free electron and a scattered, lower-energy X-ray photon"
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "The photoelectric effect affects photons with energies:",
+     "opts": [
+      "less than 100 keV",
+      "between 1 and 20 keV",
+      "over 1.022 MeV",
+      "between 30 keV and 5 MeV"
+     ],
+     "a": 0,
+     "why": "The photoelectric effect affects photons with energies less than 100 keV."
+    }
+   ],
+   "fill": [
+    {
+     "q": "This creates an ionized atom in a higher energy state, which returns to its ground state by emitting X-ray(s) with a wavelength characteristic of the atom ______.",
+     "a": [
+      "type"
+     ],
+     "sent": "This creates an ionized atom in a higher energy state, which returns to its ground state by emitting X-ray(s) with a wavelength characteristic of the atom type.",
+     "why": "The sentence about the ionized atom on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the photoelectric effect absorption as the slide explains it.",
+     "model": "The photoelectric effect allows an atom to absorb an incident photon to eject an electron and emit a new X-ray photon. The photoelectric effect affects photons with energies less than 100 keV. energy is transferred to an electron that is ejected from the atom. This creates an ionized atom in a higher energy state, which returns to its ground state by emitting X-ray(s) with a wavelength characteristic of the atom type."
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "Pair production produces two photons of:",
+     "opts": [
+      "511 keV",
+      "59.3 keV",
+      "1.022 MeV each",
+      "100 keV"
+     ],
+     "a": 0,
+     "why": "emit two 511keV photons"
+    }
+   ],
+   "fill": [
+    {
+     "q": "This mechanism affects very high-energy photons over ______.",
+     "a": [
+      "1.022MeV",
+      "1.022 MeV"
+     ],
+     "sent": "This mechanism affects very high-energy photons over 1.022MeV.",
+     "why": "The energy threshold on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Explain pair production and why it is the dominant mechanism at high energies.",
+     "model": "Pair production absorbs a high-energy photon to produce an electron-positron pair and subsequently emit two 511keV photons; affects very high-energy photons over 1.022MeV; The effect of pair production absorption grows as the photon energy increases, meaning it is the dominant mechanism at high energies."
     }
    ]
   },
   "7": {
    "mcq": [
     {
-     "q": "The relationship between the number of photons reaching a point and the thickness is:",
+     "q": "For which mechanism does mu vary as Z cubed?",
      "opts": [
-      "Exponential",
-      "Linear",
-      "Constant",
-      "Quadratic"
+      "Photoelectric effect",
+      "Simple scatter",
+      "Compton scattering",
+      "Pair production"
      ],
      "a": 0,
-     "why": "The slide states the relationship is exponential."
+     "why": "The table gives Photoelectric effect ∝ Z3."
     }
    ],
    "fill": [
     {
-     "q": "The relationship between the number of photons reaching a specific point and the thickness of the material to that point is ______.",
+     "q": "Compton scattering 0.5-5.0MeV — Slowly falls as E increases — ______",
      "a": [
-      "exponential"
+      "Independent"
      ],
-     "sent": "The relationship between the number of photons reaching a specific point and the thickness of the material to that point is ______.",
-     "why": "Photon numbers fall exponentially with thickness."
+     "sent": "Compton scattering 0.5-5.0MeV Slowly falls as E increases Independent",
+     "why": "The last column of the Compton row on the slide."
     }
    ],
    "essay": [
     {
-     "q": "Describe the exponential relationship shown on the slide.",
-     "model": "As thickness increases the number of photons penetrating falls exponentially, as illustrated by the graph of 1000 photons with an attenuation coefficient of 0.1 per cm."
+     "q": "Give the photon energy range for each of the four attenuation mechanisms, from the table.",
+     "model": "Simple scatter 1-20keV; Photoelectric effect < 100keV; Compton scattering 0.5-5.0MeV; Pair production > 1.022MeV"
     }
    ]
   },
   "8": {
    "mcq": [
     {
-     "q": "The average photon range equals:",
+     "q": "In the formula I = I0 e^(−μx), μ is:",
      "opts": [
-      "The reciprocal of the attenuation coefficient",
-      "The attenuation coefficient",
-      "Twice the HVL",
-      "The thickness of the object"
+      "the linear attenuation coefficient for the photon energy",
+      "the tissue thickness",
+      "the initial intensity of the photons",
+      "the transmitted intensity"
      ],
      "a": 0,
-     "why": "The slide states average range = 1/attenuation coefficient."
+     "why": "μ is the linear attenuation coefficient for the photon energy."
     }
    ],
    "fill": [
     {
-     "q": "Very few photons travel a distance exactly equal to the ______ range.",
+     "q": "The SI unit of attenuation coefficients is ______.",
      "a": [
-      "average"
+      "m-1",
+      "m⁻¹"
      ],
-     "sent": "Very few photons travel a distance exactly equal to the ______ range.",
-     "why": "Few photons travel exactly the average range."
+     "sent": "The SI unit of attenuation coefficients is m-1.",
+     "why": "The unit given on the slide."
     }
    ],
    "essay": [
     {
-     "q": "Define average range and give its relation to the attenuation coefficient.",
-     "model": "The average distance travelled by the photons before interacting; it is inversely related to the attenuation rate and equals the reciprocal of the attenuation coefficient, 1/µ."
+     "q": "Write the formula on the slide and define each term.",
+     "model": "I = I0 e−μx; I0 is the initial intensity of the photons, x is the tissue thickness (distance travelled), and μ is the linear attenuation coefficient for the photon energy."
+    }
+   ]
+  }
+ },
+ "6": {
+  "2": {
+   "mcq": [
+    {
+     "q": "How long did the first generation method take to scan a slice?",
+     "opts": [
+      "5 minutes per slice",
+      "5-90 seconds per slice",
+      "0.3 seconds per slice",
+      "50-250 milliseconds"
+     ],
+     "a": 0,
+     "why": "This method took 5 minutes per slice to scan"
+    }
+   ],
+   "fill": [
+    {
+     "q": "First generation — Translate-Rotate — 1.The x-ray beam is picked-up by a single ______.",
+     "a": [
+      "detector"
+     ],
+     "sent": "1.The x-ray beam is picked-up by a single detector.",
+     "why": "Step 1 of the first generation on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the five steps of the first generation scanner and its scan time.",
+     "model": "1.The x-ray beam is picked-up by a single detector. 2.The x-ray source and detector then move together (translate) 3.The two then rotate together to image a different angle 4.This is repeated until a single slice is scanned 5.The two then move down the patient to start imaging a different slice; 5 minutes per slice"
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "How many detectors does the second generation use in a row?",
+     "opts": [
+      "up to 30 detectors",
+      "a single detector",
+      "a complete fixed ring",
+      "two detectors"
+     ],
+     "a": 0,
+     "why": "1.The x-ray beam is picked-up by a row of up to 30 detectors."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Second generation — This method took 5-90 seconds per ______",
+     "a": [
+      "slice"
+     ],
+     "sent": "This method took 5-90 seconds per slice",
+     "why": "The scan time line for the second generation."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is the difference between the first and second generation on these two slides?",
+     "model": "First generation: a single detector and 5 minutes per slice; Second generation: a row of up to 30 detectors and 5-90 seconds per slice"
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "How long does the third generation take to image a single slice?",
+     "opts": [
+      "about 0.3 seconds",
+      "5 minutes",
+      "5-90 seconds",
+      "50-250 milliseconds"
+     ],
+     "a": 0,
+     "why": "This is the most commonly used method today and takes about 0.3 seconds to image a single slice"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Alternatively, the detector array is continually moved down the patient as it rotates (______ scanning)",
+     "a": [
+      "spiral"
+     ],
+     "sent": "Alternatively, the detector array is continually moved down the patient as it rotates (spiral scanning)",
+     "why": "The alternative scanning mode on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the third generation and the two scanning modes it names.",
+     "model": "Rotate-Rotate: 1. The x-ray beam hits a row of detectors wide enough to image the whole slice 2. The two then rotate together to image a different angle 3. This is repeated until a single slice is scanned then the array is moved to a different slice (axial scanning). Alternatively, the detector array is continually moved down the patient as it rotates (spiral scanning)"
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "In the fourth generation, the detectors are:",
+     "opts": [
+      "a fixed complete ring",
+      "a single detector",
+      "a row of up to 30 detectors",
+      "underneath the patient only"
+     ],
+     "a": 0,
+     "why": "1.There is a fixed complete ring of detectors"
+    }
+   ],
+   "fill": [
+    {
+     "q": "Fourth generation — Rotate-fixed — This is not commonly used ______.",
+     "a": [
+      "today"
+     ],
+     "sent": "This is not commonly used today.",
+     "why": "The note about the fourth generation on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the fourth generation and whether it is used today.",
+     "model": "Rotate-fixed: 1.There is a fixed complete ring of detectors 2.The x-ray source rotates around to capture a slice 3.Both then move down the patient to begin imaging a different slice; This is not commonly used today."
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "What is the scanning speed of the fifth generation?",
+     "opts": [
+      "50-250 milliseconds",
+      "0.3 seconds",
+      "5-90 seconds",
+      "5 minutes"
+     ],
+     "a": 0,
+     "why": "Fast scanning of 50-250 milliseconds."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Mainly used for certain ______ imaging.",
+     "a": [
+      "cardiac"
+     ],
+     "sent": "Mainly used for certain cardiac imaging.",
+     "why": "The last bullet on the slide."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the fifth generation scanner and what it is mainly used for.",
+     "model": "An electron beam is deflected by an electromagnetic field onto a fixed array of tungsten anode target underneath the patient.; The electromagnetic field sweeps the electron beam across the target creating hundreds of x-ray beams firing through the patient to the detector above the patient.; Fast scanning of 50-250 milliseconds.; Mainly used for certain cardiac imaging."
     }
    ]
   }
