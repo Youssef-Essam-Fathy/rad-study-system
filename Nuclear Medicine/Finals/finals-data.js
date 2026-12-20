@@ -1885,7 +1885,7 @@ const FINALS ={
     "Interpret findings and know the limitations."
    ],
    "n": 6,
-   "status": "soon",
+   "status": "ready",
    "slides": [
     {
      "n": 1,
@@ -2216,7 +2216,7 @@ const FINALS ={
     "Calculate relative renal function and know the pitfalls."
    ],
    "n": 7,
-   "status": "soon",
+   "status": "ready",
    "slides": [
     {
      "n": 1,
@@ -2463,7 +2463,7 @@ const FINALS ={
     "Run and interpret the diuretic scan."
    ],
    "n": 8,
-   "status": "soon",
+   "status": "ready",
    "slides": [
     {
      "n": 1,
@@ -2914,7 +2914,7 @@ const FINALS ={
     "Recognise artifacts and apply quality control."
    ],
    "n": 9,
-   "status": "soon",
+   "status": "ready",
    "slides": [
     {
      "n": 1,

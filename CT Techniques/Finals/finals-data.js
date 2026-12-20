@@ -2147,7 +2147,7 @@ const FINALS ={
     "Explain the trauma technique and CT myelography."
    ],
    "n": 6,
-   "status": "soon",
+   "status": "ready",
    "slides": [
     {
      "n": 1,
@@ -2459,7 +2459,7 @@ const FINALS ={
   },
   {
    "n": 7,
-   "status": "soon",
+   "status": "ready",
    "titleAr": "تصوير الكبد بالـ CT",
    "titleEn": "CT of the liver",
    "source": "CT-of-the-liver grade 3.pdf — Dr. Rabab Yasin",
@@ -2737,7 +2737,7 @@ const FINALS ={
     "Do the reconstructions and filming and read the windows."
    ],
    "n": 8,
-   "status": "soon",
+   "status": "ready",
    "slides": [
     {
      "n": 1,
@@ -3212,7 +3212,7 @@ const FINALS ={
     "Set the sella and petrous tables."
    ],
    "n": 9,
-   "status": "soon",
+   "status": "ready",
    "slides": [
     {
      "n": 1,
@@ -3579,7 +3579,7 @@ const FINALS ={
     "Understand artifacts and visualisation."
    ],
    "n": 10,
-   "status": "soon",
+   "status": "ready",
    "slides": [
     {
      "n": 1,
