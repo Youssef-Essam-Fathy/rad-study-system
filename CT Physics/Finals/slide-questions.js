@@ -1481,5 +1481,403 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   }
+ },
+ "2": {
+  "1": {
+   "mcq": [
+    {
+     "q": "The total energy acquired by an electron in the accelerating field equals:",
+     "opts": [
+      "kVp times the unit of charge",
+      "mA times time",
+      "kVp divided by mA",
+      "The focal spot size"
+     ],
+     "a": 0,
+     "why": "The slide states the energy equals the product of kVp and the unit of charge, in keV."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Typically, this focal spot has dimensions of about ______ mm.",
+     "a": [
+      "1"
+     ],
+     "sent": "Typically, this focal spot has dimensions of about ______ mm.",
+     "why": "The focal spot is about 1 mm across."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe how X-rays are produced in the tube, with the quantities involved.",
+     "model": "A heated filament releases electrons by thermionic emission, an electric field accelerates them to the anode, the energy gained is kVp times the unit of charge in keV, charge per unit time is mA, voltage times current is power, the focal spot is about 1 mm, most energy becomes heat and less than 1 percent becomes X-rays by Bremsstrahlung and characteristic production."
+    }
+   ]
+  },
+  "2": {
+   "mcq": [
+    {
+     "q": "The tube window is usually made from:",
+     "opts": [
+      "Beryllium",
+      "Lead",
+      "Copper",
+      "Tungsten"
+     ],
+     "a": 0,
+     "why": "The slide states the tube window is usually made from beryllium, not glass."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The filament (also acts as cathode) boils off electrons by ______ emission.",
+     "a": [
+      "thermionic"
+     ],
+     "sent": "The filament (also acts as cathode) boils off electrons by ______ emission.",
+     "why": "Thermionic emission releases the electrons."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the two principal elements of the X-ray tube and the additional components.",
+     "model": "Filament as cathode and target as anode; plus expansion bellows, tube envelope, tube housing, cooling dielectric oil, rotor, induction stator and a beryllium tube window."
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "Characteristic radiation energy depends on:",
+     "opts": [
+      "The anode material",
+      "The tube voltage only",
+      "The filament current",
+      "The exposure time"
+     ],
+     "a": 0,
+     "why": "The slide states the energy depends on the anode material, not the tube voltage."
+    }
+   ],
+   "fill": [
+    {
+     "q": "For tungsten: Ek – El (aka Kα) = ______ keV",
+     "a": [
+      "59.3"
+     ],
+     "sent": "For tungsten: Ek – El (aka Kα) = ______ keV",
+     "why": "Tungsten K alpha is 59.3 keV."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the steps of characteristic radiation production and the tungsten values.",
+     "model": "An incoming electron knocks out a K or L shell electron, a higher shell electron drops into the vacancy, and the energy difference is emitted as an X-ray photon; for tungsten K alpha is 59.3 keV and K beta 67.6 keV."
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "What percentage of X-rays is emitted via Bremsstrahlung?",
+     "opts": [
+      "80%",
+      "20%",
+      "50%",
+      "99%"
+     ],
+     "a": 0,
+     "why": "The slide states 80 percent of X-rays are emitted via Bremsstrahlung."
+    }
+   ],
+   "fill": [
+    {
+     "q": "______% of x-rays are emitted via Bremsstrahlung.",
+     "a": [
+      "80"
+     ],
+     "sent": "______% of x-rays are emitted via Bremsstrahlung.",
+     "why": "Eighty percent come from Bremsstrahlung."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Explain the Bremsstrahlung process.",
+     "model": "An electron approaches the nucleus, is diverted by its electric field, and the energy lost is emitted as a photon; this gives a spectrum of energies and accounts for 80 percent of X-rays, with the electron usually losing energy in several steps."
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "The large filament is used when:",
+     "opts": [
+      "Short high intensity exposures are needed",
+      "Fine resolution is needed",
+      "Movement is a problem",
+      "Low dose is needed"
+     ],
+     "a": 0,
+     "why": "The slide states the big filament is used for short high intensity presentations."
+    }
+   ],
+   "fill": [
+    {
+     "q": "There are usually two types of anode: fixed and ______.",
+     "a": [
+      "rotating"
+     ],
+     "sent": "There are usually two types of anode: fixed and ______.",
+     "why": "Rotating anodes spread the heat over a larger area."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Compare the two filaments and the two anode types.",
+     "model": "The large filament suits short high-intensity exposures and the small one fine resolution or longer exposures; a fixed anode is tungsten in copper with low heat capacity, while a rotating anode spreads heat over a wider area and allows higher intensity."
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "X-rays travel:",
+     "opts": [
+      "Straight at the speed of light",
+      "In curves around objects",
+      "Only in a vacuum",
+      "At the speed of sound"
+     ],
+     "a": 0,
+     "why": "The slide states X-rays travel straight at light speed."
+    }
+   ],
+   "fill": [
+    {
+     "q": "X-rays are electrically ______; they have no interference or variation.",
+     "a": [
+      "neutral"
+     ],
+     "sent": "X-rays are electrically ______; they have no interference or variation.",
+     "why": "X-rays carry no charge."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the properties of X-rays given on the slide.",
+     "model": "Electrically neutral, travel straight at light speed, cause biological and chemical effects through ionisation, occupy many wavelengths, cannot be detected by the human body, produce images on film and fluorescence in crystals, and emit secondary and scattered radiation."
+    }
+   ]
+  }
+ },
+ "3": {
+  "2": {
+   "mcq": [
+    {
+     "q": "In X-ray detection, the high energy of the quantum is converted into:",
+     "opts": [
+      "Lower energy forms such as optical photons or electron-hole pairs",
+      "Higher energy gamma rays",
+      "Heat only",
+      "Magnetic fields"
+     ],
+     "a": 0,
+     "why": "The slide describes down-conversion into optical photons or electron-hole pairs."
+    }
+   ],
+   "fill": [
+    {
+     "q": "In this down-conversion, many secondary quanta are generated, typically ______ per primary quanta.",
+     "a": [
+      "thousands"
+     ],
+     "sent": "In this down-conversion, many secondary quanta are generated, typically ______ per primary quanta.",
+     "why": "Thousands of secondary quanta per primary quantum."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the chain of X-ray detection from the quantum to the digital number.",
+     "model": "The quantum energy is down-converted in phosphors, scintillating ceramics or pressurised xenon into optical photons or electron-hole pairs, the detector produces a current or voltage, amplifiers condition it, and an analogue-to-digital converter produces a digital number."
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "Penetration is the inverse of:",
+     "opts": [
+      "Attenuation",
+      "Scatter",
+      "Detector gain",
+      "Filtration"
+     ],
+     "a": 0,
+     "why": "The slide states penetration is the inverse of attenuation."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The amount of penetration depends on the energy of the individual photons and the atomic number, density, and ______ of the object.",
+     "a": [
+      "thickness"
+     ],
+     "sent": "The amount of penetration depends on the energy of the individual photons and the atomic number, density, and ______ of the object.",
+     "why": "Thickness is the third property of the object."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Why are X- and gamma rays useful in medical imaging and what determines penetration?",
+     "model": "Because of their penetrating ability, with penetration the fraction passing through the object and the inverse of attenuation; it depends on photon energy and on the atomic number, density and thickness of the object."
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "In the diagram, the part of the beam removed from the primary beam is the:",
+     "opts": [
+      "Attenuated part",
+      "Penetrated part",
+      "Transmitted part",
+      "Detected part"
+     ],
+     "a": 0,
+     "why": "The diagram labels attenuation as the part removed from the beam."
+    }
+   ],
+   "fill": [],
+   "essay": [
+    {
+     "q": "Using the diagram, explain what determines how much of the beam penetrates an object.",
+     "model": "Part of the beam is attenuated and part penetrates, and the proportion depends on the thickness, density and atomic number of the object for the given photon energy."
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "Increasing photon energy generally:",
+     "opts": [
+      "Decreases attenuation and increases penetration",
+      "Increases attenuation and decreases penetration",
+      "Has no effect on attenuation",
+      "Only affects scatter"
+     ],
+     "a": 0,
+     "why": "The slide states increasing energy decreases the probability of interactions and increases penetration."
+    }
+   ],
+   "fill": [
+    {
+     "q": "As a rule, high-energy photons are more ______ than low-energy photons.",
+     "a": [
+      "penetrating"
+     ],
+     "sent": "As a rule, high-energy photons are more ______ than low-energy photons.",
+     "why": "Higher energy means more penetration."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Summarise the three notes on photon interactions.",
+     "model": "Interaction probability, especially photoelectric, depends on energy; higher energy lowers attenuation and raises penetration; high-energy photons are more penetrating than low-energy ones."
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "Photon range is the distance travelled before the photon is:",
+     "opts": [
+      "Absorbed or scattered",
+      "Detected",
+      "Reflected",
+      "Accelerated"
+     ],
+     "a": 0,
+     "why": "The slide defines range as the distance before absorption or scattering."
+    }
+   ],
+   "fill": [
+    {
+     "q": "In fact, there is no way to predict the range of a specific ______.",
+     "a": [
+      "photon"
+     ],
+     "sent": "In fact, there is no way to predict the range of a specific ______.",
+     "why": "Individual photon ranges cannot be predicted."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Define photon range and state what cannot be predicted.",
+     "model": "It is the distance an individual photon travels before being absorbed or scattered; photons of the same energy still have different ranges, and the range of a specific photon cannot be predicted."
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "The relationship between the number of photons reaching a point and the thickness is:",
+     "opts": [
+      "Exponential",
+      "Linear",
+      "Constant",
+      "Quadratic"
+     ],
+     "a": 0,
+     "why": "The slide states the relationship is exponential."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The relationship between the number of photons reaching a specific point and the thickness of the material to that point is ______.",
+     "a": [
+      "exponential"
+     ],
+     "sent": "The relationship between the number of photons reaching a specific point and the thickness of the material to that point is ______.",
+     "why": "Photon numbers fall exponentially with thickness."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the exponential relationship shown on the slide.",
+     "model": "As thickness increases the number of photons penetrating falls exponentially, as illustrated by the graph of 1000 photons with an attenuation coefficient of 0.1 per cm."
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "The average photon range equals:",
+     "opts": [
+      "The reciprocal of the attenuation coefficient",
+      "The attenuation coefficient",
+      "Twice the HVL",
+      "The thickness of the object"
+     ],
+     "a": 0,
+     "why": "The slide states average range = 1/attenuation coefficient."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Very few photons travel a distance exactly equal to the ______ range.",
+     "a": [
+      "average"
+     ],
+     "sent": "Very few photons travel a distance exactly equal to the ______ range.",
+     "why": "Few photons travel exactly the average range."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Define average range and give its relation to the attenuation coefficient.",
+     "model": "The average distance travelled by the photons before interacting; it is inversely related to the attenuation rate and equals the reciprocal of the attenuation coefficient, 1/µ."
+    }
+   ]
+  }
  }
 };

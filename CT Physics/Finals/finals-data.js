@@ -437,6 +437,434 @@ const FINALS ={
    "kickerAr": "المحاضرة ١"
   },
   {
+   "n": 2,
+   "status": "soon",
+   "titleAr": "توليد الأشعة السينية والأنبوبة",
+   "titleEn": "X-ray generation and the tube",
+   "source": "Lect_3_08.10.2025.pdf",
+   "rangeAr": "٦ سلايدات",
+   "rangeEn": "6 slides",
+   "summaryAr": "توليد الأشعة في الأنبوبة: الـkVp والـmA والـpower والـfocal spot، ومكونات الأنبوبة، والتفاعلات عند الـanode (outer shell وinner shell وnucleus)، والـcharacteristic radiation وقيم التنجستن، والـBremsstrahlung، والـcathode assembly والفتيلتين، والـanode الثابت والدوّار، وخصائص الأشعة السينية السبعة.",
+   "summaryEn": "X-ray production in the tube: kVp, mA, power and the focal spot; the tube components; the interactions at the anode, outer shell, inner shell and nucleus; characteristic radiation with the tungsten values; Bremsstrahlung; the cathode assembly and its two filaments; fixed and rotating anodes; and the seven properties of X-rays.",
+   "objectivesAr": [
+    "يفسّر إزاي الإلكترونات بتتحول لأشعة في الأنبوبة.",
+    "يعدّد مكونات الأنبوبة ووظيفة كل جزء.",
+    "يفرّق بين الـcharacteristic radiation والـBremsstrahlung.",
+    "يقارن الفتيلتين والـanode الثابت والدوّار.",
+    "يعدّد خصائص الأشعة السينية."
+   ],
+   "objectivesEn": [
+    "Explain how electrons become X-rays in the tube.",
+    "List the tube components and the function of each.",
+    "Differentiate characteristic radiation from Bremsstrahlung.",
+    "Compare the two filaments and fixed versus rotating anodes.",
+    "List the properties of X-rays."
+   ],
+   "slides": [
+    {
+     "n": 1,
+     "img": "Assets/ctp-gen/page-1.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "X-ray generator: how X-rays are produced",
+     "captionAr": "في التصوير الطبي الأشعة السينية بتتولد في x-ray tube: فتيلة معدنية بتتسخن زي اللمبة لحد ما الإلكترونات تهرب من الـcathode للـvacuum، وبعدين مجال كهربائي بيعجّلها ناحية الـanode الموجب فبتكتسب طاقة حركة. الطاقة اللي بيكتسبها الإلكترون = الـpotential (kVp) × وحدة الشحنة، ووحدتها keV. وكمية الشحنة في وحدة الزمن هي التيار (mA)، وحاصل ضرب الفولت في التيار هو الـpower بالـwatt. والمجال الكهربائي أو المغناطيسي بيجمع الشعاع الإلكتروني في مساحة صغيرة على الـanode اسمها الـfocal spot وحجمها حوالي 1 mm. ولما الإلكترونات تخبط في الـtarget معظم طاقتها بتتحول حرارة وأقل من ١٪ بس بيتحول لإشعاع كهرومغناطيسي. والفرق الجهد بين الـanode والـcathode من 20 لـ150 kV، والتيار في الفتيلة بيتولد بدائرة منخفضة الجهد، وظاهرة الـthermionic emission هي اللي بتسخن الفتيلة وتطلّق الإلكترونات. والتحويل للأشعة بيتم بطريقتين: Bremsstrahlung وcharacteristic x-ray production، والأشعة بتطلع من الـtube وبتتحكم فيها صناديق الرصاص والـcollimators.",
+     "captionEn": "In medical imaging X-rays are generated in an X-ray tube: a metal filament is heated like a light bulb until energetic electrons escape from the cathode into the vacuum, and an electric field accelerates them towards the positive anode so that they acquire kinetic energy. The energy gained equals the potential, kVp, times the unit of charge, in keV. The charge per unit time is the current, mA, and voltage times current is the power in watts. Electrostatic or magnetic fields focus the electron beam onto a small area of the target, the focal spot, about 1 mm across. When the electrons strike the target most of their energy becomes heat and less than 1 percent becomes electromagnetic radiation. The potential difference between anode and cathode is 20 to 150 kV, the filament current comes from a separate low-voltage circuit, and thermionic emission is what heats the filament and releases the electrons. The conversion to X-rays happens by Bremsstrahlung and characteristic X-ray production, and the beam is constrained by lead boxes and collimators to the correct size.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 2,
+     "img": "Assets/ctp-gen/page-2.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The X-ray tube and its components",
+     "captionAr": "الـtube فيه عنصرين أساسيين: الفتيلة (الـfilament) اللي بتشتغل كـcathode وبتغلي الإلكترونات بالـthermionic emission، والـtarget اللي بيشتغل كـanode والإلكترونات بتخبط فيه فتطلع الأشعة. وفيه مكونات إضافية: expansion bellows بتدي مساحة للزيت يتمدد، وtube envelope مفرّغ من الهوا، وtube housing، وcooling dielectric oil، وrotor، وinduction stator، وtube window عادة من البيريليوم مش زجاج. ولما الإلكترونات تخبط في الـanode بأقصى طاقة حركة = kVp، بتفقد طاقتها إما في elastic interaction (نادرة وبتحدث لو kVp أقل من 10 eV والإلكترون بيحتفظ بكل طاقته)، أو inelastic interaction اللي بتعمل excitation أو ionization في الذرات وبتطلع طاقة في صورة إشعاع كهرومغناطيسي وحرارة.",
+     "captionEn": "The tube has two principal elements: the filament, which acts as the cathode and boils off electrons by thermionic emission, and the target, which acts as the anode and produces X-rays when the electrons strike it. Additional components are the expansion bellows that give the oil room to expand, the evacuated tube envelope, the tube housing, the cooling dielectric oil, the rotor, the induction stator and the tube window, usually made of beryllium rather than glass. Electrons hit the anode with a maximum kinetic energy equal to kVp and lose energy either by elastic interaction, which is rare and happens only if kVp is below 10 eV and conserves all their energy, or by inelastic interaction, which excites or ionises atoms and releases energy as electromagnetic radiation and heat.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 3,
+     "img": "Assets/ctp-gen/page-3.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Interactions at the anode and characteristic radiation",
+     "captionAr": "عند الـanode الإلكترونات ممكن تتفاعل بثلاث طرق: (١) outer shell interaction وبتطلع EM منخفض الطاقة بيتحول بسرعة لحرارة، (٢) inner shell interaction وبتطلع characteristic radiation، (٣) nucleus field interaction وبتطلع Bremsstrahlung. والـcharacteristic radiation بتحصل كده: إلكترون داخل بيطرد إلكترون من الـK أو L shell، وإلكترون من shell أعلى بينزل مكانه، والنزول لحالة طاقة أقل بيطلع فوتون أشعة سينية، والإلكترون الأصلي بيكمل طريقه بس ينحرف. وسميت characteristic لأن طاقتها بتعتمد على مادة الـanode مش على الـtube voltage، والطاقة بتطلع بقيم مميزة حسب طاقات الترابط: للتنجستن Kα = 59.3 keV وKβ = 67.6 keV.",
+     "captionEn": "At the anode the electrons can interact in three ways: outer shell interaction, which releases low-energy electromagnetic radiation quickly converted to heat; inner shell interaction, which produces characteristic radiation; and nucleus field interaction, which produces Bremsstrahlung. Characteristic radiation happens when a bombarding electron knocks a K or L shell electron out, a higher shell electron moves into the empty space, and that move to a lower energy state releases an X-ray photon, while the bombarding electron continues but is diverted. It is called characteristic because the energy depends on the anode material rather than the tube voltage, and the energies are characteristic values of the binding energies: for tungsten K alpha is 59.3 keV and K beta is 67.6 keV.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 4,
+     "img": "Assets/ctp-gen/page-4.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Bremsstrahlung and the cathode assembly",
+     "captionAr": "الـBremsstrahlung: الإلكترون بيقرب من النواة، ومجالها الكهربائي بيحرفه، وفقدان الطاقة من الانحراف ده بيطلع فوتون. والـBremsstrahlung بتعمل spectrum من الطاقات، و٨٠٪ من الأشعة السينية بتطلع عن طريقها. ونادرًا الإلكترون بيتوقف تمامًا ويدي كل طاقته فوتون واحد، لكن الأغلب إنه بيفقد طاقته على خطوات. والـcathode assembly: وحدة في وسط الأقطاب، فيها focusing cup بفتيلة تنجستن، والمجال الكهربائي وترتيب الفتيلة بيعملوا عدسة كهربية بتحدد مسار الإلكترونات والـfocal point، والـcathode بيتكون من فتيلة تنجستن جوه focus cup، وفي الأنابيب القياسية فيه فتيلتين بأحجام مختلفة.",
+     "captionEn": "Bremsstrahlung happens when a bombarding electron approaches the nucleus, is diverted by its electric field, and the energy lost in that diversion is released as a photon. It produces a spectrum of photon energies, and 80 percent of X-rays are emitted by Bremsstrahlung. Rarely the electron is stopped completely and gives all its energy as one photon, but more commonly it loses energy in a series of steps. The cathode assembly sits in the middle of the electrodes: a focusing cup holds a tungsten filament coil, and the electric field and filament arrangement form an electrical lens that determines the electron paths and the focal point; a cathode mounting with two filament dimensions is used for standard tubes.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 5,
+     "img": "Assets/ctp-gen/page-5.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Filament choice and the anode assembly",
+     "captionAr": "اختيار الفتيلة: الفتيلة الكبيرة بتستخدم لما نحتاج تعرضات قصيرة بشدة عالية، والفتيلة الصغيرة بتستخدم لما نحتاج resolution أو لما الحركة مش مشكلة (تعرض أطول). وبنفضّل focal point صغير قد الإمكان لتفاصيل أدق، وحجم الـfocus مرتبط مباشرة بحجم الفتيلة، وتصغير الـfocus بيقلل أقصى power مسموح. والـanode نوعين: ثابت (fixed) ودوّار (rotating). الـfixed كان تنجستن في بلوك نحاس، وقدرته الحرارية المنخفضة بتقلل شدة الأشعة، والـrotating وزّع الحرارة على مساحة أوسع فسمح بشدة أعلى. والتنجستن بيستخدم لأنه عالي التوصيل الحراري وعدده الذري عالي، وبيضاف الرينيوم بحوالي ١٠٪ لتحسين الخواص، والطبقة على الموليبدينوم وفوقها نحاس كطبقة رقيقة.",
+     "captionEn": "Filament choice: the large filament is used when short high-intensity exposures are needed, and the smaller filament when resolution is required or when movement is not a concern because exposure is longer. A focal spot as small as possible is preferred for fine detail; its size is linked directly to the filament size, and reducing the focus reduces the maximum permissible power. There are two anode types, fixed and rotating: the fixed anode was tungsten in a copper block and its low heat capacity reduced X-ray intensity, while the rotating anode spreads the heat over a much larger area and allows a significant increase in intensity. Tungsten is used for its high thermal conductivity and high atomic number, rhenium is added to improve its properties, and it sits on molybdenum with copper as a thin layer beneath.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 6,
+     "img": "Assets/ctp-gen/page-6.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Properties and characteristics of X-rays",
+     "captionAr": "خصائص الأشعة السينية: (١) متعادلة كهربيًا فمش بتتأثر بالمجالات الكهربية أو الجاذبية، (٢) بتمشي في خط مستقيم بسرعة الضوء، وده اللي بيسمح بتوجيهها وتركيزها على المنطقة المطلوبة، (٣) بتعمل تأثيرات بيولوجية وكيميائية عن طريق الـionization أو تغيرات خلوية ممكن تسبب اضطرابات أو mutations، (٤) بتشغل جزء من الـcontinuum وليها أطوال موجات كتير مش طول واحد، (٥) العين والجسم مش بيحسوا بيها فالكشف بيبقى بأجهزة، وده سبب مهم في الحماية، (٦) بتعمل صورة على الأفلام الفوتوغرافية وfluorescence على بلورات معينة، وده أساس الأفلام والـfluoroscopes، (٧) بتطلع secondary وscattered radiation، يعني المادة اللي بتستقبل الأشعة بتولّد أشعة جديدة، وده خطر على اللي شغالين.",
+     "captionEn": "The properties of X-rays: they are electrically neutral, so electric, gravitational or hybrid fields do not affect them; they travel straight at the speed of light, which is what allows them to be directed and focused on the area under study; they cause biological and chemical effects through ionisation or cellular changes that can lead to disorders or mutations; they occupy a part of the continuum and have many wavelengths rather than one, depending on the factors of generation; the human eye and body cannot detect them, so only machines can, which is essential for radiation protection; they produce images on photographic films and fluorescence in certain crystals, the basis of films and fluoroscopes; and they emit secondary and scattered radiation, since a material receiving X-rays generates new rays, which is harmful to those working with them.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    }
+   ],
+   "quiz": [
+    {
+     "q": "The energy acquired by an electron equals:",
+     "opts": [
+      "kVp x unit of charge",
+      "mA x time",
+      "kVp / mA",
+      "Focal spot size"
+     ],
+     "a": 0,
+     "ex": "Energy equals the potential times the unit of charge, in keV.",
+     "tag": "X-ray production"
+    },
+    {
+     "q": "The focal spot is typically about:",
+     "opts": [
+      "1 mm",
+      "1 cm",
+      "10 mm",
+      "0.01 mm"
+     ],
+     "a": 0,
+     "ex": "The slide gives about 1 mm.",
+     "tag": "X-ray production"
+    },
+    {
+     "q": "The tube window is usually made from:",
+     "opts": [
+      "Beryllium",
+      "Glass",
+      "Lead",
+      "Aluminium"
+     ],
+     "a": 0,
+     "ex": "Beryllium, not glass.",
+     "tag": "Tube"
+    },
+    {
+     "q": "Characteristic radiation energy depends on:",
+     "opts": [
+      "The anode material",
+      "The tube voltage",
+      "The filament current",
+      "The exposure time"
+     ],
+     "a": 0,
+     "ex": "It depends on the anode material, not the tube voltage.",
+     "tag": "Interactions"
+    },
+    {
+     "q": "Tungsten K alpha is:",
+     "opts": [
+      "59.3 keV",
+      "67.6 keV",
+      "140 keV",
+      "0.693 keV"
+     ],
+     "a": 0,
+     "ex": "K alpha for tungsten is 59.3 keV.",
+     "tag": "Interactions"
+    },
+    {
+     "q": "The percentage of X-rays from Bremsstrahlung is:",
+     "opts": [
+      "80%",
+      "20%",
+      "50%",
+      "99%"
+     ],
+     "a": 0,
+     "ex": "80 percent are emitted via Bremsstrahlung.",
+     "tag": "Bremsstrahlung"
+    },
+    {
+     "q": "The rotating anode allows higher intensity because it:",
+     "opts": [
+      "Spreads heat over a larger area",
+      "Uses no tungsten",
+      "Reduces the kVp",
+      "Removes the filament"
+     ],
+     "a": 0,
+     "ex": "Heat is dispersed over a much broader region.",
+     "tag": "Anode"
+    },
+    {
+     "q": "X-rays travel:",
+     "opts": [
+      "Straight at the speed of light",
+      "In curved paths",
+      "Only in vacuum",
+      "At sound speed"
+     ],
+     "a": 0,
+     "ex": "They travel straight at light speed.",
+     "tag": "Properties"
+    }
+   ],
+   "partLecture": 2,
+   "part": null,
+   "label": "2",
+   "kickerEn": "Lecture 2",
+   "kickerAr": "المحاضرة 2"
+  },
+  {
+   "n": 3,
+   "status": "soon",
+   "titleAr": "كشف الأشعة السينية",
+   "titleEn": "Detection of X-rays",
+   "source": "Lect_4_15.10.2025.pdf",
+   "rangeAr": "٨ سلايدات",
+   "rangeEn": "8 slides",
+   "summaryAr": "كشف الأشعة: تحويل الطاقة لأسفل في الـdetectors، وليه الأشعة والجاما مفيدة، والاختراق كعكس الامتصاص، والعوامل اللي بتأثر عليه، وملاحظات عن تفاعل الفوتونات، والـphoton range، والعلاقة الأُسّية، والـaverage range = 1/µ.",
+   "summaryEn": "X-ray detection: down-conversion in the detectors, why X- and gamma rays are useful, penetration as the inverse of attenuation, the factors that affect it, notes on photon interactions, photon range, the exponential relationship, and average range = 1/mu.",
+   "objectivesAr": [
+    "يشرح خطوات الكشف من الـquantum للرقم.",
+    "يفسّر ليه الأشعة والجاما مفيدة.",
+    "يعرّف الاختراق والامتصاص.",
+    "يفرّق بين الـrange والـaverage range.",
+    "يكتب علاقة الـaverage range بمعامل الامتصاص."
+   ],
+   "objectivesEn": [
+    "Describe detection from quantum to digital number.",
+    "Explain why X- and gamma rays are useful.",
+    "Define penetration and attenuation.",
+    "Differentiate range from average range.",
+    "Write the relation of average range to the attenuation coefficient."
+   ],
+   "slides": [
+    {
+     "n": 1,
+     "img": "Assets/ctp-det/page-1.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Basic principles of computed tomography physics",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 2,
+     "img": "Assets/ctp-det/page-2.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Detection of X-rays",
+     "captionAr": "كشف الأشعة السينية بيتم بمواد خاصة بتحول الطاقة العالية للـx-ray quantum (عشرات الـkeV) لطاقات أقل زي الفوتونات الضوئية أو أزواج الإلكترون-فجوة (electron-hole pairs) اللي طاقتها كام إلكترون فولت. في التحويل لأسفل (down-conversion) بيتولد كميات ثانوية كتير، عادة بالآلاف لكل quantum أساسي. ومواد الكشف زي الـphosphors أو الـscintillating ceramics أو غاز الزينون المضغوط بتطلع في الآخر تيار أو جهد كهربي، والـamplifiers بتهيّئ الإشارة والـanalog-to-digital converter بيحولها لرقم. ومدى الإشارات في الـtomography واسع جدًا: من مسح هوا (مفيش امتصاص، يعني ١٠٠٪ transmission) لحد مريض كبير فيه metal implants.",
+     "captionEn": "Detection of X-rays uses special materials that convert the high energies of the X-ray quantum, tens of keV, into lower energy forms such as optical photons or electron-hole pairs with energies of a few electron volts. In this down-conversion many secondary quanta are generated, typically thousands per primary quantum. Detector materials such as phosphors, scintillating ceramics or pressurised xenon gas ultimately produce an electrical current or voltage, amplifiers condition the signal, and an analogue-to-digital converter turns it into a digital number. The range of signals in tomography is very large, from a scan of air with no attenuation, that is 100 percent transmission, to a large patient with metal implants.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 3,
+     "img": "Assets/ctp-det/page-3.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Why X- and gamma radiation are useful for medical imaging",
+     "captionAr": "السبب الأساسي إن الأشعة السينية والجاما ليها قدرة اختراق: لما تتوجه لجسم، جزء من الفوتونات بيتمتص أو يتشتت وجزء بيعدّي بالكامل. والاختراق بيتعبّر عنه بنسبة الإشعاع اللي بيعدّي في الجسم، والاختراق هو عكس الامتصاص (attenuation). ومقدار الاختراق بيعتمد على: طاقة الفوتونات الفردية، والعدد الذري والكثافة والسُمك للجسم.",
+     "captionEn": "The main reason X- and gamma radiations are useful is their penetrating ability: when directed into an object some photons are absorbed or scattered while others penetrate completely. Penetration is expressed as the fraction of radiation passing through the object, and penetration is the inverse of attenuation. The amount of penetration depends on the energy of the individual photons and on the atomic number, density and thickness of the object.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 4,
+     "img": "Assets/ctp-det/page-4.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Factors affecting penetration",
+     "captionAr": "الرسم بيوضح العوامل اللي بتأثر على اختراق الإشعاع في جسم: الفوتونات داخلة على الجسم بطاقة معينة، وجزء بيتمتص (attenuation) وجزء بيعدّي (penetration)، واللي بيحدد النسبة هو سُمك الجسم وكثافته وعدده الذري. يعني نفس الشعاع بيدّي اختراق مختلف حسب المادة اللي بيعدّي فيها.",
+     "captionEn": "The diagram shows the factors that affect penetration of radiation through an object: photons enter with a given energy, part of the beam is attenuated and part penetrates, and the proportion is set by the thickness, density and atomic number of the object. The same beam therefore gives different penetration depending on the material it passes through.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 5,
+     "img": "Assets/ctp-det/page-5.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Important notes on photon interactions",
+     "captionAr": "ملاحظات مهمة: (١) احتمال تفاعل الفوتونات — خصوصًا الـphotoelectric effect — مرتبط بطاقتها، (٢) زيادة طاقة الفوتون عمومًا بتقلل احتمال التفاعل (الامتصاص) وبالتالي بتزيد الاختراق، (٣) كقاعدة، الفوتونات عالية الطاقة أكتر اختراقًا من المنخفضة.",
+     "captionEn": "Important notes: the probability of photons interacting, especially by the photoelectric effect, is related to their energy; increasing photon energy generally decreases the probability of interactions, that is attenuation, and therefore increases penetration; and as a rule high-energy photons are more penetrating than low-energy photons.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 6,
+     "img": "Assets/ctp-det/page-6.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Photon range",
+     "captionAr": "الـphoton range هو المسافة اللي بيقطعها الفوتون قبل ما يتمتص أو يتشتت. لما الفوتونات تدخل جسم، بتمشي مسافة قبل ما تتفاعل، والمسافة دي هي الـrange. وملحوظة مهمة: مش كل الفوتونات ليها نفس الـrange حتى لو نفس الطاقة، ومفيش طريقة نتوقع بيها range فوتون معين.",
+     "captionEn": "Photon range is the distance travelled by an individual photon before it is absorbed or scattered. When photons enter an object they travel some distance before interacting, and that distance is the range. Note that not all photons have the same range even when they have the same energy, and there is no way to predict the range of a specific photon.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 7,
+     "img": "Assets/ctp-det/page-7.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Exponential attenuation",
+     "captionAr": "لو خدنا مجموعة فوتونات أحادية الطاقة داخلة جسم، بعضها بيمشي مسافة قصيرة قبل ما يتفاعل وبعضها بيعدّي. ولو عددنا الفوتونات اللي بتعدّي من كل سُمك، بنلاقي إن العلاقة بين عدد الفوتونات اللي بتوصل لنقطة معينة وسُمك المادة لحد النقطة دي علاقة أُسّية (exponential)، والرسم بيوضح كده بمثال µ = 0.1/cm و1000 فوتون.",
+     "captionEn": "Consider a group of mono-energetic photons entering an object: some travel a short distance before interacting while others pass through. If the number of photons penetrating each thickness is counted, the relationship between the number reaching a point and the thickness of material up to that point turns out to be exponential, as the graph with mu equal to 0.1 per cm and 1000 photons shows.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 8,
+     "img": "Assets/ctp-det/page-8.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Average range",
+     "captionAr": "الفوتونات في موقف معين ليها ranges مختلفة، ومجموعها بيدي متوسط (average range) هو متوسط المسافة اللي بتقطعها الفوتونات قبل ما تتفاعل. وقليل جدًا من الفوتونات بتمشي مسافة تساوي الـaverage بالظبط. والـaverage range بيتناسب عكسيًا مع معدل الامتصاص، وزيادة معدل الامتصاص بتغيير طاقة الفوتون أو نوع المادة بتقلل الـaverage range. وفي الحقيقة الـaverage range بيساوي مقلوب معامل الامتصاص: Average Range (cm) = 1/µ (cm⁻¹).",
+     "captionEn": "In a given situation a group of photons have different individual ranges which together produce an average range, the average distance travelled before interacting. Very few photons travel exactly that distance. The average range is inversely related to the attenuation rate, and increasing the attenuation rate by changing photon energy or the type of material decreases the average range. In fact the average range equals the reciprocal of the attenuation coefficient: average range in cm equals 1 over mu in cm to the minus one.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    }
+   ],
+   "quiz": [
+    {
+     "q": "In detection, the quantum energy is down-converted into:",
+     "opts": [
+      "Optical photons or electron-hole pairs",
+      "Gamma rays",
+      "Magnetic fields",
+      "Sound waves"
+     ],
+     "a": 0,
+     "ex": "The slide describes down-conversion into optical photons or electron-hole pairs.",
+     "tag": "Detection"
+    },
+    {
+     "q": "Penetration is the inverse of:",
+     "opts": [
+      "Attenuation",
+      "Scatter",
+      "Filtration",
+      "Amplification"
+     ],
+     "a": 0,
+     "ex": "Penetration is the inverse of attenuation.",
+     "tag": "Penetration"
+    },
+    {
+     "q": "Penetration depends on:",
+     "opts": [
+      "Photon energy, atomic number, density and thickness",
+      "Tube current only",
+      "Filament size",
+      "Exposure time only"
+     ],
+     "a": 0,
+     "ex": "Those are the factors listed.",
+     "tag": "Penetration"
+    },
+    {
+     "q": "Increasing photon energy generally:",
+     "opts": [
+      "Decreases attenuation",
+      "Increases attenuation",
+      "Has no effect",
+      "Increases photoelectric effect"
+     ],
+     "a": 0,
+     "ex": "Higher energy lowers interaction probability.",
+     "tag": "Interactions"
+    },
+    {
+     "q": "Photon range is the distance before the photon is:",
+     "opts": [
+      "Absorbed or scattered",
+      "Detected",
+      "Amplified",
+      "Digitised"
+     ],
+     "a": 0,
+     "ex": "Range ends at absorption or scattering.",
+     "tag": "Range"
+    },
+    {
+     "q": "The relationship between photon number and thickness is:",
+     "opts": [
+      "Exponential",
+      "Linear",
+      "Inverse square",
+      "Constant"
+     ],
+     "a": 0,
+     "ex": "The slide states it is exponential.",
+     "tag": "Attenuation"
+    },
+    {
+     "q": "Average range equals:",
+     "opts": [
+      "1/attenuation coefficient",
+      "Attenuation coefficient",
+      "2 x HVL",
+      "Object thickness"
+     ],
+     "a": 0,
+     "ex": "Average range = 1/mu.",
+     "tag": "Range"
+    },
+    {
+     "q": "A scan of air corresponds to:",
+     "opts": [
+      "100% transmission",
+      "0% transmission",
+      "50% transmission",
+      "25% transmission"
+     ],
+     "a": 0,
+     "ex": "Air gives no attenuation, that is 100 percent transmission.",
+     "tag": "Detection"
+    }
+   ],
+   "partLecture": 3,
+   "part": null,
+   "label": "3",
+   "kickerEn": "Lecture 3",
+   "kickerAr": "المحاضرة 3"
+  },
+  {
    "n": 4,
    "status": "soon",
    "titleAr": "نصف طبقة القيمة والـHVL",
