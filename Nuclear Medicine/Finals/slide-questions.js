@@ -1,38 +1,7 @@
 /* Per-slide questions for the finals page. Every question and answer is taken from the slide text.
    Slides that are an image only, with no text on them, carry no questions. */
-window.SLIDE_QUESTIONS = {
+window.SLIDE_QUESTIONS ={
  "1": {
-  "2": {
-   "mcq": [
-    {
-     "q": "Which of the following is one of the stated learning objectives of this lecture?",
-     "opts": [
-      "Perform the three phases of bone scintigraphy",
-      "Interpret every bone scan independently",
-      "Report CT images",
-      "Prescribe chemotherapy"
-     ],
-     "a": 0,
-     "why": "The objectives list performing the three phases of bone scintigraphy."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Radiopharmaceuticals used for bone imaging.",
-     "a": [
-      "Radiopharmaceuticals"
-     ],
-     "sent": "Describe ______ used for bone imaging.",
-     "why": "Objective: describe radiopharmaceuticals used for bone imaging."
-    }
-   ],
-   "short": [
-    {
-     "q": "List the learning objectives of this lecture.",
-     "model": "Explain the principle of bone scintigraphy; describe radiopharmaceuticals used for bone imaging; prepare and administer the radiopharmaceutical safely; perform the three phases of bone scintigraphy; understand patient preparation and imaging protocols; recognise normal skeletal distribution."
-    }
-   ]
-  },
   "3": {
    "mcq": [
     {
@@ -655,37 +624,6 @@ window.SLIDE_QUESTIONS = {
   }
  },
  "2": {
-  "2": {
-   "mcq": [
-    {
-     "q": "Which item is listed among the learning objectives of this lecture?",
-     "opts": [
-      "Recognise normal skeletal distribution",
-      "Interpret MRI",
-      "Perform CT angiography",
-      "Read plain radiographs"
-     ],
-     "a": 0,
-     "why": "The objectives include recognising the normal skeletal distribution."
-    }
-   ],
-   "fill": [
-    {
-     "q": "By the end of this lecture, the technologist should be able to recognize normal skeletal ______.",
-     "a": [
-      "distribution"
-     ],
-     "sent": "Recognize normal skeletal ______.",
-     "why": "Normal skeletal distribution."
-    }
-   ],
-   "short": [
-    {
-     "q": "List the learning objectives of this lecture.",
-     "model": "Explain the principle of bone scintigraphy; describe the radiopharmaceuticals; prepare and administer the radiopharmaceutical safely; perform the three phases; understand patient preparation and imaging protocols; recognise normal skeletal distribution."
-    }
-   ]
-  },
   "3": {
    "mcq": [
     {
@@ -1308,37 +1246,6 @@ window.SLIDE_QUESTIONS = {
   }
  },
  "3": {
-  "2": {
-   "mcq": [
-    {
-     "q": "Which radionuclides are described in the objectives of this lecture?",
-     "opts": [
-      "99mTc-pertechnetate, 123I and 131I",
-      "18F-FDG and 67Ga",
-      "201Tl and 99mTc-MDP",
-      "111In and 131I"
-     ],
-     "a": 0,
-     "why": "The objectives name 99mTc-pertechnetate, 123I-sodium iodide and 131I-sodium iodide."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Explain the difference between thyroid trapping and iodine ______.",
-     "a": [
-      "organification"
-     ],
-     "sent": "Explain the difference between thyroid trapping and iodine ______.",
-     "why": "Organification."
-    }
-   ],
-   "short": [
-    {
-     "q": "State the learning objectives of this lecture.",
-     "model": "Explain the physiological basis of thyroid radionuclide uptake; describe the physical and biological properties of 99mTc-pertechnetate, 123I and 131I; explain the difference between trapping and organification; identify appropriate clinical indications."
-    }
-   ]
-  },
   "3": {
    "mcq": [
     {
@@ -2343,8 +2250,10 @@ window.SLIDE_QUESTIONS = {
      "model": "Reduced or absent uptake; cold does not mean cancer because most are benign, but evaluation according to ultrasound risk stratification and clinical context is needed, ultrasound being the principal anatomical examination."
     }
    ]
-  },
-  "17": {
+  }
+ },
+ "5": {
+  "2": {
    "mcq": [
     {
      "q": "The commonest site of ectopic thyroid tissue is:",
@@ -2375,7 +2284,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "18": {
+  "3": {
    "mcq": [
     {
      "q": "Ectopic thyroid results from abnormal:",
@@ -2406,7 +2315,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "19": {
+  "4": {
    "mcq": [
     {
      "q": "Which investigation is considered the gold standard for ectopic thyroid?",
@@ -2437,7 +2346,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "20": {
+  "5": {
    "mcq": [
     {
      "q": "The Tc-99m scan in this case showed uptake at:",
@@ -2468,7 +2377,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "21": {
+  "6": {
    "mcq": [
     {
      "q": "In this case the planar images were acquired how long after injection?",
@@ -2499,7 +2408,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "23": {
+  "8": {
    "mcq": [
     {
      "q": "The scan in thyroiditis shows:",
@@ -2530,7 +2439,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "25": {
+  "10": {
    "mcq": [
     {
      "q": "Thyroid hormones are essential for:",
@@ -2561,7 +2470,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "26": {
+  "11": {
    "mcq": [
     {
      "q": "Absent uptake in the cervical region and tongue base on a Tc-99m scan most likely represents:",
@@ -2592,7 +2501,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "28": {
+  "13": {
    "mcq": [
     {
      "q": "I-131 is used in the management of:",
@@ -2623,7 +2532,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "29": {
+  "14": {
    "mcq": [
     {
      "q": "In this case, high radioiodine uptake after treatment was seen in:",
@@ -2654,7 +2563,7 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "30": {
+  "15": {
    "mcq": [
     {
      "q": "ALARA stands for:",
@@ -2682,6 +2591,474 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "State the ALARA principle and the three protection principles.",
      "model": "ALARA means As Low As Reasonably Achievable; the principles are time (minimise unnecessary exposure), distance (maximise distance from sources) and shielding (use appropriate barriers), with contamination control of surfaces and equipment."
+    }
+   ]
+  }
+ },
+ "7": {
+  "3": {
+   "mcq": [
+    {
+     "q": "Renal scintigraphy is described on the slide as:",
+     "opts": [
+      "A functional nuclear medicine examination",
+      "A purely anatomical study",
+      "A contrast X-ray study",
+      "An ultrasound technique"
+     ],
+     "a": 0,
+     "why": "Slide: a functional nuclear medicine examination."
+    }
+   ],
+   "fill": [
+    {
+     "q": "It complements anatomical imaging such as ultrasound, CT, and ______.",
+     "a": [
+      "MRI"
+     ],
+     "sent": "It complements anatomical imaging such as ultrasound, CT, and MRI.",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "Name the two forms of renal scintigraphy.",
+     "a": "Dynamic and static"
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "Which structure is the main functional unit of the kidney on the slide?",
+     "opts": [
+      "The nephron",
+      "The calyx",
+      "The ureter",
+      "The renal sinus"
+     ],
+     "a": 0,
+     "why": "Slide: The nephron is the main functional kidney."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Each kidney consists of a cortex, medulla and ______/calices.",
+     "a": [
+      "sinus"
+     ],
+     "sent": "a cortex, medulla and sinus/calices",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "Name the three parts of the kidney given on the slide.",
+     "a": "Cortex, medulla and sinus/calices"
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "The glomeruli are located in the:",
+     "opts": [
+      "Renal cortex",
+      "Renal medulla",
+      "Renal pelvis",
+      "Ureter"
+     ],
+     "a": 0,
+     "why": "Slide: the cortex contains the glomeruli."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The renal cortex is the outer, reddish layer located just beneath the protective ______.",
+     "a": [
+      "capsule"
+     ],
+     "sent": "just beneath the protective capsule",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "What is the main function of the renal cortex?",
+     "a": "Blood filtration, through the glomeruli and proximal tubules"
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "The renal medulla is organised into cone-shaped structures called:",
+     "opts": [
+      "Renal pyramids",
+      "Calices",
+      "Columns of Bertin",
+      "Papillae only"
+     ],
+     "a": 0,
+     "why": "Slide: cone-shaped structures called renal pyramids."
+    }
+   ],
+   "fill": [
+    {
+     "q": "As fluid flows deeper into the medulla via the Loop of Henle and collecting ducts, the medulla regulates ______.",
+     "a": [
+      "water"
+     ],
+     "sent": "the medulla regulates water",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "State the main function of the renal medulla.",
+     "a": "Urine concentration and water balance"
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "Tc-99m DMSA localises predominantly in the:",
+     "opts": [
+      "Functioning renal cortex",
+      "Renal pelvis",
+      "Bladder",
+      "Ureters"
+     ],
+     "a": 0,
+     "why": "Slide: localizes predominantly in functioning renal cortex."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Focal or wedge-shaped areas of reduced uptake may reflect cortical injury or ______.",
+     "a": [
+      "scarring"
+     ],
+     "sent": "cortical injury or scarring",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "What can produce a picture similar to cortical scarring on DMSA?",
+     "a": "Acute inflammation, technical factors and anatomical variants"
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "DMSA is taken up by the:",
+     "opts": [
+      "Proximal tubular cells of cortical and juxtamedullary nephrons",
+      "Glomerular capillaries only",
+      "Collecting ducts only",
+      "Renal pelvis"
+     ],
+     "a": 0,
+     "why": "Slide: taken up by the proximal tubular cells."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The functional mass of the kidneys can be demonstrated by means of Tc-99m ______.",
+     "a": [
+      "DMSA",
+      "dimercaptosuccinic acid"
+     ],
+     "sent": "Tc-99m dimercaptosuccinic acid (DMSA)",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "Why does the DMSA image show the cortex rather than excretion?",
+     "a": "Because DMSA is extracted and retained in the cortical tubular cells"
+    }
+   ]
+  },
+  "9": {
+   "mcq": [
+    {
+     "q": "Which of these is an indication for static renal scintigraphy on the slide?",
+     "opts": [
+      "Detection of renal scars in follow-up of UTI in children",
+      "Assessment of renal artery stenosis",
+      "Measurement of GFR by clearance",
+      "Detection of vesicoureteric reflux"
+     ],
+     "a": 0,
+     "why": "Slide: (a) Detection of renal scars in the follow-up of UTI in children."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Assessment of relative renal function when one kidney has poor function or a space occupying ______.",
+     "a": [
+      "lesion"
+     ],
+     "sent": "a space occupying lesion",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "List the clinical indications of static renal scintigraphy on the slide.",
+     "a": "Renal scars in follow-up of UTI in children; parenchymal involvement in acute febrile pyelonephritis; relative renal function when one kidney has poor function or a space-occupying lesion; detection of associated findings"
+    }
+   ]
+  },
+  "10": {
+   "mcq": [
+    {
+     "q": "DMSA should be used within:",
+     "opts": [
+      "30 minutes of reconstitution",
+      "2 hours",
+      "6 hours",
+      "24 hours"
+     ],
+     "a": 0,
+     "why": "Slide: used within 30 min."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Oxidation of the product reduces tubular ______.",
+     "a": [
+      "reabsorption"
+     ],
+     "sent": "Reduces tubular reabsorption",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "What does oxidation of DMSA do?",
+     "a": "Reduces tubular reabsorption and increases urinary excretion"
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "Which collimator is used for infants on the slide?",
+     "opts": [
+      "Pinhole collimator",
+      "LEHR parallel hole",
+      "High energy collimator",
+      "Fan beam collimator"
+     ],
+     "a": 0,
+     "why": "Slide: pinhole collimator for infants."
+    }
+   ],
+   "fill": [
+    {
+     "q": "A low energy, high resolution (______) parallel hole collimator",
+     "a": [
+      "LEHR"
+     ],
+     "sent": "low energy, high resolution (LEHR) parallel hole collimator",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "What equipment is required for static renal scintigraphy?",
+     "a": "A single- or double-headed gamma camera with a LEHR parallel hole collimator, or a pinhole collimator for infants"
+    }
+   ]
+  },
+  "12": {
+   "mcq": [
+    {
+     "q": "Which history is specifically confirmed before the study?",
+     "opts": [
+      "Urinary infection history",
+      "Cardiac history",
+      "Family history of diabetes",
+      "Smoking history"
+     ],
+     "a": 0,
+     "why": "Slide: relevant urinary infection history."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Explain the injection and delayed imaging; assess pregnancy and ______ status where applicable.",
+     "a": [
+      "breastfeeding"
+     ],
+     "sent": "assess pregnancy and breastfeeding status",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "List the patient preparation points for static renal scintigraphy.",
+     "a": "Confirm identity, indication, previous imaging and urinary infection history; explain the injection and delayed imaging; assess pregnancy and breastfeeding; ensure comfort and follow departmental policy for children"
+    }
+   ]
+  },
+  "13": {
+   "mcq": [
+    {
+     "q": "The validated uptake interval before imaging is commonly:",
+     "opts": [
+      "2-3 hours",
+      "15 minutes",
+      "30 minutes",
+      "12 hours"
+     ],
+     "a": 0,
+     "why": "Slide: commonly approximately 2-3 hours."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Position supine and include both kidneys; obtain posterior and appropriate ______ views.",
+     "a": [
+      "oblique"
+     ],
+     "sent": "posterior and appropriate oblique views",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "Describe the acquisition workflow for DMSA.",
+     "a": "Administer the prescribed activity intravenously and document the site; allow the validated uptake interval of about 2-3 hours; position supine including both kidneys; obtain posterior and appropriate oblique views, and anterior views when needed"
+    }
+   ]
+  },
+  "14": {
+   "mcq": [
+    {
+     "q": "A scar on DMSA may appear as:",
+     "opts": [
+      "Focal cortical photopenia",
+      "Increased cortical uptake",
+      "Uniform uptake",
+      "Enlarged kidney"
+     ],
+     "a": 0,
+     "why": "Slide: A scar may appear as focal cortical photopenia."
+    }
+   ],
+   "fill": [
+    {
+     "q": "A scar may appear as focal cortical photopenia and sometimes contour ______.",
+     "a": [
+      "retraction"
+     ],
+     "sent": "sometimes contour retraction",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "What must be assessed when interpreting a DMSA scan?",
+     "a": "Renal size, contour, relative cortical uptake, uniformity and focal defects, correlated with the clinical timeline and prior imaging"
+    }
+   ]
+  },
+  "15": {
+   "mcq": [
+    {
+     "q": "Using the slide's formula, a right kidney with 54,000 and a left with 46,000 corrected counts gives right function of:",
+     "opts": [
+      "54%",
+      "46%",
+      "50%",
+      "60%"
+     ],
+     "a": 0,
+     "why": "Slide: Right relative function = 54%."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Right function (%) = R / (R + ______) x 100",
+     "a": [
+      "L"
+     ],
+     "sent": "Right function (%) = R/ (R +L) x 100",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "Write the formula for relative renal function.",
+     "a": "Right function % = R/(R+L) x 100; left function % = L/(R+L) x 100"
+    }
+   ]
+  },
+  "16": {
+   "mcq": [
+    {
+     "q": "Which of these is listed as a pitfall of static scanning?",
+     "opts": [
+      "Failure to include an ectopic kidney in the field of view",
+      "Using a pinhole collimator in infants",
+      "Imaging 2-3 hours after injection",
+      "Drawing kidney ROIs"
+     ],
+     "a": 0,
+     "why": "Slide: Failure to include an ectopic kidney in the field of view."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Confusing acute inflammatory defects with permanent ______.",
+     "a": [
+      "scars"
+     ],
+     "sent": "Confusing acute inflammatory defects with permanent scars",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "List the pitfalls of static renal scintigraphy.",
+     "a": "Motion, inadequate counts, excessive background, incomplete kidney coverage; incorrect ROI placement or inappropriate background subtraction; failure to include an ectopic kidney; confusing acute inflammatory defects with permanent scars"
+    }
+   ]
+  },
+  "17": {
+   "mcq": [
+    {
+     "q": "In the case described, imaging was performed:",
+     "opts": [
+      "Two hours after injection",
+      "Thirty minutes after injection",
+      "Twenty-four hours after injection",
+      "Immediately after injection"
+     ],
+     "a": 0,
+     "why": "Slide: imaging performed two hours after the injection."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Recommended dose according to age and weight is 1-5 ______.",
+     "a": [
+      "mCi"
+     ],
+     "sent": "1-5 mCi",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "Describe the case on the slide.",
+     "a": "Tc-99m DMSA scintigraphy two hours after injection, dose 1-5 mCi by age and weight, supine on a dual head gamma camera with low-energy parallel-hole collimator, background-corrected contribution calculated"
     }
    ]
   }

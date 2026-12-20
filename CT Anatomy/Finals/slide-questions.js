@@ -5056,37 +5056,6 @@ window.SLIDE_QUESTIONS ={
   }
  },
  "7": {
-  "2": {
-   "mcq": [
-    {
-     "q": "Which of these is listed among the learning objectives?",
-     "opts": [
-      "Identify major organs, vessels and bony structures on axial, coronal and sagittal CT",
-      "Memorise all CT protocols",
-      "Read only axial images",
-      "Interpret PET scans"
-     ],
-     "a": 0,
-     "why": "Objectives slide."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Apply a systematic approach to review any CT scan ______.",
-     "a": [
-      "comprehensively"
-     ],
-     "sent": "Apply a systematic approach to review any CT scan comprehensively.",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "State the learning objectives of the lecture.",
-     "model": "Identify all major organs, vessels and bony structures on axial, coronal and sagittal CT images; apply a systematic approach to review any CT scan comprehensively; explain the purpose of different contrast phases and select the appropriate one."
-    }
-   ]
-  },
   "3": {
    "mcq": [
     {
@@ -7954,37 +7923,6 @@ window.SLIDE_QUESTIONS ={
   }
  },
  "11": {
-  "2": {
-   "mcq": [
-    {
-     "q": "Which of the following is listed on the slide as a unique vertebra?",
-     "opts": [
-      "C1",
-      "T5",
-      "L3",
-      "T8"
-     ],
-     "a": 0,
-     "why": "The objectives slide lists C1, C2, C7 and the sacrum as the unique vertebrae."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Differentiate between typical vertebrae and ______ vertebrae (C1, C2, C7, Sacrum).",
-     "a": [
-      "unique"
-     ],
-     "sent": "Differentiate between typical vertebrae and unique vertebrae (C1, C2, C7, Sacrum).",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "List the objectives of this lecture.",
-     "model": "Identify the key bony structures of the cervical spine on CT; of the thoracic spine on CT; of the lumbar spine on CT; differentiate between typical vertebrae and unique vertebrae (C1, C2, C7, Sacrum)."
-    }
-   ]
-  },
   "3": {
    "mcq": [
     {
