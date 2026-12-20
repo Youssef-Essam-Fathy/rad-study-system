@@ -586,6 +586,20 @@ function sqHighlight(sent,answers){
   return esc(sent);
 }
 
+function sqFillSent(q,sent,answers,userAns){
+  const ans=String((answers&&answers[0])||'');
+  const mark='<mark class="sq-hl">'+esc(ans)+'</mark>';
+  let base=String(q||''); const extra=String(sent||'');
+  if(!/_{2,}/.test(base)&&/_{2,}/.test(extra))base=extra;
+  let out;
+  if(/_{2,}/.test(base))out=esc(base).replace(/_{2,}/,function(){return mark});
+  else{const hl=sqHighlight(base,answers);out=(hl===esc(base))?(esc(base)+(base.trim()?' ':'')+mark):hl;}
+  if(userAns!==null&&userAns!==undefined&&String(userAns).trim()&&sqNorm(userAns)!==sqNorm(ans)){
+    out+=' <span class="sq-yours" style="color:var(--muted)">('+esc(t().yourAnswer)+': <s>'+esc(userAns)+'</s>)</span>';
+  }
+  return out;
+}
+
 function renderSlideQ(s){
   const box=$('#slideQ');if(!box)return;
   const q=sqFor(cur.lecture,s.n);
@@ -608,7 +622,7 @@ function renderSlideQ(s){
   (q.fill||[]).forEach((f,fi)=>{
     const v=ans.fill[fi]||'',ok=ans.fillOk[fi];
     h+=`<div class="sq-block" data-kind="fill" data-fi="${fi}"><div class="sq-tag">${esc(t().sqFill)}</div><p class="sq-stem">${esc(f.q)}</p><div class="sq-fill-row"><input class="sq-input${ok===true?' good':ok===false?' bad':''}" type="text" value="${esc(v)}" placeholder="${esc(t().yourAnswer)}" autocomplete="off"><button class="sq-btn" type="button" data-check="${fi}">${esc(t().check)}</button></div>`;
-    if(ok!==undefined)h+=`<div class="sq-fb">${ok?'<b class="ok">'+esc(t().correct)+'</b>':'<b class="no">'+esc(t().incorrect)+'</b>'} <span class="sq-sent">${f.sent?sqHighlight(f.sent,f.a):esc(f.a[0])}</span></div>`;
+    if(ok!==undefined)h+=`<div class="sq-fb">${ok?'<b class="ok">'+esc(t().correct)+'</b>':'<b class="no">'+esc(t().incorrect)+'</b>'} <span class="sq-sent">${sqFillSent(f.q,f.sent,f.a,v)}</span></div>`;
     h+='</div>';
   });
   (q.essay||[]).forEach((e,ei)=>{
