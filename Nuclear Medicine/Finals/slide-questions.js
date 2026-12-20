@@ -1,4 +1,5 @@
-/* Per-slide questions for the finals page. Every question and answer is quoted from that slide. */
+/* Per-slide questions for the finals page. Every question and answer is taken from the slide text.
+   Slides that are an image only, with no text on them, carry no questions. */
 window.SLIDE_QUESTIONS = {
  "1": {
   "2": {
@@ -1428,37 +1429,6 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Describe the pathway of iodide in the thyroid follicular cell.",
      "model": "Iodide is transported in by NIS on the basolateral membrane, moves toward the colloid, is oxidised and organified, binds thyroglobulin, and T3 and T4 are synthesised."
-    }
-   ]
-  },
-  "6": {
-   "mcq": [
-    {
-     "q": "Dietary iodine is absorbed mainly as:",
-     "opts": [
-      "Iodide (I-)",
-      "Molecular iodine (I2)",
-      "Thyroxine",
-      "Thyroglobulin"
-     ],
-     "a": 0,
-     "why": "The slide states dietary iodine is absorbed mainly as iodide."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Dietary iodine is absorbed mainly as ______ (I⁻) into the circulation.",
-     "a": [
-      "iodide"
-     ],
-     "sent": "Dietary iodine is absorbed mainly as ______ (I⁻).",
-     "why": "Iodide."
-    }
-   ],
-   "short": [
-    {
-     "q": "Name food sources of iodine and the form in which it is absorbed.",
-     "model": "Fish, seafood, seaweed, eggs, milk, potatoes, pulses and iodised salt; it is absorbed mainly as iodide."
     }
    ]
   },

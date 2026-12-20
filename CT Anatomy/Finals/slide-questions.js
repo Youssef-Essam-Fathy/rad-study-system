@@ -1,8 +1,5 @@
-/* Per-slide questions for the finals page.
-   RULE: every question and every answer is taken verbatim from the text on the slide itself.
-   Nothing here is paraphrased and nothing comes from outside the slide.
-   Shape: SLIDE_QUESTIONS[lecture][slide] = {mcq:[{q,opts,a,why}], fill:[{q,a:[...],sent,why}], essay:[{q,model}]}
-   MCQ answers gate forward navigation; fill and short answers show the answer without blocking. */
+/* Per-slide questions for the finals page. Every question and answer is taken from the slide text.
+   Slides that are an image only, with no text on them, carry no questions. */
 window.SLIDE_QUESTIONS = {
  "1": {
   "2": {
@@ -33,28 +30,6 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Which topics are covered from week 8 to week 12?",
      "model": "Week 8 abdomen, week 9 pelvis, week 10 spine, week 11 petrous and week 12 neck."
-    }
-   ]
-  },
-  "4": {
-   "mcq": [
-    {
-     "q": "The scientist shown on this slide is:",
-     "opts": [
-      "Roentgen",
-      "Hounsfield",
-      "Bloch",
-      "Purcell"
-     ],
-     "a": 0,
-     "why": "The slide is titled Roentgen and shows his portrait with a hand radiograph."
-    }
-   ],
-   "fill": [],
-   "essay": [
-    {
-     "q": "What does this slide show?",
-     "model": "A portrait of Roentgen, the discoverer of X-rays, beside an X-ray image of a hand."
     }
    ]
   },
@@ -384,28 +359,6 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "20": {
-   "mcq": [
-    {
-     "q": "3D CT images are built from:",
-     "opts": [
-      "The same axial data set",
-      "A separate radiograph",
-      "An ultrasound scan",
-      "A nuclear scan"
-     ],
-     "a": 0,
-     "why": "Volume rendering uses the axial CT data."
-    }
-   ],
-   "fill": [],
-   "essay": [
-    {
-     "q": "What do the 3D images on this slide show and what are they built from?",
-     "model": "A rendered spine and a skull surface; they are volume renderings built from the axial CT data."
-    }
-   ]
-  },
   "22": {
    "mcq": [
     {
@@ -706,28 +659,6 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "35": {
-   "mcq": [
-    {
-     "q": "On a CT image, the structure with the lowest Hounsfield value is:",
-     "opts": [
-      "Air",
-      "Fat",
-      "Fluid",
-      "Bone"
-     ],
-     "a": 0,
-     "why": "Air is -1,000 on the Hounsfield scale, the lowest of the four."
-    }
-   ],
-   "fill": [],
-   "essay": [
-    {
-     "q": "Arrange air, fat, fluid and bone from darkest to brightest on CT.",
-     "model": "Air, then fat, then fluid, then bone; their Hounsfield values run from -1,000 to 1,000."
-    }
-   ]
-  },
   "36": {
    "mcq": [
     {
@@ -756,94 +687,6 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Define CT windowing and state its purpose.",
      "model": "An image processing technique that adjusts brightness and contrast by manipulating greyscale values to highlight specific tissues or structures such as bone or soft tissue."
-    }
-   ]
-  },
-  "37": {
-   "mcq": [
-    {
-     "q": "The window used to display lung parenchyma is the:",
-     "opts": [
-      "Lung window",
-      "Bone window",
-      "Brain window",
-      "Mediastinum window"
-     ],
-     "a": 0,
-     "why": "The slide labels this setting the lung window and shows lung detail."
-    }
-   ],
-   "fill": [],
-   "essay": [
-    {
-     "q": "What does the lung window display?",
-     "model": "It displays the lung parenchyma, with air dark and fine structures visible, showing lung detail and fissures."
-    }
-   ]
-  },
-  "38": {
-   "mcq": [
-    {
-     "q": "The mediastinum window is used to assess:",
-     "opts": [
-      "The heart, vessels and mediastinum",
-      "Lung parenchyma only",
-      "Bone trabeculae",
-      "Air in the bowel"
-     ],
-     "a": 0,
-     "why": "Soft tissue structures of the mediastinum are displayed on this window."
-    }
-   ],
-   "fill": [],
-   "essay": [
-    {
-     "q": "What is the mediastinum window used for?",
-     "model": "Displaying soft tissue, fat and fluid in the mediastinum so the heart, vessels and mediastinal structures can be assessed; the lungs appear black."
-    }
-   ]
-  },
-  "39": {
-   "mcq": [
-    {
-     "q": "The bone window is used to assess:",
-     "opts": [
-      "Fractures and bone detail",
-      "Lung nodules",
-      "Brain infarcts",
-      "Bowel gas"
-     ],
-     "a": 0,
-     "why": "Wide window settings display bone detail and fractures."
-    }
-   ],
-   "fill": [],
-   "essay": [
-    {
-     "q": "What does the bone window show?",
-     "model": "Bone at its density with cortex and medulla visible, soft tissues dark; used for fractures and bone detail."
-    }
-   ]
-  },
-  "40": {
-   "mcq": [
-    {
-     "q": "The window that separates grey matter, white matter and CSF is the:",
-     "opts": [
-      "Brain window",
-      "Lung window",
-      "Bone window",
-      "Mediastinum window"
-     ],
-     "a": 0,
-     "why": "The brain window is set around brain density to show these differences."
-    }
-   ],
-   "fill": [],
-   "essay": [
-    {
-     "q": "Why is the brain window needed?",
-     "model": "Because brain tissue differences are small, so a narrow window around brain density is needed to separate grey matter, white matter and CSF and to show infarction or haemorrhage."
     }
    ]
   }
@@ -1063,37 +906,6 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Name the two dural folds and what each separates, and say which meningeal layers are visible on CT.",
      "model": "falx cerebri and the tentorium cerebelli; The falx separates the right and left hemispheres of the brain and the tentorium separates the cerebrum from the cerebellum; They are visible on CT imaging. Elsewhere the meningeal layers are not visible."
-    }
-   ]
-  },
-  "9": {
-   "mcq": [
-    {
-     "q": "Which structure is labelled in the midline of all three CT images?",
-     "opts": [
-      "Falx",
-      "Tentorium",
-      "Brain stem",
-      "Cerebellum"
-     ],
-     "a": 0,
-     "why": "The falx is labelled in the midline in all three images."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The two halves of the brain labelled on the images are the Right cerebral hemisphere and the ______ cerebral hemisphere.",
-     "a": [
-      "Left"
-     ],
-     "sent": "The two halves of the brain labelled on the images are the Right cerebral hemisphere and the Left cerebral hemisphere.",
-     "why": "The labels on the first image."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Name the structures labelled on these CT images.",
-     "model": "Right cerebral hemisphere, Left cerebral hemisphere, Falx, Tentorium, Cerebellum, Brain stem"
     }
    ]
   },
@@ -1689,37 +1501,6 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "30": {
-   "mcq": [
-    {
-     "q": "What imaging plane do the slices on this slide show?",
-     "opts": [
-      "Axial",
-      "Coronal",
-      "Sagittal",
-      "Oblique"
-     ],
-     "a": 0,
-     "why": "The slices are axial CT images of the head."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The slices on this slide are ______ CT images of the head.",
-     "a": [
-      "axial"
-     ],
-     "sent": "The slices on this slide are axial CT images of the head.",
-     "why": "Taken from the axial slices shown on the slide."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Describe what this slide shows.",
-     "model": "a mosaic of axial CT images of the head placed side by side, with no labels on them"
-    }
-   ]
-  },
   "31": {
    "mcq": [
     {
@@ -2311,37 +2092,6 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "5": {
-   "mcq": [
-    {
-     "q": "The two images on this slide show the intracranial arteries in which planes?",
-     "opts": [
-      "Sagittal and coronal",
-      "Axial and oblique",
-      "Axial only",
-      "Coronal only"
-     ],
-     "a": 0,
-     "why": "A sagittal view on the left and a coronal view on the right."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The images on this slide show CT ______ of the intracranial arteries.",
-     "a": [
-      "angiography"
-     ],
-     "sent": "The images on this slide show CT angiography of the intracranial arteries.",
-     "why": "Title of the slide."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Describe what this slide shows.",
-     "model": "CT angiography of the intracranial arteries shown in a sagittal view and a coronal view, with no labels"
-    }
-   ]
-  },
   "6": {
    "mcq": [
     {
@@ -2869,37 +2619,6 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "24": {
-   "mcq": [
-    {
-     "q": "The wall shown from above on this cut skull is the:",
-     "opts": [
-      "roof of the orbit",
-      "floor of the orbit",
-      "medial wall",
-      "lateral wall"
-     ],
-     "a": 0,
-     "why": "The superior wall, the roof, is shown on the cut skull."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The wall shown on this cut skull is the ______ of the orbit.",
-     "a": [
-      "roof"
-     ],
-     "sent": "The wall shown on this cut skull is the roof of the orbit.",
-     "why": "The superior wall is displayed."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Which orbital wall does this slide show and how is it displayed?",
-     "model": "the roof, the superior wall, seen on a cut-away skull from above"
-    }
-   ]
-  },
   "25": {
    "mcq": [
     {
@@ -3210,37 +2929,6 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "36": {
-   "mcq": [
-    {
-     "q": "How many different planes of the orbit are shown on this slide?",
-     "opts": [
-      "3",
-      "2",
-      "4",
-      "1"
-     ],
-     "a": 0,
-     "why": "Three planes are shown."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The three images show the orbit in the axial, coronal and ______ planes.",
-     "a": [
-      "sagittal"
-     ],
-     "sent": "The three images show the orbit in the axial, coronal and sagittal planes.",
-     "why": "Three planes are shown in different colours."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Describe what this slide shows.",
-     "model": "three reformatted images of the same orbit in axial, coronal and sagittal planes, colour coded and without labels"
-    }
-   ]
-  },
   "38": {
    "mcq": [
     {
@@ -3396,37 +3084,6 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "43": {
-   "mcq": [
-    {
-     "q": "Which ligament is labelled on these images?",
-     "opts": [
-      "Lateral palpebral ligament",
-      "Medial palpebral tendon",
-      "Suspensory ligament",
-      "Inguinal ligament"
-     ],
-     "a": 0,
-     "why": "The label reads Lateral palpebral ligament."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The oblique muscles labelled on these images are the superior and the ______ oblique.",
-     "a": [
-      "inferior"
-     ],
-     "sent": "The oblique muscles labelled on these images are the superior and the inferior oblique.",
-     "why": "Both oblique muscles are labelled."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Name the structures labelled on these orbit images.",
-     "model": "superior oblique tendon, lateral palpebral ligament, inferior rectus, superior oblique muscle, inferior oblique muscle"
-    }
-   ]
-  },
   "44": {
    "mcq": [
     {
@@ -3455,37 +3112,6 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Name the structures labelled on these orbit images.",
      "model": "lateral rectus muscle, apsidal vein, superior ophthalmic vein, levator and superior rectus muscles, optic nerve, medial rectus muscle, inferior rectus"
-    }
-   ]
-  },
-  "45": {
-   "mcq": [
-    {
-     "q": "Which vein is labelled on these images?",
-     "opts": [
-      "Inferior ophthalmic vein",
-      "Superior ophthalmic vein",
-      "Great cerebral vein",
-      "Internal jugular vein"
-     ],
-     "a": 0,
-     "why": "The label reads Inferior ophthalmic vein."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The muscle labelled below the globe is the inferior ______ muscle.",
-     "a": [
-      "rectus"
-     ],
-     "sent": "The muscle labelled below the globe is the inferior rectus muscle.",
-     "why": "The label reads Inferior rectus muscle."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Name the structures labelled on these orbit images.",
-     "model": "lateral rectus muscle, inferior ophthalmic vein, inferior rectus muscle"
     }
    ]
   },
@@ -3703,37 +3329,6 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Name the structures numbered 1 to 7 on Image 7.",
      "model": "1 maxillary sinus; 2 zygomatic arch; 3 inferior orbital fissure; 4 zygomatic bone; 5 frontal bone; 6 lamina papyracea of the ethmoid bone; 7 maxillary bone"
-    }
-   ]
-  },
-  "53": {
-   "mcq": [
-    {
-     "q": "On Image 8, number 5 indicates the:",
-     "opts": [
-      "Mandible",
-      "Maxillary sinus",
-      "Frontal bone",
-      "Zygomatic arch"
-     ],
-     "a": 0,
-     "why": "Number 5 is the mandible."
-    }
-   ],
-   "fill": [
-    {
-     "q": "On Image 8, number 4 indicates the frontal ______.",
-     "a": [
-      "bone"
-     ],
-     "sent": "On Image 8, number 4 indicates the frontal bone.",
-     "why": "Number 4 is the frontal bone."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Name the structures numbered 1 to 5 on Image 8.",
-     "model": "1 maxillary sinus; 2 zygomatic arch; 3 zygomatic bone; 4 frontal bone; 5 mandible"
     }
    ]
   },
@@ -4102,28 +3697,6 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "5": {
-   "mcq": [
-    {
-     "q": "On axial CT the trachea appears as:",
-     "opts": [
-      "An air-filled ring with C-shaped cartilaginous rings",
-      "A solid soft tissue mass",
-      "A cluster of vessels",
-      "A fluid-filled cavity"
-     ],
-     "a": 0,
-     "why": "The slide describes the trachea as C-shaped cartilaginous rings."
-    }
-   ],
-   "fill": [],
-   "essay": [
-    {
-     "q": "Describe the trachea as seen on axial CT.",
-     "model": "A midline air-filled ring whose wall is formed of C-shaped cartilaginous rings."
-    }
-   ]
-  },
   "6": {
    "mcq": [
     {
@@ -4274,59 +3847,6 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "12": {
-   "mcq": [
-    {
-     "q": "The pulmonary trunk divides into:",
-     "opts": [
-      "Right and left main pulmonary arteries",
-      "Four pulmonary veins",
-      "Two bronchi",
-      "Lobar veins"
-     ],
-     "a": 0,
-     "why": "The slide shows the trunk dividing into the right and left main pulmonary arteries."
-    }
-   ],
-   "fill": [],
-   "essay": [
-    {
-     "q": "Trace the branching of the pulmonary trunk.",
-     "model": "Pulmonary trunk to right and left main pulmonary arteries, then lobar branches, then segmental and subsegmental branches, following the bronchi."
-    }
-   ]
-  },
-  "13": {
-   "mcq": [
-    {
-     "q": "How many pulmonary veins are there?",
-     "opts": [
-      "Four",
-      "Two",
-      "Three",
-      "Six"
-     ],
-     "a": 0,
-     "why": "The slide lists four pulmonary veins, two right and two left."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Four pulmonary veins (2 right and 2 ______):",
-     "a": [
-      "left"
-     ],
-     "sent": "Four pulmonary veins (2 right and 2 ______):",
-     "why": "Two right and two left pulmonary veins."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Name the four pulmonary veins.",
-     "model": "Right superior, right inferior, left superior and left inferior veins."
-    }
-   ]
-  },
   "14": {
    "mcq": [
     {
@@ -4408,134 +3928,6 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Why must the fissures be known before reading a CT chest?",
      "model": "Because they separate the lobes and define which lobe a lesion lies in."
-    }
-   ]
-  },
-  "17": {
-   "mcq": [
-    {
-     "q": "The left lung has how many lobes?",
-     "opts": [
-      "Two",
-      "Three",
-      "Four",
-      "One"
-     ],
-     "a": 0,
-     "why": "The diagram shows the left lung with upper and lower lobes only."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Right Lung: 3 Lobes (Upper, Middle, Lower). Left Lung: ______ Lobes (Upper, Lower).",
-     "a": [
-      "2"
-     ],
-     "sent": "Right Lung: 3 Lobes (Upper, Middle, Lower). Left Lung: ______ Lobes (Upper, Lower).",
-     "why": "The left lung has two lobes."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Compare the lobes of the right and left lungs as drawn.",
-     "model": "Right lung has upper, middle and lower lobes; left lung has upper and lower only, with the lingula corresponding to the middle lobe."
-    }
-   ]
-  },
-  "18": {
-   "mcq": [
-    {
-     "q": "On CT the fissures appear as:",
-     "opts": [
-      "Thin lines separating the lobes",
-      "Thick bands of soft tissue",
-      "Air-filled tubes",
-      "Vessels"
-     ],
-     "a": 0,
-     "why": "Fissures are seen as thin lines that separate the lobes."
-    }
-   ],
-   "fill": [],
-   "essay": [
-    {
-     "q": "What do the arrows on these CT images point to?",
-     "model": "The fissures: the major oblique fissure and the minor horizontal fissure, seen as thin lines separating the lobes."
-    }
-   ]
-  },
-  "19": {
-   "mcq": [
-    {
-     "q": "One air (trachea) corresponds to:",
-     "opts": [
-      "One lobe, the upper lobe",
-      "Two lobes",
-      "Three lobes",
-      "No lobe"
-     ],
-     "a": 0,
-     "why": "The slide states one air, the trachea, means one lobe, the upper lobe."
-    }
-   ],
-   "fill": [],
-   "essay": [
-    {
-     "q": "State the rule linking the number of airways to the number of lobes.",
-     "model": "One airway, the trachea, means one lobe, the upper lobe; two airways mean two lobes."
-    }
-   ]
-  },
-  "20": {
-   "mcq": [
-    {
-     "q": "Two air (two bronchi) correspond to:",
-     "opts": [
-      "Two lobes, upper and lower",
-      "One lobe",
-      "Three lobes",
-      "The middle lobe only"
-     ],
-     "a": 0,
-     "why": "The slide states two air, two bronchi, mean two lobes, upper and lower."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Two air (two bronchi)…______ lobes (upper and lower).",
-     "a": [
-      "two"
-     ],
-     "sent": "Two air (two bronchi)…______ lobes (upper and lower).",
-     "why": "Two bronchi mean two lobes."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What does seeing two bronchi on an axial slice tell you?",
-     "model": "That you are at a level with two lobes, upper and lower."
-    }
-   ]
-  },
-  "21": {
-   "mcq": [
-    {
-     "q": "At heart level, the lobe seen on the left is the:",
-     "opts": [
-      "Lingula",
-      "Middle lobe",
-      "Lower lobe",
-      "Apical segment"
-     ],
-     "a": 0,
-     "why": "The slide places the middle lobe on the right and the lingula on the left at heart level."
-    }
-   ],
-   "fill": [],
-   "essay": [
-    {
-     "q": "Which lobes are seen at heart level?",
-     "model": "The middle lobe on the right and the lingula on the left."
     }
    ]
   },
@@ -4678,28 +4070,6 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "6": {
-   "mcq": [
-    {
-     "q": "The image on this slide is a CT of the chest in which plane?",
-     "opts": [
-      "Sagittal",
-      "Axial",
-      "Coronal",
-      "Oblique"
-     ],
-     "a": 0,
-     "why": "The slide shows a sagittal chest CT."
-    }
-   ],
-   "fill": [],
-   "essay": [
-    {
-     "q": "What does the sagittal chest CT on this slide demonstrate?",
-     "model": "It shows the heart, lungs and spine in profile and demonstrates the mediastinal compartments and their relations on a real slice."
-    }
-   ]
-  },
   "7": {
    "mcq": [
     {
@@ -4815,28 +4185,6 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
-  "11": {
-   "mcq": [
-    {
-     "q": "Which vessel is labelled anteriorly in the mediastinum on this slice?",
-     "opts": [
-      "Ascending aorta",
-      "Descending aorta",
-      "Azygos vein",
-      "Oesophagus"
-     ],
-     "a": 0,
-     "why": "The ascending aorta lies anteriorly in the middle mediastinum."
-    }
-   ],
-   "fill": [],
-   "essay": [
-    {
-     "q": "Which structures are labelled on this axial slice?",
-     "model": "The SVC, ascending aorta, descending aorta and pulmonary trunk, with the bronchi, showing the relations at the hilum."
-    }
-   ]
-  },
   "12": {
    "mcq": [
     {
@@ -4856,28 +4204,6 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Why is the secondary pulmonary lobule important?",
      "model": "It is the basic unit of the parenchyma, and knowing its components lets you localise disease on HRCT to the core or the periphery."
-    }
-   ]
-  },
-  "13": {
-   "mcq": [
-    {
-     "q": "In image (b) the outlined structure is a:",
-     "opts": [
-      "Secondary pulmonary lobule",
-      "Pulmonary vein",
-      "Bronchus",
-      "Pleural plaque"
-     ],
-     "a": 0,
-     "why": "The lobule is outlined in yellow on the second image."
-    }
-   ],
-   "fill": [],
-   "essay": [
-    {
-     "q": "What does the outlined area on image (b) represent?",
-     "model": "A secondary pulmonary lobule, the unit bounded by connective tissue septa."
     }
    ]
   },
