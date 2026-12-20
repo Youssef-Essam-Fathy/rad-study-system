@@ -1,6 +1,6 @@
 /* Per-slide questions for the finals page. Every question and answer is taken from the slide text.
    Slides that are an image only, with no text on them, carry no questions. */
-window.SLIDE_QUESTIONS = {
+window.SLIDE_QUESTIONS ={
  "1": {
   "2": {
    "mcq": [
@@ -5051,6 +5051,698 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "State the homework given at the end of the lecture.",
      "model": "Look at one normal CT this week, a normal CT chest case on Radiopedia, and use an anatomy atlas."
+    }
+   ]
+  }
+ },
+ "7": {
+  "2": {
+   "mcq": [
+    {
+     "q": "Which of the following is listed on the slide as a unique vertebra?",
+     "opts": [
+      "C1",
+      "T5",
+      "L3",
+      "T8"
+     ],
+     "a": 0,
+     "why": "The objectives slide lists C1, C2, C7 and the sacrum as the unique vertebrae."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Differentiate between typical vertebrae and ______ vertebrae (C1, C2, C7, Sacrum).",
+     "a": [
+      "unique"
+     ],
+     "sent": "Differentiate between typical vertebrae and unique vertebrae (C1, C2, C7, Sacrum).",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the objectives of this lecture.",
+     "model": "Identify the key bony structures of the cervical spine on CT; of the thoracic spine on CT; of the lumbar spine on CT; differentiate between typical vertebrae and unique vertebrae (C1, C2, C7, Sacrum)."
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "On the basic vertebral anatomy figure, which labelled structure connects the body to the posterior elements?",
+     "opts": [
+      "Pedicle",
+      "Lamina",
+      "Spinous process",
+      "Transverse process"
+     ],
+     "a": 0,
+     "why": "The pedicle is the stalk between the body and the posterior elements."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Transverse ______",
+     "a": [
+      "process"
+     ],
+     "sent": "Transverse process",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the labelled parts of the vertebra shown on the slide.",
+     "model": "Vertebral body, pedicle, lamina, transverse process, spinous process, superior articular facet/process, inferior articular facet/process, vertebral foramen."
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "Which structures does the slide call the short stalks connecting the body to the posterior elements?",
+     "opts": [
+      "Pedicles",
+      "Laminae",
+      "Transverse processes",
+      "Articular facets"
+     ],
+     "a": 0,
+     "why": "Slide: Pedicles are the short stalks."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The ______ are plates forming the posterior arch of the vertebral foramen.",
+     "a": [
+      "lamina",
+      "laminae"
+     ],
+     "sent": "The lamina are plates forming the posterior arch of the vertebral foramen.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Define the vertebral body, the pedicles and the lamina as on the slide.",
+     "model": "Vertebral body: anterior, weight-bearing portion. Pedicles: short stalks connecting the body to the posterior elements. Lamina: plates forming the posterior arch of the vertebral foramen."
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "How many thoracic vertebrae are shown on the slide?",
+     "opts": [
+      "12",
+      "7",
+      "5",
+      "4"
+     ],
+     "a": 0,
+     "why": "Slide: Thoracic (12)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Lumbar (______)",
+     "a": [
+      "5"
+     ],
+     "sent": "Lumbar (5)",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Write the number of vertebrae in each region as shown on the slide.",
+     "model": "Cervical 7; Thoracic 12; Lumbar 5; Sacrum 5 fused; Coccyx 4 fused."
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "Which region is described as kyphotic with articulation with ribs?",
+     "opts": [
+      "Thoracic (T1-T12)",
+      "Cervical (C1-C7)",
+      "Lumbar (L1-L5)",
+      "Sacrum"
+     ],
+     "a": 0,
+     "why": "Slide: Thoracic (T1-T12): Kyphosis, articulation with ribs."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Lumbar (L1-L5): ______, large bodies for weight-bearing.",
+     "a": [
+      "Lordosis",
+      "lordosis"
+     ],
+     "sent": "Lumbar (L1-L5): Lordosis, large bodies for weight-bearing.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the cervical, thoracic and lumbar regions as on the slide.",
+     "model": "Cervical (C1-C7): lordosis, high mobility. Thoracic (T1-T12): kyphosis, articulation with ribs. Lumbar (L1-L5): lordosis, large bodies for weight-bearing. Sacrum (5 fused) and coccyx: fused, forms the posterior pelvis."
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "Which labelled structure on the cervical vertebra is the hole inside the transverse process?",
+     "opts": [
+      "Transverse foramen",
+      "Vertebral foramen",
+      "Groove for spinal nerve",
+      "Pedicle"
+     ],
+     "a": 0,
+     "why": "Slide labels the transverse foramen inside the transverse process."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Spinous process (______)",
+     "a": [
+      "bifid"
+     ],
+     "sent": "Spinous process (bifid)",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the labelled features of the cervical vertebra on the slide.",
+     "model": "Spinous process (bifid), vertebral foramen, lamina, pedicle, superior articular process, transverse process, transverse foramen, body, groove for spinal nerve."
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "Which reconstruction is shown beside the axial CT cervical spine image?",
+     "opts": [
+      "Lateral reconstruction",
+      "Coronal reconstruction",
+      "3D volume rendering",
+      "Maximum intensity projection"
+     ],
+     "a": 0,
+     "why": "The image is labelled CT cervical spine (lateral reconstruction)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "CT CERVICAL SPINE (______ RECONSTRUCTION)",
+     "a": [
+      "LATERAL",
+      "lateral"
+     ],
+     "sent": "CT CERVICAL SPINE (LATERAL RECONSTRUCTION)",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the structures labelled on the axial CT cervical spine image.",
+     "model": "Transverse process, pedicle, lamina, spinous process."
+    }
+   ]
+  },
+  "9": {
+   "mcq": [
+    {
+     "q": "From which levels are bifid spinous processes seen, according to the slide?",
+     "opts": [
+      "C2 to C6",
+      "C1 to C7",
+      "C7 to T1",
+      "T1 to T12"
+     ],
+     "a": 0,
+     "why": "Slide: Bifid Spinous Processes (C2-C6)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Transverse ______: Holes in the transverse processes for the vertebral arteries",
+     "a": [
+      "Foramina",
+      "foramina"
+     ],
+     "sent": "Transverse Foramina: Holes in the transverse processes for the vertebral arteries",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the key points of the cervical spine on the slide.",
+     "model": "Smallest and most mobile vertebrae; transverse foramina carry the vertebral arteries (injury risk); bifid spinous processes from C2 to C6."
+    }
+   ]
+  },
+  "10": {
+   "mcq": [
+    {
+     "q": "Which structure is labelled on the slide as the peg of the axis in the atlantoaxial joint?",
+     "opts": [
+      "Dens",
+      "Anterior arch",
+      "Lateral mass",
+      "Spinous process"
+     ],
+     "a": 0,
+     "why": "The slide labels the Dens on the axis."
+    }
+   ],
+   "fill": [
+    {
+     "q": "ATLAS AND AXIS (ATLANTOAXIAL ______)",
+     "a": [
+      "JOINT",
+      "joint"
+     ],
+     "sent": "ATLAS AND AXIS (ATLANTOAXIAL JOINT)",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the slide label as the Dens?",
+     "model": "The dens (odontoid process) of the axis, C2."
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "Which structure is labelled on the posterior arch of the atlas?",
+     "opts": [
+      "Groove for vertebral artery",
+      "Odontoid process",
+      "Bifid spinous process",
+      "Transverse foramen"
+     ],
+     "a": 0,
+     "why": "Slide: Groove for vertebral artery (posterior arch)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Bifid spinous ______",
+     "a": [
+      "process"
+     ],
+     "sent": "Bifid spinous process",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the labelled parts of the atlas (C1) and the axis (C2) on the slide.",
+     "model": "Atlas: superior articular facet (lateral mass), anterior arch, groove for vertebral artery (posterior arch), transverse ligament of the atlas, odontoid process of C2. Axis: odontoid process, superior articular facet, transverse foramen, bifid spinous process."
+    }
+   ]
+  },
+  "12": {
+   "mcq": [
+    {
+     "q": "Which view of the axis does the slide show?",
+     "opts": [
+      "Superior view",
+      "Inferior view",
+      "Lateral view",
+      "Anterior view"
+     ],
+     "a": 0,
+     "why": "The drawing is labelled superior view of axis."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Superior view of ______",
+     "a": [
+      "axis"
+     ],
+     "sent": "Superior view of axis",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the structures labelled in the superior view of the axis.",
+     "model": "Dens, superior articular facet, transverse process, transverse foramen, lamina, spinous process."
+    }
+   ]
+  },
+  "14": {
+   "mcq": [
+    {
+     "q": "According to the slide, the lateral masses of the atlas articulate with:",
+     "opts": [
+      "The occipital condyles",
+      "The dens",
+      "The C3 superior articular facets",
+      "The transverse ligament"
+     ],
+     "a": 0,
+     "why": "Slide: Lateral Masses articulate with the occipital condyles (skull)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The C1-C2 junction is a common site for ______.",
+     "a": [
+      "injury"
+     ],
+     "sent": "The C1-C2 junction is a common site for injury.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the key points about the atlas and the axis.",
+     "model": "Atlas (C1): no body, only anterior and posterior arch; lateral masses articulate with the occipital condyles. Axis (C2): dens acts as a pivot for C1. Tip: the C1-C2 junction is a common site for injury; ensure it is included in trauma scans."
+    }
+   ]
+  },
+  "15": {
+   "mcq": [
+    {
+     "q": "Which joint is formed between the tubercle of the rib and the transverse process?",
+     "opts": [
+      "Costotransverse joint",
+      "Costovertebral articulation",
+      "Facet joint",
+      "Atlantoaxial joint"
+     ],
+     "a": 0,
+     "why": "Slide labels the costotransverse joint at the transverse process."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Costovertebral ______",
+     "a": [
+      "articulation"
+     ],
+     "sent": "Costovertebral articulation",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the two rib articulations shown on the slide.",
+     "model": "Costovertebral articulation between the rib head and the vertebral body, and the costotransverse joint between the rib tubercle and the transverse process."
+    }
+   ]
+  },
+  "16": {
+   "mcq": [
+    {
+     "q": "The thoracic demi-facets are located on the:",
+     "opts": [
+      "Vertebral bodies",
+      "Transverse processes",
+      "Spinous processes",
+      "Laminae"
+     ],
+     "a": 0,
+     "why": "Slide: Demi-facets on the vertebral bodies for the heads of the ribs."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Costotransverse ______: On the transverse processes for the tubercles of the ribs.",
+     "a": [
+      "Facets",
+      "facets"
+     ],
+     "sent": "Costotransverse Facets: On the transverse processes for the tubercles of the ribs.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the thoracic key points on the slide.",
+     "model": "Demi-facets on the vertebral bodies for the heads of the ribs; costotransverse facets on the transverse processes for the rib tubercles; long, slender, inferiorly sloping spinous processes."
+    }
+   ]
+  },
+  "18": {
+   "mcq": [
+    {
+     "q": "Where does the conus medullaris typically end, according to the slide?",
+     "opts": [
+      "L1-L2",
+      "T12-L1",
+      "L3-L4",
+      "L5-S1"
+     ],
+     "a": 0,
+     "why": "Slide: The conus medullaris typically ends at L1-L2."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Large, ______-shaped bodies designed for weight-bearing.",
+     "a": [
+      "Kidney",
+      "kidney"
+     ],
+     "sent": "Large, Kidney-shaped Bodies designed for weight-bearing.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the lumbar key points on the slide.",
+     "model": "Large kidney-shaped bodies for weight-bearing; short thick pedicles and laminae; massive blunt spinous processes; facet joints mostly in the sagittal plane allowing flexion/extension; conus medullaris ends at L1-L2, below it the cauda equina."
+    }
+   ]
+  },
+  "19": {
+   "mcq": [
+    {
+     "q": "Which labelled structure marks the sites of vertebral fusion on the sacrum?",
+     "opts": [
+      "Transverse ridges",
+      "Sacral ala",
+      "Sacral foramina",
+      "Coccyx"
+     ],
+     "a": 0,
+     "why": "Slide: Transverse ridges (sites of vertebral fusion)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Body of first ______ vertebra",
+     "a": [
+      "sacral"
+     ],
+     "sent": "Body of first sacral vertebra",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the labelled parts of the sacrum on the slide.",
+     "model": "Body of the first sacral vertebra, transverse ridges (sites of vertebral fusion), anterior sacral foramina, sacral ala, coccyx."
+    }
+   ]
+  },
+  "20": {
+   "mcq": [
+    {
+     "q": "The sacral ala articulate with the ilium at the:",
+     "opts": [
+      "Sacroiliac joints",
+      "Symphysis pubis",
+      "Hip joints",
+      "Atlantoaxial joints"
+     ],
+     "a": 0,
+     "why": "Slide: Sacral Ala are the wings that articulate with the ilium (Sacroiliac Joints)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Sacrum: ______ fused vertebrae.",
+     "a": [
+      "5"
+     ],
+     "sent": "Sacrum: 5 fused vertebrae.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the sacrum and coccyx key points.",
+     "model": "Sacrum: 5 fused vertebrae; sacral foramina for anterior and posterior sacral nerves; sacral ala (wings) articulate with the ilium at the sacroiliac joints; coccyx: 3-5 fused rudimentary vertebrae."
+    }
+   ]
+  },
+  "21": {
+   "mcq": [
+    {
+     "q": "Which structure closes the spinal canal posteriorly on the axial image?",
+     "opts": [
+      "Lamina",
+      "Pedicle",
+      "Vertebral body",
+      "Transverse process"
+     ],
+     "a": 0,
+     "why": "The axial image labels the lamina on both sides behind the canal."
+    }
+   ],
+   "fill": [
+    {
+     "q": "SPINAL CANAL ______",
+     "a": [
+      "AXIAL",
+      "axial"
+     ],
+     "sent": "SPINAL CANAL AXIAL",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What do the two images on the slide show?",
+     "model": "Spinal canal axial and spinal canal sagittal, with the vertebral body and the lamina labelled."
+    }
+   ]
+  },
+  "23": {
+   "mcq": [
+    {
+     "q": "The neural foramina are bordered posteriorly by the:",
+     "opts": [
+      "Facet joint",
+      "Vertebral body/post-disc",
+      "Pedicles",
+      "Lamina"
+     ],
+     "a": 0,
+     "why": "Slide: Bordered by pedicles (superior/inferior), vertebral body/post-disc (anterior), facet joint (posterior)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Contains the spinal cord, nerve roots, meninges, fat and ______.",
+     "a": [
+      "vessels"
+     ],
+     "sent": "Contains the spinal cord, nerve roots, meninges, fat, and vessels.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the spinal canal and the neural foramina as on the slide.",
+     "model": "Spinal canal: bony ring formed by the vertebral foramen of each vertebra, contains the spinal cord, nerve roots, meninges, fat and vessels. Neural foramina: windows where nerve roots exit, bordered by pedicles (superior/inferior), vertebral body/post-disc (anterior) and facet joint (posterior)."
+    }
+   ]
+  },
+  "24": {
+   "mcq": [
+    {
+     "q": "Which structures form the facet joint shown on the slide?",
+     "opts": [
+      "Inferior articular process above and superior articular process below",
+      "The two vertebral bodies",
+      "Pedicles and laminae",
+      "Transverse processes"
+     ],
+     "a": 0,
+     "why": "Slide 25 defines the facet joint as between the inferior and superior articular processes."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Facet ______",
+     "a": [
+      "joint"
+     ],
+     "sent": "Facet joint",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the axial image on the slide label?",
+     "model": "Vertebral body, vertebral canal and facet joint."
+    }
+   ]
+  },
+  "25": {
+   "mcq": [
+    {
+     "q": "The facet (zygapophyseal) joints are:",
+     "opts": [
+      "Synovial joints",
+      "Fibrous joints",
+      "Cartilaginous joints",
+      "Primary cartilaginous joints"
+     ],
+     "a": 0,
+     "why": "Slide: Synovial joints between the inferior and superior articular processes."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Synovial joints between the ______ articular process of one vertebra and the superior articular process of the vertebra below.",
+     "a": [
+      "inferior"
+     ],
+     "sent": "Synovial joints between the inferior articular process of one vertebra and the superior articular process of the vertebra below.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the facet joint as on the slide.",
+     "model": "Synovial joints between the inferior articular process of one vertebra and the superior articular process of the vertebra below."
+    }
+   ]
+  },
+  "26": {
+   "mcq": [
+    {
+     "q": "According to the summary, mastery of which anatomy is non-negotiable?",
+     "opts": [
+      "Bony anatomy",
+      "Muscular anatomy",
+      "Ligamentous anatomy",
+      "Vascular anatomy"
+     ],
+     "a": 0,
+     "why": "Slide: Mastery of bony anatomy (body, pedicles, lamina, facets, processes) is non-negotiable."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Understanding the spinal canal and neural foramina is key to recognizing ______.",
+     "a": [
+      "pathology"
+     ],
+     "sent": "Understanding the spinal canal and neural foramina is key to recognizing pathology.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Write the summary and key takeaways of the lecture.",
+     "model": "The spine is a complex, segmented structure with regional variations. Mastery of bony anatomy (body, pedicles, lamina, facets, processes) is non-negotiable. Understanding the spinal canal and neural foramina is key to recognizing pathology."
     }
    ]
   }

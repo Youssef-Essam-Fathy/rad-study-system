@@ -3087,6 +3087,458 @@ const FINALS ={
    "label": "6",
    "kickerEn": "Lecture 6",
    "kickerAr": "المحاضرة 6"
+  },
+  {
+   "n": 7,
+   "status": "soon",
+   "titleAr": "تشريح العمود الفقري بالـ CT",
+   "titleEn": "CT anatomy of the spine",
+   "source": "4_5814317233196_9977869.pptx — Dr Ahmed Elsawaf",
+   "rangeAr": "٢٧ سلايد",
+   "rangeEn": "27 slides",
+   "summaryAr": "تشريح العمود الفقري على الـCT من أول الفقرة الأساسية لحد الـsacrum والـcoccyx: الـbody والـpedicles والـlamina والـprocesses والـfacets، والـcervical والـthoracic والـlumbar، والـC1 والـC2 والـatlantoaxial joint، والـspinal canal والـneural foramina.",
+   "summaryEn": "The spine on CT from the basic vertebra to the sacrum and coccyx: body, pedicles, lamina, processes and facets; the cervical, thoracic and lumbar regions; C1, C2 and the atlantoaxial joint; the spinal canal and neural foramina.",
+   "objectivesAr": [
+    "يحدد الـkey bony structures في الـcervical والـthoracic والـlumbar spine على الـCT.",
+    "يفرّق بين الـtypical vertebrae والـunique (C1, C2, C7, Sacrum).",
+    "يسمّي أجزاء الـatlas والـaxis ويشرح الـatlantoaxial joint.",
+    "يشرح حدود الـspinal canal والـneural foramina والـfacet joints."
+   ],
+   "objectivesEn": [
+    "Identify the key bony structures of the cervical, thoracic and lumbar spine on CT.",
+    "Differentiate typical vertebrae from the unique ones (C1, C2, C7, Sacrum).",
+    "Name the parts of the atlas and axis and describe the atlantoaxial joint.",
+    "Describe the borders of the spinal canal, the neural foramina and the facet joints."
+   ],
+   "slides": [
+    {
+     "n": 1,
+     "img": "Assets/cta-spine/page-01.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "CT anatomy of the spine — title slide",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 2,
+     "img": "Assets/cta-spine/page-02.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-02.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-02-en.mp3",
+     "titleEn": "Lecture objectives",
+     "captionAr": "السلايد دي بتقول هنخرج بإيه من المحاضرة: إننا نعرف الـkey bony structures بتاعة الـcervical والـthoracic والـlumbar spine على الـCT، ونفرّق بين الـtypical vertebrae والـunique vertebrae اللي هي C1 وC2 وC7 والـsacrum. يعني المحاضرة كلها ماشية بالترتيب ده: كل region لوحده، وبعدها الأربعة اللي شكلهم مختلف.",
+     "captionEn": "The slide lists what you should be able to do by the end: identify the key bony structures of the cervical, thoracic and lumbar spine on CT, and differentiate typical vertebrae from the unique ones, C1, C2, C7 and the sacrum. The lecture follows that order, one region at a time, then the four vertebrae that break the pattern.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 3,
+     "img": "Assets/cta-spine/page-03.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-03.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-03-en.mp3",
+     "titleEn": "The basic vertebral anatomy",
+     "captionAr": "الشكل بيجمع حاجتين: رسمة لفقرة من فوق ومن الجنب، وجنبها مقطع CT axial لنفس الفقرة. الأجزاء اللي مكتوبة هي الـvertebral body قدام، والـpedicle اللي بيوصل الجسم بالـposterior elements، والـlamina اللي بتقفل الـvertebral foramen من ورا، والـtransverse process على الجنب، والـspinous process ورا، والـsuperior وinferior articular processes اللي بيعملوا الـarticular facets. في مقطع الـCT نفس الأجزاء بتتشاف بالترتيب ده، والـforamen في النص.",
+     "captionEn": "The figure pairs a drawn vertebra, seen from above and from the side, with an axial CT section of the same vertebra. The labels name the vertebral body in front, the pedicle joining the body to the posterior elements, the lamina closing the vertebral foramen behind, the transverse process laterally, the spinous process posteriorly, and the superior and inferior articular processes that make the articular facets. On the CT section the same parts appear in the same order, with the foramen in the middle.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 4,
+     "img": "Assets/cta-spine/page-04.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-04.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-04-en.mp3",
+     "titleEn": "Key structures",
+     "captionAr": "السلايد دي بتعرّف كل جزء بجملة: الـvertebral body هو الجزء الأمامي اللي بيشيل الوزن، والـpedicles هم short stalks بيوصلوا الجسم بالـposterior elements، والـlamina ألواح بتعمل الـposterior arch للـvertebral foramen، والـspinous process هو البروز اللي ورا واللي بيتحس باليد، والـtransverse processes بروزات على الجنب، والـarticular processes/facets superior وinferior وبيكوّنوا الـfacet joints، وأخيرًا الـspinal canal.",
+     "captionEn": "The slide defines each part in one line: the vertebral body is the anterior, weight-bearing portion; the pedicles are the short stalks connecting the body to the posterior elements; the lamina are the plates forming the posterior arch of the vertebral foramen; the spinous process is the posterior projection you can feel; the transverse processes are the lateral projections; the articular processes and facets are superior and inferior and form the facet joints; and finally the spinal canal.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 5,
+     "img": "Assets/cta-spine/page-05.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-05.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-05-en.mp3",
+     "titleEn": "The spinal column",
+     "captionAr": "الصورة بتقسّم العمود الفقري بالأرقام: ٧ فقرات cervical، و١٢ thoracic، و٥ lumbar، والـsacrum ٥ فقرات ملتحمة، والـcoccyx ٤ ملتحمة. الرقم ده هو الأساس اللي أي counting على الـCT بيتقارن بيه.",
+     "captionEn": "The figure counts the column out: seven cervical vertebrae, twelve thoracic, five lumbar, then a sacrum of five fused vertebrae and a coccyx of four fused ones. Those numbers are the reference you count against on any CT.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 6,
+     "img": "Assets/cta-spine/page-06.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-06.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-06-en.mp3",
+     "titleEn": "Regions of the spine",
+     "captionAr": "كل region وليه شكله ووظيفته: الـcervical من C1 لـC7 فيه lordosis وحركة عالية، والـthoracic من T1 لـT12 فيه kyphosis وبيتصل بالـribs، والـlumbar من L1 لـL5 فيه lordosis وأجسام كبيرة للوزن. والـsacrum (٥ ملتحمة) والـcoccyx بيكوّنوا الجزء الخلفي من الـpelvis.",
+     "captionEn": "Each region has its own shape and job: the cervical spine, C1 to C7, has lordosis and high mobility; the thoracic, T1 to T12, has kyphosis and articulates with the ribs; the lumbar, L1 to L5, has lordosis and large bodies for weight-bearing. The sacrum, five fused vertebrae, and the coccyx form the posterior pelvis.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 7,
+     "img": "Assets/cta-spine/page-07.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-07.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-07-en.mp3",
+     "titleEn": "The cervical spine — unique features",
+     "captionAr": "الرسمتين بيوضحوا الفقرة العنقية: الـspinous process فيها bifid، والـvertebral foramen، والـpedicle، والـsuperior articular process، والـtransverse process، والـtransverse foramen اللي جوه الـtransverse process، والـbody، وgroove for spinal nerve. أهم حاجة إن الـtransverse foramen ده اللي بيعدّي فيه الـvertebral artery.",
+     "captionEn": "The two drawings show the cervical vertebra: a bifid spinous process, the vertebral foramen, the pedicle, the superior articular process, the transverse process, the transverse foramen inside the transverse process, the body, and the groove for the spinal nerve. The important one is the transverse foramen, the canal the vertebral artery runs through.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 8,
+     "img": "Assets/cta-spine/page-08.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-08.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-08-en.mp3",
+     "titleEn": "CT cervical spine",
+     "captionAr": "على الـCT الـaxial بتشوف الفقرة العنقية من فوق: الـtransverse process، والـpedicle، والـlamina، والـspinous process. وجنبها إعادة بناء sagittal بتورّي الـanterior arch والـodontoid والـspinous process والـskull، ودي اللي بتخليك تتابع المستوى على طول العمود.",
+     "captionEn": "On the axial CT you see the cervical vertebra from above: the transverse process, the pedicle, the lamina and the spinous process. Beside it a sagittal reconstruction runs down the spine and shows the anterior arch, the odontoid, the spinous process and the skull, which is how you follow a level along the column.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 9,
+     "img": "Assets/cta-spine/page-09.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-09.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-09-en.mp3",
+     "titleEn": "Cervical spine — key points",
+     "captionAr": "أهم نقط الـcervical: هي أصغر وأكتر فقرات متحركة. الـtransverse foramina فتحات في الـtransverse processes بيعدّي فيها الـvertebral arteries، وده اللي بيخلي أي إصابة فيها خطيرة لأنها بتعرّض الشريان. والـbifid spinous processes موجودة من C2 لـC6.",
+     "captionEn": "The key points for the cervical spine: it is the smallest and most mobile part of the column. The transverse foramina are holes in the transverse processes for the vertebral arteries, which is why injury here is dangerous, the artery is at risk. Bifid spinous processes are seen from C2 to C6.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 10,
+     "img": "Assets/cta-spine/page-10.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-10.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-10-en.mp3",
+     "titleEn": "Atlas and axis (atlantoaxial joint)",
+     "captionAr": "السلايد دي مدخل للـC1 والـC2: الـatlas فوق من غير جسم، والـaxis تحته وطالع منه الـdens. الرسمة على اليمين بتورّي المفصل بينهم من فوق، والـdens هو المحور اللي الـC1 بيلف عليه.",
+     "captionEn": "This slide introduces C1 and C2: the atlas above with no body, and the axis below with the dens pointing up into it. The drawing on the right shows the joint from above, with the dens acting as the pivot the atlas rotates around.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 11,
+     "img": "Assets/cta-spine/page-11.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-11.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-11-en.mp3",
+     "titleEn": "Atlas (C1) and axis (C2)",
+     "captionAr": "الرسمة بتفصّل الاتنين: الـC1 فيه anterior arch وposterior arch ولateral mass، وعليه الـsuperior articular facet، وgroove for vertebral artery على الـposterior arch. والـC2 فيه الـodontoid process (dens) اللي طالع لفوق، والـsuperior articular facet، والـtransverse foramen، والـbifid spinous process.",
+     "captionEn": "The drawing separates the two: C1 has an anterior arch, a posterior arch and a lateral mass, carries the superior articular facet, and has the groove for the vertebral artery on its posterior arch. C2 carries the odontoid process, the dens, pointing up, with the superior articular facet, the transverse foramen and a bifid spinous process.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 12,
+     "img": "Assets/cta-spine/page-12.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-12.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-12-en.mp3",
+     "titleEn": "Superior view of the axis",
+     "captionAr": "دي صورة الـaxis من فوق ومعاها رسم توضيحي: الـdens في النص، والـsuperior articular facet على الجنبين، والـtransverse process والـtransverse foramen، والـlamina والـspinous process ورا. الصورة بتبيّن إن الـdens جزء من جسم الـC2 نفسه ومش فقرة منفصلة.",
+     "captionEn": "This is the axis from above with a matching drawing: the dens in the middle, the superior articular facets on either side, the transverse process and transverse foramen, and the lamina and spinous process behind. The picture makes the point that the dens is part of the C2 body itself, not a separate vertebra.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 13,
+     "img": "Assets/cta-spine/page-13.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "C1–C2 on CT",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 14,
+     "img": "Assets/cta-spine/page-14.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-14.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-14-en.mp3",
+     "titleEn": "Atlas and axis — key points",
+     "captionAr": "أهم نقط الـC1 والـC2: الـatlas من غير جسم، عنده anterior وposterior arch بس، والـlateral masses بتتمفصل مع الـoccipital condyles بتاعة الجمجمة. والـaxis عنده الـdens اللي شغال كـpivot للـC1. والنصيحة المهمة: وصلة C1-C2 مكان شائع للإصابة، فلازم تتضمنها في أي trauma scan.",
+     "captionEn": "The key points: the atlas has no body, only an anterior and a posterior arch, and its lateral masses articulate with the occipital condyles of the skull. The axis carries the dens, which acts as a pivot for C1. The practical tip: the C1-C2 junction is a common site of injury, so it must be included in trauma scans.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 15,
+     "img": "Assets/cta-spine/page-15.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-15.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-15-en.mp3",
+     "titleEn": "The thoracic spine — rib articulations",
+     "captionAr": "الرسمة والـCT بيوضحوا حاجتين: الـcostovertebral joint بين رأس الـrib والـdemi-facet على جسم الفقرة، والـcostotransverse joint بين tubercle الـrib والـtransverse process. الاتنين هما اللي بيثبّتوا الضلع على الفقرة.",
+     "captionEn": "The drawing and the CT show two joints: the costovertebral joint between the head of the rib and the demifacet on the vertebral body, and the costotransverse joint between the rib tubercle and the transverse process. Together they anchor the rib to the vertebra.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 16,
+     "img": "Assets/cta-spine/page-16.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-16.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-16-en.mp3",
+     "titleEn": "Thoracic spine — key points",
+     "captionAr": "أهم نقط الـthoracic: الـdemi-facets على أجسام الفقرات عشان رؤوس الـribs، والـcostotransverse facets على الـtransverse processes عشان tubercles الـribs، والـspinous processes طويلة ورقيقة ومائلة لتحت، وده اللي بيدي الـthoracic شكله المميز على الـsagittal.",
+     "captionEn": "The key points: demifacets on the vertebral bodies for the heads of the ribs, costotransverse facets on the transverse processes for the rib tubercles, and long, slender, inferiorly sloping spinous processes, which give the thoracic spine its characteristic look on sagittal images.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 17,
+     "img": "Assets/cta-spine/page-17.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "The lumbar spine — strength and stability",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 18,
+     "img": "Assets/cta-spine/page-18.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-18.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-18-en.mp3",
+     "titleEn": "Lumbar spine — key points",
+     "captionAr": "أهم نقط الـlumbar: أجسام كبيرة على شكل kidney للوزن، وpedicles وlaminae قصيرة وتخينة، وspinous processes ضخمة وغير حادة. الـfacet joints هنا معظمها في الـsagittal plane وده اللي بيسمح بالـflexion والـextension. والنصيحة: الـconus medullaris بينتهي عادةً عند L1-L2، واللي تحته nerve roots الـcauda equina.",
+     "captionEn": "The key points: large kidney-shaped bodies for weight-bearing, short thick pedicles and laminae, and massive blunt spinous processes. The facet joints here sit mostly in the sagittal plane, which allows flexion and extension. The tip: the conus medullaris usually ends at L1-L2, and below that are the nerve roots of the cauda equina.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 19,
+     "img": "Assets/cta-spine/page-19.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-19.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-19-en.mp3",
+     "titleEn": "The sacrum and coccyx",
+     "captionAr": "الرسمة والـCT بيورّوا الـsacrum من قدام: جسم أول فقرة عجزية، والـtransverse ridges اللي هي أماكن التحام الفقرات، والـsacral foramina، والـsacral ala، والـcoccyx في الآخر.",
+     "captionEn": "The drawing and the CT show the sacrum from the front: the body of the first sacral vertebra, the transverse ridges marking where the vertebrae fused, the sacral foramina, the sacral ala and the coccyx at the end.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 20,
+     "img": "Assets/cta-spine/page-20.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-20.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-20-en.mp3",
+     "titleEn": "Sacrum and coccyx — key points",
+     "captionAr": "أهم النقط: الـsacrum ٥ فقرات ملتحمة، والـsacral foramina بتمر فيها الـanterior والـposterior sacral nerves، والـsacral ala هي الأجنحة اللي بتتمفصل مع الـilium في الـsacroiliac joints. والـcoccyx من ٣ لـ٥ فقرات ضامرة ملتحمة.",
+     "captionEn": "The key points: the sacrum is five fused vertebrae, the sacral foramina transmit the anterior and posterior sacral nerves, and the sacral ala are the wings that articulate with the ilium at the sacroiliac joints. The coccyx is three to five fused rudimentary vertebrae.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 21,
+     "img": "Assets/cta-spine/page-21.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-21.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-21-en.mp3",
+     "titleEn": "The spinal canal and neural foramina",
+     "captionAr": "السلايد بتورّي الـspinal canal على الـaxial والـsagittal: الـcanal هو الحلقة اللي في النص والـlamina بتقفلها من ورا، والـneural foramina هي الفتحات اللي بين كل فقرتين واللي بيخرج منها الـnerve root.",
+     "captionEn": "The slide shows the spinal canal on axial and sagittal images: the canal is the ring in the middle closed behind by the lamina, and the neural foramina are the openings between adjacent vertebrae through which the nerve roots leave.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 22,
+     "img": "Assets/cta-spine/page-22.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Spinal canal and foramina on CT",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 23,
+     "img": "Assets/cta-spine/page-23.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-23.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-23-en.mp3",
+     "titleEn": "Spinal canal and neural foramina — key points",
+     "captionAr": "الـspinal canal حلقة عظمية بتتكوّن من الـvertebral foramen لكل فقرة، وجواها الـspinal cord والـnerve roots والـmeninges والـfat والأوعية. والـneural (intervertebral) foramina هي الشبابيك اللي بيخرج منها الـnerve root، وحدودها: الـpedicles فوق وتحت، والـvertebral body أو الـdisc قدام، والـfacet joint ورا.",
+     "captionEn": "The spinal canal is the bony ring formed by the vertebral foramen of each vertebra, and it holds the spinal cord, nerve roots, meninges, fat and vessels. The neural foramina are the windows the nerve roots exit through, bordered by the pedicles above and below, the vertebral body or disc in front, and the facet joint behind.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 24,
+     "img": "Assets/cta-spine/page-24.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-24.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-24-en.mp3",
+     "titleEn": "The facet (zygapophyseal) joints",
+     "captionAr": "الصورتين بيوضحوا الـfacet joint على الـaxial والـsagittal: هو المفصل بين الـinferior articular process للفقرة اللي فوق والـsuperior articular process للفقرة اللي تحت، وبيتشاف كـline على الـsagittal.",
+     "captionEn": "The two images show the facet joint on axial and sagittal: it is the joint between the inferior articular process of the vertebra above and the superior articular process of the vertebra below, and on sagittal it is seen as a line.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 25,
+     "img": "Assets/cta-spine/page-25.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-25.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-25-en.mp3",
+     "titleEn": "Facet joints — key points",
+     "captionAr": "الـfacet joints هي synovial joints بين الـinferior articular process لفقرة والـsuperior articular process للفقرة اللي تحتها، ولأنها synovial فبتقدر تعمل arthritis وتتسبب في وجع وتضيق في الـforamen.",
+     "captionEn": "The facet joints are synovial joints between the inferior articular process of one vertebra and the superior articular process of the vertebra below. Being synovial, they can develop arthritis, which causes pain and narrowing of the foramen.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 26,
+     "img": "Assets/cta-spine/page-26.jpg",
+     "audioAr": "Finals/lecture-07/audio/slide-26.mp3",
+     "audioEn": "Finals/lecture-07/audio/slide-26-en.mp3",
+     "titleEn": "Summary and key takeaways",
+     "captionAr": "الملخص: العمود الفقري مقطعي ومنظّم، وكل region ليه اختلافاته. إتقان الـbony anatomy (body, pedicles, lamina, facets, processes) حاجة مش قابلة للتفاوض، وفهم الـspinal canal والـneural foramina هو مفتاح إنك تشوف الـpathology.",
+     "captionEn": "The summary: the spine is a complex, segmented structure with regional variations. Mastery of the bony anatomy, body, pedicles, lamina, facets and processes, is non-negotiable, and understanding the spinal canal and neural foramina is the key to recognising pathology.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 27,
+     "img": "Assets/cta-spine/page-27.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Thank you",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "How many fused vertebrae form the sacrum?",
+     "opts": [
+      "5",
+      "4",
+      "7",
+      "12"
+     ],
+     "a": 0,
+     "ex": "The slide gives Sacrum (5, fused).",
+     "tag": "Spine regions"
+    },
+    {
+     "q": "Which feature is unique to cervical vertebrae?",
+     "opts": [
+      "Transverse foramen",
+      "Demi-facet",
+      "Kidney-shaped body",
+      "Massive blunt spinous process"
+     ],
+     "a": 0,
+     "ex": "Transverse foramina carry the vertebral arteries in the cervical spine.",
+     "tag": "Cervical"
+    },
+    {
+     "q": "The dens belongs to which vertebra?",
+     "opts": [
+      "C2",
+      "C1",
+      "C7",
+      "T1"
+     ],
+     "a": 0,
+     "ex": "The dens is the odontoid process of the axis (C2).",
+     "tag": "C1-C2"
+    },
+    {
+     "q": "Thoracic vertebrae articulate with ribs through:",
+     "opts": [
+      "Demi-facets and costotransverse facets",
+      "Transverse foramina",
+      "Lateral masses",
+      "Sacral ala"
+     ],
+     "a": 0,
+     "ex": "Demi-facets on the bodies and costotransverse facets on the transverse processes.",
+     "tag": "Thoracic"
+    },
+    {
+     "q": "Where does the conus medullaris typically end?",
+     "opts": [
+      "L1-L2",
+      "T12",
+      "L4-L5",
+      "S1"
+     ],
+     "a": 0,
+     "ex": "Below L1-L2 lie the nerve roots of the cauda equina.",
+     "tag": "Lumbar"
+    },
+    {
+     "q": "The neural foramina are bordered posteriorly by the:",
+     "opts": [
+      "Facet joint",
+      "Vertebral body",
+      "Pedicles",
+      "Lamina"
+     ],
+     "a": 0,
+     "ex": "Bordered by pedicles (superior/inferior), body/disc (anterior) and facet joint (posterior).",
+     "tag": "Canal and foramina"
+    },
+    {
+     "q": "The facet (zygapophyseal) joints are:",
+     "opts": [
+      "Synovial joints",
+      "Fibrous joints",
+      "Cartilaginous joints",
+      "Symphyses"
+     ],
+     "a": 0,
+     "ex": "Synovial joints between inferior and superior articular processes.",
+     "tag": "Facet joints"
+    },
+    {
+     "q": "The atlas is characterised by:",
+     "opts": [
+      "No body, with anterior and posterior arch",
+      "A dens",
+      "Demi-facets",
+      "A massive body"
+     ],
+     "a": 0,
+     "ex": "C1 has no body; its lateral masses articulate with the occipital condyles.",
+     "tag": "C1-C2"
+    }
+   ],
+   "partLecture": 7,
+   "part": null,
+   "label": "7",
+   "kickerEn": "Lecture 7",
+   "kickerAr": "المحاضرة 7"
   }
  ]
 };
