@@ -6404,5 +6404,597 @@ window.SLIDE_QUESTIONS ={
     }
    ]
   }
+ },
+ "9": {
+  "2": {
+   "mcq": [
+    {
+     "q": "Which of these is listed among the learning objectives?",
+     "opts": [
+      "Identify major organs, vessels and bony structures on axial, coronal and sagittal CT",
+      "Memorise all CT protocols",
+      "Read only axial images",
+      "Interpret PET scans"
+     ],
+     "a": 0,
+     "why": "Objectives slide."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Apply a systematic approach to review any CT scan ______.",
+     "a": [
+      "comprehensively"
+     ],
+     "sent": "Apply a systematic approach to review any CT scan comprehensively.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the learning objectives of the lecture.",
+     "model": "Identify all major organs, vessels and bony structures on axial, coronal and sagittal CT images; apply a systematic approach to review any CT scan comprehensively; explain the purpose of different contrast phases and select the appropriate one."
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "Which of these is listed on the slide as a CT density?",
+     "opts": [
+      "Contrast",
+      "Elastin",
+      "Keratin",
+      "Collagen fibres"
+     ],
+     "a": 0,
+     "why": "Slide: Air, fat, water, soft tissue, calcium, contrast."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Air, fat, water, soft tissue, calcium, ______",
+     "a": [
+      "contrast"
+     ],
+     "sent": "Air, fat, water, soft tissue, calcium, contrast",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the densities named on the slide.",
+     "model": "Air, fat, water, soft tissue, calcium, contrast."
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "On the Hounsfield scale, water is:",
+     "opts": [
+      "0 HU",
+      "-1000 HU",
+      "+30 to +60 HU",
+      "-50 to -100 HU"
+     ],
+     "a": 0,
+     "why": "Slide: Water (0 HU)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Air (______ HU): Black.",
+     "a": [
+      "-1000"
+     ],
+     "sent": "Air (-1000 HU): Black.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Give the HU ranges for air, fat, water and soft tissue as on the slide.",
+     "model": "Air -1000 HU (black); fat -50 to -100 HU (dark grey); water 0 HU (mid-grey); soft tissue and blood +30 to +60 HU (light grey)."
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "Which phases are named in the triphasic CT study on the slide?",
+     "opts": [
+      "Non contrast, arterial, portovenous and delayed",
+      "Plain, arterial and delayed only",
+      "Arterial and venous only",
+      "Non contrast and delayed only"
+     ],
+     "a": 0,
+     "why": "Slide: CT triphasic (non contrast, arterial, portovenous and delayed)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "CT triphasic (non contrast, arterial, ______ and delayed)",
+     "a": [
+      "portovenous"
+     ],
+     "sent": "CT triphasic (non contrast, arterial, portovenous and delayed)",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the phases of a triphasic CT study as on the slide.",
+     "model": "Non contrast, arterial, portovenous and delayed."
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "The arterial phase is acquired at:",
+     "opts": [
+      "25-35 seconds",
+      "5-10 seconds",
+      "60-70 seconds",
+      "5 minutes"
+     ],
+     "a": 0,
+     "why": "Slide: Arterial Phase (25-35 seconds)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Non-Contrast: Baseline for calcifications (gallstones, renal stones), acute hemorrhage (bright), or before giving contrast for a ______ study.",
+     "a": [
+      "perfusion"
+     ],
+     "sent": "or before giving contrast for a perfusion study.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "When is the non-contrast phase used, according to the slide?",
+     "model": "Baseline for calcifications (gallstones, renal stones), acute hemorrhage (bright), or before giving contrast for a perfusion study."
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "In the systematic approach, what is checked first?",
+     "opts": [
+      "That the scan includes the entire diaphragm and pubic symphysis",
+      "The solid organs",
+      "The vessels",
+      "The bones only"
+     ],
+     "a": 0,
+     "why": "Slide: Scan top to bottom, verify the scan includes the entire diaphragm and the entire pubic symphysis."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Body Wall & Bones: Check the ribs, spine, and pelvis for fractures. Look at the muscles for symmetry or ______.",
+     "a": [
+      "edema"
+     ],
+     "sent": "Look at the muscles for symmetry or edema.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the systematic approach to reviewing a CT scan as on the slide.",
+     "model": "Have a ritual, outside in: scan top to bottom and verify the scan includes the entire diaphragm and pubic symphysis; check the body wall and bones (ribs, spine, pelvis) for fractures and the muscles for symmetry or oedema; then the solid organs."
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "The anatomical lobes of the liver are divided by the:",
+     "opts": [
+      "Falciform ligament",
+      "Middle hepatic vein",
+      "Portal vein",
+      "IVC"
+     ],
+     "a": 0,
+     "why": "Slide: Divided by the falciform ligament."
+    }
+   ],
+   "fill": [
+    {
+     "q": "______ lobe",
+     "a": [
+      "Right",
+      "right"
+     ],
+     "sent": "Right lobe",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the slide show about the anatomical lobes of the liver?",
+     "model": "The liver is divided by the falciform ligament into right and left lobes, with the gallbladder under the right lobe."
+    }
+   ]
+  },
+  "9": {
+   "mcq": [
+    {
+     "q": "Which lobe lies next to the IVC, according to the slide?",
+     "opts": [
+      "Caudate lobe",
+      "Quadrate lobe",
+      "Right lobe",
+      "Left lobe"
+     ],
+     "a": 0,
+     "why": "Slide: the smaller caudate lobe (next to the IVC)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Location: Right Upper Quadrant (RUQ), tucked under the ______.",
+     "a": [
+      "diaphragm"
+     ],
+     "sent": "tucked under the diaphragm",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the location and anatomical lobes of the liver.",
+     "model": "Right upper quadrant, tucked under the diaphragm; divided by the falciform ligament into right, left, and the smaller caudate lobe (next to the IVC) and quadrate lobe."
+    }
+   ]
+  },
+  "12": {
+   "mcq": [
+    {
+     "q": "Which veins are described as having bright enhancing walls and branching like a tree?",
+     "opts": [
+      "Portal veins",
+      "Hepatic veins",
+      "Renal veins",
+      "Splenic veins"
+     ],
+     "a": 0,
+     "why": "Slide: Portal veins have bright, enhancing walls and branch out like a tree."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Hepatic Veins: Drain filtered blood from the liver to the ______.",
+     "a": [
+      "IVC"
+     ],
+     "sent": "They drain filtered blood from the liver to the IVC.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Differentiate the portal veins from the hepatic veins as on the slide.",
+     "model": "Portal veins bring nutrient-rich blood from the intestines to the liver, have bright enhancing walls and branch like a tree. Hepatic veins drain filtered blood from the liver to the IVC, have no visible walls, and converge at the IVC."
+    }
+   ]
+  },
+  "14": {
+   "mcq": [
+    {
+     "q": "Why is liver segmentation useful, according to the slide?",
+     "opts": [
+      "Precision in describing a lesion and surgical planning",
+      "It replaces contrast",
+      "It measures the spleen",
+      "It avoids radiation"
+     ],
+     "a": 0,
+     "why": "Slide: Precision and Surgical Planning."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Instead of saying \"a mass in the right lobe,\" you can say \"a 3 cm mass in segment ______.\"",
+     "a": [
+      "VIII"
+     ],
+     "sent": "a 3 cm mass in segment VIII.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Why is liver segmentation important?",
+     "model": "Precision: instead of a mass in the right lobe you can say a 3 cm mass in segment VIII, so everyone including surgeons knows exactly where it is. Surgical planning: a surgeon can resect specific segments (segmentectomy) based on this map, a functional anatomy based on the blood supply."
+    }
+   ]
+  },
+  "16": {
+   "mcq": [
+    {
+     "q": "Which segments are seen at the top (cranial to the portal veins) on the right?",
+     "opts": [
+      "VIII and VII",
+      "V and VI",
+      "II and III",
+      "IVa and IVb"
+     ],
+     "a": 0,
+     "why": "Slide: Right Lobe: Segment VIII (anterior) and Segment VII (posterior)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Right Lobe: Segment VIII (anterior) and Segment VII (posterior). The boundary is the ______ Hepatic Vein (RHV).",
+     "a": [
+      "Right"
+     ],
+     "sent": "The boundary is the Right Hepatic Vein (RHV).",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the segments seen at the top, with their boundaries.",
+     "model": "Right lobe: VIII (anterior) and VII (posterior), boundary the right hepatic vein. Left lobe: IVa (medial) and II (lateral), boundary the left hepatic vein."
+    }
+   ]
+  },
+  "17": {
+   "mcq": [
+    {
+     "q": "Which segment is counted on its own because it takes blood from both sides?",
+     "opts": [
+      "Segment I (caudate)",
+      "Segment IVa",
+      "Segment VI",
+      "Segment VIII"
+     ],
+     "a": 0,
+     "why": "The caudate lobe is segment I."
+    }
+   ],
+   "fill": [
+    {
+     "q": "On the right below the portal veins: segment V (anterior) and segment ______ (posterior).",
+     "a": [
+      "VI"
+     ],
+     "sent": "segment V (anterior) and segment VI (posterior)",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the segments seen at the bottom level.",
+     "model": "Right: V (anterior) and VI (posterior). Left: IVb (medial) and III (lateral). Segment I is the caudate."
+    }
+   ]
+  },
+  "18": {
+   "mcq": [
+    {
+     "q": "Which vein forms the boundary between segments VIII and VII?",
+     "opts": [
+      "Right hepatic vein",
+      "Middle hepatic vein",
+      "Left hepatic vein",
+      "Portal vein"
+     ],
+     "a": 0,
+     "why": "Slide 16: the boundary is the RHV."
+    }
+   ],
+   "fill": [
+    {
+     "q": "At the top: segment VIII (anterior) and segment ______ (posterior)",
+     "a": [
+      "VII"
+     ],
+     "sent": "Segment VIII (anterior) and Segment VII (posterior)",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the segments seen at the top of the liver.",
+     "model": "VIII anterior and VII posterior on the right with the RHV as boundary; IVa medial and II lateral on the left with the LHV as boundary."
+    }
+   ]
+  },
+  "19": {
+   "mcq": [
+    {
+     "q": "Which transverse plane separates the segments above from those below?",
+     "opts": [
+      "The level of the portal veins",
+      "The level of the diaphragm",
+      "The level of the renal hilum",
+      "The level of the aortic bifurcation"
+     ],
+     "a": 0,
+     "why": "Slide 19: the transverse plane is the level of the portal veins."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Below the portal veins: segment V (anterior) and segment ______ (posterior)",
+     "a": [
+      "VI"
+     ],
+     "sent": "segment V (anterior) and segment VI (posterior)",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the segments seen at the bottom of the liver.",
+     "model": "V anterior and VI posterior on the right; III lateral and IVb medial on the left; the transverse plane is the level of the portal veins."
+    }
+   ]
+  },
+  "20": {
+   "mcq": [
+    {
+     "q": "Which plane is described as the most important in liver segmentation?",
+     "opts": [
+      "The middle hepatic vein plane",
+      "The right hepatic vein plane",
+      "The left hepatic vein plane",
+      "The falciform ligament"
+     ],
+     "a": 0,
+     "why": "Slide: Middle Hepatic Vein is the most important plane."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The middle hepatic vein runs from the MHV down to the gallbladder fossa and divides the liver into the right and left ______.",
+     "a": [
+      "lobes"
+     ],
+     "sent": "divides the liver into the right and left lobes",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the planes used to divide the liver.",
+     "model": "Three vertical planes and one transverse plane: the middle hepatic vein from the MHV to the gallbladder fossa divides right and left lobes; the right hepatic vein divides the right lobe into anterior and posterior sections; the left hepatic vein completes the left side."
+    }
+   ]
+  },
+  "21": {
+   "mcq": [
+    {
+     "q": "At the main portal vein level, the segment numbering is set by:",
+     "opts": [
+      "The level relative to the portal veins",
+      "The spleen size",
+      "The kidney level",
+      "The rib count"
+     ],
+     "a": 0,
+     "why": "The segments are named by their level relative to the portal veins."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Right Lobe at the top: Segment VIII (anterior) and Segment VII (posterior). The boundary is the Right Hepatic Vein (______).",
+     "a": [
+      "RHV"
+     ],
+     "sent": "The boundary is the Right Hepatic Vein (RHV).",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Summarise how the segments are assigned by level.",
+     "model": "Above the portal veins: VIII and VII on the right with the RHV as boundary, IVa and II on the left with the LHV; at the main portal vein level the rest is set."
+    }
+   ]
+  },
+  "22": {
+   "mcq": [
+    {
+     "q": "Above which size is the spleen considered enlarged on the slide?",
+     "opts": [
+      "13 cm",
+      "10 cm",
+      "15 cm",
+      "18 cm"
+     ],
+     "a": 0,
+     "why": "Slide: anything over 13 cm is considered splenomegaly."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Appearance: Homogeneous, enhancing organ. It should be slightly less dense than the ______.",
+     "a": [
+      "liver"
+     ],
+     "sent": "It should be slightly less dense than the liver.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the spleen as on the slide.",
+     "model": "Left upper quadrant, under the diaphragm and behind the stomach; homogeneous enhancing organ, slightly less dense than the liver; over 13 cm is splenomegaly."
+    }
+   ]
+  },
+  "23": {
+   "mcq": [
+    {
+     "q": "Which vein is the landmark for finding the pancreatic body and tail?",
+     "opts": [
+      "Splenic vein",
+      "Portal vein",
+      "SMV",
+      "Renal vein"
+     ],
+     "a": 0,
+     "why": "Slide: The pancreas body and tail sit directly in front of the splenic vein."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Location: Retroperitoneum, stretching across the midline. It has a head, uncinate process, neck, body, and ______.",
+     "a": [
+      "tail"
+     ],
+     "sent": "It has a head, uncinate process, neck, body, and tail.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the pancreas and the tip for finding it on CT.",
+     "model": "Retroperitoneal, stretching across the midline, with head, uncinate process, neck, body and tail. Find the splenic vein: the body and tail sit directly in front of it; follow it to the neck where it meets the SMV to form the portal vein."
+    }
+   ]
+  },
+  "25": {
+   "mcq": [
+    {
+     "q": "The adrenal limbs should be thin and uniform, less than:",
+     "opts": [
+      "10 mm",
+      "3 mm",
+      "15 mm",
+      "20 mm"
+     ],
+     "a": 0,
+     "why": "Slide: The limbs should be thin and uniform (<10 mm)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Appearance: A thin \"Y,\" \"V,\" or \"______ Y\" shape.",
+     "a": [
+      "inverted"
+     ],
+     "sent": "A thin \"Y,\" \"V,\" or \"inverted Y\" shape.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the adrenal glands as on the slide.",
+     "model": "Located on top of the kidneys (suprarenal); a thin Y, V or inverted Y shape; the limbs should be thin and uniform (<10 mm)."
+    }
+   ]
+  }
  }
 };

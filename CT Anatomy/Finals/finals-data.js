@@ -3967,6 +3967,446 @@ const FINALS ={
    "label": "8",
    "kickerEn": "Lecture 8",
    "kickerAr": "المحاضرة 8"
+  },
+  {
+   "n": 9,
+   "status": "soon",
+   "titleAr": "تشريح البطن والحوض بالـ CT — الجزء الأول",
+   "titleEn": "Mastering CT anatomy: abdomen and pelvis (1)",
+   "source": "4_5999049313613782937.pptx — Dr Ahmed Elsawaf",
+   "rangeAr": "٢٦ سلايد",
+   "rangeEn": "26 slides",
+   "summaryAr": "أساسيات قراءة الـCT (الـdensities والـHounsfield units)، والـcontrast phases والتوقيت، والطريقة الـsystematic لمراجعة أي scan، وبعدها الـliver بالتفصيل (الـanatomical lobes، الـportal والـhepatic veins، والـsegments بحدودها)، والـspleen والـpancreas والـadrenals.",
+   "summaryEn": "The basics of reading CT (densities and Hounsfield units), contrast phases and timing, and a systematic way to review any scan; then the liver in detail (anatomical lobes, portal and hepatic veins, and the segments with their boundaries), followed by the spleen, pancreas and adrenals.",
+   "objectivesAr": [
+    "يقرا الـCT بالـdensities والـHU.",
+    "يختار الـcontrast phase المناسب.",
+    "يمشي على طريقة systematic في أي scan.",
+    "يسمّي الـliver segments بحدودها ويوصف الـspleen والـpancreas والـadrenals."
+   ],
+   "objectivesEn": [
+    "Read CT by density and Hounsfield units.",
+    "Choose the appropriate contrast phase.",
+    "Follow a systematic approach to any scan.",
+    "Name the liver segments with their boundaries and describe the spleen, pancreas and adrenals."
+   ],
+   "slides": [
+    {
+     "n": 1,
+     "img": "Assets/cta-abd1/page-01.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Mastering CT anatomy: abdomen and pelvis (1) — title slide",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 2,
+     "img": "Assets/cta-abd1/page-02.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-02.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-02-en.mp3",
+     "titleEn": "Learning objectives",
+     "captionAr": "أهداف المحاضرة: إنك تعرف كل الـmajor organs والـvessels والـbony structures على الـaxial والـcoronal والـsagittal، وتطبّق طريقة مراجعة systematic لأي CT، وتشرح فايدة كل contrast phase وتختار المناسب.",
+     "captionEn": "The objectives: identify the major organs, vessels and bony structures on axial, coronal and sagittal images; apply a systematic approach to reviewing any CT; and explain the purpose of each contrast phase and choose the right one.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 3,
+     "img": "Assets/cta-abd1/page-03.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-03.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-03-en.mp3",
+     "titleEn": "CT densities",
+     "captionAr": "السلايد دي أساس القراءة: على الـCT بنفرّق بين الأنسجة بالكثافة — air وfat وwater وsoft tissue وcalcium وcontrast. كل واحدة ليها لون مختلف من الأسود للabyad، وده اللي بيخليك تعرف إنت واقف على إيه من غير ما تقرا رقم.",
+     "captionEn": "This is the basis of reading: CT separates tissues by density, air, fat, water, soft tissue, calcium and contrast. Each has its own shade from black to white, which is how you recognise what you are looking at before you read a number.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 4,
+     "img": "Assets/cta-abd1/page-04.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-04.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-04-en.mp3",
+     "titleEn": "Hounsfield unit scale",
+     "captionAr": "السلايد دي بتحوّل الكثافة لأرقام: air ‎-1000 HU أسود في الـlungs والـstomach والـbowel، والـfat من ‎-50 لـ‎-100 رمادي غامق في الـsubcutaneous fat والـmesentery، والـwater 0 رمادي في النص زي الـsimple cysts والـCSF والـgallbladder والـbladder، والـsoft tissue والـblood من +30 لـ+60 رمادي فاتح زي الـmuscle والـsolid organs.",
+     "captionEn": "This slide turns density into numbers: air is about -1000 HU, black, in the lungs, stomach and bowel; fat is -50 to -100 HU, dark grey, in subcutaneous fat and mesentery; water is 0 HU, mid-grey, as in simple cysts, CSF, the gallbladder and the bladder; soft tissue and blood are +30 to +60 HU, light grey, as in muscle and solid organs.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 5,
+     "img": "Assets/cta-abd1/page-05.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-05.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-05-en.mp3",
+     "titleEn": "CT triphasic study",
+     "captionAr": "الـtriphasic معناها إننا بنصوّر نفس المريض أكتر من مرة بأوقات مختلفة: non-contrast، وبعدها arterial، وبعدها portovenous، وبعدها delayed. كل phase بتورّي حاجة مختلفة، ومش كل حالة محتاجة الأربعة.",
+     "captionEn": "A triphasic study means imaging the same patient more than once at different times: non-contrast, then arterial, then portovenous, then delayed. Each phase shows something different, and not every case needs all of them.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 6,
+     "img": "Assets/cta-abd1/page-06.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-06.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-06-en.mp3",
+     "titleEn": "The when matters — intravenous contrast phases",
+     "captionAr": "التوقيت هو كل حاجة: الـnon-contrast هو الـbaseline للـcalcifications زي الـgallstones والـrenal stones وللـacute hemorrhage اللي بيبان bright. الـarterial phase بعد ٢٥-٣٥ ثانية بتبقى فيها الـaorta والشرايين بيضاء والـliver parenchyma لسه غامق. وبعدها الـportal phase.",
+     "captionEn": "Timing is everything: the non-contrast phase is the baseline for calcifications such as gallstones and renal stones and for acute hemorrhage, which is bright. The arterial phase, at 25 to 35 seconds, shows a bright aorta and arteries while the liver parenchyma is still dark. The portal phase follows.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 7,
+     "img": "Assets/cta-abd1/page-07.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-07.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-07-en.mp3",
+     "titleEn": "Systematic approach",
+     "captionAr": "عشان ما تفوّتش حاجة لازم يكون عندك ritual ثابت: من برة لجوه، ومسح من فوق لتحت مع التأكد إن الـscan مغطي الـdiaphragm والـpubic symphysis، وبعدها الـbody wall والـbones (ribs, spine, pelvis, symmetry, edema)، وبعدها الـsolid organs.",
+     "captionEn": "So nothing is missed you need a fixed ritual: from the outside in, scanning top to bottom and checking the scan covers the whole diaphragm and the whole pubic symphysis, then the body wall and bones (ribs, spine, pelvis, symmetry, oedema), then the solid organs.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 8,
+     "img": "Assets/cta-abd1/page-08.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-08.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-08-en.mp3",
+     "titleEn": "Liver — anatomical lobes",
+     "captionAr": "الـliver بيتقسم تشريحياً بالـfalciform ligament: right lobe وleft lobe، والـgallbladder تحت الـright lobe. الرسمة دي هي الخريطة التشريحية اللي بتختلف عن الـsegments اللي جاية بعد كده.",
+     "captionEn": "Anatomically the liver is divided by the falciform ligament into right and left lobes, with the gallbladder under the right lobe. This is the anatomical map, which is not the same as the segments that come later.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 9,
+     "img": "Assets/cta-abd1/page-09.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-09.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-09-en.mp3",
+     "titleEn": "Liver architecture",
+     "captionAr": "الـliver في الـRUQ تحت الـdiaphragm. بالـfalciform ligament بيتقسم لـright وleft lobe، وفيه كمان الـcaudate lobe جنب الـIVC والـquadrate lobe. الأربعة دول هما الـanatomical lobes اللي بتتشاف على الـCT.",
+     "captionEn": "The liver sits in the right upper quadrant under the diaphragm. The falciform ligament divides it into right and left lobes, and there are also the caudate lobe next to the IVC and the quadrate lobe. Those are the anatomical lobes you see on CT.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 10,
+     "img": "Assets/cta-abd1/page-10.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Liver on CT",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 11,
+     "img": "Assets/cta-abd1/page-11.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Liver on CT",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 12,
+     "img": "Assets/cta-abd1/page-12.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-12.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-12-en.mp3",
+     "titleEn": "Vascular landmarks — portal and hepatic veins",
+     "captionAr": "السلايد دي أهم سلايد في الـliver: الـportal veins بتيجي بالدم من الـintestines للـliver، وحيطانها bright وبتتفرّع زي الشجرة. أما الـhepatic veins فبترجّع الدم المصفّى للـIVC، وحيطانها مش بتتشاف، وبتتجمع عند الـIVC. التفرقة دي هي اللي بتخليك تعرف الـsegment.",
+     "captionEn": "This is the key liver slide: the portal veins bring nutrient-rich blood from the intestines to the liver, their walls are bright and they branch like a tree. The hepatic veins drain filtered blood to the IVC, their walls are not visible, and they converge at the IVC. Telling them apart is how you name the segment.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 13,
+     "img": "Assets/cta-abd1/page-13.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Liver segmentation",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    },
+    {
+     "n": 14,
+     "img": "Assets/cta-abd1/page-14.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-14.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-14-en.mp3",
+     "titleEn": "Liver segmentation — why bother",
+     "captionAr": "ليه بنتعب في الـsegmentation؟ لأن الدقة: بدل \"mass في الـright lobe\" بتقول \"3 cm mass في segment VIII\"، وكل واحد — وبالذات الجراح — يعرف مكانها بالظبط. وكمان التخطيط الجراحي: الجراح بيستأصل segment معين (segmentectomy) على الخريطة دي، لأنها functional anatomy مبنية على توزيع الـportal وhepatic veins.",
+     "captionEn": "Why segment at all: precision, so instead of a mass in the right lobe you say a 3 cm mass in segment VIII and everyone, surgeons above all, knows exactly where it is. And surgical planning, because the surgeon can resect a specific segment, a segmentectomy, from this map, which is a functional anatomy built on the portal and hepatic veins.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 15,
+     "img": "Assets/cta-abd1/page-15.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Liver segments",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 16,
+     "img": "Assets/cta-abd1/page-16.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-16.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-16-en.mp3",
+     "titleEn": "Segments at the top",
+     "captionAr": "على مستوى فوق الـportal veins بتشوف الـsuperior segments: على اليمين VIII (anterior) وVII (posterior) والحد بينهم الـright hepatic vein، وعلى الشمال IVa (medial) وII (lateral) والحد الـleft hepatic vein.",
+     "captionEn": "Above the portal veins you see the superior segments: on the right segment VIII anteriorly and VII posteriorly with the right hepatic vein between them, and on the left segment IVa medially and II laterally with the left hepatic vein as the boundary.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 17,
+     "img": "Assets/cta-abd1/page-17.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-17.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-17-en.mp3",
+     "titleEn": "Segments at the bottom",
+     "captionAr": "على مستوى تحت الـportal veins بتشوف الـinferior segments: على اليمين V (anterior) وVI (posterior)، وعلى الشمال IVb (medial) وIII (lateral). الـsegment I هو الـcaudate وبيتقاس لوحده لأنه بياخد دمه من فرعين.",
+     "captionEn": "Below the portal veins you see the inferior segments: on the right segment V anteriorly and VI posteriorly, and on the left segment IVb medially and III laterally. Segment I is the caudate and is counted on its own because it takes blood from both sides.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 18,
+     "img": "Assets/cta-abd1/page-18.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-18.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-18-en.mp3",
+     "titleEn": "Segments at the top — second view",
+     "captionAr": "نفس المنطق من زاوية تانية: فوق الـportal veins الأرقام الكبيرة (VII وVIII يمين، II وIVa شمال)، والحدود هي الـhepatic veins. لو حفظت الحدود دي مش هتغلط في الترقيم.",
+     "captionEn": "The same logic from a second view: above the portal veins come the higher numbers, VII and VIII on the right and II and IVa on the left, and the boundaries are the hepatic veins. Learn the boundaries and the numbering stops going wrong.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 19,
+     "img": "Assets/cta-abd1/page-19.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-19.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-19-en.mp3",
+     "titleEn": "Segments at the bottom — second view",
+     "captionAr": "وتحت الـportal veins الأرقام الأصغر (V وVI يمين، III وIVb شمال). الـtransverse plane هنا هو مستوى الـportal veins نفسه، وهو اللي بيفصل فوق عن تحت.",
+     "captionEn": "Below the portal veins come the lower numbers, V and VI on the right and III and IVb on the left. The transverse plane here is the level of the portal veins themselves, which separates above from below.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 20,
+     "img": "Assets/cta-abd1/page-20.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-20.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-20-en.mp3",
+     "titleEn": "The planes of division",
+     "captionAr": "التقسيم مبني على ٣ planes رأسية وplane أفقي: الـmiddle hepatic vein هو أهم plane لأنه بيمشي من الـMHV للـgallbladder fossa وبيقسم الـliver لـright وleft، والـright hepatic vein بيقسم الـright lobe لـanterior وposterior sections، والـleft hepatic vein بيكمّل التقسيم على الشمال.",
+     "captionEn": "The division rests on three vertical planes and one transverse plane: the middle hepatic vein is the most important, running from the MHV down to the gallbladder fossa and dividing the liver into right and left; the right hepatic vein divides the right lobe into anterior and posterior sections; and the left hepatic vein completes the split on the left.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 21,
+     "img": "Assets/cta-abd1/page-21.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-21.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-21-en.mp3",
+     "titleEn": "Segments by level",
+     "captionAr": "الملخص العملي: فوق (cranial للـportal veins) تشوف VIII وVII يمين والحد الـRHV، وIVa وII شمال والحد الـLHV؛ وعلى مستوى الـmain portal vein بيتحدد الباقي. يعني الرقم بيتحدد من مستواك بالنسبة للـportal veins.",
+     "captionEn": "The practical summary: above, cranial to the portal veins, you see VIII and VII on the right with the RHV as boundary, and IVa and II on the left with the LHV; at the main portal vein level the rest is set. The number follows your level relative to the portal veins.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 22,
+     "img": "Assets/cta-abd1/page-22.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-22.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-22-en.mp3",
+     "titleEn": "Spleen",
+     "captionAr": "الـspleen في الـLUQ تحت الـdiaphragm وورا الـstomach، وبيبان homogeneous وبـenhancement، ودرجة كثافته أقل شوية من الـliver. المقاس مهم: أي حاجة فوق ١٣ سم تبقى splenomegaly.",
+     "captionEn": "The spleen sits in the left upper quadrant under the diaphragm and behind the stomach. It enhances homogeneously and should be slightly less dense than the liver. Size matters: anything over 13 cm counts as splenomegaly.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 23,
+     "img": "Assets/cta-abd1/page-23.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-23.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-23-en.mp3",
+     "titleEn": "Pancreas",
+     "captionAr": "الـpancreas في الـretroperitoneum وممتد بالعرض، وليه head وuncinate process وneck وbody وtail. أهم tip: دوّر على الـsplenic vein — الـbody والـtail قاعدين قدامه بالظبط، وامشي عليه للـneck حيث بيتقابل مع الـSMV ويكوّنوا الـportal vein.",
+     "captionEn": "The pancreas lies in the retroperitoneum across the midline, with a head, uncinate process, neck, body and tail. The best tip: find the splenic vein, the body and tail sit directly in front of it, and follow it to the neck where it meets the SMV to form the portal vein.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 24,
+     "img": "Assets/cta-abd1/page-24.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Pancreas on CT",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 25,
+     "img": "Assets/cta-abd1/page-25.jpg",
+     "audioAr": "Finals/lecture-09/audio/slide-25.mp3",
+     "audioEn": "Finals/lecture-09/audio/slide-25-en.mp3",
+     "titleEn": "Adrenal glands",
+     "captionAr": "الـadrenals قاعدين فوق الـkidneys (suprarenal)، وشكلهم Y أو V أو inverted Y، والـlimbs بتاعتهم لازم تكون رفيعة ومتساوية وأقل من ١٠ مم. أي تسمين أو عدم انتظام في الـlimb يستدعي وقفة.",
+     "captionEn": "The adrenals sit on top of the kidneys, hence suprarenal, and have a Y, V or inverted Y shape. Their limbs should be thin, uniform and less than 10 mm. Any thickening or irregularity of a limb deserves a second look.",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": false
+    },
+    {
+     "n": 26,
+     "img": "Assets/cta-abd1/page-26.jpg",
+     "audioAr": "",
+     "audioEn": "",
+     "titleEn": "Thank you",
+     "captionAr": "",
+     "captionEn": "",
+     "durAr": 0,
+     "durEn": 0,
+     "titleOnly": true
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Water on the Hounsfield scale is:",
+     "opts": [
+      "0 HU",
+      "-1000 HU",
+      "+60 HU",
+      "-100 HU"
+     ],
+     "a": 0,
+     "ex": "Water 0 HU, mid-grey.",
+     "tag": "HU scale"
+    },
+    {
+     "q": "The arterial phase is acquired at:",
+     "opts": [
+      "25-35 seconds",
+      "5 seconds",
+      "2 minutes",
+      "10 minutes"
+     ],
+     "a": 0,
+     "ex": "Arterial phase 25-35 s.",
+     "tag": "Contrast"
+    },
+    {
+     "q": "Which vein has bright enhancing walls and branches like a tree?",
+     "opts": [
+      "Portal vein",
+      "Hepatic vein",
+      "Renal vein",
+      "Azygos vein"
+     ],
+     "a": 0,
+     "ex": "Portal veins have bright walls; hepatic veins do not.",
+     "tag": "Liver vessels"
+    },
+    {
+     "q": "The middle hepatic vein plane divides the liver into:",
+     "opts": [
+      "Right and left lobes",
+      "Anterior and posterior sections",
+      "Superior and inferior segments",
+      "Caudate and quadrate lobes"
+     ],
+     "a": 0,
+     "ex": "MHV plane runs to the gallbladder fossa and divides right from left.",
+     "tag": "Segmentation"
+    },
+    {
+     "q": "Segments VIII and VII lie:",
+     "opts": [
+      "Above the portal veins",
+      "Below the portal veins",
+      "At the splenic hilum",
+      "In the left lobe only"
+     ],
+     "a": 0,
+     "ex": "Cranial to the portal veins are the superior segments.",
+     "tag": "Segmentation"
+    },
+    {
+     "q": "Splenomegaly is called above:",
+     "opts": [
+      "13 cm",
+      "10 cm",
+      "15 cm",
+      "8 cm"
+     ],
+     "a": 0,
+     "ex": "Over 13 cm is splenomegaly.",
+     "tag": "Spleen"
+    },
+    {
+     "q": "The pancreatic body and tail sit directly in front of the:",
+     "opts": [
+      "Splenic vein",
+      "Portal vein",
+      "Right renal vein",
+      "Aorta"
+     ],
+     "a": 0,
+     "ex": "Find the splenic vein to find the pancreas.",
+     "tag": "Pancreas"
+    },
+    {
+     "q": "Adrenal limbs should measure less than:",
+     "opts": [
+      "10 mm",
+      "3 mm",
+      "20 mm",
+      "15 mm"
+     ],
+     "a": 0,
+     "ex": "Limbs thin and uniform (<10 mm).",
+     "tag": "Adrenals"
+    }
+   ],
+   "partLecture": 9,
+   "part": null,
+   "label": "9",
+   "kickerEn": "Lecture 9",
+   "kickerAr": "المحاضرة 9"
   }
  ]
 };
