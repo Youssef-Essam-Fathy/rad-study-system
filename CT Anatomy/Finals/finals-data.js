@@ -3090,7 +3090,7 @@ const FINALS ={
   },
   {
    "n": 7,
-   "status": "soon",
+   "status": "ready",
    "titleAr": "تشريح البطن والحوض بالـ CT — الجزء الأول",
    "titleEn": "Mastering CT anatomy: abdomen and pelvis (1)",
    "source": "4_5999049313613782937.pptx — Dr Ahmed Elsawaf",
@@ -3530,7 +3530,7 @@ const FINALS ={
   },
   {
    "n": 8,
-   "status": "soon",
+   "status": "ready",
    "titleAr": "تشريح البطن والحوض بالـ CT — الجزء الثاني",
    "titleEn": "Mastering CT anatomy: abdomen and pelvis (2)",
    "source": "4_6041939827694247042.pptx — Dr Ahmed Elsawaf",
@@ -4078,7 +4078,7 @@ const FINALS ={
   },
   {
    "n": 9,
-   "status": "soon",
+   "status": "ready",
    "titleAr": "تشريح الـparanasal sinuses بالـ CT",
    "titleEn": "Cross sectional anatomy of the paranasal sinuses",
    "source": "PNS.pdf — Dr. Mohamed Kamel",
@@ -4854,7 +4854,7 @@ const FINALS ={
   },
   {
    "n": 10,
-   "status": "soon",
+   "status": "ready",
    "titleAr": "تشريح الـtemporal bone والـpetrous بالـ CT",
    "titleEn": "Cross sectional anatomy of the temporal bone (petrous)",
    "source": "PNS/petrous.pdf — Dr. Mohamed Kamel",
@@ -5282,7 +5282,7 @@ const FINALS ={
   },
   {
    "n": 11,
-   "status": "soon",
+   "status": "ready",
    "titleAr": "تشريح العمود الفقري بالـ CT",
    "titleEn": "CT anatomy of the spine",
    "source": "4_5814317233196_9977869.pptx — Dr Ahmed Elsawaf",
