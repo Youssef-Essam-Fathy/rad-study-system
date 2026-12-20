@@ -3716,5 +3716,723 @@ window.SLIDE_QUESTIONS ={
     }
    ]
   }
+ },
+ "8": {
+  "4": {
+   "mcq": [
+    {
+     "q": "Renal radionuclide studies are commonly used procedures, particularly in:",
+     "opts": [
+      "Paediatrics",
+      "Geriatrics",
+      "Pregnancy",
+      "Neonatal intensive care"
+     ],
+     "a": 0,
+     "why": "Slide: particularly in paediatrics."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The goal is to obtain reliable functional and structural information in a non-______ way.",
+     "a": [
+      "invasive"
+     ],
+     "sent": "in a non-invasive way",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "What two kinds of information does the study provide the clinician?",
+     "a": "Both diagnostic and prognostic information"
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "The uptake phase of dynamic renography reflects:",
+     "opts": [
+      "Extraction and accumulation",
+      "Tracer delivery and perfusion",
+      "Movement into the bladder",
+      "Urine concentration"
+     ],
+     "a": 0,
+     "why": "Slide: the uptake phase reflects extraction and accumulation."
+    }
+   ],
+   "fill": [
+    {
+     "q": "This procedure is also called ______ or renogram.",
+     "a": [
+      "renography"
+     ],
+     "sent": "also called renography or renogram",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "What does the early phase of dynamic renography reflect?",
+     "a": "Tracer delivery/perfusion"
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "The tracer used in dynamic renal scintigraphy should be:",
+     "opts": [
+      "Non-reabsorbable",
+      "Strongly protein bound",
+      "Completely reabsorbed by the tubules",
+      "Excreted only by the liver"
+     ],
+     "a": 0,
+     "why": "Slide: The tracer should be non-reabsorbable."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The tracer can be filtered by the glomeruli, excreted by the renal ______ or a combination of both.",
+     "a": [
+      "tubules"
+     ],
+     "sent": "excreted by the renal tubules",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "What does dynamic renal scintigraphy evaluate?",
+     "a": "The uptake by the kidneys of a tracer substance, its transit through the nephrons and its excretion into the pelvis and then through the ureters into the bladder"
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "About 65-70% of sodium is handled in the:",
+     "opts": [
+      "Proximal convoluted tubule",
+      "Distal convoluted tubule",
+      "Thick ascending limb",
+      "Collecting duct"
+     ],
+     "a": 0,
+     "why": "Slide: Na+ (65-70%) at the proximal convoluted tubule."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Only about ______ of sodium reaches the distal convoluted tubule on the diagram.",
+     "a": [
+      "1-2%"
+     ],
+     "sent": "DISTAL CONVOLUTED TUBULE (1-2%) Na+",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "What happens to electrolytes and urine before being excreted into the calyces?",
+     "a": "Electrolytes are exchanged and urine is concentrated"
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "The amount of tracer filtered depends on:",
+     "opts": [
+      "The degree of protein binding of the agent in the plasma",
+      "The affinity of the transport sites in the proximal tubules",
+      "The urine flow rate",
+      "The state of hydration"
+     ],
+     "a": 0,
+     "why": "Slide: The amount filtered depends on the degree of protein binding of the agent in the plasma."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Changes of kidney activity with time are recorded and time-activity curves from the kidney regions are created (______).",
+     "a": [
+      "renograms"
+     ],
+     "sent": "time-activity curves ... (renograms)",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "Name the descriptive indices that may be obtained from renographic curves.",
+     "a": "Uptake function, transit time and outflow efficiency"
+    }
+   ]
+  },
+  "9": {
+   "mcq": [
+    {
+     "q": "Which of these is an indication for dynamic renal scintigraphy on the slide?",
+     "opts": [
+      "Suspected pelviureteric junction obstruction or hydronephrosis with uncertain functional significance",
+      "Thyroid nodule assessment",
+      "Bone metastasis survey",
+      "Salivary gland imaging"
+     ],
+     "a": 0,
+     "why": "Slide: Suspected pelviureteric junction obstruction or hydronephrosis with uncertain functional significance."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Renal transplant ______ and function.",
+     "a": [
+      "perfusion"
+     ],
+     "sent": "Renal transplant perfusion and function",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "List the clinical indications of dynamic renal scintigraphy on the slide.",
+     "a": "Suspected pelviureteric junction obstruction or hydronephrosis with uncertain functional significance; differential renal function and selected renal clearance/GFR assessments; renal transplant perfusion and function; follow-up after selected urological procedures; selected investigations of renovascular hypertension"
+    }
+   ]
+  },
+  "10": {
+   "mcq": [
+    {
+     "q": "Technetium-99m DTPA is used as a marker of:",
+     "opts": [
+      "The GFR",
+      "Renal plasma flow",
+      "Tubular secretion",
+      "Bladder emptying"
+     ],
+     "a": 0,
+     "why": "Slide: used as a marker of the GFR."
+    }
+   ],
+   "fill": [
+    {
+     "q": "DTPA shows almost no protein ______.",
+     "a": [
+      "binding"
+     ],
+     "sent": "shows almost no protein binding",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "How does blood clearance of DTPA take place?",
+     "a": "Only by filtration"
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "What proportion of MAG3 is filtered by the glomeruli?",
+     "opts": [
+      "Less than 2%",
+      "About 20%",
+      "About 50%",
+      "About 73%"
+     ],
+     "a": 0,
+     "why": "Slide: less than 2% of it is filtered by the glomeruli."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Technetium-99m MAG3 is currently the radiopharmaceutical of ______ for radionuclide renography.",
+     "a": [
+      "choice"
+     ],
+     "sent": "the radiopharmaceutical of choice",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "Describe the protein binding of MAG3 as stated on the slide.",
+     "a": "It is strongly protein bound and less than 2% of it is filtered by the glomeruli"
+    }
+   ]
+  },
+  "12": {
+   "mcq": [
+    {
+     "q": "The data are transferred to a computer on-line in a matrix of:",
+     "opts": [
+      "128 x 128 or 64 x 64",
+      "256 x 256",
+      "32 x 32",
+      "512 x 512"
+     ],
+     "a": 0,
+     "why": "Slide: in a 128 x 128 or 64 x 64 matrix."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Electronic zoom should be used for small ______.",
+     "a": [
+      "children"
+     ],
+     "sent": "used for small children",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "Why is a large field-of-view gamma camera required?",
+     "a": "So that the left ventricle of the heart, the kidneys, the pelvis and the proximal ureters are in the FOV"
+    }
+   ]
+  },
+  "13": {
+   "mcq": [
+    {
+     "q": "The parenchymal phase has a Tpeak of:",
+     "opts": [
+      "Less than 5 minutes",
+      "About 3 seconds",
+      "More than 20 minutes",
+      "10-15 minutes"
+     ],
+     "a": 0,
+     "why": "Slide: Parenchymal phase (kidney-to-background): Tpeak < 5min."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Vascular phase (flow study): Ao-to-Kidney ~ ______ sec.",
+     "a": [
+      "3"
+     ],
+     "sent": "Ao-to-Kidney ~ 3sec",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "Name the three renogram phases on the slide.",
+     "a": "Vascular phase (flow study), parenchymal phase (kidney-to-background) and washout (excretory) phase"
+    }
+   ]
+  },
+  "14": {
+   "mcq": [
+    {
+     "q": "In the first-minute blood flow phase, frames are acquired every:",
+     "opts": [
+      "Second",
+      "30 seconds",
+      "15 seconds",
+      "Minute"
+     ],
+     "a": 0,
+     "why": "Slide: frames acquired every second."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Dynamic phase with frames acquired every ______ s.",
+     "a": [
+      "30"
+     ],
+     "sent": "frames acquired every 30 s",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "What do the two phases help to assess?",
+     "a": "Both parenchymal function and urine drainage"
+    }
+   ]
+  },
+  "15": {
+   "mcq": [
+    {
+     "q": "On these images, E indicates:",
+     "opts": [
+      "Intensity-enhanced image",
+      "Ectopic kidney",
+      "Excretion phase",
+      "Early image"
+     ],
+     "a": 0,
+     "why": "Slide: E = intensity-enhanced image."
+    }
+   ],
+   "fill": [
+    {
+     "q": "FL = first-pass flow (______-s image).",
+     "a": [
+      "3"
+     ],
+     "sent": "FL = first-pass flow (3-s image)",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "What do the numbers on the images indicate?",
+     "a": "The minutes after injection when 2-min images were obtained and also the time points on the renogram"
+    }
+   ]
+  },
+  "16": {
+   "mcq": [
+    {
+     "q": "In the proximal partial obstruction case, the left kidney is described as:",
+     "opts": [
+      "Small and hypofunctioning (atrophic) but drains normally",
+      "Enlarged with pelvic stasis",
+      "Not visualised",
+      "Normal in size with cortical retention"
+     ],
+     "a": 0,
+     "why": "Slide: Left kidney is small and hypofunctioning (atrophic) but drains normally."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Partial obstruction, distal (ureterovesical junction), ______.",
+     "a": [
+      "severe"
+     ],
+     "sent": "distal (ureterovesical junction), severe",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "Describe the findings of the severe distal partial obstruction case.",
+     "a": "Decreased flow and function of the right kidney and cortical retention of activity are evident; delayed (20 min) and persistent high-intensity activity (stasis) is seen in the pelvis and ureter"
+    }
+   ]
+  },
+  "17": {
+   "mcq": [
+    {
+     "q": "Nonvisualization of the right ureter even after enhancement is critical in differentiating total obstruction from:",
+     "opts": [
+      "A stunned kidney",
+      "Renal atrophy",
+      "Renal agenesis",
+      "Simple cyst"
+     ],
+     "a": 0,
+     "why": "Slide: critical in differentiating total obstruction from stunned kidney."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Acute, total obstruction shows persistent cortical ______.",
+     "a": [
+      "nephrogram"
+     ],
+     "sent": "persistent cortical nephrogram",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "List the findings of acute total obstruction on the slide.",
+     "a": "Severe impairment of flow and function in the right kidney, persistent cortical nephrogram, no visualisation of the drainage system even after enhancement (22E) and a rising renogram"
+    }
+   ]
+  },
+  "18": {
+   "mcq": [
+    {
+     "q": "According to the slide, obstructive hydronephrosis is treated by:",
+     "opts": [
+      "Surgery",
+      "Medical treatment",
+      "Observation only",
+      "Diuretic therapy alone"
+     ],
+     "a": 0,
+     "why": "Slide: obstructive hydronephrosis - surgery."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Non-obstructive hydronephrosis — ______ treatment.",
+     "a": [
+      "medical"
+     ],
+     "sent": "non-obstructive hydronephrosis - medical treatment",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "List the indications of the diuretic renal scan.",
+     "a": "Evaluate functional significance of hydronephrosis; determine the need for surgery; monitor effect of therapy"
+    }
+   ]
+  },
+  "19": {
+   "mcq": [
+    {
+     "q": "In a dilated but non-obstructed system, Lasix causes:",
+     "opts": [
+      "Washout",
+      "Retention",
+      "No change in drainage",
+      "Increased cortical uptake"
+     ],
+     "a": 0,
+     "why": "Slide: If dilated, non-obstructed >>> will wash out."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Can quantitate rate of washout (______).",
+     "a": [
+      "T 1/2",
+      "T half",
+      "T1/2"
+     ],
+     "sent": "Can quantitate rate of washout (T 1/2)",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "What may obstruction to urine outflow lead to?",
+     "a": "Obstructive uropathy (hydronephrosis, hydroureter) and it may lead to obstructive nephropathy, loss of renal function"
+    }
+   ]
+  },
+  "20": {
+   "mcq": [
+    {
+     "q": "Monitoring the effect of therapy is:",
+     "opts": [
+      "An indication of the diuretic renal scan",
+      "A contraindication",
+      "Not mentioned",
+      "A limitation of the scan"
+     ],
+     "a": 0,
+     "why": "Slide: Monitor effect of therapy."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Determine need for ______.",
+     "a": [
+      "surgery"
+     ],
+     "sent": "Determine need for surgery",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "Which treatment matches each type of hydronephrosis on the slide?",
+     "a": "Obstructive hydronephrosis: surgery; non-obstructive hydronephrosis: medical treatment"
+    }
+   ]
+  },
+  "21": {
+   "mcq": [
+    {
+     "q": "The MAG3 activity used on the slide is:",
+     "opts": [
+      "5-10 mCi",
+      "1-5 mCi",
+      "15-25 mCi",
+      "20-30 mCi"
+     ],
+     "a": 0,
+     "why": "Slide: Tc-99m MAG3 5-10 mCi."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Hydration adults - oral or ______ ml/m2 iv over 30'.",
+     "a": [
+      "360"
+     ],
+     "sent": "360ml/m2 iv over 30'",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "List the patient preparation points of the diuretic renal scan.",
+     "a": "Hydration for adults orally or 360 ml/m2 iv over 30 minutes, and for paediatrics 10-15 ml/kg D5 0.3-0.45% NS; void before injection; bladder catheterization as appropriate"
+    }
+   ]
+  },
+  "22": {
+   "mcq": [
+    {
+     "q": "The adult Lasix dose on the slide is:",
+     "opts": [
+      "40 mg",
+      "20 mg",
+      "80 mg",
+      "10 mg"
+     ],
+     "a": 0,
+     "why": "Slide: Lasix: 40mg adult, 1mg/kg child."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Dynamic: 15-30 sec/frame x ______ min.",
+     "a": [
+      "20-30"
+     ],
+     "sent": "15-30 sec / frame x 20-30 min",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "In which situations should Lasix not be given?",
+     "a": "When the collecting system is still filling; when it is not full by 60 minutes; when it drains spontaneously; and with poor ipsilateral function, under 20%"
+    }
+   ]
+  },
+  "23": {
+   "mcq": [
+    {
+     "q": "In the F-15 protocol, furosemide is given:",
+     "opts": [
+      "15 minutes before the tracer",
+      "At the same time as the tracer",
+      "15 minutes after the tracer",
+      "20 minutes after the tracer"
+     ],
+     "a": 0,
+     "why": "Slide: F-15 - 15 minutes BEFORE tracer."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The number indicates when furosemide is administered in relation to the radiopharmaceutical injection (time 0), not the start of image ______.",
+     "a": [
+      "acquisition"
+     ],
+     "sent": "not the start of image acquisition",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "Describe the sequence of the F+15 protocol.",
+     "a": "Tracer at time 0, then 15 minutes, then furosemide"
+    }
+   ]
+  },
+  "24": {
+   "mcq": [
+    {
+     "q": "Which protocol does not provide an untreated baseline drainage phase?",
+     "opts": [
+      "F-15",
+      "F0",
+      "F+15",
+      "F+20"
+     ],
+     "a": 0,
+     "why": "Slide: F-15 ... does not provide an untreated baseline drainage phase."
+    }
+   ],
+   "fill": [
+    {
+     "q": "F+20 is also a widely used delayed-______ protocol.",
+     "a": [
+      "diuretic"
+     ],
+     "sent": "delayed-diuretic protocol",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "Why is the F0 protocol commonly used?",
+     "a": "It is simple and avoids a separate injection delay"
+    }
+   ]
+  },
+  "33": {
+   "mcq": [
+    {
+     "q": "An obstructed T half is:",
+     "opts": [
+      "More than 20 minutes",
+      "Less than 10 minutes",
+      "10-20 minutes",
+      "More than 60 minutes"
+     ],
+     "a": 0,
+     "why": "Slide: Obstructed > 20 min."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Indeterminate ______ min.",
+     "a": [
+      "10 - 20",
+      "10-20"
+     ],
+     "sent": "Indeterminate 10 - 20 min",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "Define the T half.",
+     "a": "The time required for 50% of the tracer to leave the dilated unit, i.e. the time required for activity to fall to 50% of peak"
+    }
+   ]
+  },
+  "34": {
+   "mcq": [
+    {
+     "q": "Which of these is NOT listed among the variables influencing the T half value?",
+     "opts": [
+      "Camera model",
+      "State of hydration",
+      "Dose of Lasix",
+      "ROI (kidney vs. pelvis)"
+     ],
+     "a": 0,
+     "why": "Slide lists tracer, hydration, pelvis volume, catheterization, Lasix dose, renal function, ROI and T 1/2 calculation."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Variables influencing T 1/2 value include renal function (response to ______).",
+     "a": [
+      "Lasix"
+     ],
+     "sent": "renal function (response to Lasix)",
+     "why": "From the slide text."
+    }
+   ],
+   "short": [
+    {
+     "q": "List the variables that influence the T half value.",
+     "a": "Tracer; state of hydration; volume of dilated pelvis; bladder catheterization; dose of Lasix; renal function and response to Lasix; ROI, kidney vs pelvis; and the T 1/2 calculation, from injection vs response, curve fit"
+    }
+   ]
+  }
  }
 };
