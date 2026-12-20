@@ -5055,7 +5055,2905 @@ window.SLIDE_QUESTIONS ={
    ]
   }
  },
+ "7": {
+  "2": {
+   "mcq": [
+    {
+     "q": "Which of these is listed among the learning objectives?",
+     "opts": [
+      "Identify major organs, vessels and bony structures on axial, coronal and sagittal CT",
+      "Memorise all CT protocols",
+      "Read only axial images",
+      "Interpret PET scans"
+     ],
+     "a": 0,
+     "why": "Objectives slide."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Apply a systematic approach to review any CT scan ______.",
+     "a": [
+      "comprehensively"
+     ],
+     "sent": "Apply a systematic approach to review any CT scan comprehensively.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the learning objectives of the lecture.",
+     "model": "Identify all major organs, vessels and bony structures on axial, coronal and sagittal CT images; apply a systematic approach to review any CT scan comprehensively; explain the purpose of different contrast phases and select the appropriate one."
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "Which of these is listed on the slide as a CT density?",
+     "opts": [
+      "Contrast",
+      "Elastin",
+      "Keratin",
+      "Collagen fibres"
+     ],
+     "a": 0,
+     "why": "Slide: Air, fat, water, soft tissue, calcium, contrast."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Air, fat, water, soft tissue, calcium, ______",
+     "a": [
+      "contrast"
+     ],
+     "sent": "Air, fat, water, soft tissue, calcium, contrast",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the densities named on the slide.",
+     "model": "Air, fat, water, soft tissue, calcium, contrast."
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "On the Hounsfield scale, water is:",
+     "opts": [
+      "0 HU",
+      "-1000 HU",
+      "+30 to +60 HU",
+      "-50 to -100 HU"
+     ],
+     "a": 0,
+     "why": "Slide: Water (0 HU)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Air (______ HU): Black.",
+     "a": [
+      "-1000"
+     ],
+     "sent": "Air (-1000 HU): Black.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Give the HU ranges for air, fat, water and soft tissue as on the slide.",
+     "model": "Air -1000 HU (black); fat -50 to -100 HU (dark grey); water 0 HU (mid-grey); soft tissue and blood +30 to +60 HU (light grey)."
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "Which phases are named in the triphasic CT study on the slide?",
+     "opts": [
+      "Non contrast, arterial, portovenous and delayed",
+      "Plain, arterial and delayed only",
+      "Arterial and venous only",
+      "Non contrast and delayed only"
+     ],
+     "a": 0,
+     "why": "Slide: CT triphasic (non contrast, arterial, portovenous and delayed)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "CT triphasic (non contrast, arterial, ______ and delayed)",
+     "a": [
+      "portovenous"
+     ],
+     "sent": "CT triphasic (non contrast, arterial, portovenous and delayed)",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the phases of a triphasic CT study as on the slide.",
+     "model": "Non contrast, arterial, portovenous and delayed."
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "The arterial phase is acquired at:",
+     "opts": [
+      "25-35 seconds",
+      "5-10 seconds",
+      "60-70 seconds",
+      "5 minutes"
+     ],
+     "a": 0,
+     "why": "Slide: Arterial Phase (25-35 seconds)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Non-Contrast: Baseline for calcifications (gallstones, renal stones), acute hemorrhage (bright), or before giving contrast for a ______ study.",
+     "a": [
+      "perfusion"
+     ],
+     "sent": "or before giving contrast for a perfusion study.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "When is the non-contrast phase used, according to the slide?",
+     "model": "Baseline for calcifications (gallstones, renal stones), acute hemorrhage (bright), or before giving contrast for a perfusion study."
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "In the systematic approach, what is checked first?",
+     "opts": [
+      "That the scan includes the entire diaphragm and pubic symphysis",
+      "The solid organs",
+      "The vessels",
+      "The bones only"
+     ],
+     "a": 0,
+     "why": "Slide: Scan top to bottom, verify the scan includes the entire diaphragm and the entire pubic symphysis."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Body Wall & Bones: Check the ribs, spine, and pelvis for fractures. Look at the muscles for symmetry or ______.",
+     "a": [
+      "edema"
+     ],
+     "sent": "Look at the muscles for symmetry or edema.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the systematic approach to reviewing a CT scan as on the slide.",
+     "model": "Have a ritual, outside in: scan top to bottom and verify the scan includes the entire diaphragm and pubic symphysis; check the body wall and bones (ribs, spine, pelvis) for fractures and the muscles for symmetry or oedema; then the solid organs."
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "The anatomical lobes of the liver are divided by the:",
+     "opts": [
+      "Falciform ligament",
+      "Middle hepatic vein",
+      "Portal vein",
+      "IVC"
+     ],
+     "a": 0,
+     "why": "Slide: Divided by the falciform ligament."
+    }
+   ],
+   "fill": [
+    {
+     "q": "______ lobe",
+     "a": [
+      "Right",
+      "right"
+     ],
+     "sent": "Right lobe",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the slide show about the anatomical lobes of the liver?",
+     "model": "The liver is divided by the falciform ligament into right and left lobes, with the gallbladder under the right lobe."
+    }
+   ]
+  },
+  "9": {
+   "mcq": [
+    {
+     "q": "Which lobe lies next to the IVC, according to the slide?",
+     "opts": [
+      "Caudate lobe",
+      "Quadrate lobe",
+      "Right lobe",
+      "Left lobe"
+     ],
+     "a": 0,
+     "why": "Slide: the smaller caudate lobe (next to the IVC)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Location: Right Upper Quadrant (RUQ), tucked under the ______.",
+     "a": [
+      "diaphragm"
+     ],
+     "sent": "tucked under the diaphragm",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the location and anatomical lobes of the liver.",
+     "model": "Right upper quadrant, tucked under the diaphragm; divided by the falciform ligament into right, left, and the smaller caudate lobe (next to the IVC) and quadrate lobe."
+    }
+   ]
+  },
+  "12": {
+   "mcq": [
+    {
+     "q": "Which veins are described as having bright enhancing walls and branching like a tree?",
+     "opts": [
+      "Portal veins",
+      "Hepatic veins",
+      "Renal veins",
+      "Splenic veins"
+     ],
+     "a": 0,
+     "why": "Slide: Portal veins have bright, enhancing walls and branch out like a tree."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Hepatic Veins: Drain filtered blood from the liver to the ______.",
+     "a": [
+      "IVC"
+     ],
+     "sent": "They drain filtered blood from the liver to the IVC.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Differentiate the portal veins from the hepatic veins as on the slide.",
+     "model": "Portal veins bring nutrient-rich blood from the intestines to the liver, have bright enhancing walls and branch like a tree. Hepatic veins drain filtered blood from the liver to the IVC, have no visible walls, and converge at the IVC."
+    }
+   ]
+  },
+  "14": {
+   "mcq": [
+    {
+     "q": "Why is liver segmentation useful, according to the slide?",
+     "opts": [
+      "Precision in describing a lesion and surgical planning",
+      "It replaces contrast",
+      "It measures the spleen",
+      "It avoids radiation"
+     ],
+     "a": 0,
+     "why": "Slide: Precision and Surgical Planning."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Instead of saying \"a mass in the right lobe,\" you can say \"a 3 cm mass in segment ______.\"",
+     "a": [
+      "VIII"
+     ],
+     "sent": "a 3 cm mass in segment VIII.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Why is liver segmentation important?",
+     "model": "Precision: instead of a mass in the right lobe you can say a 3 cm mass in segment VIII, so everyone including surgeons knows exactly where it is. Surgical planning: a surgeon can resect specific segments (segmentectomy) based on this map, a functional anatomy based on the blood supply."
+    }
+   ]
+  },
+  "16": {
+   "mcq": [
+    {
+     "q": "Which segments are seen at the top (cranial to the portal veins) on the right?",
+     "opts": [
+      "VIII and VII",
+      "V and VI",
+      "II and III",
+      "IVa and IVb"
+     ],
+     "a": 0,
+     "why": "Slide: Right Lobe: Segment VIII (anterior) and Segment VII (posterior)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Right Lobe: Segment VIII (anterior) and Segment VII (posterior). The boundary is the ______ Hepatic Vein (RHV).",
+     "a": [
+      "Right"
+     ],
+     "sent": "The boundary is the Right Hepatic Vein (RHV).",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the segments seen at the top, with their boundaries.",
+     "model": "Right lobe: VIII (anterior) and VII (posterior), boundary the right hepatic vein. Left lobe: IVa (medial) and II (lateral), boundary the left hepatic vein."
+    }
+   ]
+  },
+  "17": {
+   "mcq": [
+    {
+     "q": "Which segment is counted on its own because it takes blood from both sides?",
+     "opts": [
+      "Segment I (caudate)",
+      "Segment IVa",
+      "Segment VI",
+      "Segment VIII"
+     ],
+     "a": 0,
+     "why": "The caudate lobe is segment I."
+    }
+   ],
+   "fill": [
+    {
+     "q": "On the right below the portal veins: segment V (anterior) and segment ______ (posterior).",
+     "a": [
+      "VI"
+     ],
+     "sent": "segment V (anterior) and segment VI (posterior)",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the segments seen at the bottom level.",
+     "model": "Right: V (anterior) and VI (posterior). Left: IVb (medial) and III (lateral). Segment I is the caudate."
+    }
+   ]
+  },
+  "18": {
+   "mcq": [
+    {
+     "q": "Which vein forms the boundary between segments VIII and VII?",
+     "opts": [
+      "Right hepatic vein",
+      "Middle hepatic vein",
+      "Left hepatic vein",
+      "Portal vein"
+     ],
+     "a": 0,
+     "why": "Slide 16: the boundary is the RHV."
+    }
+   ],
+   "fill": [
+    {
+     "q": "At the top: segment VIII (anterior) and segment ______ (posterior)",
+     "a": [
+      "VII"
+     ],
+     "sent": "Segment VIII (anterior) and Segment VII (posterior)",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the segments seen at the top of the liver.",
+     "model": "VIII anterior and VII posterior on the right with the RHV as boundary; IVa medial and II lateral on the left with the LHV as boundary."
+    }
+   ]
+  },
+  "19": {
+   "mcq": [
+    {
+     "q": "Which transverse plane separates the segments above from those below?",
+     "opts": [
+      "The level of the portal veins",
+      "The level of the diaphragm",
+      "The level of the renal hilum",
+      "The level of the aortic bifurcation"
+     ],
+     "a": 0,
+     "why": "Slide 19: the transverse plane is the level of the portal veins."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Below the portal veins: segment V (anterior) and segment ______ (posterior)",
+     "a": [
+      "VI"
+     ],
+     "sent": "segment V (anterior) and segment VI (posterior)",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the segments seen at the bottom of the liver.",
+     "model": "V anterior and VI posterior on the right; III lateral and IVb medial on the left; the transverse plane is the level of the portal veins."
+    }
+   ]
+  },
+  "20": {
+   "mcq": [
+    {
+     "q": "Which plane is described as the most important in liver segmentation?",
+     "opts": [
+      "The middle hepatic vein plane",
+      "The right hepatic vein plane",
+      "The left hepatic vein plane",
+      "The falciform ligament"
+     ],
+     "a": 0,
+     "why": "Slide: Middle Hepatic Vein is the most important plane."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The middle hepatic vein runs from the MHV down to the gallbladder fossa and divides the liver into the right and left ______.",
+     "a": [
+      "lobes"
+     ],
+     "sent": "divides the liver into the right and left lobes",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the planes used to divide the liver.",
+     "model": "Three vertical planes and one transverse plane: the middle hepatic vein from the MHV to the gallbladder fossa divides right and left lobes; the right hepatic vein divides the right lobe into anterior and posterior sections; the left hepatic vein completes the left side."
+    }
+   ]
+  },
+  "21": {
+   "mcq": [
+    {
+     "q": "At the main portal vein level, the segment numbering is set by:",
+     "opts": [
+      "The level relative to the portal veins",
+      "The spleen size",
+      "The kidney level",
+      "The rib count"
+     ],
+     "a": 0,
+     "why": "The segments are named by their level relative to the portal veins."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Right Lobe at the top: Segment VIII (anterior) and Segment VII (posterior). The boundary is the Right Hepatic Vein (______).",
+     "a": [
+      "RHV"
+     ],
+     "sent": "The boundary is the Right Hepatic Vein (RHV).",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Summarise how the segments are assigned by level.",
+     "model": "Above the portal veins: VIII and VII on the right with the RHV as boundary, IVa and II on the left with the LHV; at the main portal vein level the rest is set."
+    }
+   ]
+  },
+  "22": {
+   "mcq": [
+    {
+     "q": "Above which size is the spleen considered enlarged on the slide?",
+     "opts": [
+      "13 cm",
+      "10 cm",
+      "15 cm",
+      "18 cm"
+     ],
+     "a": 0,
+     "why": "Slide: anything over 13 cm is considered splenomegaly."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Appearance: Homogeneous, enhancing organ. It should be slightly less dense than the ______.",
+     "a": [
+      "liver"
+     ],
+     "sent": "It should be slightly less dense than the liver.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the spleen as on the slide.",
+     "model": "Left upper quadrant, under the diaphragm and behind the stomach; homogeneous enhancing organ, slightly less dense than the liver; over 13 cm is splenomegaly."
+    }
+   ]
+  },
+  "23": {
+   "mcq": [
+    {
+     "q": "Which vein is the landmark for finding the pancreatic body and tail?",
+     "opts": [
+      "Splenic vein",
+      "Portal vein",
+      "SMV",
+      "Renal vein"
+     ],
+     "a": 0,
+     "why": "Slide: The pancreas body and tail sit directly in front of the splenic vein."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Location: Retroperitoneum, stretching across the midline. It has a head, uncinate process, neck, body, and ______.",
+     "a": [
+      "tail"
+     ],
+     "sent": "It has a head, uncinate process, neck, body, and tail.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the pancreas and the tip for finding it on CT.",
+     "model": "Retroperitoneal, stretching across the midline, with head, uncinate process, neck, body and tail. Find the splenic vein: the body and tail sit directly in front of it; follow it to the neck where it meets the SMV to form the portal vein."
+    }
+   ]
+  },
+  "25": {
+   "mcq": [
+    {
+     "q": "The adrenal limbs should be thin and uniform, less than:",
+     "opts": [
+      "10 mm",
+      "3 mm",
+      "15 mm",
+      "20 mm"
+     ],
+     "a": 0,
+     "why": "Slide: The limbs should be thin and uniform (<10 mm)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Appearance: A thin \"Y,\" \"V,\" or \"______ Y\" shape.",
+     "a": [
+      "inverted"
+     ],
+     "sent": "A thin \"Y,\" \"V,\" or \"inverted Y\" shape.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the adrenal glands as on the slide.",
+     "model": "Located on top of the kidneys (suprarenal); a thin Y, V or inverted Y shape; the limbs should be thin and uniform (<10 mm)."
+    }
+   ]
+  }
+ },
  "8": {
+  "2": {
+   "mcq": [
+    {
+     "q": "The adrenal limbs should be thin and uniform, less than:",
+     "opts": [
+      "10 mm",
+      "3 mm",
+      "15 mm",
+      "20 mm"
+     ],
+     "a": 0,
+     "why": "Slide: <10 mm."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Location: Sitting right on top of the kidneys (______).",
+     "a": [
+      "suprarenal"
+     ],
+     "sent": "Sitting right on top of the kidneys (suprarenal).",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the adrenal glands as on the slide.",
+     "model": "Suprarenal, on top of the kidneys; a thin Y, V or inverted Y shape; limbs thin and uniform (<10 mm)."
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "Which kidney is often slightly lower, according to the slide?",
+     "opts": [
+      "The right kidney",
+      "The left kidney",
+      "They are always equal",
+      "The lower one is the left"
+     ],
+     "a": 0,
+     "why": "Slide: The right kidney is often slightly lower due to the liver."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The outer ______ enhances brightly.",
+     "a": [
+      "cortex"
+     ],
+     "sent": "The outer cortex enhances brightly.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the kidneys on CT as on the slide.",
+     "model": "Retroperitoneal on either side of the spine; the right kidney often slightly lower due to the liver; the outer cortex enhances brightly, the medullary pyramids less; the central collecting system collects urine before the ureter."
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "Which vessel lies to the right of the aorta?",
+     "opts": [
+      "Inferior vena cava",
+      "Superior mesenteric artery",
+      "Left renal vein",
+      "Splenic vein"
+     ],
+     "a": 0,
+     "why": "Slide: IVC is the large, sometimes oval, vein to the right of the aorta."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Aorta: The large, round, bright artery in the ______.",
+     "a": [
+      "midline"
+     ],
+     "sent": "The large, round, bright artery in the midline.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the aorta and IVC as on the slide.",
+     "model": "Aorta: large round bright artery in the midline. IVC: large, sometimes oval vein to the right of the aorta returning blood to the heart."
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "Which artery arises higher on the aorta?",
+     "opts": [
+      "SMA",
+      "IMA",
+      "Both at the same level",
+      "Renal artery"
+     ],
+     "a": 0,
+     "why": "SMA arises at L1, IMA at L3."
+    }
+   ],
+   "fill": [
+    {
+     "q": "SMA",
+     "a": [
+      "IMA"
+     ],
+     "sent": "IMA",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the sagittal image show about the SMA and IMA?",
+     "model": "Both arise from the anterior aorta at different levels, the SMA higher at L1 and the IMA lower at L3."
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "Which group of aortic branches is NOT named on the slide?",
+     "opts": [
+      "Lymphatic branches",
+      "Visceral branches",
+      "Parietal branches",
+      "Terminal branches"
+     ],
+     "a": 0,
+     "why": "Slide names visceral, parietal and terminal branches."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Think of it in three parts: Visceral Branches (to organs), Parietal Branches (to the body wall), and ______ Branches.",
+     "a": [
+      "Terminal"
+     ],
+     "sent": "and Terminal Branches.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the three groups of aortic branches as on the slide.",
+     "model": "Visceral branches to organs, parietal branches to the body wall, and terminal branches."
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "At which level do the renal arteries arise?",
+     "opts": [
+      "L1-L2",
+      "T12",
+      "L3",
+      "L4"
+     ],
+     "a": 0,
+     "why": "Slide 13: renal arteries arise at L1-L2 just below the SMA."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Left renal vein passes anterior to the aorta but posterior to the ______.",
+     "a": [
+      "SMA"
+     ],
+     "sent": "The left renal vein passes anterior to the aorta but posterior to the SMA.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the order of the aortic branches from above down.",
+     "model": "Celiac axis at T12, SMA at L1, renal arteries at L1-L2, IMA at L3, then the bifurcation at L4."
+    }
+   ]
+  },
+  "9": {
+   "mcq": [
+    {
+     "q": "At which level does the celiac axis arise?",
+     "opts": [
+      "T12",
+      "L1",
+      "L3",
+      "L4"
+     ],
+     "a": 0,
+     "why": "Slide: around the T12 level."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Common ______ Artery: Supplies the liver, gallbladder, and part of the pancreas/stomach.",
+     "a": [
+      "Hepatic"
+     ],
+     "sent": "Common Hepatic Artery",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the three arteries of the celiac trunk and what they supply.",
+     "model": "Common hepatic artery (liver, gallbladder, part of pancreas/stomach); splenic artery (tortuous course along the pancreas); and the third branch of the short trunk."
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "The SMA supplies the small intestine except the:",
+     "opts": [
+      "Duodenum",
+      "Jejunum",
+      "Ileum",
+      "Terminal ileum"
+     ],
+     "a": 0,
+     "why": "Slide: entire small intestine except the duodenum."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Superior Mesenteric Artery (SMA): Arises just below the celiac axis, at the ______ level.",
+     "a": [
+      "L1"
+     ],
+     "sent": "at the L1 level",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the SMA and its relations.",
+     "model": "Arises just below the celiac axis at L1; supplies the entire small intestine except the duodenum and the proximal large intestine from caecum to splenic flexure; the left renal vein passes anterior to the aorta but posterior to the SMA."
+    }
+   ]
+  },
+  "13": {
+   "mcq": [
+    {
+     "q": "The right renal artery passes posterior to the:",
+     "opts": [
+      "IVC",
+      "Aorta",
+      "SMA",
+      "Pancreas"
+     ],
+     "a": 0,
+     "why": "Slide: The right renal artery is longer and passes posterior to the IVC."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Renal Arteries: Arise laterally from the aorta at around the ______ level",
+     "a": [
+      "L1-L2"
+     ],
+     "sent": "at around the L1-L2 level",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the renal arteries.",
+     "model": "Arisen laterally from the aorta around L1-L2 just below the SMA; the right renal artery is longer and passes posterior to the IVC."
+    }
+   ]
+  },
+  "14": {
+   "mcq": [
+    {
+     "q": "At which level does the IMA arise?",
+     "opts": [
+      "L3",
+      "T12",
+      "L1",
+      "L4"
+     ],
+     "a": 0,
+     "why": "Slide: anterior aorta at the L3 level."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Inferior Mesenteric Artery (IMA): A smaller branch arising from the anterior aorta at the ______ level.",
+     "a": [
+      "L3"
+     ],
+     "sent": "at the L3 level",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the IMA and its territory.",
+     "model": "A smaller branch from the anterior aorta at L3 supplying the distal large intestine from the splenic flexure to the upper rectum."
+    }
+   ]
+  },
+  "15": {
+   "mcq": [
+    {
+     "q": "The IMA supplies the large intestine from the splenic flexure to the:",
+     "opts": [
+      "Upper rectum",
+      "Anal canal",
+      "Caecum",
+      "Hepatic flexure"
+     ],
+     "a": 0,
+     "why": "Slide: splenic flexure to the upper rectum."
+    }
+   ],
+   "fill": [
+    {
+     "q": "It supplies the distal large intestine (splenic flexure to the upper ______).",
+     "a": [
+      "rectum"
+     ],
+     "sent": "splenic flexure to the upper rectum",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the territory of the IMA.",
+     "model": "The distal large intestine from the splenic flexure to the upper rectum."
+    }
+   ]
+  },
+  "16": {
+   "mcq": [
+    {
+     "q": "At which level does the aorta bifurcate?",
+     "opts": [
+      "L4",
+      "L3",
+      "L5",
+      "S1"
+     ],
+     "a": 0,
+     "why": "Slide: At the level of L4."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Common ______ arteries",
+     "a": [
+      "iliac"
+     ],
+     "sent": "Common iliac arteries",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What happens at the aortic bifurcation?",
+     "model": "At L4 the aorta splits into the two common iliac arteries."
+    }
+   ]
+  },
+  "17": {
+   "mcq": [
+    {
+     "q": "The common iliac arteries divide into:",
+     "opts": [
+      "Internal and external iliac arteries",
+      "Femoral and profunda arteries",
+      "Renal and gonadal arteries",
+      "Celiac and SMA"
+     ],
+     "a": 0,
+     "why": "Slide: further divide into internal and external iliac arteries."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Terminal Bifurcation: At the level of ______",
+     "a": [
+      "L4"
+     ],
+     "sent": "At the level of L4",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the terminal bifurcation.",
+     "model": "At L4 the aorta splits into the two common iliac arteries, which further divide into internal and external iliac arteries to supply the pelvis and legs."
+    }
+   ]
+  },
+  "18": {
+   "mcq": [
+    {
+     "q": "Which part of the stomach is the entry point from the esophagus?",
+     "opts": [
+      "Cardia",
+      "Fundus",
+      "Body",
+      "Pylorus"
+     ],
+     "a": 0,
+     "why": "Slide 19: Cardia is the entry point from the esophagus."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Pyloro-duodenal ______",
+     "a": [
+      "opening"
+     ],
+     "sent": "Pyloro-duodenal opening",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the labelled parts of the stomach.",
+     "model": "Cardia, lesser curvature, incisura angularis, pylorus, pyloro-duodenal opening, greater curvature, pyloric antrum."
+    }
+   ]
+  },
+  "19": {
+   "mcq": [
+    {
+     "q": "Which region forms the gastric bubble?",
+     "opts": [
+      "Fundus",
+      "Cardia",
+      "Pylorus",
+      "Antrum"
+     ],
+     "a": 0,
+     "why": "Slide: Fundus, dome-shaped superior portion, often filled with air (the gastric bubble)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Location: Left Upper Quadrant (LUQ), nestled under the left ______.",
+     "a": [
+      "diaphragm"
+     ],
+     "sent": "nestled under the left diaphragm",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the stomach and its regions.",
+     "model": "Left upper quadrant under the left diaphragm; regions from proximal to distal: cardia (entry from esophagus), fundus (dome-shaped, gastric bubble), body, and pylorus."
+    }
+   ]
+  },
+  "20": {
+   "mcq": [
+    {
+     "q": "Which part of the duodenum receives the Ampulla of Vater?",
+     "opts": [
+      "Second (descending) part",
+      "First (bulb) part",
+      "Third part",
+      "Fourth part"
+     ],
+     "a": 0,
+     "why": "Slide: Second part, where the Ampulla of Vater empties bile and pancreatic secretions."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Duodenojejunal ______",
+     "a": [
+      "Junction",
+      "junction"
+     ],
+     "sent": "Duodenojejunal Junction",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the parts of the duodenum in order.",
+     "model": "First part (duodenal bulb/cap, intraperitoneal), second (descending, retroperitoneal, receives the ampulla of Vater), third, and fourth, ending at the duodenojejunal junction."
+    }
+   ]
+  },
+  "21": {
+   "mcq": [
+    {
+     "q": "Which part of the duodenum is intraperitoneal?",
+     "opts": [
+      "First part (bulb/cap)",
+      "Second part",
+      "Third part",
+      "Fourth part"
+     ],
+     "a": 0,
+     "why": "Slide: First Part (Duodenal Bulb / Cap): Intraperitoneal."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Second Part (Descending Part): ______.",
+     "a": [
+      "Retroperitoneal"
+     ],
+     "sent": "Second Part (Descending Part): Retroperitoneal.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the course of the duodenum and the ampulla.",
+     "model": "First part intraperitoneal ascends from the pylorus; second part retroperitoneal descends along the right side of the spine and receives the ampulla of Vater; third and fourth parts follow."
+    }
+   ]
+  },
+  "23": {
+   "mcq": [
+    {
+     "q": "Which bowel segment shows haustra?",
+     "opts": [
+      "Large bowel",
+      "Small bowel",
+      "Both equally",
+      "Neither"
+     ],
+     "a": 0,
+     "why": "Slide 25: colon identified by its haustra."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Large bowel Small ______",
+     "a": [
+      "bowel"
+     ],
+     "sent": "Large bowel Small bowel",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "How are large and small bowel distinguished on CT?",
+     "model": "Large bowel frames the periphery with haustra and often air or stool; small bowel lies centrally with valvulae conniventes."
+    }
+   ]
+  },
+  "24": {
+   "mcq": [
+    {
+     "q": "Which small bowel segment lies in the left upper quadrant with a feathery appearance?",
+     "opts": [
+      "Jejunum",
+      "Ileum",
+      "Caecum",
+      "Sigmoid"
+     ],
+     "a": 0,
+     "why": "Slide: Jejunum in LUQ with valvulae conniventes giving a feathery appearance."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Jejunum: prominent, circular folds called valvulae ______",
+     "a": [
+      "conniventes"
+     ],
+     "sent": "valvulae conniventes",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Differentiate the jejunum from the ileum as on the slide.",
+     "model": "Jejunum in the LUQ and central abdomen with prominent circular folds (valvulae conniventes) giving a feathery appearance; ileum in the RLQ with fewer folds and smoother."
+    }
+   ]
+  },
+  "25": {
+   "mcq": [
+    {
+     "q": "Which landmarks of the colon are named on the slide?",
+     "opts": [
+      "Hepatic and splenic flexures",
+      "Caecum and appendix",
+      "Rectum and anal canal",
+      "Pylorus and antrum"
+     ],
+     "a": 0,
+     "why": "Slide: Key landmarks are the hepatic and splenic flexures."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Parts are cecum, ascending colon, transverse colon, descending colon, sigmoid and ______",
+     "a": [
+      "rectum"
+     ],
+     "sent": "sigmoid and rectum",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the colon on CT.",
+     "model": "Frames the periphery of the abdomen; identified by haustra and often contains air or stool; parts are caecum, ascending, transverse, descending, sigmoid and rectum; key landmarks are the hepatic and splenic flexures."
+    }
+   ]
+  },
+  "26": {
+   "mcq": [
+    {
+     "q": "Which organ lies anteriorly in the midline of the pelvis on CT?",
+     "opts": [
+      "Urinary bladder",
+      "Rectum",
+      "Uterus",
+      "Prostate"
+     ],
+     "a": 0,
+     "why": "Slide 27: Urinary Bladder: Anterior, midline."
+    }
+   ],
+   "fill": [
+    {
+     "q": "______ vesicles",
+     "a": [
+      "seminal"
+     ],
+     "sent": "seminal vesicles",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the pelvic organs labelled on the slide and their positions.",
+     "model": "Urinary bladder anteriorly in the midline, rectum posteriorly in the midline, and prostate/seminal vesicles (or uterus) in between."
+    }
+   ]
+  },
+  "27": {
+   "mcq": [
+    {
+     "q": "The seminal vesicles sit:",
+     "opts": [
+      "Posterosuperior to the prostate",
+      "Anterior to the bladder",
+      "Lateral to the rectum",
+      "Below the prostate"
+     ],
+     "a": 0,
+     "why": "Slide: The seminal vesicles sit posterosuperior to the prostate."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Prostate: A homogeneous, gland at the base of the ______.",
+     "a": [
+      "bladder"
+     ],
+     "sent": "at the base of the bladder",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the male pelvic organs on CT.",
+     "model": "Urinary bladder anterior and midline, water density when full and bright in the delayed phase; rectum posterior and midline with air or stool; prostate homogeneous at the base of the bladder; seminal vesicles posterosuperior to the prostate."
+    }
+   ]
+  },
+  "29": {
+   "mcq": [
+    {
+     "q": "The uterus lies:",
+     "opts": [
+      "Between the bladder and rectum",
+      "Anterior to the bladder",
+      "Posterior to the rectum",
+      "Lateral to the ovaries"
+     ],
+     "a": 0,
+     "why": "Slide: Uterus: A muscular organ between the bladder and rectum."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The central ______ cavity can change in appearance with the menstrual cycle.",
+     "a": [
+      "endometrial"
+     ],
+     "sent": "The central endometrial cavity can change in appearance with the menstrual cycle.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the female pelvic organs on CT.",
+     "model": "Bladder and rectum as in the male; the uterus between them, muscular, anteverted or retroverted, with an endometrial cavity that changes with the cycle; ovaries laterally near the iliac vessels."
+    }
+   ]
+  },
+  "30": {
+   "mcq": [
+    {
+     "q": "How many parts does the male urethra have, according to the slide?",
+     "opts": [
+      "Four",
+      "One",
+      "Two",
+      "Three"
+     ],
+     "a": 0,
+     "why": "Slide: male urethra divided into four parts; female one part."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Female urethra ______ part",
+     "a": [
+      "1"
+     ],
+     "sent": "Female urethera 1 part",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Compare the male and female urethra as on the slide.",
+     "model": "Male urethra is long, 15-20 cm, in four parts; female urethra is short, about 4 cm, one part."
+    }
+   ]
+  },
+  "31": {
+   "mcq": [
+    {
+     "q": "The female urethra is approximately:",
+     "opts": [
+      "4 cm",
+      "10 cm",
+      "15 cm",
+      "20 cm"
+     ],
+     "a": 0,
+     "why": "Slide: Short (approximately 4 cm)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Course: Runs almost vertically from the bladder neck, anterior to the ______ to the external urethral meatus.",
+     "a": [
+      "vagina"
+     ],
+     "sent": "anterior to the vagina",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the female urethra and its CT appearance.",
+     "model": "About 4 cm long, running almost vertically from the bladder neck anterior to the vagina to the external urethral meatus; often not clearly visible on routine CT unless dilated or surrounded by contrast."
+    }
+   ]
+  },
+  "32": {
+   "mcq": [
+    {
+     "q": "The prostatic urethra passes through the centre of the:",
+     "opts": [
+      "Prostate gland",
+      "Urogenital diaphragm",
+      "Bladder neck",
+      "Vagina"
+     ],
+     "a": 0,
+     "why": "Slide: Prostatic Urethra: Passes through the center of the prostate gland."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Membranous Urethra: A short segment passing through the ______ diaphragm",
+     "a": [
+      "urogenital"
+     ],
+     "sent": "passing through the urogenital diaphragm",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the male urethra as on the slide.",
+     "model": "15-20 cm long, divided into four parts; on CT focus on the posterior urethra, made of the prostatic part through the prostate and the membranous part through the urogenital diaphragm."
+    }
+   ]
+  },
+  "33": {
+   "mcq": [
+    {
+     "q": "Which recess is labelled with the paracolic gutters on the slide?",
+     "opts": [
+      "Morison's pouch",
+      "Rectouterine pouch",
+      "Lesser sac",
+      "Vesicouterine pouch"
+     ],
+     "a": 0,
+     "why": "Slide labels Paracolic gutters and Morison pouch."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Morison ______",
+     "a": [
+      "pouch"
+     ],
+     "sent": "Morison pouch",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the peritoneal recesses shown on the slide.",
+     "model": "The paracolic gutters and Morison's pouch (hepatorenal recess)."
+    }
+   ]
+  },
+  "34": {
+   "mcq": [
+    {
+     "q": "Morison's pouch is the space between the:",
+     "opts": [
+      "Liver and right kidney",
+      "Spleen and left kidney",
+      "Bladder and rectum",
+      "Stomach and pancreas"
+     ],
+     "a": 0,
+     "why": "Slide: the space between the liver and right kidney."
+    }
+   ],
+   "fill": [
+    {
+     "q": "This is the most ______ part of the upper abdomen in a supine patient.",
+     "a": [
+      "dependent"
+     ],
+     "sent": "This is the most dependent part of the upper abdomen in a supine patient.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the peritoneal cavity and Morison's pouch.",
+     "model": "The peritoneum is a sac lining the cavity and covering organs; Morison's pouch (hepatorenal recess) lies between the liver and right kidney, the most dependent part of the upper abdomen in a supine patient, where fluid, blood or infection collect first; the paracolic gutters run alongside."
+    }
+   ]
+  }
+ },
+ "9": {
+  "2": {
+   "mcq": [
+    {
+     "q": "Which of these is a function of the paranasal sinuses on the slide?",
+     "opts": [
+      "They lighten the facial skeleton",
+      "They produce CSF",
+      "They store tears",
+      "They make bone marrow"
+     ],
+     "a": 0,
+     "why": "Slide: They lighten the Facial skeleton."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Air-conditioning: air is humidified and ______.",
+     "a": [
+      "warmed"
+     ],
+     "sent": "air is humidified and warmed.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State the functions of the paranasal sinuses.",
+     "model": "They lighten the facial skeleton; air-conditioning, the air is humidified and warmed; they provide resonance to the voice."
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "Which sinuses open into the middle meatus, according to the anterior group?",
+     "opts": [
+      "Maxillary, frontal and anterior and middle ethmoidal cells",
+      "Posterior ethmoidal cells only",
+      "Sphenoid only",
+      "All sinuses"
+     ],
+     "a": 0,
+     "why": "Slide: anterior group opens in the middle meatus."
+    }
+   ],
+   "fill": [
+    {
+     "q": "2. Posterior group. This includes posterior ethmoidal sinuses which open in the ______ meatus.",
+     "a": [
+      "superior"
+     ],
+     "sent": "posterior ethmoidal sinuses which open in the superior meatus",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the clinical division of the paranasal sinuses.",
+     "model": "Anterior group: maxillary, frontal, anterior and middle ethmoidal air cells, all opening in the middle meatus. Posterior group: posterior ethmoidal sinuses, opening in the superior meatus."
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "The maxillary sinuses can be identified radiologically at:",
+     "opts": [
+      "4-5 months",
+      "1 year",
+      "4 years",
+      "6 years"
+     ],
+     "a": 0,
+     "why": "Slide: Maxillary sinuses at 4-5 months."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Frontals at ______ years.",
+     "a": [
+      "6"
+     ],
+     "sent": "Frontals at 6 years.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Give the age at which each sinus appears radiologically.",
+     "model": "Maxillary 4-5 months; ethmoids 1 year; sphenoids 4 years; frontals 6 years."
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "How many processes does the maxilla have, according to the slide?",
+     "opts": [
+      "4",
+      "3",
+      "5",
+      "2"
+     ],
+     "a": 0,
+     "why": "Slide: 4 processes: zygomatic, frontal, alveolar, palatine."
+    }
+   ],
+   "fill": [
+    {
+     "q": "4 processes: Zygomatic, Frontal, Alveolar, ______.",
+     "a": [
+      "Palatine"
+     ],
+     "sent": "Zygomatic. Frontal. Alveolar. Palatine.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the surfaces and processes of the maxilla.",
+     "model": "Four surfaces: anterior, posterior, orbital, nasal. Four processes: zygomatic, frontal, alveolar, palatine; plus the nasal crest."
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "The maxillary sinus drains to the middle meatus via the:",
+     "opts": [
+      "Ostiomeatal complex",
+      "Sphenoethmoidal recess",
+      "Inferior meatus",
+      "Superior meatus"
+     ],
+     "a": 0,
+     "why": "Slide: drains to the middle meatus via the ostiomeatal complex."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Is the largest paranasal ______.",
+     "a": [
+      "sinus"
+     ],
+     "sent": "Is the largest paranasal sinus.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the maxillary sinus and its relations.",
+     "model": "Largest paranasal sinus; drains to the middle meatus via the ostiomeatal complex; anterolaterally related to the facial surface of the maxilla and cheek, posterior wall to the pterygopalatine and infratemporal regions."
+    }
+   ]
+  },
+  "10": {
+   "mcq": [
+    {
+     "q": "The frontal sinus drains through the frontal recess to the:",
+     "opts": [
+      "Middle meatus",
+      "Superior meatus",
+      "Inferior meatus",
+      "Sphenoethmoidal recess"
+     ],
+     "a": 0,
+     "why": "Slide: drains through the frontal recess to the middle meatus via the ostiomeatal complex."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Frontal sinus may be ______ on one or both sides.",
+     "a": [
+      "absent"
+     ],
+     "sent": "Frontal sinus may be absent on one or both sides.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the frontal sinus.",
+     "model": "Paired sinuses in the frontal bone; drain through the frontal recess to the middle meatus via the ostiomeatal complex; may be absent on one or both sides."
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "The posterior wall of the frontal sinus is related to:",
+     "opts": [
+      "The meninges and frontal lobe",
+      "The orbit",
+      "The skin of the forehead",
+      "The maxillary sinus"
+     ],
+     "a": 0,
+     "why": "Slide: Posterior wall — the meninges and frontal lobe of the brain."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Inferior wall -- The ______ and its contents.",
+     "a": [
+      "orbit"
+     ],
+     "sent": "Inferior wall -- The orbit and its contents.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Give the relations of the frontal sinus.",
+     "model": "Anterior wall: the skin over the forehead. Inferior wall: the orbit and its contents. Posterior wall: the meninges and frontal lobe of the brain."
+    }
+   ]
+  },
+  "14": {
+   "mcq": [
+    {
+     "q": "The cribriform plate transmits the:",
+     "opts": [
+      "Olfactory nerve",
+      "Optic nerve",
+      "Facial nerve",
+      "Trigeminal nerve"
+     ],
+     "a": 0,
+     "why": "Slide: cribriform plate for olfactory nerve."
+    }
+   ],
+   "fill": [
+    {
+     "q": "2 lateral masses (labyrinths): house anterior and posterior ethmoidal air ______.",
+     "a": [
+      "cells"
+     ],
+     "sent": "house anterior and posterior ethmoidal air cells",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the parts of the ethmoid bone.",
+     "model": "Horizontal cribriform plate for the olfactory nerve; vertical plate forming the nasal septum; two lateral masses (labyrinths) housing the anterior and posterior ethmoidal air cells."
+    }
+   ]
+  },
+  "15": {
+   "mcq": [
+    {
+     "q": "Which ethmoidal cells drain into the superior meatus?",
+     "opts": [
+      "Posterior ethmoidal cells",
+      "Anterior ethmoidal cells",
+      "Middle ethmoidal cells",
+      "All of them"
+     ],
+     "a": 0,
+     "why": "Slide: posterior ethmoidal cells drain into the superior meatus."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Ethmoidal sinuses are in the ______ of ethmoid bone.",
+     "a": [
+      "lateral masses"
+     ],
+     "sent": "in the lateral masses of ethmoid bone",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the ethmoidal air cells and their drainage.",
+     "model": "They lie in the lateral masses of the ethmoid bone; anterior and middle cells drain into the middle meatus and posterior cells into the superior meatus."
+    }
+   ]
+  },
+  "16": {
+   "mcq": [
+    {
+     "q": "The roof of the ethmoid sinus is related to the:",
+     "opts": [
+      "Anterior cranial fossa",
+      "Orbit",
+      "Maxillary sinus",
+      "Nasal cavity"
+     ],
+     "a": 0,
+     "why": "Slide: Roof — Anterior cranial fossa."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Lateral wall : the ______.",
+     "a": [
+      "orbit"
+     ],
+     "sent": "Lateral wall : the orbit.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Give the relations of the ethmoid sinus.",
+     "model": "Roof: anterior cranial fossa; floor: maxillary sinus and hiatus semilunaris; lateral wall: the orbit; medially the nasal cavity."
+    }
+   ]
+  },
+  "18": {
+   "mcq": [
+    {
+     "q": "The lateral wall of the sphenoid sinus is related to the:",
+     "opts": [
+      "Cavernous sinus",
+      "Orbit",
+      "Frontal lobe",
+      "Maxillary sinus"
+     ],
+     "a": 0,
+     "why": "Slide: Lateral wall — related to cavernous sinus."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The sphenoid sinus drains into ______ recess.",
+     "a": [
+      "sphenoethmoidal"
+     ],
+     "sent": "drains into sphenoethmoidal recess",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the sphenoid sinus and its relations.",
+     "model": "Occupies the body of the sphenoid; drains into the sphenoethmoidal recess; roof related to the pituitary gland in the sella turcica; lateral wall related to the cavernous sinus."
+    }
+   ]
+  },
+  "21": {
+   "mcq": [
+    {
+     "q": "How many conchae are marked in the nasal cavity on the slide?",
+     "opts": [
+      "3",
+      "2",
+      "4",
+      "5"
+     ],
+     "a": 0,
+     "why": "Slide: Superior, middle and inferior conchae."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The space below each concha is called a ______.",
+     "a": [
+      "meatus"
+     ],
+     "sent": "The space below each concha is called a meatus.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the nasal conchae and define the meatus.",
+     "model": "Superior, middle and inferior conchae; the space below each concha is a meatus."
+    }
+   ]
+  },
+  "22": {
+   "mcq": [
+    {
+     "q": "Which structure drains into the inferior meatus?",
+     "opts": [
+      "Nasolacrimal duct",
+      "Frontal sinus",
+      "Sphenoid sinus",
+      "Posterior ethmoid"
+     ],
+     "a": 0,
+     "why": "Slide: Inferior meatus — nasolacrimal duct."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Superior meatus: posterior ______ sinuses",
+     "a": [
+      "ethmoid"
+     ],
+     "sent": "posterior ethmoid sinuses",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "State what drains into each meatus and recess.",
+     "model": "Inferior meatus: nasolacrimal duct. Middle meatus: frontal sinus and anterior and middle ethmoid sinuses. Superior meatus: posterior ethmoid sinuses. Sphenoethmoidal recess: sphenoid sinus."
+    }
+   ]
+  },
+  "23": {
+   "mcq": [
+    {
+     "q": "Which structure is labelled between the middle turbinate and the uncinate process?",
+     "opts": [
+      "Osteomeatal complex",
+      "Nasal septum",
+      "Inferior turbinate",
+      "Frontal recess"
+     ],
+     "a": 0,
+     "why": "Slide labels the osteomeatal complex there."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Uncinate ______",
+     "a": [
+      "process"
+     ],
+     "sent": "Uncinate process",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the labelled structures of the middle meatus.",
+     "model": "Middle turbinate and middle meatus, uncinate process, septum, inferior turbinate, osteomeatal complex."
+    }
+   ]
+  },
+  "24": {
+   "mcq": [
+    {
+     "q": "How many structures compose the ostiomeatal complex, according to the slide?",
+     "opts": [
+      "5",
+      "3",
+      "4",
+      "6"
+     ],
+     "a": 0,
+     "why": "Slide: composed of five structures."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The ostiomeatal complex links the frontal sinus, anterior and middle ethmoid sinuses and the maxillary sinus to the ______ meatus.",
+     "a": [
+      "middle"
+     ],
+     "sent": "to the middle meatus",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Define the ostiomeatal complex and name its components.",
+     "model": "A common channel linking the frontal sinus, anterior and middle ethmoid sinuses and the maxillary sinus to the middle meatus; composed of five structures, including the maxillary ostium, infundibulum, hiatus semilunaris, bulla ethmoidalis and uncinate process."
+    }
+   ]
+  },
+  "32": {
+   "mcq": [
+    {
+     "q": "Which structure is labelled on this axial slice?",
+     "opts": [
+      "Anterior process of the maxilla",
+      "Frontal sinus",
+      "Sphenoid sinus",
+      "Onodi cell"
+     ],
+     "a": 0,
+     "why": "Slide label: anterior process maxilla."
+    }
+   ],
+   "fill": [
+    {
+     "q": "anterior process ______",
+     "a": [
+      "maxilla"
+     ],
+     "sent": "anterior process maxilla",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the axial slice show?",
+     "model": "The anterior process of the maxilla on an axial CT slice."
+    }
+   ]
+  },
+  "33": {
+   "mcq": [
+    {
+     "q": "Which foramen is labelled with the anterior process of the maxilla?",
+     "opts": [
+      "Inferior orbital foramen",
+      "Optic canal",
+      "Foramen ovale",
+      "Jugular foramen"
+     ],
+     "a": 0,
+     "why": "Slide label: inferior orbital foramen."
+    }
+   ],
+   "fill": [
+    {
+     "q": "inferior orbital ______",
+     "a": [
+      "foramen"
+     ],
+     "sent": "inferior orbital foramen",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the structures labelled on the slice.",
+     "model": "Anterior process of the maxilla and the inferior orbital foramen."
+    }
+   ]
+  },
+  "34": {
+   "mcq": [
+    {
+     "q": "Which structure is labelled in the nasal cavity on this axial slice?",
+     "opts": [
+      "Inferior turbinate",
+      "Middle turbinate",
+      "Uncinate process",
+      "Septum"
+     ],
+     "a": 0,
+     "why": "Slide label: inferior turbinate."
+    }
+   ],
+   "fill": [
+    {
+     "q": "inferior ______",
+     "a": [
+      "turbinate"
+     ],
+     "sent": "inferior turbinate",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the slice show?",
+     "model": "The inferior turbinate in the nasal cavity on an axial CT slice."
+    }
+   ]
+  },
+  "35": {
+   "mcq": [
+    {
+     "q": "What does the slide show on the axial CT?",
+     "opts": [
+      "Foramina",
+      "Sinuses only",
+      "The orbit only",
+      "The mandible"
+     ],
+     "a": 0,
+     "why": "The slide labels a foramen on the axial CT."
+    }
+   ],
+   "fill": [
+    {
+     "q": "______",
+     "a": [
+      "foramen"
+     ],
+     "sent": "foramen",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What is shown on the axial slice?",
+     "model": "A foramen on the axial CT, labelled with the surrounding bony landmarks."
+    }
+   ]
+  },
+  "48": {
+   "mcq": [
+    {
+     "q": "Normally the convexity of the middle turbinate is directed:",
+     "opts": [
+      "Medially toward the nasal septum",
+      "Laterally toward the orbit",
+      "Superiorly",
+      "Inferiorly"
+     ],
+     "a": 0,
+     "why": "Slide: Normally directed medially toward the nasal septum."
+    }
+   ],
+   "fill": [
+    {
+     "q": "When the convexity is directed laterally the turbinate is ______.",
+     "a": [
+      "paradoxical"
+     ],
+     "sent": "a paradoxical middle turbinate",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the variation of the middle turbinate.",
+     "model": "Normally the convexity is directed medially toward the nasal septum; when it is directed laterally the turbinate is paradoxical and can narrow the middle meatus."
+    }
+   ]
+  },
+  "49": {
+   "mcq": [
+    {
+     "q": "Concha bullosa means pneumatization of the:",
+     "opts": [
+      "Bulbous portion of the middle turbinate",
+      "Uncinate process",
+      "Frontal recess",
+      "Maxillary ostium"
+     ],
+     "a": 0,
+     "why": "Slide: pneumatization involves the bulbous portion of the middle turbinate."
+    }
+   ],
+   "fill": [
+    {
+     "q": "When pneumatization involves the bulbous portion of the middle turbinate, it is termed concha ______.",
+     "a": [
+      "bullosa"
+     ],
+     "sent": "it is termed concha bullosa",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Define concha bullosa.",
+     "model": "Pneumatisation of the bulbous portion of the middle turbinate."
+    }
+   ]
+  },
+  "50": {
+   "mcq": [
+    {
+     "q": "Which uncinate variation may obstruct the infundibulum?",
+     "opts": [
+      "Lateralization",
+      "Medialization",
+      "Pneumatization",
+      "Bending"
+     ],
+     "a": 0,
+     "why": "Slide: Lateralization of the uncinate process may obstruct the infundibulum."
+    }
+   ],
+   "fill": [
+    {
+     "q": "The uncinate process may be medialized, lateralized, or ______/bent.",
+     "a": [
+      "pneumatized"
+     ],
+     "sent": "pneumatized/bent",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the variations of the uncinate process and their effect.",
+     "model": "It may be medialised, lateralised, pneumatised or bent; lateralisation may obstruct the infundibulum and pneumatisation affects drainage."
+    }
+   ]
+  },
+  "51": {
+   "mcq": [
+    {
+     "q": "Agger nasi cells lie:",
+     "opts": [
+      "Above the middle turbinate and anterior to the frontal recess",
+      "Inside the sphenoid bone",
+      "In the orbital floor",
+      "In the maxillary sinus"
+     ],
+     "a": 0,
+     "why": "Slide: most anterior cells, above the middle turbinate and in front of the frontal recess."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Its size may directly influence the patency of the frontal recess and ______ meatus.",
+     "a": [
+      "middle"
+     ],
+     "sent": "the frontal recess and middle meatus",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the agger nasi cells.",
+     "model": "The most anterior ethmoidal cells, above the middle turbinate and in front of the frontal recess; their size influences the patency of the frontal recess and middle meatus."
+    }
+   ]
+  },
+  "52": {
+   "mcq": [
+    {
+     "q": "Onodi cells are posterior ethmoidal cells extending into the:",
+     "opts": [
+      "Sphenoid bone",
+      "Frontal bone",
+      "Maxilla",
+      "Orbit"
+     ],
+     "a": 0,
+     "why": "Slide: extending into the sphenoid bone."
+    }
+   ],
+   "fill": [
+    {
+     "q": "When these Onodi cells abut or surround the optic nerve, the nerve is at ______.",
+     "a": [
+      "risk"
+     ],
+     "sent": "the nerve is at risk",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the Onodi cells.",
+     "model": "Posterior ethmoidal cells extending into the sphenoid bone, adjacent to or impinging on the optic nerve; when they surround the nerve it is at risk."
+    }
+   ]
+  },
+  "53": {
+   "mcq": [
+    {
+     "q": "Haller cells are present in approximately:",
+     "opts": [
+      "20% of patients",
+      "5% of patients",
+      "50% of patients",
+      "80% of patients"
+     ],
+     "a": 0,
+     "why": "Slide: Present in approx. 20 % patients."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Extramural ethmoidal air cells that extend into the inferomedial orbital ______.",
+     "a": [
+      "floor"
+     ],
+     "sent": "inferomedial orbital floor",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the Haller cells.",
+     "model": "Extramural ethmoidal air cells extending into the inferomedial orbital floor, present in about 20% of patients; they become infected with potential extension into the orbit and narrow the maxillary ostium."
+    }
+   ]
+  }
+ },
+ "10": {
+  "2": {
+   "mcq": [
+    {
+     "q": "How many parts make up the temporal bone, according to the slide?",
+     "opts": [
+      "5",
+      "3",
+      "4",
+      "6"
+     ],
+     "a": 0,
+     "why": "Slide: Consists of 5 Parts."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Consists of 5 Parts: 1.Squamous. 2.Tympanic. 3.Petrous. 4.______. 5.Styloid.",
+     "a": [
+      "Mastoid",
+      "mastoid"
+     ],
+     "sent": "3.Petrous. 4,Mastoid. 5.Styloid.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the five parts of the temporal bone.",
+     "model": "Squamous, tympanic, petrous, mastoid, styloid."
+    }
+   ]
+  },
+  "3": {
+   "mcq": [
+    {
+     "q": "The squamous part of the temporal bone forms:",
+     "opts": [
+      "The lateral wall of the middle cranial fossa",
+      "The bony part of the external auditory canal",
+      "The mastoid air cells",
+      "A spike-like projection"
+     ],
+     "a": 0,
+     "why": "Slide: Lateral wall of the middle cranial fossa."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Lateral wall of the ______ cranial fossa",
+     "a": [
+      "middle"
+     ],
+     "sent": "Lateral wall of the middle cranial fossa",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the squamous part form?",
+     "model": "The lateral wall of the middle cranial fossa."
+    }
+   ]
+  },
+  "4": {
+   "mcq": [
+    {
+     "q": "The styloid part is described on the slide as:",
+     "opts": [
+      "A spike-like projection from the inferior aspect of the temporal bone",
+      "The bony part of the external auditory canal",
+      "The lateral wall of the middle cranial fossa",
+      "A pyramid-shaped medial part"
+     ],
+     "a": 0,
+     "why": "Slide: A spike-like projection from the inferior aspect of the temporal bone."
+    }
+   ],
+   "fill": [
+    {
+     "q": "A ______-like projection from the inferior aspect of the temporal bone",
+     "a": [
+      "spike"
+     ],
+     "sent": "A spike-like projection from the inferior aspect of the temporal bone",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the styloid part as on the slide.",
+     "model": "A spike-like projection from the inferior aspect of the temporal bone."
+    }
+   ]
+  },
+  "5": {
+   "mcq": [
+    {
+     "q": "The tympanic part forms:",
+     "opts": [
+      "The bony part of the external auditory canal",
+      "The lateral wall of the middle cranial fossa",
+      "The mastoid air cells",
+      "The inner ear cavity"
+     ],
+     "a": 0,
+     "why": "Slide: Forms the bony part of external auditory canal."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Forms the bony part of external auditory ______",
+     "a": [
+      "canal"
+     ],
+     "sent": "Forms the bony part of external auditory canal",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the tympanic part form?",
+     "model": "The bony part of the external auditory canal."
+    }
+   ]
+  },
+  "6": {
+   "mcq": [
+    {
+     "q": "The petrous part is described on the slide as:",
+     "opts": [
+      "Pyramid-shaped, medial part of the temporal bone",
+      "Flat, lateral part",
+      "Spike-like projection",
+      "Aerated part"
+     ],
+     "a": 0,
+     "why": "Slide: Pyramid-shaped, medial part of the temporal bone."
+    }
+   ],
+   "fill": [
+    {
+     "q": "It contains middle and inner ear ______",
+     "a": [
+      "cavities"
+     ],
+     "sent": "It contains middle and inner ear cavities",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Describe the petrous part and its contents.",
+     "model": "Pyramid-shaped, medial part of the temporal bone; separates the middle and posterior cranial fossae; contains middle and inner ear cavities."
+    }
+   ]
+  },
+  "7": {
+   "mcq": [
+    {
+     "q": "The mastoid part of the temporal bone contains:",
+     "opts": [
+      "Mastoid air cells",
+      "The cochlea",
+      "The tympanic membrane",
+      "The styloid process"
+     ],
+     "a": 0,
+     "why": "Slide: Contains mastoid air cells."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Contains mastoid air ______",
+     "a": [
+      "cells"
+     ],
+     "sent": "Contains mastoid air cells",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the mastoid part contain?",
+     "model": "Mastoid air cells."
+    }
+   ]
+  },
+  "8": {
+   "mcq": [
+    {
+     "q": "Which nerves are labelled on the inner ear overview drawing?",
+     "opts": [
+      "Vestibular nerve and facial nerve",
+      "Malleus and incus",
+      "Stapes and oval window",
+      "Sigmoid sinus"
+     ],
+     "a": 0,
+     "why": "The drawing labels the vestibular and facial nerves."
+    }
+   ],
+   "fill": [
+    {
+     "q": "______ nerve",
+     "a": [
+      "Vestibular",
+      "vestibular"
+     ],
+     "sent": "Vestibular nerve",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the labelled structures on the overview drawing of the ear.",
+     "model": "Inner ear, vestibular nerve, facial nerve, ear canal, outer ear."
+    }
+   ]
+  },
+  "9": {
+   "mcq": [
+    {
+     "q": "Which is the second of the three groups on the slide?",
+     "opts": [
+      "Middle ear-mastoid",
+      "EAC",
+      "Inner ear bony and membranous labyrinth",
+      "Ossicles"
+     ],
+     "a": 0,
+     "why": "Slide: 1.EAC, 2.Middle ear-mastoid, 3.Inner ear bony and membranous labyrinth."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Groups of 3: 1.EAC 2.Middle ear-______ 3.Inner ear bony and membranous labyrinth",
+     "a": [
+      "mastoid"
+     ],
+     "sent": "2.Middle ear-mastoid",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Write the three groups listed on the slide.",
+     "model": "EAC; Middle ear-mastoid; Inner ear bony and membranous labyrinth."
+    }
+   ]
+  },
+  "10": {
+   "mcq": [
+    {
+     "q": "The epitympanum (attic) extends from the:",
+     "opts": [
+      "Tegmen tympani to scutum",
+      "Scutum to tympanic annulus",
+      "Tympanic annulus to floor",
+      "Oval window to round window"
+     ],
+     "a": 0,
+     "why": "Slide: Epitympanum/Attic — Tegmen tympani to scutum."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Hypotympanum: Tympanic annulus to ______",
+     "a": [
+      "floor"
+     ],
+     "sent": "Hypotympanum: Tympanic annulus to floor",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the three parts of the middle ear with their boundaries.",
+     "model": "Epitympanum/attic: tegmen tympani to scutum; mesotympanum: scutum to tympanic annulus; hypotympanum: tympanic annulus to floor."
+    }
+   ]
+  },
+  "11": {
+   "mcq": [
+    {
+     "q": "How many ossicles are shown on the slide?",
+     "opts": [
+      "3",
+      "2",
+      "4",
+      "5"
+     ],
+     "a": 0,
+     "why": "Slide: 3 Ossicles — Malleus, Incus, Stapes."
+    }
+   ],
+   "fill": [
+    {
+     "q": "3 Ossicles: Malleus, Incus, ______",
+     "a": [
+      "Stapes",
+      "stapes"
+     ],
+     "sent": "3 Ossicles: Malleus, Incus, Stapes",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the three ossicles.",
+     "model": "Malleus, incus, stapes."
+    }
+   ]
+  },
+  "12": {
+   "mcq": [
+    {
+     "q": "Which structures make up the inner ear on the slide?",
+     "opts": [
+      "Cochlea, vestibule and semicircular canals",
+      "Malleus, incus and stapes",
+      "Epitympanum, mesotympanum and hypotympanum",
+      "EAC, middle ear and mastoid"
+     ],
+     "a": 0,
+     "why": "Slide: Cochlea, vestibule, semicircular canals."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Osseous labyrinth = otic ______",
+     "a": [
+      "capsule"
+     ],
+     "sent": "Osseous labyrinth = otic capsule",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the parts of the inner ear and the two labyrinths.",
+     "model": "Cochlea, vestibule and semicircular canals; osseous labyrinth (otic capsule) and membranous labyrinth."
+    }
+   ]
+  },
+  "13": {
+   "mcq": [
+    {
+     "q": "Which three semicircular canals are listed on the slide?",
+     "opts": [
+      "Lateral, posterior, superior",
+      "Lateral, medial, inferior",
+      "Anterior, posterior, inferior",
+      "Superior, middle, inferior"
+     ],
+     "a": 0,
+     "why": "Slide: Lateral. Posterior. Superior."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Group of 3 — semicircular canals: Lateral, Posterior, ______",
+     "a": [
+      "Superior",
+      "superior"
+     ],
+     "sent": "Lateral. Posterior. Superior.",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the three semicircular canals.",
+     "model": "Lateral, posterior, superior."
+    }
+   ]
+  },
+  "14": {
+   "mcq": [
+    {
+     "q": "Which nerves are listed in the internal auditory canal on the slide?",
+     "opts": [
+      "Facial, vestibular, cochlear",
+      "Facial, trigeminal, cochlear",
+      "Vestibular, cochlear, hypoglossal",
+      "Facial, vestibular, glossopharyngeal"
+     ],
+     "a": 0,
+     "why": "Slide: Facial nerve, Vestibular, Cochlear (Auditory nerve)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Group of 3 — IAC nerves: ______ nerve, Vestibular nerve, Auditory nerve",
+     "a": [
+      "Facial",
+      "facial"
+     ],
+     "sent": "Group of 3- IAC nerves: Vestibular nerve, Facial nerve, Auditory nerve",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the three nerves listed in the internal auditory canal.",
+     "model": "Facial nerve, vestibular nerve, auditory (cochlear) nerve."
+    }
+   ]
+  },
+  "15": {
+   "mcq": [
+    {
+     "q": "Which nerve is labelled beside the ear canal on the overview drawing?",
+     "opts": [
+      "Facial nerve",
+      "Cochlear nerve",
+      "Trigeminal nerve",
+      "Optic nerve"
+     ],
+     "a": 0,
+     "why": "The drawing labels the facial nerve."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Auditory ______",
+     "a": [
+      "nerve"
+     ],
+     "sent": "Auditory nerve",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Name the structures labelled around the inner ear on the slide.",
+     "model": "Inner ear, vestibular nerve, facial nerve, auditory nerve, ear canal, outer ear."
+    }
+   ]
+  },
+  "18": {
+   "mcq": [
+    {
+     "q": "Which level of the middle ear is shown on this axial view?",
+     "opts": [
+      "Epitympanum",
+      "Mesotympanum",
+      "Hypotympanum",
+      "Coronal view"
+     ],
+     "a": 0,
+     "why": "The slide is labelled axial view (epitympanum)."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Axial view (______)",
+     "a": [
+      "epitympanum"
+     ],
+     "sent": "Axial view (epitympanum)",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the axial epitympanum view show?",
+     "model": "The epitympanum level on axial CT with the structures of that level labelled."
+    }
+   ]
+  },
+  "19": {
+   "mcq": [
+    {
+     "q": "Which structure is labelled beside the head of malleus on the labelled axial slide?",
+     "opts": [
+      "Short process of incus",
+      "Sigmoid sinus",
+      "Vestibular aqueduct",
+      "Posterior semicircular canal"
+     ],
+     "a": 0,
+     "why": "Slide labels the short process of incus next to the head of malleus."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Lateral ______ canal",
+     "a": [
+      "semicircular"
+     ],
+     "sent": "Lateral semicircular canal",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the structures labelled on the axial epitympanum slide.",
+     "model": "Squamous temporal bone, head of malleus, short process of incus, lateral semicircular canal, sigmoid sinus and plate, internal auditory canal, vestibule, vestibular aqueduct, posterior semicircular canal, superior aspect of apical turn of cochlea."
+    }
+   ]
+  },
+  "20": {
+   "mcq": [
+    {
+     "q": "Which part of the malleus is labelled at the mesotympanum level?",
+     "opts": [
+      "Neck of malleus",
+      "Head of malleus",
+      "Handle of malleus",
+      "Short process"
+     ],
+     "a": 0,
+     "why": "Slide: Neck of malleus."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Oval ______",
+     "a": [
+      "window"
+     ],
+     "sent": "Oval window",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the structures labelled on the axial mesotympanum slide.",
+     "model": "Apical turn of cochlea, neck of malleus, middle turn of cochlea, modiolus, oval window, mastoid air cells, tympanic segment of facial nerve."
+    }
+   ]
+  },
+  "21": {
+   "mcq": [
+    {
+     "q": "Which structure is labelled in the hypotympanum view besides the sinus tympani?",
+     "opts": [
+      "Facial recess",
+      "Oval window",
+      "Modiolus",
+      "Head of malleus"
+     ],
+     "a": 0,
+     "why": "Slide: Sinus tympani, Facial recess."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Eustachian ______",
+     "a": [
+      "tube"
+     ],
+     "sent": "Eustachian tube",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the structures labelled on the axial hypotympanum slide.",
+     "model": "Sinus tympani, facial recess, Eustachian tube, mastoid."
+    }
+   ]
+  },
+  "22": {
+   "mcq": [
+    {
+     "q": "Which abbreviation is used on the coronal slide for the superior semicircular canal?",
+     "opts": [
+      "SSCC",
+      "LSCC",
+      "IAC",
+      "JF"
+     ],
+     "a": 0,
+     "why": "Slide labels SSCC and LSCC."
+    }
+   ],
+   "fill": [
+    {
+     "q": "CN ______",
+     "a": [
+      "VII"
+     ],
+     "sent": "CN VII",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the labels on the coronal view of the petrous bone.",
+     "model": "SSCC, LSCC, vestibule, cochlea, internal auditory canal, jugular foramen, CN VII."
+    }
+   ]
+  },
+  "23": {
+   "mcq": [
+    {
+     "q": "According to the caption, the base of the stapes rocks in and out of the:",
+     "opts": [
+      "Oval window",
+      "Round window",
+      "Internal auditory canal",
+      "Eustachian tube"
+     ],
+     "a": 0,
+     "why": "Caption: The base of the stapes rocks in and out against the oval window."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Prussak's ______",
+     "a": [
+      "space"
+     ],
+     "sent": "Prussak's space",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the caption under the coronal slide say about hearing?",
+     "model": "The base of the stapes rocks in and out against the oval window; the vibrations are transmitted via the endolymph to the hair cells of the organ of Corti."
+    }
+   ]
+  },
+  "24": {
+   "mcq": [
+    {
+     "q": "Which structure is labelled in the coronal view of the facial nerve course?",
+     "opts": [
+      "Tympanic segment of facial nerve",
+      "Head of malleus",
+      "Sigmoid sinus",
+      "Modiolus"
+     ],
+     "a": 0,
+     "why": "Slide labels the tympanic segment of the facial nerve."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Tensor ______",
+     "a": [
+      "tympani"
+     ],
+     "sent": "Tensor tympani",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the structures labelled on the last coronal slide.",
+     "model": "Tympanic segment of facial nerve, tensor tympani, hypotympanum, synchondroses."
+    }
+   ]
+  }
+ },
+ "11": {
   "2": {
    "mcq": [
     {
@@ -5743,1256 +8641,6 @@ window.SLIDE_QUESTIONS ={
     {
      "q": "Write the summary and key takeaways of the lecture.",
      "model": "The spine is a complex, segmented structure with regional variations. Mastery of bony anatomy (body, pedicles, lamina, facets, processes) is non-negotiable. Understanding the spinal canal and neural foramina is key to recognizing pathology."
-    }
-   ]
-  }
- },
- "7": {
-  "2": {
-   "mcq": [
-    {
-     "q": "How many parts make up the temporal bone, according to the slide?",
-     "opts": [
-      "5",
-      "3",
-      "4",
-      "6"
-     ],
-     "a": 0,
-     "why": "Slide: Consists of 5 Parts."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Consists of 5 Parts: 1.Squamous. 2.Tympanic. 3.Petrous. 4.______. 5.Styloid.",
-     "a": [
-      "Mastoid",
-      "mastoid"
-     ],
-     "sent": "3.Petrous. 4,Mastoid. 5.Styloid.",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "List the five parts of the temporal bone.",
-     "model": "Squamous, tympanic, petrous, mastoid, styloid."
-    }
-   ]
-  },
-  "3": {
-   "mcq": [
-    {
-     "q": "The squamous part of the temporal bone forms:",
-     "opts": [
-      "The lateral wall of the middle cranial fossa",
-      "The bony part of the external auditory canal",
-      "The mastoid air cells",
-      "A spike-like projection"
-     ],
-     "a": 0,
-     "why": "Slide: Lateral wall of the middle cranial fossa."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Lateral wall of the ______ cranial fossa",
-     "a": [
-      "middle"
-     ],
-     "sent": "Lateral wall of the middle cranial fossa",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What does the squamous part form?",
-     "model": "The lateral wall of the middle cranial fossa."
-    }
-   ]
-  },
-  "4": {
-   "mcq": [
-    {
-     "q": "The styloid part is described on the slide as:",
-     "opts": [
-      "A spike-like projection from the inferior aspect of the temporal bone",
-      "The bony part of the external auditory canal",
-      "The lateral wall of the middle cranial fossa",
-      "A pyramid-shaped medial part"
-     ],
-     "a": 0,
-     "why": "Slide: A spike-like projection from the inferior aspect of the temporal bone."
-    }
-   ],
-   "fill": [
-    {
-     "q": "A ______-like projection from the inferior aspect of the temporal bone",
-     "a": [
-      "spike"
-     ],
-     "sent": "A spike-like projection from the inferior aspect of the temporal bone",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Describe the styloid part as on the slide.",
-     "model": "A spike-like projection from the inferior aspect of the temporal bone."
-    }
-   ]
-  },
-  "5": {
-   "mcq": [
-    {
-     "q": "The tympanic part forms:",
-     "opts": [
-      "The bony part of the external auditory canal",
-      "The lateral wall of the middle cranial fossa",
-      "The mastoid air cells",
-      "The inner ear cavity"
-     ],
-     "a": 0,
-     "why": "Slide: Forms the bony part of external auditory canal."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Forms the bony part of external auditory ______",
-     "a": [
-      "canal"
-     ],
-     "sent": "Forms the bony part of external auditory canal",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What does the tympanic part form?",
-     "model": "The bony part of the external auditory canal."
-    }
-   ]
-  },
-  "6": {
-   "mcq": [
-    {
-     "q": "The petrous part is described on the slide as:",
-     "opts": [
-      "Pyramid-shaped, medial part of the temporal bone",
-      "Flat, lateral part",
-      "Spike-like projection",
-      "Aerated part"
-     ],
-     "a": 0,
-     "why": "Slide: Pyramid-shaped, medial part of the temporal bone."
-    }
-   ],
-   "fill": [
-    {
-     "q": "It contains middle and inner ear ______",
-     "a": [
-      "cavities"
-     ],
-     "sent": "It contains middle and inner ear cavities",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Describe the petrous part and its contents.",
-     "model": "Pyramid-shaped, medial part of the temporal bone; separates the middle and posterior cranial fossae; contains middle and inner ear cavities."
-    }
-   ]
-  },
-  "7": {
-   "mcq": [
-    {
-     "q": "The mastoid part of the temporal bone contains:",
-     "opts": [
-      "Mastoid air cells",
-      "The cochlea",
-      "The tympanic membrane",
-      "The styloid process"
-     ],
-     "a": 0,
-     "why": "Slide: Contains mastoid air cells."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Contains mastoid air ______",
-     "a": [
-      "cells"
-     ],
-     "sent": "Contains mastoid air cells",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What does the mastoid part contain?",
-     "model": "Mastoid air cells."
-    }
-   ]
-  },
-  "8": {
-   "mcq": [
-    {
-     "q": "Which nerves are labelled on the inner ear overview drawing?",
-     "opts": [
-      "Vestibular nerve and facial nerve",
-      "Malleus and incus",
-      "Stapes and oval window",
-      "Sigmoid sinus"
-     ],
-     "a": 0,
-     "why": "The drawing labels the vestibular and facial nerves."
-    }
-   ],
-   "fill": [
-    {
-     "q": "______ nerve",
-     "a": [
-      "Vestibular",
-      "vestibular"
-     ],
-     "sent": "Vestibular nerve",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Name the labelled structures on the overview drawing of the ear.",
-     "model": "Inner ear, vestibular nerve, facial nerve, ear canal, outer ear."
-    }
-   ]
-  },
-  "9": {
-   "mcq": [
-    {
-     "q": "Which is the second of the three groups on the slide?",
-     "opts": [
-      "Middle ear-mastoid",
-      "EAC",
-      "Inner ear bony and membranous labyrinth",
-      "Ossicles"
-     ],
-     "a": 0,
-     "why": "Slide: 1.EAC, 2.Middle ear-mastoid, 3.Inner ear bony and membranous labyrinth."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Groups of 3: 1.EAC 2.Middle ear-______ 3.Inner ear bony and membranous labyrinth",
-     "a": [
-      "mastoid"
-     ],
-     "sent": "2.Middle ear-mastoid",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Write the three groups listed on the slide.",
-     "model": "EAC; Middle ear-mastoid; Inner ear bony and membranous labyrinth."
-    }
-   ]
-  },
-  "10": {
-   "mcq": [
-    {
-     "q": "The epitympanum (attic) extends from the:",
-     "opts": [
-      "Tegmen tympani to scutum",
-      "Scutum to tympanic annulus",
-      "Tympanic annulus to floor",
-      "Oval window to round window"
-     ],
-     "a": 0,
-     "why": "Slide: Epitympanum/Attic — Tegmen tympani to scutum."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Hypotympanum: Tympanic annulus to ______",
-     "a": [
-      "floor"
-     ],
-     "sent": "Hypotympanum: Tympanic annulus to floor",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Name the three parts of the middle ear with their boundaries.",
-     "model": "Epitympanum/attic: tegmen tympani to scutum; mesotympanum: scutum to tympanic annulus; hypotympanum: tympanic annulus to floor."
-    }
-   ]
-  },
-  "11": {
-   "mcq": [
-    {
-     "q": "How many ossicles are shown on the slide?",
-     "opts": [
-      "3",
-      "2",
-      "4",
-      "5"
-     ],
-     "a": 0,
-     "why": "Slide: 3 Ossicles — Malleus, Incus, Stapes."
-    }
-   ],
-   "fill": [
-    {
-     "q": "3 Ossicles: Malleus, Incus, ______",
-     "a": [
-      "Stapes",
-      "stapes"
-     ],
-     "sent": "3 Ossicles: Malleus, Incus, Stapes",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Name the three ossicles.",
-     "model": "Malleus, incus, stapes."
-    }
-   ]
-  },
-  "12": {
-   "mcq": [
-    {
-     "q": "Which structures make up the inner ear on the slide?",
-     "opts": [
-      "Cochlea, vestibule and semicircular canals",
-      "Malleus, incus and stapes",
-      "Epitympanum, mesotympanum and hypotympanum",
-      "EAC, middle ear and mastoid"
-     ],
-     "a": 0,
-     "why": "Slide: Cochlea, vestibule, semicircular canals."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Osseous labyrinth = otic ______",
-     "a": [
-      "capsule"
-     ],
-     "sent": "Osseous labyrinth = otic capsule",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Name the parts of the inner ear and the two labyrinths.",
-     "model": "Cochlea, vestibule and semicircular canals; osseous labyrinth (otic capsule) and membranous labyrinth."
-    }
-   ]
-  },
-  "13": {
-   "mcq": [
-    {
-     "q": "Which three semicircular canals are listed on the slide?",
-     "opts": [
-      "Lateral, posterior, superior",
-      "Lateral, medial, inferior",
-      "Anterior, posterior, inferior",
-      "Superior, middle, inferior"
-     ],
-     "a": 0,
-     "why": "Slide: Lateral. Posterior. Superior."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Group of 3 — semicircular canals: Lateral, Posterior, ______",
-     "a": [
-      "Superior",
-      "superior"
-     ],
-     "sent": "Lateral. Posterior. Superior.",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Name the three semicircular canals.",
-     "model": "Lateral, posterior, superior."
-    }
-   ]
-  },
-  "14": {
-   "mcq": [
-    {
-     "q": "Which nerves are listed in the internal auditory canal on the slide?",
-     "opts": [
-      "Facial, vestibular, cochlear",
-      "Facial, trigeminal, cochlear",
-      "Vestibular, cochlear, hypoglossal",
-      "Facial, vestibular, glossopharyngeal"
-     ],
-     "a": 0,
-     "why": "Slide: Facial nerve, Vestibular, Cochlear (Auditory nerve)."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Group of 3 — IAC nerves: ______ nerve, Vestibular nerve, Auditory nerve",
-     "a": [
-      "Facial",
-      "facial"
-     ],
-     "sent": "Group of 3- IAC nerves: Vestibular nerve, Facial nerve, Auditory nerve",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Name the three nerves listed in the internal auditory canal.",
-     "model": "Facial nerve, vestibular nerve, auditory (cochlear) nerve."
-    }
-   ]
-  },
-  "15": {
-   "mcq": [
-    {
-     "q": "Which nerve is labelled beside the ear canal on the overview drawing?",
-     "opts": [
-      "Facial nerve",
-      "Cochlear nerve",
-      "Trigeminal nerve",
-      "Optic nerve"
-     ],
-     "a": 0,
-     "why": "The drawing labels the facial nerve."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Auditory ______",
-     "a": [
-      "nerve"
-     ],
-     "sent": "Auditory nerve",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Name the structures labelled around the inner ear on the slide.",
-     "model": "Inner ear, vestibular nerve, facial nerve, auditory nerve, ear canal, outer ear."
-    }
-   ]
-  },
-  "18": {
-   "mcq": [
-    {
-     "q": "Which level of the middle ear is shown on this axial view?",
-     "opts": [
-      "Epitympanum",
-      "Mesotympanum",
-      "Hypotympanum",
-      "Coronal view"
-     ],
-     "a": 0,
-     "why": "The slide is labelled axial view (epitympanum)."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Axial view (______)",
-     "a": [
-      "epitympanum"
-     ],
-     "sent": "Axial view (epitympanum)",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What does the axial epitympanum view show?",
-     "model": "The epitympanum level on axial CT with the structures of that level labelled."
-    }
-   ]
-  },
-  "19": {
-   "mcq": [
-    {
-     "q": "Which structure is labelled beside the head of malleus on the labelled axial slide?",
-     "opts": [
-      "Short process of incus",
-      "Sigmoid sinus",
-      "Vestibular aqueduct",
-      "Posterior semicircular canal"
-     ],
-     "a": 0,
-     "why": "Slide labels the short process of incus next to the head of malleus."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Lateral ______ canal",
-     "a": [
-      "semicircular"
-     ],
-     "sent": "Lateral semicircular canal",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "List the structures labelled on the axial epitympanum slide.",
-     "model": "Squamous temporal bone, head of malleus, short process of incus, lateral semicircular canal, sigmoid sinus and plate, internal auditory canal, vestibule, vestibular aqueduct, posterior semicircular canal, superior aspect of apical turn of cochlea."
-    }
-   ]
-  },
-  "20": {
-   "mcq": [
-    {
-     "q": "Which part of the malleus is labelled at the mesotympanum level?",
-     "opts": [
-      "Neck of malleus",
-      "Head of malleus",
-      "Handle of malleus",
-      "Short process"
-     ],
-     "a": 0,
-     "why": "Slide: Neck of malleus."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Oval ______",
-     "a": [
-      "window"
-     ],
-     "sent": "Oval window",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "List the structures labelled on the axial mesotympanum slide.",
-     "model": "Apical turn of cochlea, neck of malleus, middle turn of cochlea, modiolus, oval window, mastoid air cells, tympanic segment of facial nerve."
-    }
-   ]
-  },
-  "21": {
-   "mcq": [
-    {
-     "q": "Which structure is labelled in the hypotympanum view besides the sinus tympani?",
-     "opts": [
-      "Facial recess",
-      "Oval window",
-      "Modiolus",
-      "Head of malleus"
-     ],
-     "a": 0,
-     "why": "Slide: Sinus tympani, Facial recess."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Eustachian ______",
-     "a": [
-      "tube"
-     ],
-     "sent": "Eustachian tube",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "List the structures labelled on the axial hypotympanum slide.",
-     "model": "Sinus tympani, facial recess, Eustachian tube, mastoid."
-    }
-   ]
-  },
-  "22": {
-   "mcq": [
-    {
-     "q": "Which abbreviation is used on the coronal slide for the superior semicircular canal?",
-     "opts": [
-      "SSCC",
-      "LSCC",
-      "IAC",
-      "JF"
-     ],
-     "a": 0,
-     "why": "Slide labels SSCC and LSCC."
-    }
-   ],
-   "fill": [
-    {
-     "q": "CN ______",
-     "a": [
-      "VII"
-     ],
-     "sent": "CN VII",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "List the labels on the coronal view of the petrous bone.",
-     "model": "SSCC, LSCC, vestibule, cochlea, internal auditory canal, jugular foramen, CN VII."
-    }
-   ]
-  },
-  "23": {
-   "mcq": [
-    {
-     "q": "According to the caption, the base of the stapes rocks in and out of the:",
-     "opts": [
-      "Oval window",
-      "Round window",
-      "Internal auditory canal",
-      "Eustachian tube"
-     ],
-     "a": 0,
-     "why": "Caption: The base of the stapes rocks in and out against the oval window."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Prussak's ______",
-     "a": [
-      "space"
-     ],
-     "sent": "Prussak's space",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What does the caption under the coronal slide say about hearing?",
-     "model": "The base of the stapes rocks in and out against the oval window; the vibrations are transmitted via the endolymph to the hair cells of the organ of Corti."
-    }
-   ]
-  },
-  "24": {
-   "mcq": [
-    {
-     "q": "Which structure is labelled in the coronal view of the facial nerve course?",
-     "opts": [
-      "Tympanic segment of facial nerve",
-      "Head of malleus",
-      "Sigmoid sinus",
-      "Modiolus"
-     ],
-     "a": 0,
-     "why": "Slide labels the tympanic segment of the facial nerve."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Tensor ______",
-     "a": [
-      "tympani"
-     ],
-     "sent": "Tensor tympani",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "List the structures labelled on the last coronal slide.",
-     "model": "Tympanic segment of facial nerve, tensor tympani, hypotympanum, synchondroses."
-    }
-   ]
-  }
- },
- "9": {
-  "2": {
-   "mcq": [
-    {
-     "q": "Which of these is listed among the learning objectives?",
-     "opts": [
-      "Identify major organs, vessels and bony structures on axial, coronal and sagittal CT",
-      "Memorise all CT protocols",
-      "Read only axial images",
-      "Interpret PET scans"
-     ],
-     "a": 0,
-     "why": "Objectives slide."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Apply a systematic approach to review any CT scan ______.",
-     "a": [
-      "comprehensively"
-     ],
-     "sent": "Apply a systematic approach to review any CT scan comprehensively.",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "State the learning objectives of the lecture.",
-     "model": "Identify all major organs, vessels and bony structures on axial, coronal and sagittal CT images; apply a systematic approach to review any CT scan comprehensively; explain the purpose of different contrast phases and select the appropriate one."
-    }
-   ]
-  },
-  "3": {
-   "mcq": [
-    {
-     "q": "Which of these is listed on the slide as a CT density?",
-     "opts": [
-      "Contrast",
-      "Elastin",
-      "Keratin",
-      "Collagen fibres"
-     ],
-     "a": 0,
-     "why": "Slide: Air, fat, water, soft tissue, calcium, contrast."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Air, fat, water, soft tissue, calcium, ______",
-     "a": [
-      "contrast"
-     ],
-     "sent": "Air, fat, water, soft tissue, calcium, contrast",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "List the densities named on the slide.",
-     "model": "Air, fat, water, soft tissue, calcium, contrast."
-    }
-   ]
-  },
-  "4": {
-   "mcq": [
-    {
-     "q": "On the Hounsfield scale, water is:",
-     "opts": [
-      "0 HU",
-      "-1000 HU",
-      "+30 to +60 HU",
-      "-50 to -100 HU"
-     ],
-     "a": 0,
-     "why": "Slide: Water (0 HU)."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Air (______ HU): Black.",
-     "a": [
-      "-1000"
-     ],
-     "sent": "Air (-1000 HU): Black.",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Give the HU ranges for air, fat, water and soft tissue as on the slide.",
-     "model": "Air -1000 HU (black); fat -50 to -100 HU (dark grey); water 0 HU (mid-grey); soft tissue and blood +30 to +60 HU (light grey)."
-    }
-   ]
-  },
-  "5": {
-   "mcq": [
-    {
-     "q": "Which phases are named in the triphasic CT study on the slide?",
-     "opts": [
-      "Non contrast, arterial, portovenous and delayed",
-      "Plain, arterial and delayed only",
-      "Arterial and venous only",
-      "Non contrast and delayed only"
-     ],
-     "a": 0,
-     "why": "Slide: CT triphasic (non contrast, arterial, portovenous and delayed)."
-    }
-   ],
-   "fill": [
-    {
-     "q": "CT triphasic (non contrast, arterial, ______ and delayed)",
-     "a": [
-      "portovenous"
-     ],
-     "sent": "CT triphasic (non contrast, arterial, portovenous and delayed)",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Name the phases of a triphasic CT study as on the slide.",
-     "model": "Non contrast, arterial, portovenous and delayed."
-    }
-   ]
-  },
-  "6": {
-   "mcq": [
-    {
-     "q": "The arterial phase is acquired at:",
-     "opts": [
-      "25-35 seconds",
-      "5-10 seconds",
-      "60-70 seconds",
-      "5 minutes"
-     ],
-     "a": 0,
-     "why": "Slide: Arterial Phase (25-35 seconds)."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Non-Contrast: Baseline for calcifications (gallstones, renal stones), acute hemorrhage (bright), or before giving contrast for a ______ study.",
-     "a": [
-      "perfusion"
-     ],
-     "sent": "or before giving contrast for a perfusion study.",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "When is the non-contrast phase used, according to the slide?",
-     "model": "Baseline for calcifications (gallstones, renal stones), acute hemorrhage (bright), or before giving contrast for a perfusion study."
-    }
-   ]
-  },
-  "7": {
-   "mcq": [
-    {
-     "q": "In the systematic approach, what is checked first?",
-     "opts": [
-      "That the scan includes the entire diaphragm and pubic symphysis",
-      "The solid organs",
-      "The vessels",
-      "The bones only"
-     ],
-     "a": 0,
-     "why": "Slide: Scan top to bottom, verify the scan includes the entire diaphragm and the entire pubic symphysis."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Body Wall & Bones: Check the ribs, spine, and pelvis for fractures. Look at the muscles for symmetry or ______.",
-     "a": [
-      "edema"
-     ],
-     "sent": "Look at the muscles for symmetry or edema.",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Describe the systematic approach to reviewing a CT scan as on the slide.",
-     "model": "Have a ritual, outside in: scan top to bottom and verify the scan includes the entire diaphragm and pubic symphysis; check the body wall and bones (ribs, spine, pelvis) for fractures and the muscles for symmetry or oedema; then the solid organs."
-    }
-   ]
-  },
-  "8": {
-   "mcq": [
-    {
-     "q": "The anatomical lobes of the liver are divided by the:",
-     "opts": [
-      "Falciform ligament",
-      "Middle hepatic vein",
-      "Portal vein",
-      "IVC"
-     ],
-     "a": 0,
-     "why": "Slide: Divided by the falciform ligament."
-    }
-   ],
-   "fill": [
-    {
-     "q": "______ lobe",
-     "a": [
-      "Right",
-      "right"
-     ],
-     "sent": "Right lobe",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "What does the slide show about the anatomical lobes of the liver?",
-     "model": "The liver is divided by the falciform ligament into right and left lobes, with the gallbladder under the right lobe."
-    }
-   ]
-  },
-  "9": {
-   "mcq": [
-    {
-     "q": "Which lobe lies next to the IVC, according to the slide?",
-     "opts": [
-      "Caudate lobe",
-      "Quadrate lobe",
-      "Right lobe",
-      "Left lobe"
-     ],
-     "a": 0,
-     "why": "Slide: the smaller caudate lobe (next to the IVC)."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Location: Right Upper Quadrant (RUQ), tucked under the ______.",
-     "a": [
-      "diaphragm"
-     ],
-     "sent": "tucked under the diaphragm",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Describe the location and anatomical lobes of the liver.",
-     "model": "Right upper quadrant, tucked under the diaphragm; divided by the falciform ligament into right, left, and the smaller caudate lobe (next to the IVC) and quadrate lobe."
-    }
-   ]
-  },
-  "12": {
-   "mcq": [
-    {
-     "q": "Which veins are described as having bright enhancing walls and branching like a tree?",
-     "opts": [
-      "Portal veins",
-      "Hepatic veins",
-      "Renal veins",
-      "Splenic veins"
-     ],
-     "a": 0,
-     "why": "Slide: Portal veins have bright, enhancing walls and branch out like a tree."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Hepatic Veins: Drain filtered blood from the liver to the ______.",
-     "a": [
-      "IVC"
-     ],
-     "sent": "They drain filtered blood from the liver to the IVC.",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Differentiate the portal veins from the hepatic veins as on the slide.",
-     "model": "Portal veins bring nutrient-rich blood from the intestines to the liver, have bright enhancing walls and branch like a tree. Hepatic veins drain filtered blood from the liver to the IVC, have no visible walls, and converge at the IVC."
-    }
-   ]
-  },
-  "14": {
-   "mcq": [
-    {
-     "q": "Why is liver segmentation useful, according to the slide?",
-     "opts": [
-      "Precision in describing a lesion and surgical planning",
-      "It replaces contrast",
-      "It measures the spleen",
-      "It avoids radiation"
-     ],
-     "a": 0,
-     "why": "Slide: Precision and Surgical Planning."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Instead of saying \"a mass in the right lobe,\" you can say \"a 3 cm mass in segment ______.\"",
-     "a": [
-      "VIII"
-     ],
-     "sent": "a 3 cm mass in segment VIII.",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Why is liver segmentation important?",
-     "model": "Precision: instead of a mass in the right lobe you can say a 3 cm mass in segment VIII, so everyone including surgeons knows exactly where it is. Surgical planning: a surgeon can resect specific segments (segmentectomy) based on this map, a functional anatomy based on the blood supply."
-    }
-   ]
-  },
-  "16": {
-   "mcq": [
-    {
-     "q": "Which segments are seen at the top (cranial to the portal veins) on the right?",
-     "opts": [
-      "VIII and VII",
-      "V and VI",
-      "II and III",
-      "IVa and IVb"
-     ],
-     "a": 0,
-     "why": "Slide: Right Lobe: Segment VIII (anterior) and Segment VII (posterior)."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Right Lobe: Segment VIII (anterior) and Segment VII (posterior). The boundary is the ______ Hepatic Vein (RHV).",
-     "a": [
-      "Right"
-     ],
-     "sent": "The boundary is the Right Hepatic Vein (RHV).",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Name the segments seen at the top, with their boundaries.",
-     "model": "Right lobe: VIII (anterior) and VII (posterior), boundary the right hepatic vein. Left lobe: IVa (medial) and II (lateral), boundary the left hepatic vein."
-    }
-   ]
-  },
-  "17": {
-   "mcq": [
-    {
-     "q": "Which segment is counted on its own because it takes blood from both sides?",
-     "opts": [
-      "Segment I (caudate)",
-      "Segment IVa",
-      "Segment VI",
-      "Segment VIII"
-     ],
-     "a": 0,
-     "why": "The caudate lobe is segment I."
-    }
-   ],
-   "fill": [
-    {
-     "q": "On the right below the portal veins: segment V (anterior) and segment ______ (posterior).",
-     "a": [
-      "VI"
-     ],
-     "sent": "segment V (anterior) and segment VI (posterior)",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Name the segments seen at the bottom level.",
-     "model": "Right: V (anterior) and VI (posterior). Left: IVb (medial) and III (lateral). Segment I is the caudate."
-    }
-   ]
-  },
-  "18": {
-   "mcq": [
-    {
-     "q": "Which vein forms the boundary between segments VIII and VII?",
-     "opts": [
-      "Right hepatic vein",
-      "Middle hepatic vein",
-      "Left hepatic vein",
-      "Portal vein"
-     ],
-     "a": 0,
-     "why": "Slide 16: the boundary is the RHV."
-    }
-   ],
-   "fill": [
-    {
-     "q": "At the top: segment VIII (anterior) and segment ______ (posterior)",
-     "a": [
-      "VII"
-     ],
-     "sent": "Segment VIII (anterior) and Segment VII (posterior)",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Describe the segments seen at the top of the liver.",
-     "model": "VIII anterior and VII posterior on the right with the RHV as boundary; IVa medial and II lateral on the left with the LHV as boundary."
-    }
-   ]
-  },
-  "19": {
-   "mcq": [
-    {
-     "q": "Which transverse plane separates the segments above from those below?",
-     "opts": [
-      "The level of the portal veins",
-      "The level of the diaphragm",
-      "The level of the renal hilum",
-      "The level of the aortic bifurcation"
-     ],
-     "a": 0,
-     "why": "Slide 19: the transverse plane is the level of the portal veins."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Below the portal veins: segment V (anterior) and segment ______ (posterior)",
-     "a": [
-      "VI"
-     ],
-     "sent": "segment V (anterior) and segment VI (posterior)",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Describe the segments seen at the bottom of the liver.",
-     "model": "V anterior and VI posterior on the right; III lateral and IVb medial on the left; the transverse plane is the level of the portal veins."
-    }
-   ]
-  },
-  "20": {
-   "mcq": [
-    {
-     "q": "Which plane is described as the most important in liver segmentation?",
-     "opts": [
-      "The middle hepatic vein plane",
-      "The right hepatic vein plane",
-      "The left hepatic vein plane",
-      "The falciform ligament"
-     ],
-     "a": 0,
-     "why": "Slide: Middle Hepatic Vein is the most important plane."
-    }
-   ],
-   "fill": [
-    {
-     "q": "The middle hepatic vein runs from the MHV down to the gallbladder fossa and divides the liver into the right and left ______.",
-     "a": [
-      "lobes"
-     ],
-     "sent": "divides the liver into the right and left lobes",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Describe the planes used to divide the liver.",
-     "model": "Three vertical planes and one transverse plane: the middle hepatic vein from the MHV to the gallbladder fossa divides right and left lobes; the right hepatic vein divides the right lobe into anterior and posterior sections; the left hepatic vein completes the left side."
-    }
-   ]
-  },
-  "21": {
-   "mcq": [
-    {
-     "q": "At the main portal vein level, the segment numbering is set by:",
-     "opts": [
-      "The level relative to the portal veins",
-      "The spleen size",
-      "The kidney level",
-      "The rib count"
-     ],
-     "a": 0,
-     "why": "The segments are named by their level relative to the portal veins."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Right Lobe at the top: Segment VIII (anterior) and Segment VII (posterior). The boundary is the Right Hepatic Vein (______).",
-     "a": [
-      "RHV"
-     ],
-     "sent": "The boundary is the Right Hepatic Vein (RHV).",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Summarise how the segments are assigned by level.",
-     "model": "Above the portal veins: VIII and VII on the right with the RHV as boundary, IVa and II on the left with the LHV; at the main portal vein level the rest is set."
-    }
-   ]
-  },
-  "22": {
-   "mcq": [
-    {
-     "q": "Above which size is the spleen considered enlarged on the slide?",
-     "opts": [
-      "13 cm",
-      "10 cm",
-      "15 cm",
-      "18 cm"
-     ],
-     "a": 0,
-     "why": "Slide: anything over 13 cm is considered splenomegaly."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Appearance: Homogeneous, enhancing organ. It should be slightly less dense than the ______.",
-     "a": [
-      "liver"
-     ],
-     "sent": "It should be slightly less dense than the liver.",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Describe the spleen as on the slide.",
-     "model": "Left upper quadrant, under the diaphragm and behind the stomach; homogeneous enhancing organ, slightly less dense than the liver; over 13 cm is splenomegaly."
-    }
-   ]
-  },
-  "23": {
-   "mcq": [
-    {
-     "q": "Which vein is the landmark for finding the pancreatic body and tail?",
-     "opts": [
-      "Splenic vein",
-      "Portal vein",
-      "SMV",
-      "Renal vein"
-     ],
-     "a": 0,
-     "why": "Slide: The pancreas body and tail sit directly in front of the splenic vein."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Location: Retroperitoneum, stretching across the midline. It has a head, uncinate process, neck, body, and ______.",
-     "a": [
-      "tail"
-     ],
-     "sent": "It has a head, uncinate process, neck, body, and tail.",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Describe the pancreas and the tip for finding it on CT.",
-     "model": "Retroperitoneal, stretching across the midline, with head, uncinate process, neck, body and tail. Find the splenic vein: the body and tail sit directly in front of it; follow it to the neck where it meets the SMV to form the portal vein."
-    }
-   ]
-  },
-  "25": {
-   "mcq": [
-    {
-     "q": "The adrenal limbs should be thin and uniform, less than:",
-     "opts": [
-      "10 mm",
-      "3 mm",
-      "15 mm",
-      "20 mm"
-     ],
-     "a": 0,
-     "why": "Slide: The limbs should be thin and uniform (<10 mm)."
-    }
-   ],
-   "fill": [
-    {
-     "q": "Appearance: A thin \"Y,\" \"V,\" or \"______ Y\" shape.",
-     "a": [
-      "inverted"
-     ],
-     "sent": "A thin \"Y,\" \"V,\" or \"inverted Y\" shape.",
-     "why": "From the slide text."
-    }
-   ],
-   "essay": [
-    {
-     "q": "Describe the adrenal glands as on the slide.",
-     "model": "Located on top of the kidneys (suprarenal); a thin Y, V or inverted Y shape; the limbs should be thin and uniform (<10 mm)."
     }
    ]
   }
