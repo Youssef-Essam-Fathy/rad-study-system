@@ -439,6 +439,38 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "16": {
+   "mcq": [
+    {
+     "q": "What does the slide heading name?",
+     "opts": [
+      "Basic Principles of Computed Tomography Physics",
+      "Advanced CT protocols",
+      "CT artifacts only",
+      "Radiation protection"
+     ],
+     "a": 0,
+     "why": "Slide heading: Basic Principles of Computed Tomography Physics."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Basic Principles of Computed Tomography ______",
+     "a": [
+      "Physics",
+      "physics"
+     ],
+     "sent": "Basic Principles of Computed Tomography Physics",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the slide heading name?",
+     "model": "Basic Principles of Computed Tomography Physics"
+    }
+   ]
+  },
   "17": {
    "mcq": [
     {

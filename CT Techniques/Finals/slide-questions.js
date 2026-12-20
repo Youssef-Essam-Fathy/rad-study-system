@@ -72,6 +72,20 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "7": {
+   "essay": [
+    {
+     "q": "Write the lecture outline shown on the slide.",
+     "model": "CT imaging; Basic principles; CT scanner system; Concepts and Protocols; Post Processing"
+    }
+   ],
+   "short": [
+    {
+     "q": "Which topic comes after CT scanner system in the slide outline?",
+     "a": "Concepts and Protocols"
+    }
+   ]
+  },
   "8": {
    "essay": [
     {
@@ -97,6 +111,20 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "What is the purpose of gantry tilt?",
      "model": "To obtain oblique images."
+    }
+   ]
+  },
+  "10": {
+   "essay": [
+    {
+     "q": "Write the lecture outline shown on the slide.",
+     "model": "CT imaging; Basic principles; CT scanner system; Concepts and Protocols; Post Processing"
+    }
+   ],
+   "short": [
+    {
+     "q": "Which topic comes after CT scanner system in the slide outline?",
+     "a": "Concepts and Protocols"
     }
    ]
   },
@@ -223,6 +251,20 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Beam collimation 2 cm on 4 detector rows gives what slice thickness?",
      "model": "0.5 cm per row."
+    }
+   ]
+  },
+  "20": {
+   "essay": [
+    {
+     "q": "Write the lecture outline shown on the slide.",
+     "model": "CT imaging; Basic principles; CT scanner system; Concepts and Protocols; Post Processing"
+    }
+   ],
+   "short": [
+    {
+     "q": "Which topic comes after CT scanner system in the slide outline?",
+     "a": "Concepts and Protocols"
     }
    ]
   },

@@ -2697,6 +2697,38 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "12": {
+   "mcq": [
+    {
+     "q": "What does the slide heading name?",
+     "opts": [
+      "CROSS SECTIONAL ANATOMY",
+      "Surface anatomy",
+      "Applied physiology",
+      "Radiographic positioning"
+     ],
+     "a": 0,
+     "why": "Slide heading: CROSS SECTIONAL ANATOMY."
+    }
+   ],
+   "fill": [
+    {
+     "q": "CROSS SECTIONAL ______",
+     "a": [
+      "ANATOMY",
+      "anatomy"
+     ],
+     "sent": "CROSS SECTIONAL ANATOMY",
+     "why": "From the slide text."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the slide heading name?",
+     "model": "CROSS SECTIONAL ANATOMY"
+    }
+   ]
+  },
   "13": {
    "mcq": [
     {
