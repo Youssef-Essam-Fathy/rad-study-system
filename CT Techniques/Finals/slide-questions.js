@@ -296,6 +296,24 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "26": {
+   "essay": [
+    {
+     "q": "Using the diagram on the slide, write the windowing elements and the CT numbers shown for bone, water and air.",
+     "model": "WINDOWING: WIDTH, LEVEL. CT NUMBERS: BONE 3095, WATER 0, AIR -1000. IMAGE GRAY SCALE."
+    }
+   ],
+   "short": [
+    {
+     "q": "Which CT number is printed on the slide for bone?",
+     "a": "3095"
+    },
+    {
+     "q": "Which CT number is printed on the slide for air?",
+     "a": "-1000"
+    }
+   ]
+  },
   "27": {
    "essay": [
     {

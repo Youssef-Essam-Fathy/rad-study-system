@@ -1289,6 +1289,48 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "17": {
+   "mcq": [
+    {
+     "q": "On the slide, the cistern labeled A is the:",
+     "opts": [
+      "Suprasellar Cistern",
+      "Quadrigeminal Cistern",
+      "Peripontine Cistern",
+      "Interpeduncular Cistern"
+     ],
+     "a": 0,
+     "why": "Slide labels A Suprasellar Cistern."
+    },
+    {
+     "q": "Which cistern is labeled D on the slide?",
+     "opts": [
+      "Interpeduncular Cistern",
+      "Suprasellar Cistern",
+      "Peripontine Cistern",
+      "Quadrigeminal Cistern"
+     ],
+     "a": 0,
+     "why": "Slide labels D Interpeduncular Cistern."
+    }
+   ],
+   "fill": [
+    {
+     "q": "B Quadrigeminal ______",
+     "a": [
+      "Cistern"
+     ],
+     "sent": "B Quadrigeminal Cistern",
+     "why": "Slide label B."
+    }
+   ],
+   "essay": [
+    {
+     "q": "List the main CSF cisterns labeled on the slide.",
+     "model": "A Suprasellar Cistern; B Quadrigeminal Cistern; C Peripontine Cistern; D Interpeduncular Cistern; Cisterna Magna"
+    }
+   ]
+  },
   "18": {
    "mcq": [
     {

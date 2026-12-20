@@ -1680,6 +1680,48 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "15": {
+   "mcq": [
+    {
+     "q": "On the slide table, the physical half-life of 99mTc-pertechnetate is:",
+     "opts": [
+      "~6 h",
+      "~13 h",
+      "~8 days",
+      "364 keV"
+     ],
+     "a": 0,
+     "why": "Slide table row 99mTc-pertechnetate: ~6 h."
+    },
+    {
+     "q": "Which radiopharmaceutical on the slide shows No for organization?",
+     "opts": [
+      "99mTc-pertechnetate",
+      "123I-NaI",
+      "131I-NaI",
+      "all three"
+     ],
+     "a": 0,
+     "why": "Slide table: organization No for 99mTc-pertechnetate, Yes for the other two."
+    }
+   ],
+   "fill": [
+    {
+     "q": "123I-NaI: main photon ______ keV",
+     "a": [
+      "159"
+     ],
+     "sent": "123I-NaI: main photon 159 keV",
+     "why": "Slide table."
+    }
+   ],
+   "short": [
+    {
+     "q": "Write the physical half-life and the main photon of 131I-NaI as on the slide.",
+     "a": "~8 days; 364 keV"
+    }
+   ]
+  },
   "16": {
    "mcq": [
     {
