@@ -405,6 +405,37 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "15": {
+   "mcq": [
+    {
+     "q": "What does the image on this slide say?",
+     "opts": [
+      "BREAKING THE CHAIN OF INFECTION",
+      "CHAIN OF INFECTION STEPS",
+      "STANDARD PRECAUTIONS",
+      "HAND HYGIENE MOMENTS"
+     ],
+     "a": 0,
+     "why": "The poster in the image reads BREAKING THE CHAIN OF INFECTION."
+    }
+   ],
+   "fill": [
+    {
+     "q": "BREAKING THE ______ OF INFECTION",
+     "a": [
+      "CHAIN"
+     ],
+     "sent": "BREAKING THE CHAIN OF INFECTION",
+     "why": "The title written on the image."
+    }
+   ],
+   "essay": [
+    {
+     "q": "What does the picture on the slide show?",
+     "model": "BREAKING THE CHAIN OF INFECTION"
+    }
+   ]
+  },
   "16": {
    "mcq": [
     {
@@ -464,6 +495,37 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Define health care-associated infections (HCAIs) as the slide states it.",
      "model": "are infections that occur while receiving health care, developed in a hospital or other health care facility that first appear 48 hours or more after hospital admission, or within 30 days after having received health care."
+    }
+   ]
+  },
+  "18": {
+   "mcq": [
+    {
+     "q": "In the room photo, which surfaces carry the germ markers?",
+     "opts": [
+      "The bed, the mattress and the pillow",
+      "Only the window and the wall",
+      "Only the floor",
+      "Nothing in the room carries a marker"
+     ],
+     "a": 0,
+     "why": "The image places the germ markers on the bed, mattress, pillow, side table, monitor, pumps and the equipment around the patient."
+    }
+   ],
+   "fill": [
+    {
+     "q": "In the photo the germ markers cover the bed, the pillow, the ______ and the equipment around the patient.",
+     "a": [
+      "mattress"
+     ],
+     "sent": "In the photo the germ markers cover the bed, the pillow, the mattress and the equipment around the patient.",
+     "why": "Taken from the objects marked in the image itself."
+    }
+   ],
+   "essay": [
+    {
+     "q": "Which objects in the room does the image mark with a germ symbol?",
+     "model": "The bed, the mattress, the pillow, the side table, the monitor, the infusion pumps and the equipment and lines around the patient."
     }
    ]
   },

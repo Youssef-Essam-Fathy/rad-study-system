@@ -1432,6 +1432,37 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "6": {
+   "mcq": [
+    {
+     "q": "Dietary iodine is absorbed mainly as:",
+     "opts": [
+      "Iodide (I-)",
+      "Molecular iodine (I2)",
+      "Thyroxine",
+      "Thyroglobulin"
+     ],
+     "a": 0,
+     "why": "The slide states dietary iodine is absorbed mainly as iodide."
+    }
+   ],
+   "fill": [
+    {
+     "q": "Dietary iodine is absorbed mainly as ______ (I⁻) into the circulation.",
+     "a": [
+      "iodide"
+     ],
+     "sent": "Dietary iodine is absorbed mainly as ______ (I⁻).",
+     "why": "Iodide."
+    }
+   ],
+   "short": [
+    {
+     "q": "Name food sources of iodine and the form in which it is absorbed.",
+     "model": "Fish, seafood, seaweed, eggs, milk, potatoes, pulses and iodised salt; it is absorbed mainly as iodide."
+    }
+   ]
+  },
   "7": {
    "mcq": [
     {

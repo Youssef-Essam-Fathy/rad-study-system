@@ -366,6 +366,20 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "32": {
+   "essay": [
+    {
+     "q": "On a scale from -1000 to +3000, what do WW and WL together determine?",
+     "model": "They determine which part of the CT number scale is displayed, that is which values appear black and which appear white."
+    }
+   ],
+   "short": [
+    {
+     "q": "What is the CT number range shown on this scale?",
+     "model": "-1000 to +3000."
+    }
+   ]
+  },
   "33": {
    "essay": [
     {
@@ -578,6 +592,34 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "6": {
+   "essay": [
+    {
+     "q": "What do the laser lines on the patient's face define?",
+     "model": "They mark the radiographic baseline (RBL) and the level at which the scan is prescribed, keeping the head centred and straight in the gantry."
+    }
+   ],
+   "short": [
+    {
+     "q": "What holds the head during a CT brain?",
+     "model": "The head rest."
+    }
+   ]
+  },
+  "7": {
+   "essay": [
+    {
+     "q": "What is the value of the scanogram in a CT brain?",
+     "model": "It is the lateral (or frontal) scan projection radiograph on which the scan range is prescribed, defining the start and end of the scan."
+    }
+   ],
+   "short": [
+    {
+     "q": "Another name for the scanogram is?",
+     "model": "Topogram (localizer/scout)."
+    }
+   ]
+  },
   "8": {
    "essay": [
     {
@@ -588,6 +630,20 @@ window.SLIDE_QUESTIONS = {
    "short": [
     {
      "q": "What is the routine slice thickness for a brain scan?",
+     "model": "10 mm."
+    }
+   ]
+  },
+  "9": {
+   "essay": [
+    {
+     "q": "What does a complete axial brain series have to cover?",
+     "model": "From the skull base, starting 1 cm inferior to it, up to the end of the skull vault (vertex), with contiguous 10 mm slices."
+    }
+   ],
+   "short": [
+    {
+     "q": "How many mm does each routine axial slice represent?",
      "model": "10 mm."
     }
    ]
@@ -704,6 +760,20 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "18": {
+   "essay": [
+    {
+     "q": "Name the views shown in this figure from A to F.",
+     "model": "A lateral scout with the scan line; B and C axial bone window cuts; D coronal; E sagittal; F 3D reconstruction of the skull."
+    }
+   ],
+   "short": [
+    {
+     "q": "Which panel shows the scout?",
+     "model": "Panel A."
+    }
+   ]
+  },
   "19": {
    "essay": [
     {
@@ -774,6 +844,20 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "24": {
+   "essay": [
+    {
+     "q": "Why is the bone window the informative display at the skull base?",
+     "model": "Because the skull base is dominated by bone and air, and the wide bone window shows the cortical detail, the air cells and the sinuses."
+    }
+   ],
+   "short": [
+    {
+     "q": "Which structures are visible on this skull base cut?",
+     "model": "The mastoid air cells, sphenoid sinus and petrous bone."
+    }
+   ]
+  },
   "25": {
    "essay": [
     {
@@ -813,6 +897,34 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Which post processing gives coronal and sagittal planes?",
      "model": "MPR."
+    }
+   ]
+  },
+  "28": {
+   "essay": [
+    {
+     "q": "What are the four panes on a multiplanar display used for?",
+     "model": "Axial, coronal, sagittal and 3D volume rendering, linked to the same point, to localise a lesion in three dimensions."
+    }
+   ],
+   "short": [
+    {
+     "q": "Which pane gives the 3D surface view?",
+     "model": "The volume rendering pane."
+    }
+   ]
+  },
+  "29": {
+   "essay": [
+    {
+     "q": "What is a 3D volume rendered skull used for?",
+     "model": "To show the whole bony surface from any angle, which is used in trauma and in maxillofacial surgical planning."
+    }
+   ],
+   "short": [
+    {
+     "q": "Which rendering technique produced these skull images?",
+     "model": "Volume rendering."
     }
    ]
   }
@@ -1097,6 +1209,20 @@ window.SLIDE_QUESTIONS = {
      "model": "Curved planar reformat (CPR)."
     }
    ]
+  },
+  "22": {
+   "essay": [
+    {
+     "q": "Compare MIP and SSD for vascular imaging.",
+     "model": "MIP takes the maximum intensity along each ray, so contrast-filled vessels and bone are displayed through the surrounding tissue, which is why it is used in CT angiography; SSD shows only a thresholded shaded surface and loses the internal information."
+    }
+   ],
+   "short": [
+    {
+     "q": "Which of the two is used for CT angiography?",
+     "model": "MIP."
+    }
+   ]
   }
  },
  "4": {
@@ -1125,6 +1251,20 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "Where are the paranasal sinuses located?",
      "model": "Within the bones of the face around the nasal cavity."
+    }
+   ]
+  },
+  "4": {
+   "essay": [
+    {
+     "q": "Compare the duration of a sinus CT with MRI.",
+     "model": "CT of the sinuses is performed in a relatively short time, especially when compared with MRI."
+    }
+   ],
+   "short": [
+    {
+     "q": "Who operates the console during the scan?",
+     "model": "The technologist (radiographer)."
     }
    ]
   },
@@ -1520,6 +1660,20 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "33": {
+   "essay": [
+    {
+     "q": "Name the four paranasal sinuses shown in this diagram.",
+     "model": "Frontal, ethmoid, sphenoid and maxillary."
+    }
+   ],
+   "short": [
+    {
+     "q": "Which of the four sinuses lies deepest in the skull?",
+     "model": "The sphenoid sinus."
+    }
+   ]
+  },
   "34": {
    "essay": [
     {
@@ -1732,6 +1886,20 @@ window.SLIDE_QUESTIONS = {
     }
    ]
   },
+  "12": {
+   "essay": [
+    {
+     "q": "Why is the unenhanced phase essential before contrast?",
+     "model": "Because it identifies calcification and gives the precontrast attenuation of any mass, which is needed to decide whether the mass enhances."
+    }
+   ],
+   "short": [
+    {
+     "q": "What is measured on the unenhanced phase?",
+     "model": "The precontrast attenuation of the mass, plus calcification."
+    }
+   ]
+  },
   "13": {
    "essay": [
     {
@@ -1757,6 +1925,62 @@ window.SLIDE_QUESTIONS = {
     {
      "q": "At what delay does the nephrographic phase occur?",
      "model": "100-180 seconds."
+    }
+   ]
+  },
+  "15": {
+   "essay": [
+    {
+     "q": "What does the delayed phase show and when is it essential?",
+     "model": "At 5 minutes and beyond the contrast is in the calyces, pelvis and ureter, showing the collecting system and any leak; it is essential for CT urography and for assessing collecting system injury in trauma."
+    }
+   ],
+   "short": [
+    {
+     "q": "After how long is the delayed phase obtained?",
+     "model": "5 minutes."
+    }
+   ]
+  },
+  "16": {
+   "essay": [
+    {
+     "q": "What must a renal series cover?",
+     "model": "Both kidneys completely, from the upper pole to the lower pole, in thin contiguous sections."
+    }
+   ],
+   "short": [
+    {
+     "q": "How many kidneys are visible in each axial cut?",
+     "model": "Two."
+    }
+   ]
+  },
+  "17": {
+   "essay": [
+    {
+     "q": "Why is the same lesion easier to see on the nephrographic image?",
+     "model": "Because the whole renal parenchyma enhances uniformly, so the lesion is no longer masked by the corticomedullary gradient."
+    }
+   ],
+   "short": [
+    {
+     "q": "Which phase shows a bright cortex and dark medulla?",
+     "model": "The corticomedullary phase."
+    }
+   ]
+  },
+  "18": {
+   "essay": [
+    {
+     "q": "Describe the enhancement progression shown in the three images.",
+     "model": "Unenhanced: uniform soft tissue density. Corticomedullary: cortex enhances, medulla dark. Nephrographic: the whole parenchyma enhances uniformly."
+    }
+   ],
+   "short": [
+    {
+     "q": "Which of the three images shows uniform parenchymal enhancement?",
+     "model": "The nephrographic image."
     }
    ]
   },
