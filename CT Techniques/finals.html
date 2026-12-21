@@ -391,7 +391,7 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const KEY='study-system:ct-technique-finals:v1';
 let lang=(function(){try{return localStorage.getItem('study-system:lang')==='ar'?'ar':'en'}catch(e){return 'en'}})();
-let store={done:{}}; let draft={};
+let store={done:{}}; let draft={}; let eqShown={};
 try{const raw=localStorage.getItem(KEY);if(raw){const p=JSON.parse(raw);if(p&&typeof p==='object'&&p.done&&typeof p.done==='object'){const d={};Object.keys(p.done).forEach(k=>{const v=p.done[k];if(v&&typeof v==='object'&&Array.isArray(v.answers)&&Number.isFinite(v.total)&&v.total>0&&Number.isFinite(v.pct))d[k]=v});store={done:d}}}}catch(e){}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}}
 const TXT={
@@ -435,7 +435,7 @@ function renderRail(){
     const name=lang==='ar'?l.titleAr:l.titleEn;
     return `<button class="lesson-link ${l.n===cur.lecture?'active':''}" data-open="${l.n}" ${soon?'disabled aria-disabled="true"':''}><span class="lesson-num">${esc(l.label||String(l.n).padStart(2,'0'))}</span><span class="lesson-name">${esc(name)}</span><span class="lesson-state">${esc(state)}</span></button>`;
   }).join('');
-  $('#rail').querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>{const n=+b.dataset.open;const lec=FINALS.lectures.find(x=>x.n===n);if(lec.status!=='ready')return;cur.lecture=n;cur.slide=1;renderLecture();renderRail();setRail(false)}));
+  $('#rail').querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>{const n=+b.dataset.open;const lec=FINALS.lectures.find(x=>x.n===n);if(lec.status!=='ready')return;cur.lecture=n;cur.slide=1;eqShown={};renderLecture();renderRail();setRail(false)}));
   $('#railClose')?.addEventListener('click',()=>setRail(false));
   const sel=$('#lectureSelect');
   sel.innerHTML=FINALS.lectures.map(l=>`<option value="${l.n}" ${l.n===cur.lecture?'selected':''} ${l.status!=='ready'?'disabled':''}>${esc(l.label||String(l.n).padStart(2,'0'))}. ${esc(lang==='ar'?l.titleAr:l.titleEn)}${l.status!=='ready'?' — '+esc(t().soon):''}</option>`).join('');
@@ -672,6 +672,14 @@ function renderQuiz(){
   const qf0=$('#quizForm');
   if(qf0&&!(ready.quiz&&ready.quiz.length)){const sec=qf0.closest('section');if(sec)sec.hidden=true;return}
   const lockBox=$('#quizLock'),formEl=$('#quizForm');
+  if(ready.quiz.some(q=>!q.opts)){
+    if(lockBox)lockBox.hidden=true;
+    if(formEl){formEl.hidden=false;formEl.innerHTML=ready.quiz.map((q,i)=>`<section class="question" data-q="${i}"><div class="q-meta"><span class="q-type">${esc(t().sqEssay)}</span><span>Q${i+1}</span></div><h4>${esc(q.q)}</h4><button class="sq-btn ghost" type="button" data-eq="${i}">${esc(eqShown[i]?t().hideModel:t().showModel)}</button>${eqShown[i]?`<div class="sq-fb model"><b>${esc(t().modelAnswer)}</b> ${esc(q.model)}</div>`:''}</section>`).join('');
+      formEl.onsubmit=e=>{e.preventDefault()};
+      formEl.querySelectorAll('[data-eq]').forEach(b=>b.onclick=()=>{const i=+b.dataset.eq;eqShown[i]=!eqShown[i];renderQuiz()});
+    }
+    return;
+  }
   const locked=quizLocked();
   if(lockBox){lockBox.hidden=!locked;if(locked){const st=slideProgress();lockBox.innerHTML=`<div class="lock-card"><strong>${esc(t().quizLockedTitle)}</strong><p>${esc(t().quizLockedBody(st.done,st.total))}</p><div class="lock-bar"><span style="width:${st.total?Math.round(st.done/st.total*100):0}%"></span></div></div>`}}
   if(formEl)formEl.hidden=locked;

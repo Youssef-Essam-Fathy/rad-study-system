@@ -547,7 +547,38 @@ const FINALS ={
      "titleOnly": false
     }
    ],
-   "quiz": [],
+   "quiz": [
+    {
+     "q": "Define CT imaging and explain how the image is formed.",
+     "model": "CT is the passage of an x-ray beam with a predefined thickness (collimation) through the patient, rotating around the centre in the scanned level (the image slice). Adjacent small pixels (voxels) arranged inside a matrix of rows and columns give the image, and each pixel carries a grey scale value that corresponds to tissue density, measured in HU.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Compare axial sequential and helical (spiral) CT scanning.",
+     "model": "Axial sequential (non-helical): one complete rotation, then the table moves a predefined distance (slice interval), and the next scan starts after a pause (tube delay); it is slow and does not allow post imaging processing. Helical: non-stop tube rotation with spontaneous table movement at a speed relevant to rotation (pitch); it is fast, the image is acquired as a volume and processed, it needs a low dose of contrast medium with better concentration, gives higher resolution and less motion artifact, and a shorter scan time with longer coverage and no interval so small lesions are not missed.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Define pitch in CT and state its usual range.",
+     "model": "Pitch = table travel per rotation divided by the beam collimation. It is usually set between 0.5 and 2; if it is less than 1 there is overlap, and if more than 1 there is a gap.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Define window width and explain what happens with a wider window.",
+     "model": "Window width is the measure of the range of CT numbers displayed in the image. A wider window width, for example 2000 HU, displays a wider range of CT numbers, which lowers contrast; a narrower window increases contrast.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Classify the causes of contraindications to a contrast CT examination.",
+     "model": "Contraindications are relative or absolute and are due to radiation; to the contrast medium (non-fasting, allergy, renal impairment); or to the technique (irritable patient, sepsis at the site of injection, a study that is not diagnostic, as emergency renal colic).",
+     "tag": "Essay"
+    },
+    {
+     "q": "State when IV contrast is mandatory, optional and not used in CT, as given on this slide.",
+     "model": "Not mandatory (only in suspected tumour or inflammation) in spine and PNS. Mandatory in orbit, sella and temporal bone, and in brain for AVM. Not used in the brain in the clinical setting of stroke or posterior circulation disease. A stone protocol is also mentioned.",
+     "tag": "Essay"
+    }
+   ],
    "partLecture": 1,
    "part": null,
    "label": "01",
@@ -940,7 +971,38 @@ const FINALS ={
      "titleOnly": true
     }
    ],
-   "quiz": [],
+   "quiz": [
+    {
+     "q": "List six indications for CT brain as given on the slide.",
+     "model": "Acute head trauma/suspected acute intracranial haemorrhage; immediate postoperative evaluation following brain surgery; suspected shunt malfunction; mental status change; headache; suspected hydrocephalus; drug toxicity; suspected mass or tumour; seizures.",
+     "tag": "Essay"
+    },
+    {
+     "q": "What is the value of the scanogram in a CT brain?",
+     "model": "It is the lateral (or frontal) scan projection radiograph on which the scan range is prescribed, defining the start and end of the scan.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Why are the cervical spine and facial skeleton added in trauma, and with what exposure?",
+     "model": "In multiple trauma a lateral scan projection radiograph of the cervical spine is added to assess the C7/T1 area, and if there is facial injury the facial skeleton is scanned at the same time to help the maxillofacial surgeon; high kV and mA values are used so the information can be manipulated for optimal visualisation.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Name the views shown in this figure from A to F.",
+     "model": "A lateral scout with the scan line; B and C axial bone window cuts; D coronal; E sagittal; F 3D reconstruction of the skull.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Why is the bone window the informative display at the skull base?",
+     "model": "Because the skull base is dominated by bone and air, and the wide bone window shows the cortical detail, the air cells and the sinuses.",
+     "tag": "Essay"
+    },
+    {
+     "q": "What is a 3D volume rendered skull used for?",
+     "model": "To show the whole bony surface from any angle, which is used in trauma and in maxillofacial surgical planning.",
+     "tag": "Essay"
+    }
+   ],
    "partLecture": 2,
    "part": null,
    "label": "02",
@@ -1249,7 +1311,38 @@ const FINALS ={
      "titleOnly": true
     }
    ],
-   "quiz": [],
+   "quiz": [
+    {
+     "q": "List the main indications for abdominal and pelvic CT.",
+     "model": "Evaluation of the abdomen, flank or pelvis; known or suspected abdominal masses or fluid collections; primary or metastatic malignancies; abdominal or pelvic inflammatory processes; abnormalities of abdominal or pelvic vascular structures; abdominal or pelvic trauma; congenital abnormalities; guidance for interventional procedures; radiotherapy planning; and non-invasive angiography of the aorta and its branches.",
+     "tag": "Essay"
+    },
+    {
+     "q": "How should the patient's arms be positioned for a CT abdomen and why?",
+     "model": "Upward or by the sides, never over the abdomen, so the arms do not produce artifact over the abdomen and the dose is not increased by scanning through them.",
+     "tag": "Essay"
+    },
+    {
+     "q": "When is premedication and when is general anaesthesia needed for CT?",
+     "model": "Premedication is useful for patients in pain so they can lie still; general anaesthesia is required if involuntary or uncontrollable movement is a problem, particularly in children, though many infants can be examined after a feed or under sedation.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Give the window settings for the liver and the abdomen as stated on the slide.",
+     "model": "Liver window 250/40; abdomen window 400/20.",
+     "tag": "Essay"
+    },
+    {
+     "q": "What is the limitation of shaded surface display?",
+     "model": "It depends on a threshold and shows only the surface, so information inside or below the threshold is lost.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Compare MIP and SSD for vascular imaging.",
+     "model": "MIP takes the maximum intensity along each ray, so contrast-filled vessels and bone are displayed through the surrounding tissue, which is why it is used in CT angiography; SSD shows only a thresholded shaded surface and loses the internal information.",
+     "tag": "Essay"
+    }
+   ],
    "partLecture": 3,
    "part": null,
    "label": "03",
@@ -1750,7 +1843,38 @@ const FINALS ={
      "titleOnly": false
     }
    ],
-   "quiz": [],
+   "quiz": [
+    {
+     "q": "Define CT of the sinuses and state how the images can be displayed.",
+     "model": "CT of the sinuses is a diagnostic test using special x-ray equipment that produces multiple cross-sectional images of the paranasal sinus cavities; the images can be reformatted in multiple planes, can generate 3D images, and can be viewed on a monitor, printed on film, or transferred to a CD or DVD.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Name the three types of cuts used in CT of the PNS and say which is primary.",
+     "model": "Coronal, axial and sagittal; the coronal plane is the primary orientation for sinus disease.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Write the steps of the coronal sinus scan by the hanging head technique.",
+     "model": "Prone with the chin hyperextended; gantry angulation perpendicular to the hard palate; section thickness 3 mm contiguous; table increment 3-4 mm per step; kVp 125; mAs 80.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Name the structures forming the ostiomeatal unit shown here.",
+     "model": "The lamina papyracea, the ethmoid bulla and the uncinate process.",
+     "tag": "Essay"
+    },
+    {
+     "q": "List the situations in which contrast is used in CT of the paranasal sinuses.",
+     "model": "Vascular lesion, malignancy, mass extending intracranially, and acute infections.",
+     "tag": "Essay"
+    },
+    {
+     "q": "State the limitations of CT of the sinuses.",
+     "model": "CT is usually the first test when a sinus tumour is suspected, but MRI may be needed for the soft tissue extent; and a very large patient may not fit into the scanner or may exceed its weight limit.",
+     "tag": "Essay"
+    }
+   ],
    "partLecture": 4,
    "part": null,
    "label": "04",
@@ -2119,7 +2243,38 @@ const FINALS ={
      "titleOnly": true
     }
    ],
-   "quiz": [],
+   "quiz": [
+    {
+     "q": "Describe the position, length and internal structure of the kidney.",
+     "model": "A pair of bean-shaped organs about 12 cm long, extending from T12 to L3 in the erect position; the right kidney is slightly lower than the left because of the liver. Within the renal capsule the substance is divided into an outer cortex and an inner medulla.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Why is CT KUB done without contrast?",
+     "model": "Because contrast would obscure the stone; without contrast a stone appears hyperdense, close to bone density, and can be detected down to 1 mm.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Describe the corticomedullary phase and its best use.",
+     "model": "At 30-40 seconds the contrast is in the cortex, which appears brighter than the medulla; it is the best phase for renal perfusion and cortical assessment, and for detecting lacerations in trauma.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Why is the same lesion easier to see on the nephrographic image?",
+     "model": "Because the whole renal parenchyma enhances uniformly, so the lesion is no longer masked by the corticomedullary gradient.",
+     "tag": "Essay"
+    },
+    {
+     "q": "A cyst measures 45 HU. What does that mean and what is the next step?",
+     "model": "It is a complicated cyst, above the 40 HU threshold for a simple cyst; it needs further assessment, such as ultrasound or percutaneous aspiration, and surgical opinion if it is an indeterminate mass.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Why are delayed scans needed in renal trauma?",
+     "model": "To assess the integrity of the calyceal system and to detect contrast extravasation, which tells you whether the collecting system is injured.",
+     "tag": "Essay"
+    }
+   ],
    "partLecture": 5,
    "part": null,
    "label": "05",
@@ -2450,7 +2605,38 @@ const FINALS ={
      "titleOnly": false
     }
    ],
-   "quiz": [],
+   "quiz": [
+    {
+     "q": "Mention why CT might still be used for spinal imaging although MR is the modality of choice.",
+     "model": "Because there are many reasons why CT might still be used, not least for those patients who cannot tolerate the narrow tunnel of the magnet.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Mention the positioning of the patient for a lumbar spine CT.",
+     "model": "Supine with the knees flexed over an appropriately angled wedge positioning pad or pillows; arms lifted above the head and rested backwards onto a pillow, or kept comfortably by the side if that is not possible.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Mention what is done if the clinical information indicates disc lesions at a higher level.",
+     "model": "Those levels should be scanned in detail; the scan projection radiographs can be imaged on a large format as a substitute for additional plain radiographs.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Mention the choice of axial scan thickness and gantry angle in the cervical spine.",
+     "model": "A 3 mm thickness is usual if more than three vertebrae are to be studied; the gantry angle is selected to suit the angle of the disc spaces.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Mention the parameters for the thoracic and lumbar spine on the slide.",
+     "model": "5 mm slice thickness, table pitch 1 up to 1.5, standard algorithm, 120 kV, 160-320 mAs, scan field of view 35-48 cm, display field of view 18 cm, window width 1000-1500 and window level 150-300, with post processing.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Mention the parameters for cervical CT myelography.",
+     "model": "Lateral scan projection radiograph, length 25 cm, zero 5 cm above the orbitomeatal baseline, 120 kV, 40-80 mAs, helical axial scans with 1-3 mm slice thickness, table pitch 1-1.5, standard algorithm and 200 mAs per slice.",
+     "tag": "Essay"
+    }
+   ],
    "partLecture": 6,
    "part": null,
    "label": "6",
@@ -2709,7 +2895,38 @@ const FINALS ={
      "titleOnly": false
     }
    ],
-   "quiz": [],
+   "quiz": [
+    {
+     "q": "Mention the gross morphology of the liver.",
+     "model": "The largest organ in the abdomen, occupying most of the right upper quadrant; it varies considerably among individuals in size and configuration; superiorly, laterally and anteriorly it is bordered by and conforms to the undersurface of the diaphragm.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Describe how the right and left lobes of the liver are divided.",
+     "model": "By a vertical plane passing from the gallbladder fossa inferiorly to the middle hepatic vein superiorly.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Mention the course of the portal vein at the porta hepatis and the drainage of the hepatic veins.",
+     "model": "At the porta hepatis the portal vein divides into right and left branches running alongside the right and left hepatic arteries and bile ducts. The hepatic veins are the efferent vessels; they run separately and drain directly into the IVC.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Mention the indications for CT of the liver without contrast.",
+     "model": "It is not routinely obtained but may be useful in selected cases: calcifications, haemorrhage and iron.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Mention the contrast volume, injection rate and scan delays for triphasic liver CT.",
+     "model": "120 to 150 mL (2 mL/kg) of nonionic contrast injected intravenously with a power injector at 3 mL per second; scan delay about 35 seconds for HAP and 70 seconds for PVP; delay can instead be timed by test dose or bolus tracking.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Mention the practical protocol for liver lesion characterisation.",
+     "model": "150 mL contrast at 5 mL per second with liver delays of 35 seconds, 70 seconds and 10 minutes; if the whole abdomen is also wanted, scan it during the same study.",
+     "tag": "Essay"
+    }
+   ],
    "partLecture": 7,
    "part": null,
    "label": "7",
@@ -3184,7 +3401,38 @@ const FINALS ={
      "titleOnly": false
     }
    ],
-   "quiz": [],
+   "quiz": [
+    {
+     "q": "Mention the main components of a CT scanner shown on the slide.",
+     "model": "Gantry, patient table, data acquisition system and operating console.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Mention the gantry parts numbered on the slide.",
+     "model": "1 gantry aperture 720 mm diameter, 2 microphone, 3 sagittal laser alignment light, 4 patient guide lights, 5 x-ray exposure indicator light, 6 emergency stop buttons, 7 gantry control panels, 8 external laser alignment lights, 9 patient couch, 10 ECG gating monitor.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Mention the further preparation points on the slide.",
+     "model": "Remove dentures and removable dental work; women should remove clothing containing metal; the patient should not eat or drink for a few hours beforehand if contrast will be used; ask about all medications and allergies; a known contrast allergy is referred to the doctor who may prescribe medication, usually a steroid.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Mention when feet first is preferred in CT chest.",
+     "model": "In the case of CT chest and abdomen with contrast when an arterial phase is needed for the abdominal examination.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Mention the contrast amount, injection rate and scan delay on the slide.",
+     "model": "100 ml non-ionic monomer 300 mgI at 2-3 ml/sec; scan delay starts when both the ascending and descending aorta are lit up, using bolus tracking or a fixed delay; the scanned phase is the venous phase with the entire mediastinum bright.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Mention the limitations of CT scanning of the chest on the slide.",
+     "model": "A very large person may not fit into the opening of a conventional scanner or may be over the weight limit, usually 450 pounds, for the moving table; MRI may be better than CT for some soft-tissue abnormalities; motion from breathing or body movement may blur the images.",
+     "tag": "Essay"
+    }
+   ],
    "partLecture": 8,
    "part": null,
    "label": "8",
@@ -3551,7 +3799,38 @@ const FINALS ={
      "titleOnly": false
     }
    ],
-   "quiz": [],
+   "quiz": [
+    {
+     "q": "Mention the indications of CT neck on the slide.",
+     "model": "Dysphagia; salivary glands pathology; sore throat and other inflammatory conditions; upper neck swelling; change of voice; baseline and follow up; foreign body in the neck or upper airway; trauma.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Mention the FOV, gantry tilt and contrast parameters on the slide.",
+     "model": "FOV just fitting the ROI; gantry tilt to make the scanning plane parallel to the hard palate or perpendicular to the plane of the larynx; intravenous monophasic contrast 80-100 ml at 2-3 ml/sec with a scan delay of 30-40 seconds.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Mention why CT is the imaging modality of choice for neck scanning.",
+     "model": "Faster image acquisition; multiplanar reconstruction; three-dimensional image reconstruction; rapid scanning helps avoid respiratory artifacts; improved overall image quality and resolution.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Mention the indications for CT sella and for CT petrous temporal bones.",
+     "model": "CT sella: suspected pituitary adenoma in a patient who cannot undergo MRI. CT petrous temporal bones: conductive hearing loss, chronic otitis media, mastoiditis, cholesteatoma, congenital hearing loss and cochlear implants.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Mention how pituitary fossa lesions should be imaged on the slide.",
+     "model": "Best examined by MR imaging; if CT is used, coronal images are essential; direct coronal imaging is the best method, but thin slice axial images with post processing to the coronal plane can be satisfactory; thin slices allow a sagittal reformat; contrast medium is used.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Mention the post processing techniques listed on the slide.",
+     "model": "Acquired data are gathered into a single volume set and reconstructed; then MPR (multi-planar reconstruction), CPR (curved-planar reconstruction), MIP (maximum intensity projection), MinIP (minimum intensity projection) and CT rendering with surface rendering (SR) and volume rendering (VR).",
+     "tag": "Essay"
+    }
+   ],
    "partLecture": 9,
    "part": null,
    "label": "9",
@@ -3978,7 +4257,38 @@ const FINALS ={
      "titleOnly": false
     }
    ],
-   "quiz": [],
+   "quiz": [
+    {
+     "q": "Mention the types of chest CT shown on the slide.",
+     "model": "Standard, high resolution, low dose and CT angio.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Mention the parameters listed for HRCT on the slide.",
+     "model": "Slice thickness, kV, mAs, scan time, FOV, interslice gap and filming.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Mention the mAs range used in HRCT on the slide.",
+     "model": "150-350, with doses as low as 40 having been used to give reasonable images.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Mention the inspiratory and expiratory scans on the slide.",
+     "model": "Routine HRCT is obtained in suspended full inspiration, which optimizes contrast between normal structures, abnormalities and normal aerated lung parenchyma and reduces transient atelectasis that may mimic or obscure significant abnormalities; the expiratory scan is valuable in obstructive lung disease or airway abnormality.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Mention the comparison between HRCT and MD-HRCT on the slide.",
+     "model": "Studies show the image quality of axial HRCT with multidetector CT equals conventional single-detector CT; spaced axial HRCT gives a lower radiation dose than MD-HRCT; increased table speed may increase volume-averaging artifact and indistinctness of subtle abnormalities; MDCT provides better reconstruction in the Z axis.",
+     "tag": "Essay"
+    },
+    {
+     "q": "Mention the visualisation techniques for 3D images listed on the slide.",
+     "model": "Multi-planar reconstruction, sliding-thin-slab maximum intensity projection, volume or surface rendering, projection imaging, virtual endoscopic rendering and curved-section reformatting.",
+     "tag": "Essay"
+    }
+   ],
    "partLecture": 10,
    "part": null,
    "label": "10",
