@@ -391,21 +391,21 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const KEY='study-system:angiography-finals:v1';
 let lang=(function(){try{return localStorage.getItem('study-system:lang')==='ar'?'ar':'en'}catch(e){return 'en'}})();
-let store={done:{}};
-try{const raw=localStorage.getItem(KEY);if(raw){const p=JSON.parse(raw);if(p&&typeof p==='object'&&p.done)store=p}}catch(e){}
+let store={done:{}}; let draft={};
+try{const raw=localStorage.getItem(KEY);if(raw){const p=JSON.parse(raw);if(p&&typeof p==='object'&&p.done&&typeof p.done==='object'){const d={};Object.keys(p.done).forEach(k=>{const v=p.done[k];if(v&&typeof v==='object'&&Array.isArray(v.answers)&&Number.isFinite(v.total)&&v.total>0&&Number.isFinite(v.pct))d[k]=v});store={done:d}}}}catch(e){}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(store))}catch(e){}}
 const TXT={
  en:{ready:'Ready',soon:'Coming soon',railTitle:'Final lectures',slides:'Slides and audio',slidesNote:'Slide image with its voice explanation underneath',
-     slideOf:(n,t)=>`Slide ${n} of ${t}`,prev:'Previous slide',next:'Next slide',openImg:'Open full size',autoNext:'Play next automatically',speed:'Speed',
+     slideOf:(n,t)=>`Slide ${n} of ${t}`,prev:'Previous slide',next:'Next slide',openImg:'Open full size',autoNext:'Play next automatically',
      explanation:'Explanation',trackAr:'عربي',trackEn:'English',objectives:'You will be able to',source:'Source',lectureOf:(n,t)=>`Lecture ${n} / ${t}`,
-     speed:'Speed',slideQ:'Slide questions',sqMcq:'Multiple choice',sqFill:'Fill in the blank',sqEssay:'Short answer',
+     slideQ:'Slide questions',sqMcq:'Multiple choice',sqFill:'Fill in the blank',sqEssay:'Short answer',
      quizLockedTitle:'Lecture quiz locked',quizLockedBody:(d,t)=>`Finish the slides first — ${d} of ${t} slides done. The quiz opens when every slide in the lecture is answered.`,
      check:'Check',showModel:'Show model answer',hideModel:'Hide model answer',correct:'Correct',incorrect:'Incorrect',
      modelAnswer:'Model answer',gateHint:'Answer the multiple-choice question to unlock the next slide',yourAnswer:'Your answer',
      quiz:'Lecture quiz',quizNote:'English MCQs — auto-graded, with explanations',submit:'Check answers',retry:'Retry',graded:'Graded',
      answerAll:'Answer all the questions first.',soonNotice:'This lecture is not published yet.',lastScore:(g,t,p)=>`Last score: ${g}/${t} · ${p}%`,saved:'Progress saved on this device'},
  ar:{ready:'متاح',soon:'قريبًا',railTitle:'محاضرات الفاينال',slides:'السلايدات والصوت',slidesNote:'صورة السلايد، وتحتها الشرح بالصوت',
-     slideOf:(n,t)=>`سلايد ${n} من ${t}`,prev:'السلايد اللي فات',next:'السلايد اللي بعده',openImg:'افتح الصورة بحجمها',autoNext:'شغّل اللي بعده لوحده',speed:'السرعة',
+     slideOf:(n,t)=>`سلايد ${n} من ${t}`,prev:'السلايد اللي فات',next:'السلايد اللي بعده',openImg:'افتح الصورة بحجمها',autoNext:'شغّل اللي بعده لوحده',
      explanation:'الشرح',trackAr:'عربي',trackEn:'English',objectives:'هنخرج بإيه',source:'المرجع',lectureOf:(n,t)=>`المحاضرة ${n} / ${t}`,
      speed:'السرعة',slideQ:'أسئلة السلايد',sqMcq:'اختيار من متعدد',sqFill:'أكمل',sqEssay:'سؤال قصير',
      quizLockedTitle:'أسئلة المحاضرة مقفولة',quizLockedBody:(d,t)=>`خلّص السلايدات الأول — خلّصت ${d} من ${t} سلايد. الكويز بيفتح لما تخلص كل سلايدات المحاضرة.`,
@@ -431,7 +431,7 @@ function setRail(open){document.body.classList.toggle('rail-open',open);const b=
 function renderRail(){
   $('#rail').innerHTML=`<button class="rail-close" id="railClose" type="button" aria-label="Close">✕</button><p class="rail-title">${esc(t().railTitle)}</p>`+FINALS.lectures.map(l=>{
     const soon=l.status!=='ready';
-    const state=soon?t().soon:(store.done[l.n]?`${store.done[l.n].pct}%`:t().ready);
+    const state=soon?t().soon:(store.done[l.n]?(Number.isFinite(store.done[l.n].pct)?store.done[l.n].pct+'%':t().ready):t().ready);
     const name=lang==='ar'?l.titleAr:l.titleEn;
     return `<button class="lesson-link ${l.n===cur.lecture?'active':''}" data-open="${l.n}" ${soon?'disabled aria-disabled="true"':''}><span class="lesson-num">${esc(l.label||String(l.n).padStart(2,'0'))}</span><span class="lesson-name">${esc(name)}</span><span class="lesson-state">${esc(state)}</span></button>`;
   }).join('');
@@ -485,8 +485,8 @@ function renderLecture(){
   </section>`;
   renderSlide();
   renderQuiz();
-  $('#progressFill').style.width=(prior?prior.pct:0)+'%';
-  $('#saveStatus').textContent=prior?t().lastScore(prior.got,prior.total,prior.pct):t().saved;
+  $('#progressFill').style.width=(prior&&Number.isFinite(prior.pct)?prior.pct:0)+'%';
+  $('#saveStatus').textContent=prior?t().lastScore(prior.got,prior.total,Number.isFinite(prior.pct)?prior.pct:0):t().saved;
   $('#prevSlide').addEventListener('click',()=>go(cur.slide-1));
   $('#nextSlide').addEventListener('click',()=>go(cur.slide+1));
   document.querySelectorAll('.track-btn').forEach(b=>b.addEventListener('click',()=>{const wasPlaying=!AUD.paused;track=b.dataset.track;renderSlide();if(wasPlaying)AUD.play().catch(()=>{})}));
@@ -494,14 +494,14 @@ function renderLecture(){
   $('#playBtn').addEventListener('click',togglePlay);
   $('#trackBar').addEventListener('click',seek);
   applyRate();
-  AUD.addEventListener('timeupdate',paintTime);
-  AUD.addEventListener('loadedmetadata',paintTime);
-  AUD.addEventListener('ended',()=>{if($('#autoNext').checked){go(cur.slide+1,true);}else{try{AUD.currentTime=0}catch(e){}paintTime();}});
-  AUD.addEventListener('play',paintTime);AUD.addEventListener('pause',paintTime);
 }
 
 const AUD=new Audio();
 AUD.preload='metadata';
+AUD.addEventListener('timeupdate',paintTime);
+AUD.addEventListener('loadedmetadata',paintTime);
+AUD.addEventListener('ended',()=>{if($('#autoNext')&&$('#autoNext').checked){go(cur.slide+1,true);}else{try{AUD.currentTime=0}catch(e){}paintTime();}});
+AUD.addEventListener('play',paintTime);AUD.addEventListener('pause',paintTime);
 const RATE_KEY='study-system:finals:rate';
 const RATES=[0.75,1,1.25,1.5,2];
 let rate=(function(){try{const r=parseFloat(localStorage.getItem(RATE_KEY));if(RATES.indexOf(r)>=0)return r}catch(e){}return 1})();
@@ -657,6 +657,8 @@ function renderSlideQ(s){
 }
 
 function renderQuiz(){
+  const qf0=$('#quizForm');
+  if(qf0&&!(ready.quiz&&ready.quiz.length)){const sec=qf0.closest('section');if(sec)sec.hidden=true;return}
   const lockBox=$('#quizLock'),formEl=$('#quizForm');
   const locked=quizLocked();
   if(lockBox){lockBox.hidden=!locked;if(locked){const st=slideProgress();lockBox.innerHTML=`<div class="lock-card"><strong>${esc(t().quizLockedTitle)}</strong><p>${esc(t().quizLockedBody(st.done,st.total))}</p><div class="lock-bar"><span style="width:${st.total?Math.round(st.done/st.total*100):0}%"></span></div></div>`}}
@@ -665,7 +667,7 @@ function renderQuiz(){
   const prior=store.done[ready.n];
   const form=$('#quizForm');
   form.innerHTML=ready.quiz.map((q,i)=>{
-    const chosen=prior?prior.answers[i]:undefined;
+    const chosen=prior?prior.answers[i]:(draft[ready.n]&&draft[ready.n][i]!==undefined?draft[ready.n][i]:undefined);
     const locked=!!prior;
     const cls=j=>{if(!locked)return 'option';if(j===q.a)return 'option correct';if(chosen===j)return 'option wrong';return 'option'};
     return `<section class="question" data-q="${i}">
@@ -676,17 +678,20 @@ function renderQuiz(){
       ${locked?`<div class="feedback ${chosen===q.a?'':'wrong'}"><strong>${chosen===q.a?'Correct':'Correct answer: '+esc(q.opts[q.a])}</strong><small>${esc(q.ex)}</small></div>`:''}
     </section>`;
   }).join('')+`<div class="check-row"><button class="primary" type="submit" ${prior?'disabled':''}>${prior?esc(t().graded):esc(t().submit)}</button>${prior?`<span class="score ${prior.pct<80?'low':''}">Score: ${prior.got}/${prior.total} · ${prior.pct}%</span><button class="secondary" type="button" id="retry">${esc(t().retry)}</button>`:''}</div>`;
-  if(!prior)form.addEventListener('submit',grade);
+  if(!prior)form.onsubmit=grade;
+  if(!prior)form.onchange=()=>{const d={};ready.quiz.forEach((q,i)=>{const el=document.querySelector('input[name="q'+i+'"]:checked');if(el)d[i]=+el.value});draft[ready.n]=d};
   $('#retry')?.addEventListener('click',()=>{delete store.done[ready.n];save();renderQuiz();renderRail()});
 }
 
 function grade(e){
   e.preventDefault();
+  if(!ready.quiz||!ready.quiz.length)return;
   const answers=[];let got=0;
   ready.quiz.forEach((q,i)=>{const sel=document.querySelector(`input[name="q${i}"]:checked`);const v=sel?+sel.value:-1;answers.push(v);if(v===q.a)got++});
   if(answers.some(a=>a<0)){alert(t().answerAll);return}
-  const pct=Math.round(got/ready.quiz.length*100);
+  const pct=ready.quiz.length?Math.round(got/ready.quiz.length*100):0;
   store.done[ready.n]={answers,got,total:ready.quiz.length,pct,due:Date.now()+7*864e5};
+  try{delete draft[ready.n]}catch(e){}
   save();renderQuiz();renderRail();
   $('#progressFill').style.width=pct+'%';
   $('#saveStatus').textContent=t().lastScore(got,ready.quiz.length,pct);

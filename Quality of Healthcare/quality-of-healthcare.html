@@ -1614,10 +1614,11 @@ function paint(q,chosen,animate){
 }
 function updateScore(){
   let a=0,c=0;
+  const totalQ=document.querySelectorAll('.q').length||1;
   document.querySelectorAll('.q').forEach(q=>{const n=q.dataset.n;if(store.ans[n]){a++;if(store.ans[n]===q.dataset.ans)c++}});
   $('#statAnswered').textContent=a;
-  $('#progressFill').style.width=(a/150*100)+'%';
-  $('#scoreText').innerHTML='<strong dir="ltr">'+a+' / 150</strong> '+esc(TXT[lang].answered)+' · <strong dir="ltr">'+c+'</strong> '+esc(TXT[lang].correct);
+  $('#progressFill').style.width=(a/totalQ*100)+'%';
+  $('#scoreText').innerHTML='<strong dir="ltr">'+a+' / '+totalQ+'</strong> '+esc(TXT[lang].answered)+' · <strong dir="ltr">'+c+'</strong> '+esc(TXT[lang].correct);
   const secs=document.querySelectorAll('section[id^=sec]');
   secs.forEach((sec,i)=>{
     const qs=sec.querySelectorAll('.q');let d=0;

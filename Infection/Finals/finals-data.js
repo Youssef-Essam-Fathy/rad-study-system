@@ -2017,7 +2017,7 @@ const FINALS ={
    "slides": [
     {
      "n": 1,
-     "img": "Assets/inf-needle/page-01.png",
+     "img": "Assets/inf-needle/page-01.jpg",
      "audioAr": "",
      "audioEn": "",
      "titleEn": "Needle stick injury & post exposure prophylaxis",
@@ -2029,7 +2029,7 @@ const FINALS ={
     },
     {
      "n": 2,
-     "img": "Assets/inf-needle/page-02.png",
+     "img": "Assets/inf-needle/page-02.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-02.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-02-en.mp3",
      "titleEn": "Definition",
@@ -2041,7 +2041,7 @@ const FINALS ={
     },
     {
      "n": 3,
-     "img": "Assets/inf-needle/page-03.png",
+     "img": "Assets/inf-needle/page-03.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-03.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-03-en.mp3",
      "titleEn": "Bloodborne pathogens (BBPs)",
@@ -2053,7 +2053,7 @@ const FINALS ={
     },
     {
      "n": 4,
-     "img": "Assets/inf-needle/page-04.png",
+     "img": "Assets/inf-needle/page-04.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-04.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-04-en.mp3",
      "titleEn": "Post exposure prophylaxis (PEP)",
@@ -2065,7 +2065,7 @@ const FINALS ={
     },
     {
      "n": 5,
-     "img": "Assets/inf-needle/page-05.png",
+     "img": "Assets/inf-needle/page-05.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-05.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-05-en.mp3",
      "titleEn": "Which infections are involved",
@@ -2077,7 +2077,7 @@ const FINALS ={
     },
     {
      "n": 6,
-     "img": "Assets/inf-needle/page-06.png",
+     "img": "Assets/inf-needle/page-06.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-06.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-06-en.mp3",
      "titleEn": "Burden",
@@ -2089,7 +2089,7 @@ const FINALS ={
     },
     {
      "n": 7,
-     "img": "Assets/inf-needle/page-07.png",
+     "img": "Assets/inf-needle/page-07.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-07.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-07-en.mp3",
      "titleEn": "How does needle stick injury occur?",
@@ -2101,7 +2101,7 @@ const FINALS ={
     },
     {
      "n": 8,
-     "img": "Assets/inf-needle/page-08.png",
+     "img": "Assets/inf-needle/page-08.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-08.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-08-en.mp3",
      "titleEn": "Sharps in the operating room",
@@ -2113,7 +2113,7 @@ const FINALS ={
     },
     {
      "n": 9,
-     "img": "Assets/inf-needle/page-09.png",
+     "img": "Assets/inf-needle/page-09.jpg",
      "audioAr": "",
      "audioEn": "",
      "titleEn": "Practices that can harm providers (HCW)",
@@ -2125,7 +2125,7 @@ const FINALS ={
     },
     {
      "n": 10,
-     "img": "Assets/inf-needle/page-10.png",
+     "img": "Assets/inf-needle/page-10.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-10.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-10-en.mp3",
      "titleEn": "Recapping contaminated or used needles",
@@ -2137,7 +2137,7 @@ const FINALS ={
     },
     {
      "n": 11,
-     "img": "Assets/inf-needle/page-11.png",
+     "img": "Assets/inf-needle/page-11.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-11.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-11-en.mp3",
      "titleEn": "Recapping",
@@ -2149,7 +2149,7 @@ const FINALS ={
     },
     {
      "n": 12,
-     "img": "Assets/inf-needle/page-12.png",
+     "img": "Assets/inf-needle/page-12.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-12.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-12-en.mp3",
      "titleEn": "Placing needles on a surface or carrying them",
@@ -2161,7 +2161,7 @@ const FINALS ={
     },
     {
      "n": 13,
-     "img": "Assets/inf-needle/page-13.png",
+     "img": "Assets/inf-needle/page-13.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-13.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-13-en.mp3",
      "titleEn": "Average risk of infection after a needle-stick",
@@ -2173,7 +2173,7 @@ const FINALS ={
     },
     {
      "n": 14,
-     "img": "Assets/inf-needle/page-14.png",
+     "img": "Assets/inf-needle/page-14.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-14.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-14-en.mp3",
      "titleEn": "Injections worldwide and in Egypt",
@@ -2185,7 +2185,7 @@ const FINALS ={
     },
     {
      "n": 15,
-     "img": "Assets/inf-needle/page-15.png",
+     "img": "Assets/inf-needle/page-15.jpg",
      "audioAr": "",
      "audioEn": "",
      "titleEn": "Prevention",
@@ -2197,7 +2197,7 @@ const FINALS ={
     },
     {
      "n": 16,
-     "img": "Assets/inf-needle/page-16.png",
+     "img": "Assets/inf-needle/page-16.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-16.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-16-en.mp3",
      "titleEn": "Safe injection",
@@ -2209,7 +2209,7 @@ const FINALS ={
     },
     {
      "n": 17,
-     "img": "Assets/inf-needle/page-17.png",
+     "img": "Assets/inf-needle/page-17.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-17.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-17-en.mp3",
      "titleEn": "Proper training and proper technique",
@@ -2221,7 +2221,7 @@ const FINALS ={
     },
     {
      "n": 18,
-     "img": "Assets/inf-needle/page-18.png",
+     "img": "Assets/inf-needle/page-18.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-18.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-18-en.mp3",
      "titleEn": "Safe disposal practices",
@@ -2233,7 +2233,7 @@ const FINALS ={
     },
     {
      "n": 19,
-     "img": "Assets/inf-needle/page-19.png",
+     "img": "Assets/inf-needle/page-19.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-19.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-19-en.mp3",
      "titleEn": "No recapping, dispose directly",
@@ -2245,7 +2245,7 @@ const FINALS ={
     },
     {
      "n": 20,
-     "img": "Assets/inf-needle/page-20.png",
+     "img": "Assets/inf-needle/page-20.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-20.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-20-en.mp3",
      "titleEn": "Injection safety: sharps container",
@@ -2257,7 +2257,7 @@ const FINALS ={
     },
     {
      "n": 21,
-     "img": "Assets/inf-needle/page-21.png",
+     "img": "Assets/inf-needle/page-21.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-21.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-21-en.mp3",
      "titleEn": "Use safety-engineered devices",
@@ -2269,7 +2269,7 @@ const FINALS ={
     },
     {
      "n": 22,
-     "img": "Assets/inf-needle/page-22.png",
+     "img": "Assets/inf-needle/page-22.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-22.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-22-en.mp3",
      "titleEn": "New engineered syringes",
@@ -2281,7 +2281,7 @@ const FINALS ={
     },
     {
      "n": 23,
-     "img": "Assets/inf-needle/page-23.png",
+     "img": "Assets/inf-needle/page-23.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-23.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-23-en.mp3",
      "titleEn": "Personal protective equipment (PPE)",
@@ -2293,7 +2293,7 @@ const FINALS ={
     },
     {
      "n": 24,
-     "img": "Assets/inf-needle/page-24.png",
+     "img": "Assets/inf-needle/page-24.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-24.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-24-en.mp3",
      "titleEn": "Work area organization",
@@ -2305,7 +2305,7 @@ const FINALS ={
     },
     {
      "n": 25,
-     "img": "Assets/inf-needle/page-25.png",
+     "img": "Assets/inf-needle/page-25.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-25.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-25-en.mp3",
      "titleEn": "Medication preparation area",
@@ -2317,7 +2317,7 @@ const FINALS ={
     },
     {
      "n": 26,
-     "img": "Assets/inf-needle/page-26.png",
+     "img": "Assets/inf-needle/page-26.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-26.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-26-en.mp3",
      "titleEn": "Immediate action after use",
@@ -2329,7 +2329,7 @@ const FINALS ={
     },
     {
      "n": 27,
-     "img": "Assets/inf-needle/page-27.png",
+     "img": "Assets/inf-needle/page-27.jpg",
      "audioAr": "",
      "audioEn": "",
      "titleEn": "Treatment",
@@ -2341,7 +2341,7 @@ const FINALS ={
     },
     {
      "n": 28,
-     "img": "Assets/inf-needle/page-28.png",
+     "img": "Assets/inf-needle/page-28.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-28.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-28-en.mp3",
      "titleEn": "Stay calm and wash the area",
@@ -2353,7 +2353,7 @@ const FINALS ={
     },
     {
      "n": 29,
-     "img": "Assets/inf-needle/page-29.png",
+     "img": "Assets/inf-needle/page-29.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-29.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-29-en.mp3",
      "titleEn": "Antiseptic, covering, reporting, documenting",
@@ -2365,7 +2365,7 @@ const FINALS ={
     },
     {
      "n": 30,
-     "img": "Assets/inf-needle/page-30.png",
+     "img": "Assets/inf-needle/page-30.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-30.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-30-en.mp3",
      "titleEn": "Report, test and follow up",
@@ -2377,7 +2377,7 @@ const FINALS ={
     },
     {
      "n": 31,
-     "img": "Assets/inf-needle/page-31.png",
+     "img": "Assets/inf-needle/page-31.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-31.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-31-en.mp3",
      "titleEn": "What counts as significant exposure",
@@ -2389,7 +2389,7 @@ const FINALS ={
     },
     {
      "n": 32,
-     "img": "Assets/inf-needle/page-32.png",
+     "img": "Assets/inf-needle/page-32.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-32.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-32-en.mp3",
      "titleEn": "Hepatitis B PEP",
@@ -2401,7 +2401,7 @@ const FINALS ={
     },
     {
      "n": 33,
-     "img": "Assets/inf-needle/page-33.png",
+     "img": "Assets/inf-needle/page-33.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-33.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-33-en.mp3",
      "titleEn": "Hepatitis C: no PEP, early testing",
@@ -2413,7 +2413,7 @@ const FINALS ={
     },
     {
      "n": 34,
-     "img": "Assets/inf-needle/page-34.png",
+     "img": "Assets/inf-needle/page-34.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-34.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-34-en.mp3",
      "titleEn": "PEP of HIV",
@@ -2425,7 +2425,7 @@ const FINALS ={
     },
     {
      "n": 35,
-     "img": "Assets/inf-needle/page-35.png",
+     "img": "Assets/inf-needle/page-35.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-35.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-35-en.mp3",
      "titleEn": "Exposures that do not require PEP",
@@ -2437,7 +2437,7 @@ const FINALS ={
     },
     {
      "n": 36,
-     "img": "Assets/inf-needle/page-36.png",
+     "img": "Assets/inf-needle/page-36.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-36.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-36-en.mp3",
      "titleEn": "Be prepared",
@@ -2449,7 +2449,7 @@ const FINALS ={
     },
     {
      "n": 37,
-     "img": "Assets/inf-needle/page-37.png",
+     "img": "Assets/inf-needle/page-37.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-37.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-37-en.mp3",
      "titleEn": "Be aware",
@@ -2461,7 +2461,7 @@ const FINALS ={
     },
     {
      "n": 38,
-     "img": "Assets/inf-needle/page-38.png",
+     "img": "Assets/inf-needle/page-38.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-38.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-38-en.mp3",
      "titleEn": "Cleanup: dispose with care",
@@ -2473,7 +2473,7 @@ const FINALS ={
     },
     {
      "n": 39,
-     "img": "Assets/inf-needle/page-39.png",
+     "img": "Assets/inf-needle/page-39.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-39.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-39-en.mp3",
      "titleEn": "Radiology case scenario",
@@ -2485,7 +2485,7 @@ const FINALS ={
     },
     {
      "n": 40,
-     "img": "Assets/inf-needle/page-40.png",
+     "img": "Assets/inf-needle/page-40.jpg",
      "audioAr": "Finals/lecture-05/audio/slide-40.mp3",
      "audioEn": "Finals/lecture-05/audio/slide-40-en.mp3",
      "titleEn": "Optometry case scenario",
