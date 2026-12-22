@@ -359,11 +359,68 @@ body.focus-mode{overflow:hidden}
 .q-term.ok .term-in{border-color:#2f9e44;background:#effbf1}
 .q-term.bad .term-in{border-color:#d64545;background:#fdf0f0}
 [id^=secCount],[id^=chipCount],[id^=scoreText]{direction:ltr;unicode-bidi:isolate}
+
+/* --- errors review --- */
+.err-btn{position:relative}
+.err-badge{display:inline-block;min-width:20px;padding:1px 6px;margin-inline-start:6px;border-radius:999px;background:#d64545;color:#fff;font-size:.75rem;line-height:1.5;font-weight:700}
+.err-badge[hidden]{display:none}
+.err-panel{background:#fff;border:1px solid #dbe4e7;border-radius:16px;padding:18px 20px;margin:18px 0 4px;box-shadow:0 3px 12px rgba(14,27,36,.06)}
+.err-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:6px}
+.err-head h2{margin:0;font-size:1.05rem;color:#0e1b24}
+.err-head .err-tools{display:flex;gap:8px}
+.err-clear,.err-close{border:0;border-radius:10px;padding:8px 14px;font:inherit;cursor:pointer}
+.err-clear{background:#fdf0f0;color:#b23a3a}
+.err-clear:hover{background:#fae1e1}
+.err-close{background:#eef3f4;color:#3a5160}
+.err-close:hover{background:#e2eaec}
+.err-empty{color:#5d7280;font-size:.9rem;margin:10px 0 4px}
+.err-row{border:1px solid #e7eef0;border-radius:12px;padding:12px 14px;margin-top:10px;background:#fcfdfd}
+.err-meta{display:flex;gap:10px;align-items:center;font-size:.78rem;color:#5d7280;margin-bottom:6px}
+.err-num{background:#dff2ef;color:#0a756c;border-radius:999px;padding:1px 9px;font-weight:700}
+.err-page{color:#8a5d18;background:#fcf2dd;border-radius:999px;padding:1px 9px}
+.err-row h4{margin:0 0 8px;font-size:.95rem;line-height:1.7;color:#1b2a35;font-weight:600}
+.err-line{margin:0 0 4px;font-size:.88rem;line-height:1.7;color:#3a5160}
+.err-line b{color:#0e1b24}
+.err-line.ok{color:#1e8a63}
+.err-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.err-go,.err-drop{border:0;border-radius:10px;padding:8px 14px;font:inherit;cursor:pointer;font-size:.85rem}
+.err-go{background:#0f766e;color:#fff}
+.err-go:hover{background:#0b5f59}
+.err-drop{background:#eef3f4;color:#3a5160}
+.err-drop:hover{background:#e2eaec}
+.err-flash{outline:3px solid #eea236;outline-offset:4px;border-radius:12px;transition:outline-color .3s}
+
+.err-retryall{border:0;border-radius:10px;padding:8px 14px;font:inherit;cursor:pointer;background:#0f766e;color:#fff}
+.err-retryall:hover{background:#0b5f59}
+.err-retry{border:0;border-radius:10px;padding:8px 14px;font:inherit;cursor:pointer;font-size:.85rem;background:#dff2ef;color:#0a756c}
+.err-retry:hover{background:#cdeae5}
+.err-retry-card .options{display:grid;gap:8px;margin-top:10px}
+.err-retry-card .opt{text-align:start;border:1px solid #dbe4e7;background:#fff;border-radius:10px;padding:10px 12px;font:inherit;cursor:pointer;display:flex;gap:8px;align-items:flex-start}
+.err-retry-card .opt:hover{background:#f2faf8}
+.err-retry-card .opt.correct{border-color:#2f9e44;background:#effbf1}
+.err-retry-card .opt.wrong{border-color:#d64545;background:#fdf0f0}
+.err-retry-card .opt .k{font-weight:700;color:#0a756c;min-width:18px}
+.err-retry-card .term-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.err-retry-card .term-in{flex:1 1 180px;min-width:0;max-width:100%;padding:10px 12px;border:1px solid #cfd6dd;border-radius:10px;font:inherit;background:#fff}
+.err-retry-card .term-in:disabled{background:#f4f6f8;color:#333}
+.err-retry-card .term-check{padding:10px 18px;border:0;border-radius:10px;background:#0f766e;color:#fff;font:inherit;cursor:pointer}
+.err-retry-card .term-check:disabled{opacity:.55;cursor:default}
+.err-row,.err-line,.err-row h4{overflow-wrap:anywhere}
+.err-retry-card .fb{white-space:pre-line}
+@media(max-width:600px){.err-panel{padding:14px 12px;border-radius:14px}.err-actions .err-go,.err-actions .err-retry,.err-actions .err-drop{flex:1 1 auto}}
+
 </style></head><body>
 <header class="topbar"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><g fill="#5fc4b6"><path d="M12 12 L12 2 A10 10 0 0 1 20.66 7 Z"/><path d="M12 12 L20.66 17 A10 10 0 0 1 12 22 Z"/><path d="M12 12 L3.34 17 A10 10 0 0 1 3.34 7 Z"/></g><circle cx="12" cy="12" r="2.2" fill="#eea236"/></svg></span><span>Study System</span></a>
 <div class="toolbar"><a class="tool-btn" href="Quality-Bank.pdf" target="_blank" rel="noopener">الملف الأصلي (PDF)</a>
-<a class="tool-btn" href="../index.html">كل المواد</a></div></header>
-<main class="shell"><section class="hero"><div class="hero-copy">
+<a class="tool-btn" href="../index.html">كل المواد</a><button class="tool-btn err-btn" id="errBtn" type="button">مراجعة الأخطاء<span class="err-badge" id="errCount" hidden>0</span></button></div></header>
+<main class="shell">
+<section class="err-panel" id="errPanel" hidden>
+  <div class="err-head"><h2>مراجعة الأخطاء</h2>
+    <div class="err-tools"><button class="err-retryall" id="errRetryAll" type="button">أعد كل الأخطاء</button><button class="err-clear" id="errClear" type="button">مسح الكل</button><button class="err-close" id="errClose" type="button">إغلاق</button></div>
+  </div>
+  <div id="errList"></div>
+</section>
+<section class="hero"><div class="hero-copy">
 <p class="eyebrow">بنك أسئلة</p>
 <h1>مقدمة في الجودة</h1>
 <p>بنك أسئلة كتاب الجودة مستوى أول، 95 سؤال زي ما هم في الكتاب (صفحة 101 إلى 111): المصطلحات والتعريفات الأول، وبعدها أسئلة الفصول الأربعة صواب وخطأ ثم اختيار من متعدد. اضغط على الإجابة يتصحح في ساعتها.</p>
@@ -422,7 +479,7 @@ function updateScore(){
 document.querySelectorAll('.q').forEach(q=>{
   q.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>{
     const n=q.dataset.n;if(store.ans[n])return;
-    store.ans[n]=b.dataset.k;save();paint(q,b.dataset.k);updateScore();
+    store.ans[n]=b.dataset.k;save();paint(q,b.dataset.k);updateScore();if(+b.dataset.k!==+q.dataset.ans)recordErr(q,b.dataset.k);
   }));
   if(store.ans[q.dataset.n])paint(q,store.ans[q.dataset.n]);
 });
@@ -467,6 +524,7 @@ function termCheck(q){
    q.classList.add('bad');
    fb.hidden=false;fb.classList.add('bad');
    fb.innerHTML='<b>'+esc(TXT.wrong)+' — '+esc(TXT.answerIs)+': '+esc(q.dataset.ans)+'</b> <span class="fb-page">(صفحة '+esc(page)+')</span>';
+   recordErr(q,q.querySelector('.term-in').value);
  }
  updateScore();
 }
@@ -479,4 +537,140 @@ document.querySelectorAll('.q-term').forEach(q=>{
  btn.addEventListener('click',()=>{if(!q.classList.contains('ok'))termCheck(q)});
  inp.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();if(!q.classList.contains('ok'))termCheck(q)}});
 });
+
+/* ---------------- errors review ---------------- */
+const ERRKEY=KEY+':errors:v1';
+let errs={};
+try{const rawE=localStorage.getItem(ERRKEY);if(rawE){const pe=JSON.parse(rawE);if(pe&&typeof pe==='object'&&!Array.isArray(pe))errs=pe}}catch(e){}
+function saveErrs(){try{localStorage.setItem(ERRKEY,JSON.stringify(errs))}catch(e){}}
+function qStem(q){const s=q.querySelector('.q-stem');return s?s.textContent.trim():''}
+function chosenText(q,chosen){
+  if(q.dataset.kind==='term')return String(chosen||'');
+  const b=q.querySelector('.opt[data-k="'+chosen+'"]');if(!b)return '';
+  const k=b.querySelector('.k'),tt=b.querySelector('.t');
+  return (k?k.textContent+'. ':'')+(tt?tt.textContent:'');
+}
+function recordErr(q,chosen){
+  const n=q.dataset.n;
+  errs[n]={n:String(n),stem:qStem(q),chosen:String(chosen),chosenText:chosenText(q,chosen),
+    correct:String(q.dataset.ans),correctText:(q.dataset.kind==='term'?String(q.dataset.ans):answerText(q)),
+    page:String(q.dataset.page||''),kind:String(q.dataset.kind||'')};
+  saveErrs();if(!retryActive)renderErrs();
+}
+function dropErr(n){delete errs[n];saveErrs();if(!retryActive)renderErrs()}
+function errCount(){return Object.keys(errs).length}
+function paintBadge(){const c=document.getElementById('errCount');const k=errCount();if(c){c.textContent=k;c.hidden=k===0}}
+
+/* ---- list view ---- */
+let retryActive=false,retryQueue=[],retryAt=0,retryAnswered=false;
+function renderErrs(){
+  retryActive=false;
+  const list=document.getElementById('errList');
+  if(!list)return;
+  paintBadge();
+  const keys=Object.keys(errs).sort(function(a,b){return (+a)-(+b)});
+  if(!keys.length){
+    list.innerHTML='<p class="err-empty">مفيش أخطاء لحد دلوقتي. أي سؤال تجاوب عليه غلط هيتسجل هنا أوتوماتيك.</p>';
+    return;
+  }
+  list.innerHTML=keys.map(function(n){
+    const e=errs[n];
+    return '<article class="err-row" data-n="'+esc(n)+'">'
+      +'<div class="err-meta"><span class="err-num">سؤال '+esc(n)+'</span>'+(e.page?'<span class="err-page">صفحة '+esc(e.page)+'</span>':'')+'</div>'
+      +'<h4>'+esc(e.stem)+'</h4>'
+      +'<p class="err-line"><b>إجابتك:</b> '+esc(e.chosenText||'—')+'</p>'
+      +'<p class="err-line ok"><b>الإجابة الصح:</b> '+esc(e.correctText)+'</p>'
+      +'<div class="err-actions"><button class="err-go" type="button" data-go="'+esc(n)+'">روح للسؤال</button>'
+      +'<button class="err-retry" type="button" data-retry="'+esc(n)+'">أعد الإجابة</button>'
+      +'<button class="err-drop" type="button" data-drop="'+esc(n)+'">شيلها من الأخطاء</button></div>'
+      +'</article>';
+  }).join('');
+  list.querySelectorAll('[data-go]').forEach(function(b){b.onclick=function(){
+    const n=b.dataset.go,q=document.getElementById('q'+n);
+    if(q){q.scrollIntoView({behavior:'smooth',block:'center'});q.classList.add('err-flash');setTimeout(function(){q.classList.remove('err-flash')},1800)}
+    document.getElementById('errPanel').hidden=true;
+  }});
+  list.querySelectorAll('[data-retry]').forEach(function(b){b.onclick=function(){startRetry([b.dataset.retry])}});
+  list.querySelectorAll('[data-drop]').forEach(function(b){b.onclick=function(){dropErr(b.dataset.drop)}});
+}
+
+/* ---- retry view ---- */
+function startRetry(only){
+  retryQueue=(only&&only.length)?only.slice():Object.keys(errs).sort(function(a,b){return (+a)-(+b)});
+  retryAt=0;retryActive=true;renderRetry();
+}
+function renderRetry(){
+  const list=document.getElementById('errList');
+  if(!list)return;
+  paintBadge();
+  if(!retryQueue.length){
+    retryActive=false;renderErrs();return;
+  }
+  if(retryAt>=retryQueue.length){
+    list.innerHTML='<p class="err-empty">خلصت الأسئلة اللي في قايمة الأخطاء. '+(errCount()?'اللي لسه غلط موجود في القايمة.':'قايمة الأخطاء بقت فاضية، تمام.')+'</p>'
+      +'<div class="err-actions"><button class="err-go" id="errBack" type="button">رجوع للقايمة</button></div>';
+    document.getElementById('errBack').onclick=function(){renderErrs()};
+    return;
+  }
+  const n=retryQueue[retryAt],q=document.getElementById('q'+n),e=errs[n];
+  if(!e){retryAt++;renderRetry();return}
+  const kind=(q&&q.dataset.kind)||e.kind||'mcq';
+  let body='';
+  if(kind==='term'){
+    body='<div class="term-row"><input class="term-in" id="retryIn" type="text" placeholder="اكتب المصطلح" autocomplete="off"><button class="term-check" id="retryCheck" type="button">تحقق</button></div>';
+  }else{
+    const opts=q?[].slice.call(q.querySelectorAll('.opt')).map(function(b){
+      const k=b.querySelector('.k'),tt=b.querySelector('.t');
+      return '<button class="opt" type="button" data-k="'+b.dataset.k+'"><span class="k">'+esc(k?k.textContent:'')+'</span><span class="t">'+esc(tt?tt.textContent:'')+'</span></button>';
+    }).join(''):'';
+    body='<div class="options">'+opts+'</div>';
+  }
+  list.innerHTML='<article class="err-row err-retry-card" data-n="'+esc(n)+'">'
+    +'<div class="err-meta"><span class="err-num">سؤال '+esc(n)+'</span><span class="err-page">'+(retryAt+1)+' من '+retryQueue.length+'</span>'+(e.page?'<span class="err-page">صفحة '+esc(e.page)+'</span>':'')+'</div>'
+    +'<h4>'+esc(e.stem)+'</h4>'+body
+    +'<div class="fb" id="retryFb" hidden></div>'
+    +'<div class="err-actions"><button class="err-go" id="retryNext" type="button" hidden>اللي بعده</button><button class="err-drop" id="retryQuit" type="button">إلغاء المراجعة</button></div>'
+    +'</article>';
+
+  const fb=document.getElementById('retryFb');
+  const next=document.getElementById('retryNext');
+  next.onclick=function(){retryAt++;renderRetry()};
+  document.getElementById('retryQuit').onclick=function(){renderErrs()};
+
+  function finish(ok,chosen){
+    if(ok){delete errs[n];saveErrs();paintBadge()}
+    fb.hidden=false;fb.classList.toggle('bad',!ok);
+    fb.innerHTML='<b>'+esc(ok?'صح':('غلط — الإجابة الصح: '+e.correctText))+'</b>'+(e.page?' <span class="fb-page">(صفحة '+esc(e.page)+')</span>':'')+(ok?' <span class="fb-page">(اتشال من قايمة الأخطاء)</span>':'');
+    list.querySelectorAll('.opt').forEach(function(b){b.disabled=true;
+      if(+b.dataset.k===+e.correct)b.classList.add('correct');
+      if(!ok&&+b.dataset.k===+chosen)b.classList.add('wrong');
+    });
+    const inp=document.getElementById('retryIn');if(inp)inp.disabled=true;
+    const chk=document.getElementById('retryCheck');if(chk)chk.disabled=true;
+    next.hidden=false;
+  }
+
+  if(kind==='term'){
+    const inp=document.getElementById('retryIn'),chk=document.getElementById('retryCheck');
+    const go=function(){
+      const v=inp.value.trim();if(!v)return;
+      const alts=(q&&q.dataset.alts)?JSON.parse(q.dataset.alts):[e.correct];
+      const norm=function(s){return String(s||'').toLowerCase().replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/[ًٌٍَُِّْـ]/g,'').replace(/[.,;:!?'"()\[\]]/g,' ').replace(/\s+/g,' ').trim()};
+      const ok=alts.some(function(a){return norm(a)===norm(v)});
+      finish(ok,v);
+    };
+    chk.onclick=go;
+    inp.addEventListener('keydown',function(ev){if(ev.key==='Enter'){ev.preventDefault();go()}});
+  }else{
+    list.querySelectorAll('.opt').forEach(function(b){b.onclick=function(){
+      const chosen=b.dataset.k;finish(String(chosen)===String(e.correct),chosen);
+    }});
+  }
+}
+
+document.getElementById('errBtn').onclick=function(){const p=document.getElementById('errPanel');p.hidden=!p.hidden;if(!p.hidden){renderErrs();p.scrollIntoView({behavior:'smooth',block:'start'})}};
+document.getElementById('errClose').onclick=function(){document.getElementById('errPanel').hidden=true};
+document.getElementById('errRetryAll').onclick=function(){if(!errCount())return;startRetry()};
+document.getElementById('errClear').onclick=function(){if(!confirm('متأكد إنك عايز تمسح كل الأخطاء؟'))return;errs={};saveErrs();renderErrs()};
+renderErrs();
 </script></body></html>
