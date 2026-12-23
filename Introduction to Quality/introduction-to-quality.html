@@ -414,10 +414,54 @@ body.focus-mode{overflow:hidden}
 .err-clearold[hidden]{display:none}
 @media(max-width:600px){.err-panel{padding:14px 12px;border-radius:14px}.err-actions .err-go,.err-actions .err-retry,.err-actions .err-drop{flex:1 1 auto}}
 
+
+/* --- mock mode --- */
+.mock-wrap{position:fixed;inset:0;z-index:300;background:#eef3f4;overflow:auto;display:block}
+.mock-wrap[hidden]{display:none}
+.mock-bar{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#0e1b24;color:#fff;padding:12px 16px;font-size:.88rem}
+.mock-bar .mock-prog{font-weight:700;letter-spacing:.2px}
+.mock-bar .mock-clock{font-variant-numeric:tabular-nums;opacity:.85}
+.mock-x{border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;border-radius:9px;padding:6px 12px;font:inherit;cursor:pointer}
+.mock-x:hover{background:rgba(255,255,255,.12)}
+.mock-body{max-width:920px;margin:0 auto;padding:18px 16px 70px}
+.mock-card{background:#fff;border:1px solid #dbe4e7;border-radius:16px;padding:18px 20px;box-shadow:0 3px 12px rgba(14,27,36,.06)}
+.mock-num{display:inline-block;background:#dff2ef;color:#0a756c;border-radius:999px;padding:2px 10px;font-size:.78rem;font-weight:700}
+.mock-stem{margin:12px 0 14px;font-size:1.02rem;font-weight:600;line-height:1.7;color:#0e1b24}
+.mock-opts{display:grid;gap:8px}
+.mock-opt{display:flex;gap:9px;align-items:flex-start;width:100%;text-align:start;border:1px solid #dbe4e7;background:#fff;border-radius:10px;padding:10px 12px;font:inherit;cursor:pointer;line-height:1.6}
+.mock-opt:hover{background:#f2faf8}
+.mock-opt.sel{border-color:#0f766e;background:#e8f6f3}
+.mock-opt .k{font-weight:700;color:#0a756c;min-width:18px}
+.mock-in{width:100%;padding:11px 13px;border:1px solid #cfd6dd;border-radius:10px;font:inherit;background:#fff}
+.mock-nav{display:flex;gap:10px;justify-content:space-between;align-items:center;margin-top:16px;flex-wrap:wrap}
+.mock-btn{border:0;border-radius:10px;padding:11px 18px;font:inherit;cursor:pointer;background:#0f766e;color:#fff}
+.mock-btn:hover{background:#0b5f59}
+.mock-btn.ghost{background:#eef3f4;color:#3a5160}
+.mock-btn.ghost:hover{background:#e2eaec}
+.mock-btn[disabled]{opacity:.5;cursor:default}
+.mock-hint{color:#b23a3a;font-size:.82rem}
+.mock-score{font-size:2.1rem;font-weight:700;color:#0e1b24;line-height:1.2}
+.mock-sub{color:#5d7280;font-size:.9rem;margin-top:4px}
+.mock-row{border:1px solid #e7eef0;border-radius:12px;padding:12px 14px;margin-top:10px;background:#fcfdfd}
+.mock-row h4{margin:0 0 6px;font-size:.95rem;line-height:1.7;color:#1b2a35;direction:ltr;text-align:left}
+.mock-row p{margin:0 0 3px;font-size:.87rem;line-height:1.7;color:#3a5160}
+.mock-row p span{direction:ltr;text-align:left;unicode-bidi:isolate}
+.mock-row p.ok{color:#1e8a63}
+.mock-row p.why{color:#5d7280;font-size:.83rem}
+@media(max-width:600px){.mock-card{padding:14px 13px}.mock-body{padding:12px 10px 60px}.mock-stem{font-size:.97rem}}
+
+.mock-ta{width:100%;min-height:120px;padding:11px 13px;border:1px solid #cfd6dd;border-radius:10px;font:inherit;line-height:1.7;background:#fff;resize:vertical}
+.mock-fb{margin-top:12px;padding:11px 13px;border-inline-start:4px solid #2f9e44;background:#effbf1;border-radius:9px;font-size:.9rem;line-height:1.7}
+.mock-fb.bad{border-inline-start-color:#d64545;background:#fdf0f0}
+.mock-fb.half{border-inline-start-color:#d9a441;background:#fff8e6}
+.mock-fb b{display:block;margin-bottom:4px}
+.mock-fb span{display:block;margin-top:3px;direction:ltr;text-align:left;unicode-bidi:isolate}
+.mock-fb span.rtl{direction:rtl;text-align:right}
 </style></head><body>
 <header class="topbar"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><g fill="#5fc4b6"><path d="M12 12 L12 2 A10 10 0 0 1 20.66 7 Z"/><path d="M12 12 L20.66 17 A10 10 0 0 1 12 22 Z"/><path d="M12 12 L3.34 17 A10 10 0 0 1 3.34 7 Z"/></g><circle cx="12" cy="12" r="2.2" fill="#eea236"/></svg></span><span>Study System</span></a>
 <div class="toolbar"><a class="tool-btn" href="Quality-Bank.pdf" target="_blank" rel="noopener">الملف الأصلي (PDF)</a>
-<a class="tool-btn" href="../index.html">كل المواد</a><button class="tool-btn err-btn" id="errBtn" type="button">مراجعة الأخطاء<span class="err-badge" id="errCount" hidden>0</span></button></div></header>
+<a class="tool-btn" href="../index.html">كل المواد</a><button class="tool-btn" id="mockBtn" type="button">مود Mock</button>
+<button class="tool-btn err-btn" id="errBtn" type="button">مراجعة الأخطاء<span class="err-badge" id="errCount" hidden>0</span></button></div></header>
 <main class="shell">
 <section class="err-panel" id="errPanel" hidden>
   <div class="err-head"><h2>مراجعة الأخطاء</h2>
@@ -692,4 +736,188 @@ document.getElementById('errClearOld').onclick=function(){Object.keys(errs).forE
   });
 })();
 renderErrs();
+
+
+/* ---------------- mock mode (essay + auto grading) ---------------- */
+(function(){
+ const MTXT={ar:{markRight:'احسبها صح',q:'سؤال',of:'من',next:'التالي',finish:'إنهاء الامتحان',exit:'خروج',res:'النتيجة',your:'إجابتك:',model:'الإجابة النموذجية:',blank:'من غير إجابة',again:'أعد المحاولة',addErr:'ضيف الغلطات لقايمة الأخطاء',added:'اتضافت لقايمة الأخطاء',time:'الوقت',score:'الدرجة',type:'اكتب إجابتك هنا...',check:'صحّح',skip:'تخطي',right:'صح',half:'قريب — ناقص شوية',wrong:'غلط',halfN:'قريبين',page:'صفحة'}};
+ function T(k){return (MTXT['ar']&&MTXT['ar'][k])||MTXT.ar[k]||MTXT.en[k]}
+ const allQs=[].slice.call(document.querySelectorAll('.q'));
+ const wrap=document.createElement('div');
+ wrap.className='mock-wrap';wrap.id='mockWrap';wrap.hidden=true;
+ wrap.innerHTML='<div class="mock-bar"><span class="mock-prog" id="mockProg"></span><span class="mock-clock" id="mockClock"></span><button class="mock-x" id="mockExit" type="button"></button></div><div class="mock-body" id="mockBody"></div>';
+ document.body.appendChild(wrap);
+ const bar={prog:document.getElementById('mockProg'),clock:document.getElementById('mockClock'),exit:document.getElementById('mockExit'),body:document.getElementById('mockBody')};
+ let order=[],at=0,ans={},graded={},t0=0,timer=null,running=false;
+
+ const STOP='the a an and or of to in on for with that this these those is are was were be been being as by at from it its their his her they them we our you your not no than then so such which who whom whose what when where how all any both each few more most other some only own same too very can will just should now'.split(' ');
+ const STOP_AR=['من','على','في','إلى','عن','أن','إن','التي','الذي','هذا','هذه','ذلك','تلك','ثم','أو','ما','لا','مع','بين','كل','بعض','غير','حيث','كما','قد','كان','كانت','هو','هي','هم','نحن','إلى','الى','عند','بعد','قبل','خلال','دون','حتى','إذا','لكن','و'];
+
+ function stemOf(q){const e=q.querySelector('.q-stem');return e?e.textContent.trim():''}
+ function kindOf(q){return q.dataset.kind||'mcq'}
+ function optsOf(q){return [].slice.call(q.querySelectorAll('.opt')).map(function(b){
+   const k=b.querySelector('.k'),t=b.querySelector('.t');
+   return {k:String(b.dataset.k),kText:k?k.textContent:'',t:t?t.textContent:''};
+ })}
+ function labelOf(q,k){
+   const o=optsOf(q).filter(function(x){return x.k===String(k)})[0];
+   if(o)return (o.kText?o.kText+'. ':'')+o.t;
+   return String(k==null?'':k);
+ }
+ function norm(s){return String(s||'').toLowerCase().replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي')
+   .replace(/[ًٌٍَُِِّْـ]/g,'').replace(/[.,;:!?'"()\[\]{}<>\/\-_+=*&^%$#@|~`]/g,' ').replace(/\s+/g,' ').trim()}
+ function words(s){
+   return norm(s).split(' ').filter(function(w){
+     if(!w)return false;
+     if(/[\u0600-\u06FF]/.test(w))return w.length>3&&STOP_AR.indexOf(w)<0;
+     return w.length>3&&STOP.indexOf(w)<0;
+   });
+ }
+ function altsOf(q){
+   let alts=[];
+   try{alts=JSON.parse(q.dataset.alts||'[]')}catch(e){}
+   if(!alts.length&&q.dataset.ans)alts=[q.dataset.ans];
+   return alts;
+ }
+ function correctText(q){
+   if(kindOf(q)==='term')return String(q.dataset.ans||'');
+   return labelOf(q,q.dataset.ans);
+ }
+ /* returns {verdict:'right'|'half'|'wrong', ratio} */
+ function gradeEssay(q,text){
+   const v=norm(text);
+   if(!v)return {verdict:'wrong',ratio:0};
+   if(kindOf(q)==='term'){
+     const ok=altsOf(q).some(function(a){const n=norm(a);return n===v||(n.length>3&&v.indexOf(n)>=0)});
+     return {verdict:ok?'right':'wrong',ratio:ok?1:0};
+   }
+   const model=correctText(q);
+   const mv=norm(model);
+   /* short answers (true/false, single word) -> containment */
+   const kw=words(model);
+   if(kw.length<2){
+     const ok=mv===v||(mv.length>=2&&v.length<=mv.length+8&&v.indexOf(mv)>=0);
+     return {verdict:ok?'right':'wrong',ratio:ok?1:0};
+   }
+   let hit=0;
+   kw.forEach(function(w){if(v.indexOf(w)>=0)hit++});
+   const ratio=hit/kw.length;
+   if(ratio>=0.6)return {verdict:'right',ratio:ratio};
+   if(ratio>=0.34)return {verdict:'half',ratio:ratio};
+   return {verdict:'wrong',ratio:ratio};
+ }
+ function whyOf(q){
+   const n=q.dataset.n;
+   if(typeof QDATA!=='undefined'&&QDATA&&QDATA[n]&&QDATA[n].w)return String(QDATA[n].w);
+   return q.dataset.page?T('page')+' '+q.dataset.page:'';
+ }
+ function clock(ms){const s=Math.floor(ms/1000),m=Math.floor(s/60);return (m<10?'0':'')+m+':'+((s%60)<10?'0':'')+(s%60)}
+ function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));const t=a[i];a[i]=a[j];a[j]=t}return a}
+ function paintBar(){
+   bar.prog.textContent=T('q')+' '+(at+1)+' '+T('of')+' '+order.length;
+   bar.exit.textContent=T('exit');
+   bar.clock.textContent=clock(Date.now()-t0);
+ }
+ function start(){
+   order=shuffle(allQs.slice());at=0;ans={};graded={};t0=Date.now();running=true;
+   wrap.hidden=false;document.body.style.overflow='hidden';
+   if(timer)clearInterval(timer);
+   timer=setInterval(function(){if(running)bar.clock.textContent=clock(Date.now()-t0)},1000);
+   render();
+ }
+ function stop(){running=false;if(timer){clearInterval(timer);timer=null}wrap.hidden=true;document.body.style.overflow=''}
+ function render(){
+   if(!running)return;
+   if(at>=order.length)return finish();
+   paintBar();
+   const q=order[at];
+   const g=graded[at];
+   let inner='<div class="mock-card" data-qn="'+esc(q.dataset.n)+'"><span class="mock-num">'+esc(T('q'))+' '+(at+1)+' / '+order.length+'</span>'
+     +'<div class="mock-stem">'+esc(stemOf(q))+'</div>';
+   if(g){
+     const cls=g.verdict==='right'?'':(g.verdict==='half'?' half':' bad');
+     const head=g.verdict==='right'?T('right'):(g.verdict==='half'?T('half'):T('wrong'));
+     inner+='<div class="mock-ta" dir="auto" style="min-height:auto;background:#f7fafa">'+esc(ans[at]||T('blank'))+'</div>'
+       +'<div class="mock-fb'+cls+'"><b>'+esc(head)+'</b>'
+       +'<span class="rtl">'+esc(T('model'))+' '+esc(correctText(q))+'</span>'
+       +(whyOf(q)?'<span>'+esc(whyOf(q))+'</span>':'')
+       +(g.verdict!=='right'?'<button class="mock-x" id="mockFix" type="button" style="margin-top:8px;border-color:#b9c6cc;color:#3a5160">'+esc(T('markRight'))+'</button>':'')
+       +'</div>';
+   }else{
+     inner+='<textarea class="mock-ta" id="mockTa" dir="auto" placeholder="'+esc(T('type'))+'">'+esc(ans[at]||'')+'</textarea>';
+   }
+   inner+='<div class="mock-nav"><span class="mock-hint" id="mockHint"></span><span style="display:flex;gap:8px;flex-wrap:wrap">'
+     +'<button class="mock-btn ghost" id="mockCancel" type="button">'+esc(T('exit'))+'</button>'
+     +(g?'':'<button class="mock-btn ghost" id="mockSkip" type="button">'+esc(T('skip'))+'</button>'
+        +'<button class="mock-btn" id="mockCheck" type="button"'+(ans[at]?'':' disabled')+'>'+esc(T('check'))+'</button>')
+     +(g?'<button class="mock-btn" id="mockNext" type="button">'+esc(at===order.length-1?T('finish'):T('next'))+'</button>':'')
+     +'</span></div></div>';
+   bar.body.innerHTML=inner;
+   document.getElementById('mockCancel').onclick=function(){stop()};
+   if(!g){
+     const ta=document.getElementById('mockTa'),chk=document.getElementById('mockCheck');
+     ta.oninput=function(){ans[at]=ta.value;chk.disabled=!ta.value.trim()};
+     ta.addEventListener('keydown',function(ev){if(ev.key==='Enter'&&(ev.ctrlKey||ev.metaKey)){ev.preventDefault();if(!chk.disabled)chk.click()}});
+     chk.onclick=function(){
+       const v=ta.value.trim();if(!v)return;
+       ans[at]=v;graded[at]=gradeEssay(q,v);render();
+     };
+     document.getElementById('mockSkip').onclick=function(){
+       ans[at]='';graded[at]=gradeEssay(q,'');render();
+     };
+     ta.focus();
+   }else{
+     document.getElementById('mockNext').onclick=function(){
+       if(at===order.length-1)finish();else{at++;render()}
+     };
+     const fix=document.getElementById('mockFix');
+     if(fix)fix.onclick=function(){graded[at]={verdict:'right',ratio:1,manual:true};render()};
+   }
+   window.scrollTo(0,0);wrap.scrollTop=0;
+ }
+ function finish(){
+   running=false;if(timer){clearInterval(timer);timer=null}
+   let right=0,half=0,wrong=[];
+   order.forEach(function(q,i){
+     const g=graded[i]||{verdict:'wrong'};
+     if(g.verdict==='right')right++;
+     else if(g.verdict==='half'){half++;wrong.push({q:q,i:i,half:true})}
+     else wrong.push({q:q,i:i,half:false});
+   });
+   const pct=Math.round((right+half*0.5)/order.length*100);
+   let inner='<div class="mock-card"><div class="mock-score">'+right+' / '+order.length+'</div>'
+     +'<div class="mock-sub">'+esc(T('score'))+' '+pct+'%'+(half?' · '+half+' '+esc(T('halfN')):'')+' · '+esc(T('time'))+' '+clock(Date.now()-t0)+'</div>'
+     +'<div class="mock-nav"><button class="mock-btn" id="mockAgain" type="button">'+esc(T('again'))+'</button>'
+     +'<span style="display:flex;gap:8px;flex-wrap:wrap">'+(wrong.length?'<button class="mock-btn ghost" id="mockAddErr" type="button">'+esc(T('addErr'))+'</button>':'')
+     +'<button class="mock-btn ghost" id="mockClose" type="button">'+esc(T('exit'))+'</button></span></div></div>';
+   if(wrong.length){
+     inner+=wrong.map(function(w){
+       const q=w.q;
+       return '<article class="mock-row"><h4>'+esc(stemOf(q))+'</h4>'
+         +'<p>'+esc(T('your'))+' <span>'+esc(ans[w.i]||T('blank'))+'</span></p>'
+         +'<p class="ok">'+esc(T('model'))+' <span>'+esc(correctText(q))+'</span></p>'
+         +(whyOf(q)?'<p class="why">'+esc(whyOf(q))+'</p>':'')
+         +'</article>';
+     }).join('');
+   }
+   bar.body.innerHTML=inner;
+   bar.prog.textContent=T('res');
+   bar.clock.textContent=clock(Date.now()-t0);
+   document.getElementById('mockAgain').onclick=function(){start()};
+   document.getElementById('mockClose').onclick=function(){stop()};
+   const addBtn=document.getElementById('mockAddErr');
+   if(addBtn)addBtn.onclick=function(){
+     wrong.forEach(function(w){
+       const q=w.q,n=q.dataset.n;
+       recordErr(q,ans[w.i]||'');
+       if(errs[n]&&ans[w.i])errs[n].chosenText=String(ans[w.i]);
+     });
+     saveErrs();
+     addBtn.textContent=T('added');addBtn.disabled=true;
+   };
+ }
+ bar.exit.onclick=function(){stop()};
+ document.getElementById('mockBtn').onclick=function(){start()};
+ window.__mockOpen=function(){return !wrap.hidden};
+})();
 </script></body></html>
