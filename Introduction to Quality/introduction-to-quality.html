@@ -407,6 +407,11 @@ body.focus-mode{overflow:hidden}
 .err-retry-card .term-check:disabled{opacity:.55;cursor:default}
 .err-row,.err-line,.err-row h4{overflow-wrap:anywhere}
 .err-retry-card .fb{white-space:pre-line}
+
+.err-old{background:#eef1f3;color:#5d7280;border-radius:999px;padding:1px 9px;font-size:.72rem;font-weight:600}
+.err-clearold{border:0;border-radius:10px;padding:8px 14px;font:inherit;cursor:pointer;background:#fcf2dd;color:#8a5d18}
+.err-clearold:hover{background:#f7e7c6}
+.err-clearold[hidden]{display:none}
 @media(max-width:600px){.err-panel{padding:14px 12px;border-radius:14px}.err-actions .err-go,.err-actions .err-retry,.err-actions .err-drop{flex:1 1 auto}}
 
 </style></head><body>
@@ -416,7 +421,7 @@ body.focus-mode{overflow:hidden}
 <main class="shell">
 <section class="err-panel" id="errPanel" hidden>
   <div class="err-head"><h2>مراجعة الأخطاء</h2>
-    <div class="err-tools"><button class="err-retryall" id="errRetryAll" type="button">أعد كل الأخطاء</button><button class="err-clear" id="errClear" type="button">مسح الكل</button><button class="err-close" id="errClose" type="button">إغلاق</button></div>
+    <div class="err-tools"><button class="err-clearold" id="errClearOld" type="button" hidden>امسح القديم</button><button class="err-retryall" id="errRetryAll" type="button">أعد كل الأخطاء</button><button class="err-clear" id="errClear" type="button">مسح الكل</button><button class="err-close" id="errClose" type="button">إغلاق</button></div>
   </div>
   <div id="errList"></div>
 </section>
@@ -554,12 +559,12 @@ function chosenText(q,chosen){
   const k=b.querySelector('.k'),tt=b.querySelector('.t');
   return (k?k.textContent+'. ':'')+(tt?tt.textContent:'');
 }
-function recordErr(q,chosen){
+function recordErr(q,chosen,isOld){
   const n=q.dataset.n;
   if(gone[n]){delete gone[n];saveGone()}
   errs[n]={n:String(n),stem:qStem(q),chosen:String(chosen),chosenText:chosenText(q,chosen),
     correct:String(q.dataset.ans),correctText:(q.dataset.kind==='term'?String(q.dataset.ans):answerText(q)),
-    page:String(q.dataset.page||''),kind:String(q.dataset.kind||'')};
+    page:String(q.dataset.page||''),kind:String(q.dataset.kind||''),old:!!isOld};
   saveErrs();if(!retryActive)renderErrs();
 }
 function dropErr(n){delete errs[n];gone[n]=1;saveErrs();saveGone();if(!retryActive)renderErrs()}
@@ -574,6 +579,7 @@ function renderErrs(){
   if(!list)return;
   paintBadge();
   const keys=Object.keys(errs).sort(function(a,b){return (+a)-(+b)});
+  const co=document.getElementById('errClearOld');if(co)co.hidden=!keys.some(function(k){return errs[k]&&errs[k].old});
   if(!keys.length){
     list.innerHTML='<p class="err-empty">مفيش أخطاء لحد دلوقتي. أي سؤال تجاوب عليه غلط هيتسجل هنا أوتوماتيك.</p>';
     return;
@@ -581,7 +587,7 @@ function renderErrs(){
   list.innerHTML=keys.map(function(n){
     const e=errs[n];
     return '<article class="err-row" data-n="'+esc(n)+'">'
-      +'<div class="err-meta"><span class="err-num">سؤال '+esc(n)+'</span>'+(e.page?'<span class="err-page">صفحة '+esc(e.page)+'</span>':'')+'</div>'
+      +'<div class="err-meta"><span class="err-num">سؤال '+esc(n)+'</span>'+(e.old?'<span class="err-old">قديم</span>':'')+(e.page?'<span class="err-page">صفحة '+esc(e.page)+'</span>':'')+'</div>'
       +'<h4>'+esc(e.stem)+'</h4>'
       +'<p class="err-line"><b>إجابتك:</b> '+esc(e.chosenText||'—')+'</p>'
       +'<p class="err-line ok"><b>الإجابة الصح:</b> '+esc(e.correctText)+'</p>'
@@ -677,11 +683,12 @@ document.getElementById('errBtn').onclick=function(){const p=document.getElement
 document.getElementById('errClose').onclick=function(){document.getElementById('errPanel').hidden=true};
 document.getElementById('errRetryAll').onclick=function(){if(!errCount())return;startRetry()};
 document.getElementById('errClear').onclick=function(){if(!confirm('متأكد إنك عايز تمسح كل الأخطاء؟'))return;Object.keys(errs).forEach(function(k){gone[k]=1});errs={};saveErrs();saveGone();renderErrs()};
+document.getElementById('errClearOld').onclick=function(){Object.keys(errs).forEach(function(k){if(errs[k]&&errs[k].old){gone[k]=1;delete errs[k]}});saveErrs();saveGone();renderErrs()};
 (function backfill(){
   document.querySelectorAll('.q').forEach(function(q){
     if(q.dataset.kind==='term')return;
     const n=q.dataset.n;
-    if(store.ans[n]&&String(store.ans[n])!==String(q.dataset.ans)&&!errs[n]&&!gone[n])recordErr(q,store.ans[n]);
+    if(store.ans[n]&&String(store.ans[n])!==String(q.dataset.ans)&&!errs[n]&&!gone[n])recordErr(q,store.ans[n],true);
   });
 })();
 renderErrs();

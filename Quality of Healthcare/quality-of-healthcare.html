@@ -384,6 +384,11 @@ body.focus-mode{overflow:hidden}
 .err-retry-card .opt .k{min-width:18px}
 .err-row,.err-line,.err-row h4{overflow-wrap:anywhere}
 .err-retry-card .fb{white-space:pre-line}
+
+.err-old{background:#eef1f3;color:#5d7280;border-radius:999px;padding:1px 9px;font-size:.72rem;font-weight:600}
+.err-clearold{border:0;border-radius:10px;padding:8px 14px;font:inherit;cursor:pointer;background:#fcf2dd;color:#8a5d18}
+.err-clearold:hover{background:#f7e7c6}
+.err-clearold[hidden]{display:none}
 @media(max-width:600px){.err-panel{padding:14px 12px;border-radius:14px}.err-actions .err-go,.err-actions .err-retry,.err-actions .err-drop{flex:1 1 auto}}
 .err-row h4{direction:ltr;text-align:left}
 .err-line span,.err-why span{direction:ltr;text-align:left;unicode-bidi:isolate}
@@ -407,7 +412,7 @@ body.focus-mode{overflow:hidden}
 <main class="shell">
 <section class="err-panel" id="errPanel" hidden>
   <div class="err-head"><h2 id="errTitle">Review errors</h2>
-    <div class="err-tools"><button class="err-retryall" id="errRetryAll" type="button">Retry all errors</button><button class="err-clear" id="errClear" type="button">Clear all</button><button class="err-close" id="errClose" type="button">Close</button></div>
+    <div class="err-tools"><button class="err-clearold" id="errClearOld" type="button" hidden>Clear old</button><button class="err-retryall" id="errRetryAll" type="button">Retry all errors</button><button class="err-clear" id="errClear" type="button">Clear all</button><button class="err-close" id="errClose" type="button">Close</button></div>
   </div>
   <div id="errList"></div>
 </section>
@@ -1733,13 +1738,13 @@ let gone={};
 try{const rawG=localStorage.getItem(GONEKEY);if(rawG){const pg2=JSON.parse(rawG);if(pg2&&typeof pg2==='object'&&!Array.isArray(pg2))gone=pg2}}catch(e){}
 function saveGone(){try{localStorage.setItem(GONEKEY,JSON.stringify(gone))}catch(e){}}
 const ETXT={
- ar:{title:'مراجعة الأخطاء',retryAll:'أعد كل الأخطاء',clear:'مسح الكل',close:'إغلاق',go:'روح للسؤال',retry:'أعد الإجابة',drop:'شيلها من الأخطاء',
+ ar:{title:'مراجعة الأخطاء',old:'قديم',clearOld:'امسح القديم',retryAll:'أعد كل الأخطاء',clear:'مسح الكل',close:'إغلاق',go:'روح للسؤال',retry:'أعد الإجابة',drop:'شيلها من الأخطاء',
   empty:'مفيش أخطاء لحد دلوقتي. أي سؤال تجاوب عليه غلط هيتسجل هنا أوتوماتيك.',q:'سؤال',your:'إجابتك:',correct:'الإجابة الصح:',why:'الشرح:',
   next:'اللي بعده',quit:'إلغاء المراجعة',back:'رجوع للقايمة',of:'من',right:'صح (اتشال من قايمة الأخطاء)',wrong:'غلط — الإجابة الصح:',
   doneEmpty:'خلصت الأسئلة اللي في قايمة الأخطاء. قايمة الأخطاء بقت فاضية، تمام.',
   doneLeft:'خلصت الأسئلة اللي في قايمة الأخطاء. اللي لسه غلط موجود في القايمة.',
   confirm:'متأكد إنك عايز تمسح كل الأخطاء؟'},
- en:{title:'Review errors',retryAll:'Retry all errors',clear:'Clear all',close:'Close',go:'Go to question',retry:'Answer again',drop:'Remove from errors',
+ en:{title:'Review errors',old:'Old',clearOld:'Clear old',retryAll:'Retry all errors',clear:'Clear all',close:'Close',go:'Go to question',retry:'Answer again',drop:'Remove from errors',
   empty:'No errors yet. Any question you answer wrong shows up here automatically.',q:'Question',your:'Your answer:',correct:'Correct answer:',why:'Explanation:',
   next:'Next',quit:'Cancel review',back:'Back to list',of:'of',right:'Correct (removed from errors)',wrong:'Wrong — correct answer:',
   doneEmpty:'You finished every question in the error list. The list is empty now.',
@@ -1748,12 +1753,12 @@ const ETXT={
 function L(k){return (ETXT[lang]&&ETXT[lang][k])||ETXT.en[k]}
 function qStem(q){const e=q.querySelector('.q-stem');return e?e.textContent.trim():''}
 function optText(q,k){const b=q.querySelector('.opt[data-k="'+k+'"]');if(!b)return '';const kk=b.querySelector('.k'),tt=b.querySelector('.t');return (kk?kk.textContent+'. ':'')+(tt?tt.textContent:'')}
-function recordErr(q,chosen){
+function recordErr(q,chosen,isOld){
   const n=q.dataset.n;
   if(gone[n]){delete gone[n];saveGone()}
   errs[n]={n:String(n),stem:qStem(q),chosen:String(chosen),chosenText:optText(q,chosen),
     correct:String(q.dataset.ans),correctText:optText(q,q.dataset.ans),
-    why:(QDATA[n]&&QDATA[n].w)?String(QDATA[n].w):''};
+    why:(QDATA[n]&&QDATA[n].w)?String(QDATA[n].w):'',old:!!isOld};
   saveErrs();if(!retryActive)renderErrs();
 }
 function dropErr(n){delete errs[n];gone[n]=1;saveErrs();saveGone();if(!retryActive)renderErrs()}
@@ -1767,11 +1772,12 @@ function renderErrs(){
   if(!list)return;
   paintBadge();
   const keys=Object.keys(errs).sort(function(a,b){return (+a)-(+b)});
+  const co=document.getElementById('errClearOld');if(co)co.hidden=!keys.some(function(k){return errs[k]&&errs[k].old});
   if(!keys.length){list.innerHTML='<p class="err-empty">'+esc(L('empty'))+'</p>';return}
   list.innerHTML=keys.map(function(n){
     const e=errs[n];
     return '<article class="err-row" data-n="'+esc(n)+'">'
-      +'<div class="err-meta"><span class="err-num">'+esc(L('q'))+' '+esc(n)+'</span></div>'
+      +'<div class="err-meta"><span class="err-num">'+esc(L('q'))+' '+esc(n)+'</span>'+(e.old?'<span class="err-old">'+esc(L('old'))+'</span>':'')+'</div>'
       +'<h4>'+esc(e.stem)+'</h4>'
       +'<p class="err-line"><b>'+esc(L('your'))+'</b> <span dir="ltr">'+esc(e.chosenText||'—')+'</span></p>'
       +'<p class="err-line ok"><b>'+esc(L('correct'))+'</b> <span dir="ltr">'+esc(e.correctText)+'</span></p>'
@@ -1841,16 +1847,18 @@ function syncErrChrome(){
   const c=document.getElementById('errClear');if(c)c.textContent=L('clear');
   const x=document.getElementById('errClose');if(x)x.textContent=L('close');
   const b=document.getElementById('errLabel');if(b)b.textContent=L('title');
+  const o=document.getElementById('errClearOld');if(o)o.textContent=L('clearOld');
 }
 document.getElementById('errBtn').onclick=function(){const p=document.getElementById('errPanel');p.hidden=!p.hidden;if(!p.hidden){renderErrs();p.scrollIntoView({behavior:'smooth',block:'start'})}};
 document.getElementById('errClose').onclick=function(){document.getElementById('errPanel').hidden=true};
 document.getElementById('errRetryAll').onclick=function(){if(!errCount())return;startRetry()};
 document.getElementById('errClear').onclick=function(){if(!errCount())return;if(!confirm(L('confirm')))return;Object.keys(errs).forEach(function(k){gone[k]=1});errs={};saveErrs();saveGone();renderErrs()};
+document.getElementById('errClearOld').onclick=function(){Object.keys(errs).forEach(function(k){if(errs[k]&&errs[k].old){gone[k]=1;delete errs[k]}});saveErrs();saveGone();renderErrs()};
 const _applyLang=applyLang;
 applyLang=function(){_applyLang();syncErrChrome();renderErrs();};
 (function backfill(){
   document.querySelectorAll('.q').forEach(function(q){const n=q.dataset.n;
-    if(store.ans[n]&&store.ans[n]!==q.dataset.ans&&!errs[n]&&!gone[n])recordErr(q,store.ans[n]);});
+    if(store.ans[n]&&store.ans[n]!==q.dataset.ans&&!errs[n]&&!gone[n])recordErr(q,store.ans[n],true);});
 })();
 syncErrChrome();renderErrs();
 </script></body></html>
