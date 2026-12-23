@@ -543,6 +543,10 @@ const ERRKEY=KEY+':errors:v1';
 let errs={};
 try{const rawE=localStorage.getItem(ERRKEY);if(rawE){const pe=JSON.parse(rawE);if(pe&&typeof pe==='object'&&!Array.isArray(pe))errs=pe}}catch(e){}
 function saveErrs(){try{localStorage.setItem(ERRKEY,JSON.stringify(errs))}catch(e){}}
+const GONEKEY=KEY+':errors-gone:v1';
+let gone={};
+try{const rawG=localStorage.getItem(GONEKEY);if(rawG){const pg2=JSON.parse(rawG);if(pg2&&typeof pg2==='object'&&!Array.isArray(pg2))gone=pg2}}catch(e){}
+function saveGone(){try{localStorage.setItem(GONEKEY,JSON.stringify(gone))}catch(e){}}
 function qStem(q){const s=q.querySelector('.q-stem');return s?s.textContent.trim():''}
 function chosenText(q,chosen){
   if(q.dataset.kind==='term')return String(chosen||'');
@@ -552,12 +556,13 @@ function chosenText(q,chosen){
 }
 function recordErr(q,chosen){
   const n=q.dataset.n;
+  if(gone[n]){delete gone[n];saveGone()}
   errs[n]={n:String(n),stem:qStem(q),chosen:String(chosen),chosenText:chosenText(q,chosen),
     correct:String(q.dataset.ans),correctText:(q.dataset.kind==='term'?String(q.dataset.ans):answerText(q)),
     page:String(q.dataset.page||''),kind:String(q.dataset.kind||'')};
   saveErrs();if(!retryActive)renderErrs();
 }
-function dropErr(n){delete errs[n];saveErrs();if(!retryActive)renderErrs()}
+function dropErr(n){delete errs[n];gone[n]=1;saveErrs();saveGone();if(!retryActive)renderErrs()}
 function errCount(){return Object.keys(errs).length}
 function paintBadge(){const c=document.getElementById('errCount');const k=errCount();if(c){c.textContent=k;c.hidden=k===0}}
 
@@ -638,7 +643,7 @@ function renderRetry(){
   document.getElementById('retryQuit').onclick=function(){renderErrs()};
 
   function finish(ok,chosen){
-    if(ok){delete errs[n];saveErrs();paintBadge()}
+    if(ok){delete errs[n];gone[n]=1;saveErrs();saveGone();paintBadge()}
     fb.hidden=false;fb.classList.toggle('bad',!ok);
     fb.innerHTML='<b>'+esc(ok?'صح':('غلط — الإجابة الصح: '+e.correctText))+'</b>'+(e.page?' <span class="fb-page">(صفحة '+esc(e.page)+')</span>':'')+(ok?' <span class="fb-page">(اتشال من قايمة الأخطاء)</span>':'');
     list.querySelectorAll('.opt').forEach(function(b){b.disabled=true;
@@ -671,6 +676,13 @@ function renderRetry(){
 document.getElementById('errBtn').onclick=function(){const p=document.getElementById('errPanel');p.hidden=!p.hidden;if(!p.hidden){renderErrs();p.scrollIntoView({behavior:'smooth',block:'start'})}};
 document.getElementById('errClose').onclick=function(){document.getElementById('errPanel').hidden=true};
 document.getElementById('errRetryAll').onclick=function(){if(!errCount())return;startRetry()};
-document.getElementById('errClear').onclick=function(){if(!confirm('متأكد إنك عايز تمسح كل الأخطاء؟'))return;errs={};saveErrs();renderErrs()};
+document.getElementById('errClear').onclick=function(){if(!confirm('متأكد إنك عايز تمسح كل الأخطاء؟'))return;Object.keys(errs).forEach(function(k){gone[k]=1});errs={};saveErrs();saveGone();renderErrs()};
+(function backfill(){
+  document.querySelectorAll('.q').forEach(function(q){
+    if(q.dataset.kind==='term')return;
+    const n=q.dataset.n;
+    if(store.ans[n]&&String(store.ans[n])!==String(q.dataset.ans)&&!errs[n]&&!gone[n])recordErr(q,store.ans[n]);
+  });
+})();
 renderErrs();
 </script></body></html>

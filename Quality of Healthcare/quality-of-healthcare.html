@@ -1728,6 +1728,10 @@ const ERRKEY=KEY+':errors:v1';
 let errs={};
 try{const rawE=localStorage.getItem(ERRKEY);if(rawE){const pe=JSON.parse(rawE);if(pe&&typeof pe==='object'&&!Array.isArray(pe))errs=pe}}catch(e){}
 function saveErrs(){try{localStorage.setItem(ERRKEY,JSON.stringify(errs))}catch(e){}}
+const GONEKEY=KEY+':errors-gone:v1';
+let gone={};
+try{const rawG=localStorage.getItem(GONEKEY);if(rawG){const pg2=JSON.parse(rawG);if(pg2&&typeof pg2==='object'&&!Array.isArray(pg2))gone=pg2}}catch(e){}
+function saveGone(){try{localStorage.setItem(GONEKEY,JSON.stringify(gone))}catch(e){}}
 const ETXT={
  ar:{title:'مراجعة الأخطاء',retryAll:'أعد كل الأخطاء',clear:'مسح الكل',close:'إغلاق',go:'روح للسؤال',retry:'أعد الإجابة',drop:'شيلها من الأخطاء',
   empty:'مفيش أخطاء لحد دلوقتي. أي سؤال تجاوب عليه غلط هيتسجل هنا أوتوماتيك.',q:'سؤال',your:'إجابتك:',correct:'الإجابة الصح:',why:'الشرح:',
@@ -1746,12 +1750,13 @@ function qStem(q){const e=q.querySelector('.q-stem');return e?e.textContent.trim
 function optText(q,k){const b=q.querySelector('.opt[data-k="'+k+'"]');if(!b)return '';const kk=b.querySelector('.k'),tt=b.querySelector('.t');return (kk?kk.textContent+'. ':'')+(tt?tt.textContent:'')}
 function recordErr(q,chosen){
   const n=q.dataset.n;
+  if(gone[n]){delete gone[n];saveGone()}
   errs[n]={n:String(n),stem:qStem(q),chosen:String(chosen),chosenText:optText(q,chosen),
     correct:String(q.dataset.ans),correctText:optText(q,q.dataset.ans),
     why:(QDATA[n]&&QDATA[n].w)?String(QDATA[n].w):''};
   saveErrs();if(!retryActive)renderErrs();
 }
-function dropErr(n){delete errs[n];saveErrs();if(!retryActive)renderErrs()}
+function dropErr(n){delete errs[n];gone[n]=1;saveErrs();saveGone();if(!retryActive)renderErrs()}
 function errCount(){return Object.keys(errs).length}
 function paintBadge(){const c=document.getElementById('errCount');const k=errCount();if(c){c.textContent=k;c.hidden=k===0}}
 
@@ -1815,7 +1820,7 @@ function renderRetry(){
   next.onclick=function(){retryAt++;renderRetry()};
   document.getElementById('retryQuit').onclick=function(){renderErrs()};
   function finish(ok,chosen){
-    if(ok){delete errs[n];saveErrs();paintBadge()}
+    if(ok){delete errs[n];gone[n]=1;saveErrs();saveGone();paintBadge()}
     fb.hidden=false;fb.classList.toggle('bad',!ok);
     fb.innerHTML='<b dir="auto">'+esc(ok?L('right'):L('wrong'))+'</b>'
       +'<span class="err-fb-ans" dir="ltr">'+esc(e.correctText)+'</span>'
@@ -1840,12 +1845,12 @@ function syncErrChrome(){
 document.getElementById('errBtn').onclick=function(){const p=document.getElementById('errPanel');p.hidden=!p.hidden;if(!p.hidden){renderErrs();p.scrollIntoView({behavior:'smooth',block:'start'})}};
 document.getElementById('errClose').onclick=function(){document.getElementById('errPanel').hidden=true};
 document.getElementById('errRetryAll').onclick=function(){if(!errCount())return;startRetry()};
-document.getElementById('errClear').onclick=function(){if(!errCount())return;if(!confirm(L('confirm')))return;errs={};saveErrs();renderErrs()};
+document.getElementById('errClear').onclick=function(){if(!errCount())return;if(!confirm(L('confirm')))return;Object.keys(errs).forEach(function(k){gone[k]=1});errs={};saveErrs();saveGone();renderErrs()};
 const _applyLang=applyLang;
 applyLang=function(){_applyLang();syncErrChrome();renderErrs();};
 (function backfill(){
   document.querySelectorAll('.q').forEach(function(q){const n=q.dataset.n;
-    if(store.ans[n]&&store.ans[n]!==q.dataset.ans&&!errs[n])recordErr(q,store.ans[n]);});
+    if(store.ans[n]&&store.ans[n]!==q.dataset.ans&&!errs[n]&&!gone[n])recordErr(q,store.ans[n]);});
 })();
 syncErrChrome();renderErrs();
 </script></body></html>
