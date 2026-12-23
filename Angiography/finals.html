@@ -403,7 +403,7 @@ const TXT={
      check:'Check',showModel:'Show model answer',hideModel:'Hide model answer',correct:'Correct',incorrect:'Incorrect',
      modelAnswer:'Model answer',gateHint:'Answer the multiple-choice question to unlock the next slide',yourAnswer:'Your answer',
      quiz:'Lecture quiz',quizNote:'English MCQs — auto-graded, with explanations',submit:'Check answers',retry:'Retry',graded:'Graded',
-     answerAll:'Answer all the questions first.',soonNotice:'This lecture is not published yet.',lastScore:(g,t,p)=>`Last score: ${g}/${t} · ${p}%`,saved:'Progress saved on this device'},
+     answerAll:'Answer all the questions first.',soonNotice:'This lecture is not published yet.',lastScore:(g,t,p)=>`Last score: ${g}/${t} · ${p}%`,saved:'Progress saved on this device',progLine:(d,t2,ld,lt)=>`Slides answered ${d} of ${t2} · lectures graded ${ld} of ${lt}`,resetSlides:'Clear slide answers',resetAsk:'Clear all your answers for this lecture?'},
  ar:{ready:'متاح',soon:'قريبًا',railTitle:'محاضرات الفاينال',slides:'السلايدات والصوت',slidesNote:'صورة السلايد، وتحتها الشرح بالصوت',
      slideOf:(n,t)=>`سلايد ${n} من ${t}`,prev:'السلايد اللي فات',next:'السلايد اللي بعده',openImg:'افتح الصورة بحجمها',autoNext:'شغّل اللي بعده لوحده',
      explanation:'الشرح',trackAr:'عربي',trackEn:'English',objectives:'هنخرج بإيه',source:'المرجع',lectureOf:(n,t)=>`المحاضرة ${n} / ${t}`,
@@ -412,7 +412,7 @@ const TXT={
      check:'تحقق',showModel:'اعرض الإجابة النموذجية',hideModel:'اخفي الإجابة النموذجية',correct:'صح',incorrect:'غلط',
      modelAnswer:'الإجابة النموذجية',gateHint:'جاوب سؤال الاختيار عشان تفتح السلايد اللي بعدها',yourAnswer:'إجابتك',
      quiz:'أسئلة المحاضرة',quizNote:'English MCQs — auto-graded, with explanations',submit:'صحّح الأسئلة',retry:'أعد الأسئلة',graded:'تم التصحيح',
-     answerAll:'جاوب على كل الأسئلة الأول.',soonNotice:'المحاضرة دي لسه متنزّلتش.',lastScore:(g,t,p)=>`آخر نتيجة: ${g}/${t} · ${p}%`,saved:'التقدم محفوظ على الجهاز'}};
+     answerAll:'جاوب على كل الأسئلة الأول.',soonNotice:'المحاضرة دي لسه متنزّلتش.',lastScore:(g,t,p)=>`آخر نتيجة: ${g}/${t} · ${p}%`,saved:'التقدم محفوظ على الجهاز',progLine:(d,t2,ld,lt)=>`سلايد متجاوب ${d} من ${t2} · محاضرات متصححة ${ld} من ${lt}`,resetSlides:'امسح إجابات المحاضرة',resetAsk:'متأكد إنك عايز تمسح كل إجابات المحاضرة دي؟'}};
 const t=()=>TXT[lang];
 let track=lang;
 let cur={lecture:1,slide:1};
@@ -431,7 +431,8 @@ function setRail(open){document.body.classList.toggle('rail-open',open);const b=
 function renderRail(){
   $('#rail').innerHTML=`<button class="rail-close" id="railClose" type="button" aria-label="Close">✕</button><p class="rail-title">${esc(t().railTitle)}</p>`+FINALS.lectures.map(l=>{
     const soon=l.status!=='ready';
-    const state=soon?t().soon:(store.done[l.n]?(Number.isFinite(store.done[l.n].pct)?store.done[l.n].pct+'%':t().ready):t().ready);
+    const lst=lecStats(l.n);
+    const state=soon?t().soon:(store.done[l.n]?(Number.isFinite(store.done[l.n].pct)?store.done[l.n].pct+'%':t().ready):(lst.done?lst.done+'/'+lst.total:t().ready));
     const name=lang==='ar'?l.titleAr:l.titleEn;
     return `<button class="lesson-link ${l.n===cur.lecture?'active':''}" data-open="${l.n}" ${soon?'disabled aria-disabled="true"':''}><span class="lesson-num">${esc(l.label||String(l.n).padStart(2,'0'))}</span><span class="lesson-name">${esc(name)}</span><span class="lesson-state">${esc(state)}</span></button>`;
   }).join('');
@@ -474,7 +475,7 @@ function renderLecture(){
     </div></div>
     <p class="slide-caption" id="slideCaption"></p>
     <section class="slide-q" id="slideQ" hidden></section>
-    <div class="slide-nav"><button class="secondary" id="prevSlide" type="button">${esc(t().prev)}</button><button class="primary" id="nextSlide" type="button">${esc(t().next)}</button><button class="secondary" id="slideFull" type="button">${esc(t().openImg)}</button></div>
+    <div class="slide-nav"><button class="secondary" id="prevSlide" type="button">${esc(t().prev)}</button><button class="primary" id="nextSlide" type="button">${esc(t().next)}</button><button class="secondary" id="slideFull" type="button">${esc(t().openImg)}</button><button class="secondary" id="resetSlides" type="button">${esc(t().resetSlides)}</button></div>
     <p class="gate-note" id="gateNote" hidden></p>
     <div class="slide-strip" id="slideStrip"></div>
   </section>
@@ -485,8 +486,11 @@ function renderLecture(){
   </section>`;
   renderSlide();
   renderQuiz();
-  $('#progressFill').style.width=(prior&&Number.isFinite(prior.pct)?prior.pct:0)+'%';
-  $('#saveStatus').textContent=prior?t().lastScore(prior.got,prior.total,Number.isFinite(prior.pct)?prior.pct:0):t().saved;
+  renderProgress();
+  $('#resetSlides').addEventListener('click',()=>{
+    if(!confirm(t().resetAsk))return;
+    delete sqStore[cur.lecture];sqSave();renderSlide();renderQuiz();renderProgress();renderRail();
+  });
   $('#prevSlide').addEventListener('click',()=>go(cur.slide-1));
   $('#nextSlide').addEventListener('click',()=>go(cur.slide+1));
   document.querySelectorAll('.track-btn').forEach(b=>b.addEventListener('click',()=>{const wasPlaying=!AUD.paused;track=b.dataset.track;renderSlide();if(wasPlaying)AUD.play().catch(()=>{})}));
@@ -523,9 +527,10 @@ function paintTime(){
 }
 function seek(e){const r=e.currentTarget.getBoundingClientRect();const p=(e.clientX-r.left)/r.width;if(AUD.duration)AUD.currentTime=p*AUD.duration}
 
+function savePos(){try{localStorage.setItem(POS_KEY,JSON.stringify({lecture:cur.lecture,slide:cur.slide}))}catch(e){}}
 function go(n,play){if(n<1||n>ready.slides.length)return;
   if(n>cur.slide&&!mcqDone(ready.slides[cur.slide-1])){gateHintFlash();return}
-  cur.slide=n;renderSlide();if(play)AUD.play().catch(()=>{})}
+  cur.slide=n;renderSlide();savePos();if(play)AUD.play().catch(()=>{})}
 
 function renderSlide(){
   const s=ready.slides[cur.slide-1];
@@ -561,7 +566,20 @@ const SQ_SUBJECT='angiography';
 let sqStore={};
 try{const r=localStorage.getItem(SQ_KEY);if(r){const p=JSON.parse(r);if(p&&p.v===2&&p.subject===SQ_SUBJECT&&p.progress&&typeof p.progress==='object')sqStore=p.progress}}catch(e){}
 function sqSave(){try{localStorage.setItem(SQ_KEY,JSON.stringify({v:2,subject:SQ_SUBJECT,progress:sqStore}))}catch(e){}}
-let sqSession={};
+/* Slide answers are persisted with the progress, so coming back shows what was answered. */
+const POS_KEY='study-system:angiography-finals:pos';
+function sqAnsRead(L,n){const l=sqStore[L];const a=l&&l.__ans?l.__ans[n]:null;return (a&&typeof a==='object')?a:{mcq:{},fill:{},fillOk:{},essay:{}}}
+function sqAns(L,n){
+  sqStore[L]=sqStore[L]||{};
+  if(!sqStore[L].__ans||typeof sqStore[L].__ans!=='object')sqStore[L].__ans={};
+  let a=sqStore[L].__ans[n];
+  if(!a||typeof a!=='object'){a={};sqStore[L].__ans[n]=a}
+  a.mcq=a.mcq&&typeof a.mcq==='object'?a.mcq:{};
+  a.fill=a.fill&&typeof a.fill==='object'?a.fill:{};
+  a.fillOk=a.fillOk&&typeof a.fillOk==='object'?a.fillOk:{};
+  a.essay=a.essay&&typeof a.essay==='object'?a.essay:{};
+  return a;
+}
 /* One-time: carry over which slides were answered from the old shared key (answers are dropped). */
 try{if(!Object.keys(sqStore).length){const legacy=localStorage.getItem('study-system:finals:sq');if(legacy){const p=JSON.parse(legacy)||{};const prog={};
 Object.keys(p).forEach(L=>{const src=p[L];if(!src||typeof src!=='object')return;const out={};
@@ -570,12 +588,27 @@ const done={};Object.keys(src).forEach(n=>{if(n.indexOf('__')===0)return;const a
 if(Object.keys(done).length)out.__done=done;
 prog[L]=out});sqStore=prog;sqSave()}}}catch(e){}
 function sqFor(L,n){const a=(window.SLIDE_QUESTIONS||{})[String(L)];return a?a[String(n)]:null}
-function sqAns(L,n){const k=String(L)+':'+String(n);sqSession[k]=sqSession[k]||{mcq:{},fill:{},fillOk:{},essay:{}};return sqSession[k]}
 function sqMarkDone(L,n){sqStore[L]=sqStore[L]||{};if(!sqStore[L].__done)sqStore[L].__done={};sqStore[L].__done[n]=true;sqSave()}
 function sqIsDone(L,n){const l=sqStore[L];return !!(l&&l.__done&&l.__done[n])}
-function mcqDone(s){const q=sqFor(cur.lecture,s.n);if(!q||!q.mcq||!q.mcq.length)return true;const a=sqAns(cur.lecture,s.n).mcq;return q.mcq.every((_,i)=>a[i]!==undefined)||sqIsDone(cur.lecture,s.n)}
+function mcqDone(s){const q=sqFor(cur.lecture,s.n);if(!q||!q.mcq||!q.mcq.length)return true;const a=sqAnsRead(cur.lecture,s.n).mcq;return q.mcq.every((_,i)=>a[i]!==undefined)||sqIsDone(cur.lecture,s.n)}
 function slideQCount(L){const a=(window.SLIDE_QUESTIONS||{})[String(L)];return a?Object.keys(a).length:0}
 function slideProgress(){let d=0,t=0;ready.slides.forEach(s=>{const q=sqFor(cur.lecture,s.n);if(q&&q.mcq&&q.mcq.length){t++;if(mcqDone(s))d++}});return {done:d,total:t}}
+function lecStats(L){let d=0,t=0;const l=FINALS.lectures.find(x=>x.n===L);if(!l||!l.slides)return {done:0,total:0};
+  l.slides.forEach(s=>{const q=sqFor(L,s.n);if(q&&q.mcq&&q.mcq.length){t++;if(sqIsDone(L,s.n))d++}});return {done:d,total:t}}
+function subjectProgress(){
+  let done=0,total=0,lecDone=0,lecTotal=0;
+  FINALS.lectures.filter(l=>l.status==='ready').forEach(l=>{
+    lecTotal++;if(store.done[l.n])lecDone++;
+    const st=lecStats(l.n);done+=st.done;total+=st.total;
+  });
+  return {done,total,lecDone,lecTotal,pct:total?Math.round(done/total*100):0};
+}
+function renderProgress(){
+  const st=subjectProgress();
+  const bar=$('#progressFill');if(bar)bar.style.width=(st.done?Math.max(2,st.pct):0)+'%';
+  const lab=$('#saveStatus');
+  if(lab)lab.textContent=(st.done||st.lecDone)?t().progLine(st.done,st.total,st.lecDone,st.lecTotal):t().saved;
+}
 function quizLocked(){if(!slideQCount(cur.lecture))return false;const st=slideProgress();return st.done<st.total}
 function refreshGate(s){const gated=!mcqDone(s);$('#nextSlide').disabled=cur.slide===ready.slides.length||gated;const n=$('#gateNote');if(n){n.hidden=!gated;n.textContent=gated?t().gateHint:''}}
 function gateHintFlash(){const n=$('#gateNote');if(n){n.hidden=false;n.textContent=t().gateHint;n.classList.add('flash');setTimeout(()=>n.classList.remove('flash'),700)}}
@@ -640,7 +673,7 @@ function renderSlideQ(s){
     const qi=+blk.dataset.qi, m=q.mcq[qi];
     blk.querySelectorAll('.sq-opt').forEach(btn=>btn.addEventListener('click',()=>{
       if(ans.mcq[qi]!==undefined)return;
-      ans.mcq[qi]=+btn.dataset.oi;sqMarkDone(cur.lecture,s.n);renderSlideQ(s);refreshGate(s);renderQuiz();
+      ans.mcq[qi]=+btn.dataset.oi;sqMarkDone(cur.lecture,s.n);renderSlideQ(s);refreshGate(s);renderQuiz();renderProgress();renderRail();
     }));
   });
   box.querySelectorAll('[data-check]').forEach(btn=>btn.addEventListener('click',()=>{
@@ -649,10 +682,10 @@ function renderSlideQ(s){
     const input=blk.querySelector('.sq-input');
     const val=input.value;
     const ok=(f.a||[]).some(a=>sqNorm(a)===sqNorm(val));
-    ans.fill[fi]=val;ans.fillOk[fi]=ok;renderSlideQ(s);
+    ans.fill[fi]=val;ans.fillOk[fi]=ok;sqSave();renderSlideQ(s);renderProgress();
   }));
   box.querySelectorAll('[data-model]').forEach(btn=>btn.addEventListener('click',()=>{
-    const ei=+btn.dataset.model;ans.essay[ei]=!ans.essay[ei];renderSlideQ(s);
+    const ei=+btn.dataset.model;ans.essay[ei]=!ans.essay[ei];sqSave();renderSlideQ(s);
   }));
 }
 
@@ -692,9 +725,7 @@ function grade(e){
   const pct=ready.quiz.length?Math.round(got/ready.quiz.length*100):0;
   store.done[ready.n]={answers,got,total:ready.quiz.length,pct,due:Date.now()+7*864e5};
   try{delete draft[ready.n]}catch(e){}
-  save();renderQuiz();renderRail();
-  $('#progressFill').style.width=pct+'%';
-  $('#saveStatus').textContent=t().lastScore(got,ready.quiz.length,pct);
+  save();renderQuiz();renderRail();renderProgress();
 }
 
 $('#languageBtn').addEventListener('click',()=>{lang=lang==='ar'?'en':'ar';track=lang;try{localStorage.setItem('study-system:lang',lang)}catch(e){}applyLang();renderRail();renderLecture()});
@@ -707,6 +738,9 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeSlideOverlay()
 $('#railToggle')?.addEventListener('click',()=>setRail(!document.body.classList.contains('rail-open')));
 $('#railBackdrop')?.addEventListener('click',()=>setRail(false));
 document.addEventListener('keydown',e=>{if(e.key==='Escape')setRail(false)});
+try{const p=JSON.parse(localStorage.getItem(POS_KEY)||'null');
+  if(p&&Number.isFinite(p.lecture)){const L=FINALS.lectures.find(x=>x.n===p.lecture);
+    if(L&&L.status==='ready'){cur.lecture=L.n;cur.slide=Math.min(Math.max(1,p.slide||1),L.slides.length)}}}catch(e){}
 applyLang();renderRail();renderLecture();
 </script>
 </body></html>
