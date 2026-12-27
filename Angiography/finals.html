@@ -390,6 +390,7 @@ body.overlay-open{overflow:hidden}
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const KEY='study-system:angiography-finals:v1';
+const IMG_V='?v=3';
 let lang=(function(){try{return localStorage.getItem('study-system:lang')==='ar'?'ar':'en'}catch(e){return 'en'}})();
 let store={done:{}}; let draft={};
 try{const raw=localStorage.getItem(KEY);if(raw){const p=JSON.parse(raw);if(p&&typeof p==='object'&&p.done&&typeof p.done==='object'){const d={};Object.keys(p.done).forEach(k=>{const v=p.done[k];if(v&&typeof v==='object'&&Array.isArray(v.answers)&&Number.isFinite(v.total)&&v.total>0&&Number.isFinite(v.pct))d[k]=v});store={done:d}}}}catch(e){}
@@ -536,7 +537,7 @@ function renderSlide(){
   const s=ready.slides[cur.slide-1];
   $('#slideCounter').textContent=t().slideOf(s.n,ready.slides.length);
   $('#slideTitle').textContent=s.titleEn;
-  const img=$('#slideImg');img.src=s.img;img.alt=`Slide ${s.n}: ${s.titleEn}`;
+  const img=$('#slideImg');img.src=s.img+IMG_V;img.alt=`Slide ${s.n}: ${s.titleEn}`;
   const capTxt=lang==='ar'?s.captionAr:s.captionEn;
   const capEl=$('#slideCaption');
   capEl.textContent=capTxt||'';
@@ -547,7 +548,7 @@ function renderSlide(){
   if(aSrc){AUD.src=aSrc}else{AUD.pause();AUD.removeAttribute('src');AUD.load()}
   applyRate();
   document.querySelectorAll('.track-btn').forEach(b=>b.classList.toggle('active',b.dataset.track===track));
-  const ov=$('#slideOverlayImg'); if(ov&&!$('#slideOverlay').hidden) ov.src=s.img;
+  const ov=$('#slideOverlayImg'); if(ov&&!$('#slideOverlay').hidden) ov.src=s.img+IMG_V;
   $('#prevSlide').disabled=cur.slide===1;
   const gated=!mcqDone(s);
   $('#nextSlide').disabled=cur.slide===ready.slides.length||gated;

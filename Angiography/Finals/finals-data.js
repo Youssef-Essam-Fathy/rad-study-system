@@ -462,7 +462,7 @@ const FINALS ={
    "slides": [
     {
      "n": 1,
-     "img": "Finals/lecture-02/slide-18.jpg",
+     "img": "Finals/lecture-02/slide-18-v2.jpg",
      "audioAr": "Finals/lecture-02/audio/slide-18.mp3",
      "audioEn": "Finals/lecture-02/audio/slide-18-en.mp3",
      "titleEn": "Angiographic materials: vascular access",
