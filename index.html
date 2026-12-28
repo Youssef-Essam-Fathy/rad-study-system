@@ -1,4 +1,4 @@
-<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%230e1b24'/%3E%3Cg fill='%235fc4b6'%3E%3Cpath d='M12 12L12 3.5A8.5 8.5 0 0 1 19.4 7.7Z'/%3E%3Cpath d='M12 12L19.4 16.3A8.5 8.5 0 0 1 12 20.5Z'/%3E%3Cpath d='M12 12L4.6 16.3A8.5 8.5 0 0 1 4.6 7.7Z'/%3E%3C/g%3E%3Ccircle cx='12' cy='12' r='2' fill='%23eea236'/%3E%3C/svg%3E"><meta name="app-build" content="2026-12-20.2"><meta name="color-scheme" content="light"><title>Study System — Subject Library</title><style>
+<!doctype html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%230e1b24'/%3E%3Cg fill='%235fc4b6'%3E%3Cpath d='M12 12L12 3.5A8.5 8.5 0 0 1 19.4 7.7Z'/%3E%3Cpath d='M12 12L19.4 16.3A8.5 8.5 0 0 1 12 20.5Z'/%3E%3Cpath d='M12 12L4.6 16.3A8.5 8.5 0 0 1 4.6 7.7Z'/%3E%3C/g%3E%3Ccircle cx='12' cy='12' r='2' fill='%23eea236'/%3E%3C/svg%3E"><meta name="app-build" content="2026-12-28.1"><meta name="color-scheme" content="light"><title>Study System — Subject Library</title><style>
 :root{
 --ink:#0e1b24;--ink2:#16293a;--paper:#eef3f4;--card:#ffffff;--line:#dbe4e7;--line2:#e7eef0;
 --muted:#5d7280;--text:#1b2a35;--text2:#3a5160;
@@ -316,6 +316,7 @@ body.focus-mode{overflow:hidden}
 .exam-timer:before{content:'';width:6px;height:6px;border-radius:50%;background:#eea236;flex:none}
 .exam-timer.done{background:#e7f2ee;color:#1e8a63}
 .exam-timer.done:before{background:#1e8a63}
+.exam-timer.past{display:none}
 @media(max-width:600px){.exam-timer{font-size:.68rem;padding:3px 9px}}
 
 .howto{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow-sm);padding:20px 22px;margin-top:22px}
@@ -350,9 +351,11 @@ const AR_DIGITS='٠١٢٣٤٥٦٧٨٩';
 function arNum(n){return String(n).split('').map(c=>/\d/.test(c)?AR_DIGITS[+c]:c).join('')}
 function cairoOffsetMs(d){const p=new Intl.DateTimeFormat('en-US',{timeZone:CAIRO_TZ,hour12:false,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',second:'2-digit'}).formatToParts(d);const o={};for(const x of p)o[x.type]=x.value;const asUTC=Date.UTC(+o.year,+o.month-1,+o.day,(+o.hour)%24,+o.minute,+o.second);return asUTC-d.getTime()}
 function examInstant(spec){const m=/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})$/.exec(spec||'');if(!m)return 0;const guess=Date.UTC(+m[1],+m[2]-1,+m[3],+m[4],+m[5]);return guess-cairoOffsetMs(new Date(guess))}
+function cairoYMD(ms){const d=new Date(ms+cairoOffsetMs(new Date(ms)));return d.getUTCFullYear()*10000+(d.getUTCMonth()+1)*100+d.getUTCDate()}
 function examText(spec){
-  const ms=examInstant(spec)-Date.now();
-  if(ms<=0)return {ar:'النهاردة',en:'Today',done:true};
+  const at=examInstant(spec);
+  const ms=at-Date.now();
+  if(ms<=0)return cairoYMD(Date.now())===cairoYMD(at)?{ar:'النهاردة',en:'Today',done:true}:{hidden:true};
   const hours=Math.ceil(ms/36e5);
   if(hours<24){
     if(hours===1)return {ar:'فاضل ساعة',en:'1 hour left'};
@@ -370,6 +373,7 @@ function renderExamTimers(){
     el.dataset.ar=txt.ar;el.dataset.en=txt.en;
     el.textContent=lang==='ar'?txt.ar:txt.en;
     el.classList.toggle('done',!!txt.done);
+    el.classList.toggle('past',!!txt.hidden);
     el.title=lang==='ar'?'بداية لجنة الامتحان':'Exam start';
   });
 }
