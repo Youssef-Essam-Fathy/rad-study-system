@@ -1,0 +1,1185 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%230e1b24'/%3E%3Cg fill='%235fc4b6'%3E%3Cpath d='M12 12L12 3.5A8.5 8.5 0 0 1 19.4 7.7Z'/%3E%3Cpath d='M12 12L19.4 16.3A8.5 8.5 0 0 1 12 20.5Z'/%3E%3Cpath d='M12 12L4.6 16.3A8.5 8.5 0 0 1 4.6 7.7Z'/%3E%3C/g%3E%3Ccircle cx='12' cy='12' r='2' fill='%23eea236'/%3E%3C/svg%3E">
+<title>نماذج امتحانات الإنفكشن — فاينال مكافحة العدوى</title>
+<style>
+:root{
+--ink:#0e1b24;--ink2:#16293a;--paper:#eef3f4;--card:#fff;--line:#dbe4e7;--line2:#e7eef0;
+--muted:#5d7280;--text:#1b2a35;--text2:#3a5160;
+--teal:#0f9187;--teal-strong:#0a756c;--teal-soft:#dff2ef;--teal-softer:#f2faf8;
+--amber:#eea236;--amber-soft:#fcf2dd;--amber-ink:#8a5d18;
+--red:#cf5c4a;--red-soft:#faecea;--good:#1e8a63;--good-soft:#e4f4ec;
+--radius:16px;--radius-sm:11px;
+--shadow:0 12px 34px rgba(14,27,36,.08);--shadow-sm:0 3px 12px rgba(14,27,36,.06);
+--serif:Georgia,'Times New Roman',serif;--sans:'Aptos','Segoe UI','Noto Sans Arabic',Tahoma,system-ui,sans-serif
+}
+*{box-sizing:border-box}
+html{background:var(--paper);color:var(--text);font-family:var(--sans);-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;background:var(--paper);-webkit-font-smoothing:antialiased;padding-bottom:96px}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer}
+button:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.topbar{min-height:58px;background:var(--ink);color:#f2f9f8;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 16px;position:sticky;top:0;z-index:20;box-shadow:0 2px 14px rgba(14,27,36,.25)}
+.brand{display:flex;align-items:center;gap:9px;font-weight:700;font-size:.95rem}
+.brand-mark{width:28px;height:28px;border-radius:8px;background:var(--teal-strong);display:grid;place-items:center;flex:none}
+.brand-mark svg{width:17px;height:17px;display:block}
+.score-chip{font-size:.82rem;background:rgba(255,255,255,.12);border-radius:999px;padding:6px 12px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.score-chip bdi{unicode-bidi:isolate}
+.shell{max-width:820px;margin:0 auto;padding:16px 14px 30px}
+.hero{background:linear-gradient(135deg,var(--ink) 0%,var(--ink2) 100%);color:#eaf5f3;border-radius:20px;padding:22px 20px;position:relative;overflow:hidden;box-shadow:var(--shadow)}
+.hero:after{content:'';position:absolute;inset-inline-end:-60px;top:-90px;width:240px;height:240px;border:1px solid rgba(93,191,177,.3);border-radius:50%;box-shadow:0 0 0 26px rgba(93,191,177,.05),0 0 0 58px rgba(93,191,177,.035)}
+.eyebrow{color:#9fd8cf;font-size:.76rem;letter-spacing:.06em;margin:0 0 8px}
+.hero h1{font-family:var(--serif);font-weight:600;font-size:clamp(1.35rem,5vw,1.9rem);line-height:1.2;margin:0 0 8px;position:relative;z-index:1}
+.hero p{color:#c3d6d4;line-height:1.7;font-size:.9rem;margin:0;max-width:52ch;position:relative;z-index:1}
+.dist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:16px;position:relative;z-index:1}
+.dist div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:9px 11px}
+.dist b{display:block;font-size:.95rem;color:#fff;direction:ltr;unicode-bidi:isolate}
+.dist span{font-size:.76rem;color:#a9c0c0}
+.total{margin-top:10px;font-size:.82rem;color:#bfe6de;position:relative;z-index:1}
+.tabs{display:flex;gap:6px;background:#e2eaec;border:1px solid var(--line);padding:5px;border-radius:999px;margin:16px 0 14px;overflow-x:auto}
+.tab{border:0;background:transparent;color:var(--text2);padding:9px 16px;border-radius:999px;font-size:.88rem;font-weight:600;white-space:nowrap;min-height:40px;transition:background .15s,color .15s}
+.tab.active{background:var(--ink);color:#fff;box-shadow:var(--shadow-sm)}
+.examhead{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;box-shadow:var(--shadow-sm);margin-bottom:14px}
+.examhead h2{font-family:var(--serif);font-size:1.15rem;margin:0 0 6px;font-weight:600}
+.examhead p{margin:0;color:var(--text2);font-size:.85rem;line-height:1.7}
+.examhead .src{margin-top:9px;font-size:.75rem;color:var(--muted)}
+.examhead .src .lbl{display:block;margin-bottom:3px}
+.examhead .src .en{display:block;direction:ltr;unicode-bidi:isolate;text-align:left;line-height:1.7}
+.mlegend ol{list-style:upper-alpha}
+.section{margin:18px 0 0}
+.sechead{display:block;margin:0 2px 9px;padding-inline:2px}
+.sechead h3{font-size:.92rem;margin:0;color:var(--teal-strong);font-weight:700;line-height:1.6;overflow-wrap:anywhere}
+.sechead .mk{display:block;font-size:.75rem;color:var(--muted);margin-top:1px}
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px 15px;margin-bottom:10px;box-shadow:var(--shadow-sm)}
+.qtop{display:flex;gap:9px;align-items:flex-start}
+.qnum{flex:none;width:26px;height:26px;border-radius:8px;background:var(--teal-soft);color:var(--teal-strong);display:grid;place-items:center;font-size:.8rem;font-weight:700;font-variant-numeric:tabular-nums}
+.qtext{font-size:.94rem;line-height:1.6;color:var(--text);direction:ltr;text-align:left;flex:1}
+.opts{margin-top:10px;display:grid;gap:7px}
+.opt{display:flex;gap:9px;align-items:flex-start;border:1px solid var(--line);background:#fbfdfd;border-radius:var(--radius-sm);padding:9px 11px;text-align:left;direction:ltr;font-size:.88rem;line-height:1.5;color:var(--text);transition:border-color .15s,background .15s}
+.opt:hover{border-color:#b9d6d2;background:var(--teal-softer)}
+.opt .ltr{flex:none;width:20px;height:20px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:.72rem;font-weight:700;color:var(--muted);background:#fff}
+.opt.sel{border-color:var(--teal);background:var(--teal-soft)}
+.opt.sel .ltr{background:var(--teal);border-color:var(--teal);color:#fff}
+.opt.right{border-color:var(--good);background:var(--good-soft)}
+.opt.right .ltr{background:var(--good);border-color:var(--good);color:#fff}
+.opt.wrong{border-color:var(--red);background:var(--red-soft)}
+.opt.wrong .ltr{background:var(--red);border-color:var(--red);color:#fff}
+.opt[disabled]{cursor:default}
+.why{margin-top:9px;border-inline-start:3px solid var(--teal);background:var(--teal-softer);border-radius:0 10px 10px 0;padding:8px 11px;font-size:.82rem;line-height:1.6;color:var(--text2)}
+.why b{color:var(--teal-strong);font-weight:700;direction:ltr;unicode-bidi:isolate;display:inline-block}
+.why .en{direction:ltr;display:block;text-align:left}
+.why .ref{display:block;margin-top:4px;font-size:.74rem;color:var(--muted);direction:rtl;text-align:right}
+.mrow{display:grid;grid-template-columns:1fr;gap:8px;margin-top:9px}
+.mitem{border:1px solid var(--line);border-radius:var(--radius-sm);padding:9px 11px;background:#fbfdfd}
+.mitem .def{font-size:.87rem;line-height:1.55;direction:ltr;text-align:left;margin-bottom:7px}
+.mitem select{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:9px;background:#fff;font-size:.85rem;direction:ltr;text-align:left;min-height:40px}
+.mitem.ok{border-color:var(--good);background:var(--good-soft)}
+.mitem.bad{border-color:var(--red);background:var(--red-soft)}
+.mlegend{border:1px dashed var(--line);border-radius:var(--radius-sm);padding:10px 12px;background:#f7fbfb;margin-bottom:10px}
+.mlegend h4{margin:0 0 6px;font-size:.78rem;color:var(--muted);font-weight:600}
+.mlegend ol{margin:0;padding-inline-start:18px;font-size:.83rem;line-height:1.75;direction:ltr;text-align:left}
+.scenario{border:1px solid var(--line);border-radius:var(--radius);background:var(--card);box-shadow:var(--shadow-sm);overflow:hidden;margin-bottom:10px}
+.scenario .st{background:var(--amber-soft);color:var(--amber-ink);font-size:.78rem;font-weight:700;padding:8px 13px;letter-spacing:.02em}
+.scenario .sb{padding:13px 15px;font-size:.9rem;line-height:1.7;direction:ltr;text-align:left;color:var(--text)}
+.subq{border-top:1px solid var(--line2);padding:12px 15px}
+.subq .sq{font-size:.9rem;line-height:1.6;direction:ltr;text-align:left;margin-bottom:8px}
+.subq .sq .n{color:var(--teal-strong);font-weight:700}
+textarea{width:100%;min-height:84px;padding:10px 11px;border:1px solid var(--line);border-radius:var(--radius-sm);background:#fbfdfd;font-size:.88rem;line-height:1.6;resize:vertical;direction:ltr;text-align:left}
+textarea:focus{background:#fff}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:9px;align-items:center}
+.btn{border:1px solid var(--line);background:#fff;color:var(--text2);border-radius:999px;padding:8px 14px;font-size:.82rem;font-weight:600;min-height:38px;transition:border-color .15s,background .15s,color .15s}
+.btn:hover{border-color:var(--teal);color:var(--teal-strong)}
+.btn.ghost{background:transparent}
+.btn.on-good{background:var(--good-soft);border-color:var(--good);color:var(--good)}
+.btn.on-bad{background:var(--red-soft);border-color:var(--red);color:var(--red)}
+.model{margin-top:10px;border:1px solid var(--line2);border-radius:var(--radius-sm);background:#f7fbfb;padding:11px 13px;display:none}
+.model.open{display:block}
+.model h5{margin:0 0 7px;font-size:.78rem;color:var(--teal-strong);letter-spacing:.02em}
+.model ul{margin:0;padding-inline-start:17px;font-size:.85rem;line-height:1.7;direction:ltr;text-align:left;color:var(--text)}
+.model ul li{margin-bottom:3px}
+.model .ref{margin-top:7px;font-size:.73rem;color:var(--muted);direction:rtl;text-align:right}
+.result{display:none;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);box-shadow:var(--shadow);padding:16px 18px;margin-bottom:14px}
+.result.open{display:block}
+.result .big{font-family:var(--serif);font-size:2rem;font-weight:600;line-height:1.15;color:var(--ink)}
+.result .big bdi{direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums}
+.result .big small{font-size:.9rem;color:var(--muted);font-family:var(--sans);font-weight:400}
+.result .msg{font-size:.88rem;color:var(--text2);margin-top:6px;line-height:1.6}
+.brk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.brk div{background:#f6faf9;border:1px solid var(--line2);border-radius:10px;padding:8px 10px;font-size:.8rem;color:var(--text2)}
+.brk b{display:block;color:var(--ink);font-size:.95rem;font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate;text-align:right}
+.note{font-size:.76rem;color:var(--muted);margin-top:10px;line-height:1.6}
+.footbar{position:fixed;inset-inline:0;bottom:0;z-index:30;background:rgba(238,243,244,.94);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+.footin{max-width:820px;margin:0 auto;display:flex;align-items:center;gap:10px}
+.prog{flex:1;min-width:0}
+.prog .bar{height:7px;background:#dbe4e7;border-radius:999px;overflow:hidden}
+.prog .bar span{display:block;height:100%;width:0;background:var(--teal);transition:width .3s}
+.prog small{display:block;font-size:.72rem;color:var(--muted);margin-top:4px;white-space:nowrap}
+.cta{border:0;background:var(--teal-strong);color:#fff;border-radius:999px;padding:11px 18px;font-size:.88rem;font-weight:700;min-height:44px;box-shadow:var(--shadow-sm);white-space:nowrap}
+.cta:hover{background:#086158}
+.cta.sec{background:#fff;color:var(--text2);border:1px solid var(--line)}
+@media(min-width:640px){
+.dist{grid-template-columns:repeat(4,minmax(0,1fr))}
+.brk{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media print{
+.topbar,.footbar,.tabs,.actions,.sitefoot{display:none!important}
+body{padding-bottom:0;background:#fff}
+.qcard,.scenario,.result{break-inside:avoid;box-shadow:none}
+}
+
+.brand-group{display:flex;align-items:center;gap:8px;min-width:0}
+.brand{color:inherit;text-decoration:none;white-space:nowrap}
+.brand:hover{opacity:.9}
+.brand-mark{width:30px;height:30px;border-radius:9px;background:#0a756c;padding:4px;box-shadow:inset 0 0 0 1px rgba(95,196,182,.35)}
+.brand-mark svg{width:100%;height:100%}
+.toolbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tool-btn{border:0;color:#f2f9f8;background:transparent;border-radius:8px;padding:8px 12px;font-size:.86rem;text-decoration:none;min-height:38px;display:inline-flex;align-items:center;white-space:nowrap}
+.tool-btn:hover{background:rgba(255,255,255,.12)}
+.sitefoot{max-width:820px;margin:0 auto;padding:6px 14px 8px;font-size:.78rem;color:var(--muted);line-height:1.7;text-align:center}
+.sitefoot a{color:var(--teal-strong);font-weight:600;text-decoration:none}
+.sitefoot a:hover{text-decoration:underline}
+@media(max-width:600px){.topbar{padding:8px 12px}.toolbar{gap:5px}.tool-btn{padding:8px 10px;font-size:.76rem;min-height:36px}.brand{font-size:.9rem}.brand-mark{width:26px;height:26px;border-radius:8px}}@media(max-width:430px){.score-chip{display:none}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="brand-group"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><g fill="#5fc4b6"><path d="M12 12 L12 2 A10 10 0 0 1 20.66 7 Z"/><path d="M12 12 L20.66 17 A10 10 0 0 1 12 22 Z"/><path d="M12 12 L3.34 17 A10 10 0 0 1 3.34 7 Z"/></g><circle cx="12" cy="12" r="2.2" fill="#eea236"/></svg></span><span>Study System</span></a></div><div class="toolbar"><a class="tool-btn" href="finals.html">فاينال الإنفكشن</a><a class="tool-btn" href="../index.html">كل المواد</a><span class="score-chip" id="topScore"><bdi>20</bdi> درجة</span></div></header>
+
+<main class="shell">
+  <section class="hero">
+    <p class="eyebrow">INFECTION CONTROL · FINAL EXAM PRACTICE</p>
+    <h1>٣ نماذج امتحانات على توزيعة الامتحان</h1>
+    <p>كل نموذج 20 درجة بنفس شكل الامتحان: MCQ ثم Matching ثم Case ثم Enumerate. جاوب الأول، وبعد ما تخلّص اضغط «صحّح الامتحان» تشوف إجاباتك الصح، وكل سؤال مقالي جنبه إجابة نموذجية من المحاضرات.</p>
+    <div class="dist">
+      <div><b>8 × 1</b><span>MCQ · 8 درجات</span></div>
+      <div><b>8 × 0.5</b><span>Matching · 4 درجات</span></div>
+      <div><b>3 × 1</b><span>Case · 3 درجات</span></div>
+      <div><b>5 × 1</b><span>Enumerate · 5 درجات</span></div>
+    </div>
+    <div class="total">المجموع 20 درجة · من غير صور خالص · الأسئلة والإجابات بالإنجليزي زي الامتحان</div>
+  </section>
+
+  <nav class="tabs" id="tabs"></nav>
+  <div class="result" id="result"></div>
+  <section class="examhead" id="examhead"></section>
+  <div id="exam"></div>
+</main>
+
+<p class="sitefoot">نماذج امتحانات مكافحة العدوى — من منهج المحاضرات الست، بدون صور. <a href="finals.html">ارجع لفاينال الإنفكشن</a> · <a href="../index.html">كل المواد</a></p>
+<div class="footbar">
+  <div class="footin">
+    <div class="prog">
+      <div class="bar"><span id="progBar"></span></div>
+      <small id="progTxt">لسه مابدأتش</small>
+    </div>
+    <button class="cta sec" id="resetBtn">امسح</button>
+    <button class="cta" id="gradeBtn">صحّح الامتحان</button>
+  </div>
+</div>
+<script>
+const DATA = [
+ {
+  "name": "النموذج الأول",
+  "note": "نموذج كامل على توزيعة الامتحان: MCQ 8، Matching 8، Case 3، Enumerate 5. الأسئلة من المحاضرات الستة، والأرقام اللي جنب كل إجابة هي مصدرها (محاضرة وسلايد).",
+  "src": "1. Chain of infection · 2. Standard precaution · 3. Transmission based precautions · 4. Medical waste & sterilization · 5. Needle stick & PEP · 6. Role of radiologic technologist",
+  "mcq": [
+   {
+    "q": "In the chain of infection, transmission only takes place if:",
+    "opts": [
+     "all six links are intact",
+     "the pathogen is a bacterium",
+     "the host is already immune",
+     "the reservoir is human"
+    ],
+    "a": 0,
+    "why": "There are six steps in the chain, and transmission takes place only if all six links are intact.",
+    "src": "Lecture 1 · slide 2"
+   },
+   {
+    "q": "A person who is infectious before their own symptoms start is called:",
+    "opts": [
+     "an incubatory carrier",
+     "a convalescent carrier",
+     "a chronic carrier",
+     "an acute clinical case"
+    ],
+    "a": 0,
+    "why": "Incubatory carriers are infectious even before their own symptoms start (example: chickenpox).",
+    "src": "Lecture 1 · slide 7"
+   },
+   {
+    "q": "Which of the following are examples of chronic carriers?",
+    "opts": [
+     "HBV and HCV",
+     "chickenpox",
+     "typhoid",
+     "measles"
+    ],
+    "a": 0,
+    "why": "Chronic carriers have recovered but continue to carry the infection for years or for life، example: HBV and HCV.",
+    "src": "Lecture 1 · slide 7"
+   },
+   {
+    "q": "Clostridium tetani surviving in soil is an example of:",
+    "opts": [
+     "an environmental reservoir",
+     "a human reservoir",
+     "an animal reservoir",
+     "a portal of entry"
+    ],
+    "a": 0,
+    "why": "Soil acts as a reservoir for Clostridium tetani, the causative agent of tetanus (environmental reservoir).",
+    "src": "Lecture 1 · slide 9"
+   },
+   {
+    "q": "A patient with suspected pulmonary tuberculosis is booked for a CT scan. Which precautions does he need?",
+    "opts": [
+     "airborne precautions",
+     "droplet precautions",
+     "contact precautions",
+     "standard precautions only"
+    ],
+    "a": 0,
+    "why": "Tuberculosis is spread by infectious respiratory particles that stay suspended in the air and are inhaled، airborne precautions, always in addition to standard precautions.",
+    "src": "Lecture 3 · slides 11, 25"
+   },
+   {
+    "q": "Staff entering the room of a patient on airborne precautions must wear:",
+    "opts": [
+     "a fit-tested NIOSH-approved N95 respirator",
+     "a surgical mask",
+     "gloves only",
+     "a surgical mask plus goggles"
+    ],
+    "a": 0,
+    "why": "Wear a fit-tested NIOSH-approved N95 (or higher/equivalent FFP2) before entering; remove it after leaving the room and closing the door, then perform hand hygiene.",
+    "src": "Lecture 3 · slide 14"
+   },
+   {
+    "q": "A transvaginal ultrasound probe, according to the Spaulding classification, requires at minimum:",
+    "opts": [
+     "high-level disinfection",
+     "sterilization",
+     "low-level disinfection",
+     "soap and water only"
+    ],
+    "a": 0,
+    "why": "It touches mucous membranes, so it is a semi-critical item and needs high-level disinfection as a minimum. A probe cover does not change the class.",
+    "src": "Lecture 4 · slide 31"
+   },
+   {
+    "q": "After a needle-stick injury, the puncture site should be washed with soap and water for at least:",
+    "opts": [
+     "15 minutes",
+     "1 minute",
+     "5 minutes",
+     "30 seconds"
+    ],
+    "a": 0,
+    "why": "Wash immediately with soap and water for at least 15 minutes; if soap is unavailable use clean water. Do not scrub or squeeze hard.",
+    "src": "Lecture 5 · slide 28"
+   }
+  ],
+  "matching": {
+   "src": "Lectures 1, 2, 4",
+   "items": [
+    {
+     "def": "The principal habitat in which a pathogen lives, flourishes and is able to multiply.",
+     "a": "Reservoir",
+     "src": "Lecture 1 · slide 5"
+    },
+    {
+     "def": "Any infectious disease transmitted under natural conditions from animal to human.",
+     "a": "Zoonosis",
+     "src": "Lecture 1 · slide 8"
+    },
+    {
+     "def": "Any route that enables a pathogen to leave the reservoir or host.",
+     "a": "Portal of exit",
+     "src": "Lecture 1 · slide 10"
+    },
+    {
+     "def": "Inanimate objects that can carry infection, e.g. in eye and skin infections، one of the 5Fs.",
+     "a": "Fomites",
+     "src": "Lecture 1 · slide 12"
+    },
+    {
+     "def": "Placing patients with the same organism in the same room when a single room is not available.",
+     "a": "Cohorting",
+     "src": "Lecture 3 · slide 5"
+    },
+    {
+     "def": "A chemical substance used to disinfect animate surfaces.",
+     "a": "Antiseptic",
+     "src": "Lecture 4 · slide 22"
+    },
+    {
+     "def": "A high-temperature process that reduces organic and combustible waste to inorganic, incombustible matter.",
+     "a": "Incineration",
+     "src": "Lecture 4 · slide 16"
+    },
+    {
+     "def": "Storing radioactive waste for at least 10 times the half-life of the longest-lived radionuclide in it.",
+     "a": "Decay in storage",
+     "src": "Lecture 4 · slide 20"
+    }
+   ]
+  },
+  "case": {
+   "scenario": "A 52-year-old man with a productive cough and suspected pulmonary tuberculosis arrives in the radiology department for a chest radiograph. He is not wearing a mask, and the waiting area is full.",
+   "questions": [
+    {
+     "q": "Which type of precautions does this patient need, and why? Name two other infections that need the same precaution.",
+     "marks": 1,
+     "model": [
+      "Airborne precautions: used for infections spread by infectious respiratory particles that stay suspended in the air and are inhaled, even far from the source (droplet nuclei < 5 µm).",
+      "They are always used in addition to standard precautions, never instead of them.",
+      "Same group: measles, chickenpox and disseminated zoster, smallpox, COVID-19."
+     ],
+     "src": "Lecture 3 · slides 11, 3"
+    },
+    {
+     "q": "Where should the examination be done, and what PPE does the technologist need?",
+     "marks": 1,
+     "model": [
+      "Prefer portable imaging in the patient's room; if he must come to the department, no waiting area and ideally at the end of the list.",
+      "Put a surgical mask on the patient before he leaves the room and during transport.",
+      "Fit-tested NIOSH-approved N95 respirator before entering the room; remove it after leaving and closing the door, then hand hygiene."
+     ],
+     "src": "Lecture 3 · slides 12, 14, 17, 25"
+    },
+    {
+     "q": "What must be done with the room and the equipment after the patient leaves?",
+     "marks": 1,
+     "model": [
+      "Keep the room unoccupied long enough for complete air exchange (about 1 hour or less, depending on the air handling capacity of the facility).",
+      "Routine cleaning of high-touch surfaces with a hospital-approved disinfectant; clean and disinfect the machine, table and detector.",
+      "Environmental services staff wear an N95 on room entry; hand hygiene before and after every patient."
+     ],
+     "src": "Lecture 3 · slides 18, 25"
+    }
+   ]
+  },
+  "enumerate": [
+   {
+    "q": "Enumerate the six links of the chain of infection.",
+    "marks": 1,
+    "model": [
+     "1. Infectious agent (pathogen)",
+     "2. Reservoir",
+     "3. Portal of exit",
+     "4. Mode of transmission",
+     "5. Portal of entry",
+     "6. Susceptible host"
+    ],
+    "src": "Lecture 1 · slides 2–14"
+   },
+   {
+    "q": "Enumerate the three factors that decide how well a pathogen can thrive, and say what each one means.",
+    "marks": 1,
+    "model": [
+     "Pathogenicity: its ability to produce disease.",
+     "Virulence: its severity or harmfulness.",
+     "Invasiveness: its tendency to spread."
+    ],
+    "src": "Lecture 1 · slide 4"
+   },
+   {
+    "q": "Enumerate four components of standard precautions.",
+    "marks": 1,
+    "model": [
+     "Hand hygiene.",
+     "Respiratory hygiene and cough etiquette.",
+     "Personal protective equipment (PPE).",
+     "Aseptic technique.",
+     "Safe injection and sharps injury prevention.",
+     "Environmental cleaning.",
+     "Handling of laundry and linen.",
+     "Waste management.",
+     "Patient placement.",
+     "Decontamination and reprocessing of reusable items."
+    ],
+    "src": "Lecture 2 · slide 3"
+   },
+   {
+    "q": "Enumerate the three types of transmission-based precautions, with two examples of each.",
+    "marks": 1,
+    "model": [
+     "Contact: MRSA, VRE, C. difficile, scabies.",
+     "Droplet: influenza, pertussis, mumps, rubella.",
+     "Airborne: tuberculosis, measles, chickenpox."
+    ],
+    "src": "Lecture 3 · slides 3, 4, 11, 19"
+   },
+   {
+    "q": "Enumerate the three levels of disinfection, with one disinfectant example for each.",
+    "marks": 1,
+    "model": [
+     "High-level: glutaraldehyde (also hydrogen peroxide, peracetic acid).",
+     "Intermediate-level: alcohol 70–90% (also iodophors, e.g. betadine).",
+     "Low-level: quaternary ammonium compounds (also phenolics, soap and water)."
+    ],
+    "src": "Lecture 4 · slides 24–26"
+   }
+  ]
+ },
+ {
+  "name": "النموذج الثاني",
+  "note": "نفس التوزيعة بأسئلة مختلفة، والـ Case هنا عن needle-stick بعد CT، نفس سيناريو المحاضرة الخامسة.",
+  "src": "1. Chain of infection · 2. Standard precaution · 3. Transmission based precautions · 4. Medical waste & sterilization · 5. Needle stick & PEP · 6. Role of radiologic technologist",
+  "mcq": [
+   {
+    "q": "Standard precautions apply to:",
+    "opts": [
+     "all patients, regardless of suspected or confirmed infection status",
+     "only patients with a known infection",
+     "only patients inside isolation rooms",
+     "only patients with bloodborne pathogens"
+    ],
+    "a": 0,
+    "why": "They are the minimum infection prevention practices that apply to all patient care, in any setting where health care is delivered.",
+    "src": "Lecture 2 · slide 2"
+   },
+   {
+    "q": "Which of the following is NOT a component of standard precautions?",
+    "opts": [
+     "an airborne infection isolation room (AIIR)",
+     "hand hygiene",
+     "aseptic technique",
+     "environmental cleaning"
+    ],
+    "a": 0,
+    "why": "The AIIR belongs to airborne transmission-based precautions. Standard precautions include hand hygiene, respiratory hygiene, patient placement, PPE, aseptic technique, safe injection, environmental cleaning, laundry, waste and reprocessing.",
+    "src": "Lecture 2 · slide 3; Lecture 3 · slide 12"
+   },
+   {
+    "q": "A health care-associated infection (HCAI) is an infection that first appears:",
+    "opts": [
+     "48 hours or more after hospital admission, or within 30 days after receiving health care",
+     "24 hours after admission",
+     "7 days after discharge",
+     "only during a surgical procedure"
+    ],
+    "a": 0,
+    "why": "HCAIs occur while receiving health care and first appear 48 hours or more after admission, or within 30 days after receiving health care.",
+    "src": "Lecture 1 · slide 17"
+   },
+   {
+    "q": "Which organism needs soap-and-water hand hygiene as the preferred method?",
+    "opts": [
+     "Clostridium difficile",
+     "MRSA",
+     "VRE",
+     "Candida auris"
+    ],
+    "a": 0,
+    "why": "For C. difficile, soap-and-water hand hygiene is preferred, because alcohol rub does not remove spores.",
+    "src": "Lecture 3 · slide 4"
+   },
+   {
+    "q": "A patient with seasonal influenza is coming for a chest X-ray. Which precautions?",
+    "opts": [
+     "droplet precautions",
+     "airborne precautions",
+     "contact precautions",
+     "no precautions needed"
+    ],
+    "a": 0,
+    "why": "Influenza spreads by large respiratory droplets (> 5 µm) that travel only 1–2 m، droplet precautions: surgical mask for staff and patient.",
+    "src": "Lecture 3 · slides 19, 21"
+   },
+   {
+    "q": "Which of these is a critical item in radiology that requires sterilization?",
+    "opts": [
+     "an angiography catheter and guidewire",
+     "an abdominal US probe on intact skin",
+     "the CT gantry",
+     "a lead apron"
+    ],
+    "a": 0,
+    "why": "Critical items touch sterile tissue or the bloodstream، biopsy needles, angiography catheters and guidewires, interventional instruments, drainage catheters, contrast syringes and tubing. They require sterilization.",
+    "src": "Lecture 4 · slide 30"
+   },
+   {
+    "q": "The average risk of HBV infection after a needle-stick from an infected source is about:",
+    "opts": [
+     "30% (6–30%)",
+     "0.3%",
+     "3% (0–7%)",
+     "0.09%"
+    ],
+    "a": 0,
+    "why": "HBV ≈ 30% (6–30%), HCV ≈ 3% (0–7%), HIV ≈ 0.3% percutaneous and ≈ 0.09% mucous membrane.",
+    "src": "Lecture 5 · slide 13"
+   },
+   {
+    "q": "Waste should not be stored in the generation area for more than:",
+    "opts": [
+     "48 hours",
+     "24 hours",
+     "7 days",
+     "2 weeks"
+    ],
+    "a": 0,
+    "why": "Interim storage means storing waste inside the facility until final disposal; waste should not stay in the generation area for more than 48 hours.",
+    "src": "Lecture 4 · slide 13"
+   }
+  ],
+  "matching": {
+   "src": "Lectures 2, 3, 4, 5",
+   "items": [
+    {
+     "def": "The hand hygiene method performed before surgery.",
+     "a": "Surgical hand scrub",
+     "src": "Lecture 2 · slide 8"
+    },
+    {
+     "def": "The second tier of infection control, used in addition to standard precautions.",
+     "a": "Transmission-based precautions",
+     "src": "Lecture 3 · slide 2"
+    },
+    {
+     "def": "A room with negative air pressure used for tuberculosis and measles.",
+     "a": "Airborne infection isolation room (AIIR)",
+     "src": "Lecture 3 · slide 12"
+    },
+    {
+     "def": "The fit-tested, NIOSH-approved respirator worn for airborne diseases.",
+     "a": "N95 respirator",
+     "src": "Lecture 3 · slide 14"
+    },
+    {
+     "def": "The disinfection level that kills most bacteria and some viruses, but not M. tuberculosis or spores.",
+     "a": "Low-level disinfection",
+     "src": "Lecture 4 · slide 26"
+    },
+    {
+     "def": "Items that touch intact skin only.",
+     "a": "Non-critical items",
+     "src": "Lecture 4 · slide 29"
+    },
+    {
+     "def": "The fill limit at which sharps containers are discarded.",
+     "a": "Two-thirds (2/3)",
+     "src": "Lecture 2 · slide 17; Lecture 4 · slide 11"
+    },
+    {
+     "def": "The process that minimizes the number of microorganisms except bacterial spores.",
+     "a": "Disinfection",
+     "src": "Lecture 4 · slide 22"
+    }
+   ]
+  },
+  "case": {
+   "scenario": "After a contrast CT, a nurse removes the cannula and leaves the used needle and syringe wrapped in the table sheet. When the radiographer strips the sheet to prepare the table for the next patient, the hidden needle pricks her finger and blood appears.",
+   "questions": [
+    {
+     "q": "What are the immediate first-aid steps at the puncture site?",
+     "marks": 1,
+     "model": [
+      "Stay calm, then wash the puncture site immediately with soap and water for at least 15 minutes (clean water if soap is unavailable).",
+      "Do not scrub the wound and do not squeeze it hard: this worsens tissue damage.",
+      "Antiseptic is optional (no proven extra benefit); never use bleach or inject antiseptic into the wound.",
+      "Cover with a sterile bandage, report at once to the supervisor / infection control, and document the injury."
+     ],
+     "src": "Lecture 5 · slides 28, 29"
+    },
+    {
+     "q": "Which tests are done at day 0, and what are the time limits for post-exposure prophylaxis?",
+     "marks": 1,
+     "model": [
+      "Exposed worker: HIV Ag/Ab, anti-HBs (if status unknown), anti-HCV.",
+      "Source: HIV, HBsAg, HCV RNA.",
+      "Never delay PEP waiting for results: PEP is time-critical: ideally within 24 hours and no later than 72 hours.",
+      "HIV final test at 12 weeks; HCV and HBV tests repeated at 4–6 months."
+     ],
+     "src": "Lecture 5 · slides 30, 34"
+    },
+    {
+     "q": "The source is HBsAg positive and the worker is unvaccinated. What is the HBV prophylaxis?",
+     "marks": 1,
+     "model": [
+      "HBIG × 1 (0.06 mL/kg IM) as soon as possible, ideally within 24 hours, plus start or complete the hepatitis B vaccine series at a different site.",
+      "If the worker's anti-HBs was ≥ 10 mIU/mL at the time of exposure, no treatment is needed whatever the source."
+     ],
+     "src": "Lecture 5 · slide 32"
+    }
+   ]
+  },
+  "enumerate": [
+   {
+    "q": "Enumerate five practices that prevent needle-stick and sharps injuries.",
+    "marks": 1,
+    "model": [
+     "Safe injection practice, and never recap needles (one-handed technique if recapping is unavoidable).",
+     "Proper training and education.",
+     "Safe disposal: puncture-resistant, labeled sharps containers, never overfilled (discard at 2/3).",
+     "Safety-engineered devices: SIP (sharp injury prevention) and AD (auto-disable) syringes.",
+     "PPE: gloves, gowns, face shields as needed.",
+     "Organized work area, with medication prepared away from the patient area.",
+     "Dispose of sharps immediately after use, never pass them to another person or leave them unattended."
+    ],
+    "src": "Lecture 5 · slides 16–26"
+   },
+   {
+    "q": "Enumerate the three types of medical waste transport.",
+    "marks": 1,
+    "model": [
+     "From the immediate generating area to the temporary storage area on the generating unit.",
+     "From the unit's temporary storage area to the long-term central collection and storage area.",
+     "From the facility to a treatment or disposal site."
+    ],
+    "src": "Lecture 4 · slide 12"
+   },
+   {
+    "q": "Enumerate four health risks of radioactive waste.",
+    "marks": 1,
+    "model": [
+     "Chromosomal damage.",
+     "Headaches, dizziness, vomiting.",
+     "Tissue destruction, haemorrhage, hair loss, diarrhoea.",
+     "Death at high doses."
+    ],
+    "src": "Lecture 4 · slide 5"
+   },
+   {
+    "q": "Enumerate four factors that increase a host's susceptibility to infection.",
+    "marks": 1,
+    "model": [
+     "Very young or very old age.",
+     "Malnutrition or dehydration.",
+     "Underlying chronic disease.",
+     "Immobility.",
+     "Medication that disrupts or suppresses the immune response.",
+     "Weak general resistance factors (skin, mucous membranes, cough reflex)."
+    ],
+    "src": "Lecture 1 · slide 14"
+   },
+   {
+    "q": "Enumerate the steps of the medical waste management plan inside the facility.",
+    "marks": 1,
+    "model": [
+     "Segregation / sorting into colour-coded bags at the point of origin.",
+     "Handling: collecting and transporting waste within the facility.",
+     "Transport (three types, in sealed containers).",
+     "Interim storage: not more than 48 hours in the generation area.",
+     "Treatment and disposal."
+    ],
+    "src": "Lecture 4 · slides 6–15"
+   }
+  ]
+ },
+ {
+  "name": "النموذج الثالث",
+  "note": "نموذج أصعب شوية: أسئلة على الـ carriers والـ Spaulding ومخاطر الـ needle-stick، والـ Case عن مريض C. difficile جاي يعمل أشعة مقطعية.",
+  "src": "1. Chain of infection · 2. Standard precaution · 3. Transmission based precautions · 4. Medical waste & sterilization · 5. Needle stick & PEP · 6. Role of radiologic technologist",
+  "mcq": [
+   {
+    "q": "Pseudomonas surviving in sink traps, drains, flower vases and even antiseptic solutions is an example of:",
+    "opts": [
+     "a moist environmental reservoir",
+     "a human carrier",
+     "a zoonosis",
+     "a portal of entry"
+    ],
+    "a": 0,
+    "why": "Moist places such as sink traps, drains, flower vases, contact lens solutions and antiseptic solutions can harbour Pseudomonas، an environmental reservoir.",
+    "src": "Lecture 1 · slide 9"
+   },
+   {
+    "q": "Which carrier type continues to be infectious for years or for life?",
+    "opts": [
+     "chronic carrier",
+     "incubatory carrier",
+     "convalescent carrier",
+     "inapparent (healthy) carrier"
+    ],
+    "a": 0,
+    "why": "Chronic carriers have recovered but continue to carry the infection long-term, for years and even the entire life، e.g. HBV and HCV.",
+    "src": "Lecture 1 · slide 7"
+   },
+   {
+    "q": "For contact precautions, gown and gloves are:",
+    "opts": [
+     "put on upon room entry and removed before exiting the room, then hand hygiene",
+     "put on only for invasive procedures",
+     "worn by the patient, not the staff",
+     "removed inside the room and reused for the next patient"
+    ],
+    "a": 0,
+    "why": "Donning upon room entry; doffing before exiting the room, then hand hygiene.",
+    "src": "Lecture 3 · slide 6"
+   },
+   {
+    "q": "Autoclaving is NOT suitable for:",
+    "opts": [
+     "pathological, cytotoxic and other toxic chemical waste",
+     "blood-soaked dressings",
+     "microbiology cultures",
+     "used gloves"
+    ],
+    "a": 0,
+    "why": "90% of regulated medical waste is suitable for autoclaving, but autoclaves are not suitable for pathological, cytotoxic or other toxic chemical wastes.",
+    "src": "Lecture 4 · slide 18"
+   },
+   {
+    "q": "Which disinfectant is used for high-level disinfection?",
+    "opts": [
+     "glutaraldehyde",
+     "70% alcohol",
+     "quaternary ammonium compounds",
+     "soap and water"
+    ],
+    "a": 0,
+    "why": "High-level: glutaraldehyde, hydrogen peroxide, peracetic acid. Alcohol is intermediate; quaternary ammonium compounds are low-level.",
+    "src": "Lecture 4 · slide 24"
+   },
+   {
+    "q": "The average risk of HCV transmission after a needle-stick from an infected source is about:",
+    "opts": [
+     "3% (0–7%)",
+     "30% (6–30%)",
+     "0.3%",
+     "0.09%"
+    ],
+    "a": 0,
+    "why": "HBV ≈ 30%, HCV ≈ 3% (0–7%), HIV ≈ 0.3% percutaneous.",
+    "src": "Lecture 5 · slide 13"
+   },
+   {
+    "q": "HIV post-exposure prophylaxis is stopped when:",
+    "opts": [
+     "the source is confirmed HIV-negative",
+     "the worker develops a rash",
+     "the worker was vaccinated before",
+     "after 7 days of treatment"
+    ],
+    "a": 0,
+    "why": "Start ASAP (ideally within 24 h, no later than 72 h) for a 28-day course, and stop PEP if the source is confirmed HIV-negative.",
+    "src": "Lecture 5 · slides 34, 35"
+   },
+   {
+    "q": "A patient with MRSA is coming for a CT scan. Which practice is correct?",
+    "opts": [
+     "wear gloves and gown, cover the CT table and positioning aids, then clean the gantry, table and control panels afterwards",
+     "wear a surgical mask only",
+     "clean the gantry once a week",
+     "reuse the same lead apron without cleaning"
+    ],
+    "a": 0,
+    "why": "Under contact precautions for MRSA/VRE: gloves and gown during patient handling, cover the CT table and positioning aids, clean gantry, table and control panels after the procedure.",
+    "src": "Lecture 6 · slide 5"
+   }
+  ],
+  "matching": {
+   "src": "Lectures 1, 3, 4, 5",
+   "items": [
+    {
+     "def": "The pathogen's ability to produce disease.",
+     "a": "Pathogenicity",
+     "src": "Lecture 1 · slide 4"
+    },
+    {
+     "def": "The severity or harmfulness of a pathogen.",
+     "a": "Virulence",
+     "src": "Lecture 1 · slide 4"
+    },
+    {
+     "def": "Transmission from mother to foetus.",
+     "a": "Trans-placental transmission",
+     "src": "Lecture 1 · slides 10, 11"
+    },
+    {
+     "def": "Flies, fingers, fomites, food and fluids.",
+     "a": "The 5Fs",
+     "src": "Lecture 1 · slide 12"
+    },
+    {
+     "def": "The type of disinfectant needed against C. difficile.",
+     "a": "Sporicidal disinfectant",
+     "src": "Lecture 3 · slide 10"
+    },
+    {
+     "def": "Removing PPE before leaving the patient's room.",
+     "a": "Doffing",
+     "src": "Lecture 3 · slide 6"
+    },
+    {
+     "def": "A radionuclide with a 6-hour half-life.",
+     "a": "Technetium-99m",
+     "src": "Lecture 4 · slide 4"
+    },
+    {
+     "def": "The waste treatment most appropriate for liquid waste.",
+     "a": "Chemical disinfection",
+     "src": "Lecture 4 · slide 17"
+    }
+   ]
+  },
+  "case": {
+   "scenario": "A 68-year-old woman with Clostridium difficile diarrhoea and a draining wound is booked for an abdominal CT. The list is full and she has been waiting in the reception area for 40 minutes.",
+   "questions": [
+    {
+     "q": "Which precautions does she need, and which hand hygiene method is preferred?",
+     "marks": 1,
+     "model": [
+      "Contact precautions, in addition to standard precautions: C. difficile spreads by direct and indirect contact with the patient and her environment.",
+      "Soap-and-water hand hygiene is preferred, because alcohol rub does not remove spores.",
+      "Single-patient room if available; otherwise cohort with patients who have the same organism."
+     ],
+     "src": "Lecture 3 · slides 2, 4, 5"
+    },
+    {
+     "q": "What PPE does the technologist need, and when is it put on and removed?",
+     "marks": 1,
+     "model": [
+      "Gown and gloves for all interactions that may involve contact with the patient or her environment.",
+      "Don on room entry, doff before exiting the room, then hand hygiene.",
+      "Dispose of disposable PPE in biohazard bags."
+     ],
+     "src": "Lecture 3 · slide 6; Lecture 2 · slide 13"
+    },
+    {
+     "q": "How do you protect the equipment and the next patient?",
+     "marks": 1,
+     "model": [
+      "Use disposable or dedicated equipment, and cover the CT table, positioning aids and detector/cassette with a disposable cover.",
+      "Clean and disinfect the gantry, table, control panels and machine after the procedure with a hospital-approved sporicidal disinfectant.",
+      "Limit transport to medically necessary purposes, cover the infected areas, and schedule her at the end of the list."
+     ],
+     "src": "Lecture 3 · slides 8, 9, 10, 25"
+    }
+   ]
+  },
+  "enumerate": [
+   {
+    "q": "Enumerate the three Spaulding classes, with one radiology example for each.",
+    "marks": 1,
+    "model": [
+     "Critical: touches sterile tissue/bloodstream: biopsy needle under CT/US, angiography catheter → sterilization.",
+     "Semi-critical: touches mucous membranes or non-intact skin: transvaginal/transrectal US probe, rectal tip in barium enema → high-level disinfection.",
+     "Non-critical: touches intact skin only: abdominal US probe, CT gantry, MRI coils → low or intermediate-level disinfection."
+    ],
+    "src": "Lecture 4 · slides 29–32"
+   },
+   {
+    "q": "Enumerate the types of carriers, with an example for each.",
+    "marks": 1,
+    "model": [
+     "Incubatory: infectious before symptoms start; example: chickenpox.",
+     "Inapparent (healthy): transmits without ever developing the infection; example: typhoid.",
+     "Convalescent: in the recovery phase but still infectious for days or weeks; example: measles.",
+     "Chronic: recovered but a carrier for years or life; example: HBV and HCV."
+    ],
+    "src": "Lecture 1 · slide 7"
+   },
+   {
+    "q": "Enumerate the day-0 tests after a needle-stick, for the worker and for the source.",
+    "marks": 1,
+    "model": [
+     "Worker: HIV Ag/Ab, anti-HBs (if status unknown), anti-HCV.",
+     "Source: HIV, HBsAg, HCV RNA.",
+     "Do not delay PEP waiting for these results."
+    ],
+    "src": "Lecture 5 · slide 30"
+   },
+   {
+    "q": "Enumerate four practices that keep imaging equipment and the environment safe between patients.",
+    "marks": 1,
+    "model": [
+     "Clean and disinfect imaging equipment after each patient as required.",
+     "Clean examination rooms and high-touch surfaces properly.",
+     "Oversee sterilization and maintenance of instruments used in interventional procedures.",
+     "Use disposable covers for detectors/cassettes, coils and the patient table.",
+     "Hand hygiene before and after every patient; dispose of PPE safely."
+    ],
+    "src": "Lecture 6 · slides 8, 9"
+   },
+   {
+    "q": "Enumerate four examples of indirect transmission from the 5Fs, with the disease example from the lecture.",
+    "marks": 1,
+    "model": [
+     "Flies (vector-borne): plague.",
+     "Fingers: typhoid fever, diarrhoea, streptococcal infections.",
+     "Fomites: eye and skin infections.",
+     "Food: salmonella, shigella.",
+     "Fluids: cholera."
+    ],
+    "src": "Lecture 1 · slide 12"
+   }
+  ]
+ }
+];
+const KEY = 'inf-exam-models-v1';
+const L = ['A','B','C','D','E','F','G','H'];
+const store = (() => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } })();
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} };
+const num = n => (Math.round(n * 10) / 10).toString();
+const el = (tag, cls, html) => { const d = document.createElement(tag); if (cls) d.className = cls; if (html != null) d.innerHTML = html; return d; };
+const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+
+let cur = 0;
+const orders = {}; // model index -> shuffled options / matching legend
+
+function shuffle(a) {
+  const r = a.slice();
+  for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; }
+  return r;
+}
+function state(i) {
+  const m = DATA[i];
+  if (!store[i]) store[i] = { mcq: [], match: [], case: [], en: [], graded: false };
+  const s = store[i];
+  s.mcq = s.mcq || []; s.match = s.match || []; s.case = s.case || []; s.en = s.en || [];
+  while (s.mcq.length < m.mcq.length) s.mcq.push(null);
+  while (s.match.length < m.matching.items.length) s.match.push(null);
+  while (s.case.length < m.case.questions.length) s.case.push({ t: '', self: 0 });
+  while (s.en.length < m.enumerate.length) s.en.push({ t: '', self: 0 });
+  return s;
+}
+function order(i) {
+  const m = DATA[i];
+  if (!orders[i]) {
+    orders[i] = {
+      mcq: m.mcq.map(q => shuffle(q.opts.map((t, k) => ({ t, ok: k === q.a })))),
+      legend: shuffle(m.matching.items.map((it, k) => ({ t: it.a, k })))
+    };
+  }
+  return orders[i];
+}
+function marks(i) {
+  const m = DATA[i], s = state(i);
+  let mcq = 0, mt = 0, cs = 0, en = 0;
+  m.mcq.forEach((q, k) => { if (s.mcq[k] != null && s.mcq[k] === q.opts[q.a]) mcq++; });
+  m.matching.items.forEach((it, k) => { if (s.match[k] === it.a) mt++; });
+  s.case.forEach(x => { if (x.self) cs++; });
+  s.en.forEach(x => { if (x.self) en++; });
+  return { mcq, mt, cs, en, auto: mcq + mt * 0.5, written: cs + en, total: mcq + mt * 0.5 + cs + en };
+}
+function answered(i) {
+  const m = DATA[i], s = state(i);
+  let n = 0;
+  s.mcq.forEach(v => { if (v != null) n++; });
+  s.match.forEach(v => { if (v != null) n++; });
+  s.case.forEach(x => { if (x.t && x.t.trim()) n++; });
+  s.en.forEach(x => { if (x.t && x.t.trim()) n++; });
+  const all = m.mcq.length + m.matching.items.length + m.case.questions.length + m.enumerate.length;
+  return { n, all };
+}
+function refreshProgress() {
+  const { n, all } = answered(cur);
+  const pct = Math.round(n / all * 100);
+  document.getElementById('progBar').style.width = pct + '%';
+  const s = state(cur);
+  document.getElementById('progTxt').textContent = s.graded
+    ? 'خلصت التصحيح · درجتك ' + num(marks(cur).total) + ' من 20'
+    : (n === 0 ? 'لسه مابدأتش' : 'جاوبت ' + n + ' من ' + all + ' · فاضل ' + (all - n));
+  const chip = document.getElementById('topScore');
+  chip.innerHTML = s.graded ? '<bdi>' + num(marks(cur).total) + ' / 20</bdi>' : '<bdi>20</bdi> درجة';
+}
+
+function renderTabs() {
+  const t = document.getElementById('tabs');
+  t.innerHTML = '';
+  DATA.forEach((m, i) => {
+    const b = el('button', 'tab' + (i === cur ? ' active' : ''), m.name);
+    b.onclick = () => { cur = i; render(); };
+    t.appendChild(b);
+  });
+}
+function renderResult() {
+  const box = document.getElementById('result');
+  const s = state(cur), mk = marks(cur);
+  if (!s.graded) { box.className = 'result'; box.innerHTML = ''; return; }
+  const msg = mk.total >= 17 ? 'ممتاز يا دكترة، جاهز للامتحان إن شاء الله.'
+    : mk.total >= 13 ? 'كويس، بس راجع الأجزاء اللي نزلت فيها الدرجة.'
+    : mk.total >= 9 ? 'محتاج مراجعة تانية، خصوصًا الـ Matching والـ Enumerate.'
+    : 'ابدأ من المحاضرات تاني وبعدين عيد النموذج.';
+  box.className = 'result open';
+  box.innerHTML = '<div class="big"><bdi>' + num(mk.total) + ' / 20</bdi> <small>درجة</small></div>'
+    + '<div class="msg">' + msg + '</div>'
+    + '<div class="brk">'
+    + '<div><b>' + num(mk.mcq) + ' / 8</b>MCQ</div>'
+    + '<div><b>' + num(mk.mt * 0.5) + ' / 4</b>Matching</div>'
+    + '<div><b>' + num(mk.cs) + ' / 3</b>Case</div>'
+    + '<div><b>' + num(mk.en) + ' / 5</b>Enumerate</div>'
+    + '</div>'
+    + '<div class="note">MCQ والـ Matching بيتصححوا لوحدهم. الـ Case والـ Enumerate إجاباتهم نموذجية، فإنت اللي بتحسب درجتك بالزرار اللي تحت كل إجابة (جبت الدرجة / لأ). عشان كده رقم الـ Case والـ Enumerate بيزيد لما تحددهم.</div>';
+}
+
+function render() {
+  renderTabs();
+  renderResult();
+  const m = DATA[cur], s = state(cur), o = order(cur);
+  const head = document.getElementById('examhead');
+  head.innerHTML = '<h2>' + m.name + ' · 20 درجة</h2>'
+    + '<p>' + m.note + '</p>'
+    + '<div class="src"><span class="lbl">المحاضرات:</span><span class="en">' + m.src + '</span></div>';
+  const wrap = document.getElementById('exam');
+  wrap.innerHTML = '';
+
+  // ---------- MCQ ----------
+  const secA = el('section', 'section');
+  secA.appendChild(sectionHead('أ) MCQ · 8 أسئلة، كل سؤال درجة', 'اختر إجابة واحدة'));
+  m.mcq.forEach((q, qi) => {
+    const card = el('div', 'qcard');
+    const top = el('div', 'qtop');
+    top.appendChild(el('div', 'qnum', String(qi + 1)));
+    top.appendChild(el('div', 'qtext', esc(q.q)));
+    card.appendChild(top);
+    const opts = el('div', 'opts');
+    o.mcq[qi].forEach((op, k) => {
+      const b = el('button', 'opt');
+      b.type = 'button';
+      b.innerHTML = '<span class="ltr">' + L[k] + '</span><span>' + esc(op.t) + '</span>';
+      if (s.mcq[qi] === op.t) b.classList.add('sel');
+      if (s.graded) {
+        b.disabled = true;
+        if (op.ok) b.classList.add('right');
+        else if (s.mcq[qi] === op.t) b.classList.add('wrong');
+      } else {
+        b.onclick = () => { s.mcq[qi] = op.t; save(); refreshProgress(); render(); };
+      }
+      opts.appendChild(b);
+    });
+    card.appendChild(opts);
+    if (s.graded) card.appendChild(whyBox(q.why, q.src));
+    secA.appendChild(card);
+  });
+  wrap.appendChild(secA);
+
+  // ---------- Matching ----------
+  const secB = el('section', 'section');
+  secB.appendChild(sectionHead('ب) Matching · 8 عناصر، كل عنصر نص درجة', 'وصّل كل تعريف بمصطلح'));
+  const legend = el('div', 'mlegend');
+  legend.appendChild(el('h4', null, 'CHOOSE FROM (each used once)'));
+  const ol = el('ol');
+  o.legend.forEach(x => ol.appendChild(el('li', null, esc(x.t))));
+  legend.appendChild(ol);
+  secB.appendChild(legend);
+  m.matching.items.forEach((it, qi) => {
+    const card = el('div', 'qcard');
+    const top = el('div', 'qtop');
+    top.appendChild(el('div', 'qnum', String(qi + 1)));
+    top.appendChild(el('div', 'qtext', esc(it.def)));
+    card.appendChild(top);
+    const row = el('div', 'mrow');
+    const box = el('div', 'mitem');
+    const sel = document.createElement('select');
+    sel.innerHTML = '<option value="">choose…</option>';
+    o.legend.forEach((x, li) => {
+      const op = document.createElement('option');
+      op.value = x.t;
+      op.textContent = L[li] + ' · ' + x.t;
+      if (s.match[qi] === x.t) op.selected = true;
+      sel.appendChild(op);
+    });
+    if (s.graded) {
+      sel.disabled = true;
+      box.classList.add(s.match[qi] === it.a ? 'ok' : 'bad');
+    } else {
+      sel.onchange = () => { s.match[qi] = sel.value || null; save(); refreshProgress(); };
+    }
+    box.appendChild(sel);
+    row.appendChild(box);
+    card.appendChild(row);
+    if (s.graded && s.match[qi] !== it.a) card.appendChild(whyBox(it.a, it.src || m.matching.src, 'Correct answer'));
+    secB.appendChild(card);
+  });
+  wrap.appendChild(secB);
+
+  // ---------- Case ----------
+  const secC = el('section', 'section');
+  secC.appendChild(sectionHead('ج) Case · 3 أسئلة، كل سؤال درجة', 'إجابات قصيرة'));
+  const sc = el('div', 'scenario');
+  sc.appendChild(el('div', 'st', 'CASE'));
+  sc.appendChild(el('div', 'sb', esc(m.case.scenario)));
+  m.case.questions.forEach((q, qi) => {
+    const d = el('div', 'subq');
+    d.appendChild(el('div', 'sq', '<span class="n">Q' + (qi + 1) + ' (' + q.marks + ' mark).</span> ' + esc(q.q)));
+    d.appendChild(writeBlock(q, s.case[qi], qi, 'case'));
+    sc.appendChild(d);
+  });
+  secC.appendChild(sc);
+  wrap.appendChild(secC);
+
+  // ---------- Enumerate ----------
+  const secD = el('section', 'section');
+  secD.appendChild(sectionHead('د) Enumerate · 5 أسئلة، كل سؤال درجة', 'عدّد النقاط'));
+  m.enumerate.forEach((q, qi) => {
+    const card = el('div', 'qcard');
+    const top = el('div', 'qtop');
+    top.appendChild(el('div', 'qnum', String(qi + 1)));
+    top.appendChild(el('div', 'qtext', esc(q.q)));
+    card.appendChild(top);
+    card.appendChild(writeBlock(q, s.en[qi], qi, 'en'));
+    secD.appendChild(card);
+  });
+  wrap.appendChild(secD);
+
+  refreshProgress();
+}
+
+function sectionHead(t, hint) {
+  const h = el('div', 'sechead');
+  h.appendChild(el('h3', null, t));
+  if (hint) h.appendChild(el('span', 'mk', hint));
+  return h;
+}
+function whyBox(why, src, label) {
+  const w = el('div', 'why');
+  w.innerHTML = '<b>' + (label || 'Answer') + ':</b> <span class="en">' + esc(why) + '</span>'
+    + (src ? '<span class="ref">' + esc(src) + '</span>' : '');
+  return w;
+}
+function writeBlock(q, slot, qi, kind) {
+  const box = el('div');
+  const ta = document.createElement('textarea');
+  ta.placeholder = 'اكتب إجابتك هنا بالإنجليزي…';
+  ta.value = slot.t || '';
+  ta.oninput = () => { slot.t = ta.value; save(); refreshProgress(); };
+  box.appendChild(ta);
+  const act = el('div', 'actions');
+  const showBtn = el('button', 'btn', 'اعرض الإجابة النموذجية');
+  showBtn.type = 'button';
+  const model = el('div', 'model');
+  model.innerHTML = '<h5>MODEL ANSWER</h5><ul>' + q.model.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul>'
+    + (q.src ? '<div class="ref">' + esc(q.src) + '</div>' : '');
+  showBtn.onclick = () => {
+    model.classList.toggle('open');
+    showBtn.textContent = model.classList.contains('open') ? 'اقفل الإجابة' : 'اعرض الإجابة النموذجية';
+  };
+  act.appendChild(showBtn);
+
+  const good = el('button', 'btn' + (slot.self ? ' on-good' : ''), 'جبت الدرجة');
+  const bad = el('button', 'btn' + (slot.self === 0 && slot.selfed ? ' on-bad' : ''), 'مش جبتها');
+  good.type = 'button'; bad.type = 'button';
+  if (!state(cur).graded) { good.style.display = 'none'; bad.style.display = 'none'; }
+  good.onclick = () => { slot.self = 1; slot.selfed = true; save(); render(); };
+  bad.onclick = () => { slot.self = 0; slot.selfed = true; save(); render(); };
+  act.appendChild(good); act.appendChild(bad);
+  box.appendChild(act);
+  box.appendChild(model);
+  if (state(cur).graded) model.classList.add('open');
+  return box;
+}
+
+document.getElementById('gradeBtn').onclick = () => {
+  const s = state(cur);
+  s.graded = true;
+  save();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  render();
+};
+document.getElementById('resetBtn').onclick = () => {
+  if (!confirm('تمسح إجابات النموذج ده وتبدأ من الأول؟')) return;
+  store[cur] = { mcq: [], match: [], case: [], en: [], graded: false };
+  save();
+  render();
+};
+render();
+</script>
+</body>
+</html>
