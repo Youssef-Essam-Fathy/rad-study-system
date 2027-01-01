@@ -488,6 +488,18 @@ body.focus-mode{overflow:hidden}
 .ex-list li{margin:6px 0}
 .ex-list li b{color:var(--ink)}
 @media(max-width:600px){.ex-block{padding:15px 14px;font-size:.92rem;line-height:1.9}}
+
+.qfile-nav{max-width:920px;margin:20px auto 6px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.qfile-card{display:flex;align-items:center;gap:12px;text-align:start;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:15px 17px;box-shadow:var(--shadow-sm);cursor:pointer;font-family:inherit;min-height:64px}
+.qfile-card:hover{border-color:var(--teal)}
+.qfile-card[aria-expanded="true"]{border-color:var(--teal);background:linear-gradient(180deg,#f3faf8,#fff)}
+.qf-ico{width:38px;height:38px;border-radius:11px;background:#eaf6f4;color:var(--teal-strong);display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.qf-body{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1}
+.qf-body strong{font-size:.95rem;color:var(--ink);font-weight:700;line-height:1.35}
+.qf-body small{font-size:.76rem;color:var(--muted);line-height:1.4}
+.qf-arrow{color:var(--muted);font-size:.85rem;transition:transform .2s;flex:0 0 auto}
+.qfile-card[aria-expanded="true"] .qf-arrow{transform:rotate(180deg);color:var(--teal-strong)}
+@media(max-width:600px){.qfile-nav{grid-template-columns:1fr;margin:16px auto 4px}.qfile-card{padding:13px 14px}}
 </style></head><body>
 <header class="topbar"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><g fill="#5fc4b6"><path d="M12 12 L12 2 A10 10 0 0 1 20.66 7 Z"/><path d="M12 12 L20.66 17 A10 10 0 0 1 12 22 Z"/><path d="M12 12 L3.34 17 A10 10 0 0 1 3.34 7 Z"/></g><circle cx="12" cy="12" r="2.2" fill="#eea236"/></svg></span><span>Study System</span></a>
 <div class="toolbar"><a class="tool-btn" href="Quality-Bank.pdf" target="_blank" rel="noopener">الملف الأصلي (PDF)</a>
@@ -509,6 +521,18 @@ body.focus-mode{overflow:hidden}
 <div class="stat"><strong id="statAnswered">0</strong><span>جاوبت</span></div></div>
 <div class="progressline"><div class="progressbar" aria-label="التقدم"><span id="progressFill"></span></div><small id="saveStatus">التقدم محفوظ على الجهاز</small></div>
 </div><div class="hero-art" aria-hidden="true"><div class="scan-figure"><span class="scan-ray"></span><span class="scan-core"></span></div></div></section>
+<div class="qfile-nav">
+<button class="qfile-card" type="button" id="openExpl" aria-expanded="false" aria-controls="secExpl">
+<span class="qf-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M19 18v3H6.5"/><path d="M8 7.5h7M8 11h5"/></svg></span>
+<span class="qf-body"><strong>شرح ملف الجودة</strong><small>ملخص صفحات ٢–١٣ · ٧ أقسام</small></span>
+<span class="qf-arrow" aria-hidden="true">▾</span>
+</button>
+<button class="qfile-card" type="button" id="openBank" aria-expanded="false" aria-controls="secFileBank">
+<span class="qf-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5l1.6 1.6L8.4 5"/><path d="M4 12.5l1.6 1.6L8.4 11"/><path d="M4 18.5l1.6 1.6L8.4 17"/><path d="M11.5 6.5H20M11.5 12.5H20M11.5 18.5H20"/></svg></span>
+<span class="qf-body"><strong>بنك ملف الجودة — أسئلة إضافية</strong><small>١٦٠ سؤال · ٧٨ صح/غلط + ٨٢ اختيار من متعدد</small></span>
+<span class="qf-arrow" aria-hidden="true">▾</span>
+</button>
+</div>
 <div class="q-wrap">
 <section id="secExpl"><div class="sec-head"><h2>شرح ملف الجودة — ملخص صفحات ٢–١٣</h2><span class="sec-count">صفحات ٢–١٣</span></div><p class="sec-note">ده ملخص الشرح اللي في أول الملف اللي بعتّه (صفحات ٢–١٣) بنفس ترتيبه وعناوينه. الملف بيتكلم عن جودة التعليم الجامعي وجودة الخدمة الصحية، وهو موضوع مختلف عن فصول المحاضرة اللي فوق. <a href="Originals/quality-file-bank.pdf" target="_blank" rel="noopener">الملف الأصلي (PDF)</a></p>
 <h3 class="subhead" id="explCh1">الفصل الأول — جودة الرعاية الصحية</h3>
@@ -1336,5 +1360,23 @@ renderErrs();
   count();
 })();
 
+</script>
+<script>
+(function(){
+  [['openExpl','secExpl'],['openBank','secFileBank']].forEach(function(p){
+    var b=document.getElementById(p[0]), sec=document.getElementById(p[1]);
+    if(!b||!sec) return;
+    sec.hidden=true;
+    b.addEventListener('click',function(){
+      var open=b.getAttribute('aria-expanded')==='true';
+      b.setAttribute('aria-expanded', open?'false':'true');
+      sec.hidden=open;
+      if(!open){
+        var y=sec.getBoundingClientRect().top+window.scrollY-86;
+        window.scrollTo({top:y<0?0:y,behavior:'smooth'});
+      }
+    });
+  });
+})();
 </script>
 </body></html>
